@@ -6,7 +6,7 @@
   "modules": 2,
   "questions": 54,
   "minutes": 32,
-  "closeAt": "2026-11-27T14:15:00Z"
+  "closeAt": "2026-11-28T12:00:00Z"
  },
  {
   "slug": "sat-course-1",
@@ -14,6 +14,9 @@
   "subtitle": "Mr. Salah Boraie\u2019s SAT Course \u00b7 Practice Test",
   "modules": 2,
   "questions": 54,
-  "minutes": 32
+  "minutes": 32,
+  "openAt": "2026-11-28T05:00:00Z",
+  "openLabel": "7:00 AM",
+  "closeAt": "2026-11-28T12:00:00Z"
  }
 ]
