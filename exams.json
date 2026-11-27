@@ -7,5 +7,13 @@
   "questions": 54,
   "minutes": 32,
   "closeAt": "2026-11-27T14:15:00Z"
+ },
+ {
+  "slug": "sat-course-1",
+  "title": "SAT Reading and Writing Practice Exam",
+  "subtitle": "Mr. Salah Boraie\u2019s SAT Course \u00b7 Practice Test",
+  "modules": 2,
+  "questions": 54,
+  "minutes": 32
  }
 ]
