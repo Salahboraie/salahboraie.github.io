@@ -1,7 +1,7 @@
 {
  "slug": "dec5-2026",
  "title": "SAT Reading and Writing Practice Exam",
- "subtitle": "December 2026 · The December Shape Practice Set",
+ "subtitle": "December 2026 · Practice Set",
  "modules": [
   {
    "minutes": 32
@@ -256,7 +256,7 @@
      "s": "A survey of 400 family farms recorded, for each of three jobs, whether one person did the work or several people shared it. The researchers concluded that on a single farm the division of labour can differ sharply from one job to the next."
     },
     {
-     "title": "Farms where several people share each job",
+     "title": "Division of labour by job",
      "head": [
       "Job",
       "Farms where several people share the work"
