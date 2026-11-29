@@ -1,0 +1,1393 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SAT Reading and Writing Practice Exam - Mr. Salah Boraie</title><style>html, body { margin: 0; min-height: 100%; }
+body { background: #f4f6fa; color: #14213d; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.ex-shell { max-width: 820px; margin: 0 auto; padding: 12px 12px 40px; box-sizing: border-box; }
+.ex-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #1f4a7d; color: #fff; padding: 10px 14px; border-radius: 12px; margin-bottom: 12px; }
+.ex-top-l { display: flex; flex-direction: column; font-size: 13px; line-height: 1.3; }
+.ex-top-l b { font-size: 16px; }
+.ex-timer { font-variant-numeric: tabular-nums; font-size: 24px; font-weight: 700; background: rgba(255,255,255,.15); padding: 4px 12px; border-radius: 8px; }
+.ex-timer.is-low { background: #c0392b; }
+.ex-card { background: #fff; border: 1px solid #d5dce8; border-radius: 14px; padding: 18px; box-sizing: border-box; }
+.ex-center { text-align: center; margin-top: 8px; }
+.ex-brand { color: #c0392b; font-weight: 700; letter-spacing: .04em; font-size: 14px; margin-bottom: 8px; }
+.ex-card h1 { font-size: 24px; line-height: 1.25; margin: 6px 0 16px; }
+.ex-card h2 { margin-top: 0; }
+.ex-facts { display: flex; gap: 10px; justify-content: center; margin: 12px 0 18px; }
+.ex-facts div { flex: 1; background: #eef3fa; border-radius: 10px; padding: 10px 4px; display: flex; flex-direction: column; }
+.ex-facts b { font-size: 26px; color: #1f4a7d; }
+.ex-facts span { font-size: 12px; color: #55637a; }
+.ex-rules { text-align: left; margin: 0 auto 18px; padding-left: 20px; line-height: 1.55; font-size: 15px; }
+.ex-label { display: block; text-align: left; font-size: 14px; margin-bottom: 16px; }
+.ex-input { display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 12px; font-size: 16px; border: 1px solid #b9c3d4; border-radius: 10px; }
+.ex-btn { background: #1f4a7d; color: #fff; border: 0; border-radius: 10px; padding: 12px 20px; font-size: 16px; font-weight: 600; cursor: pointer; min-height: 44px; }
+.ex-btn:disabled { opacity: .4; cursor: default; }
+.ex-btn-ghost { background: transparent; color: #1f4a7d; border: 1px solid #1f4a7d; }
+.ex-top .ex-btn-ghost { color: #fff; border-color: rgba(255,255,255,.7); padding: 8px 10px; font-size: 13px; min-height: 40px; }
+.ex-btn-big { width: 100%; padding: 16px; font-size: 18px; }
+.ex-qhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.ex-qnum { background: #1f4a7d; color: #fff; font-weight: 700; padding: 6px 14px; border-radius: 8px; }
+.ex-mark { background: #fff; border: 1px solid #b9c3d4; border-radius: 8px; padding: 8px 12px; font-size: 14px; cursor: pointer; min-height: 40px; color: #44526b; }
+.ex-mark.is-on { background: #fff3cd; border-color: #e0a800; color: #7a5b00; }
+.ex-passage { font-size: 16px; line-height: 1.6; }
+.ex-passage p { margin: 0 0 10px; }
+.ex-passage ul { margin: 0 0 10px; padding-left: 22px; }
+.ex-text-label { font-weight: 700; color: #1f4a7d; }
+.ex-table-wrap { margin: 0 0 12px; overflow-x: auto; }
+.ex-table-title { font-weight: 700; font-size: 14px; margin-bottom: 6px; }
+.ex-table-wrap table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.ex-table-wrap th, .ex-table-wrap td { border: 1px solid #c9d2e0; padding: 6px 8px; text-align: left; }
+.ex-table-wrap th { background: #eef3fa; }
+.ex-prompt { font-weight: 700; color: #1f4a7d; margin: 14px 0 10px; line-height: 1.45; }
+.ex-choices { display: flex; flex-direction: column; gap: 10px; }
+.ex-choice { display: flex; gap: 12px; align-items: flex-start; text-align: left; background: #fff; border: 1.5px solid #c9d2e0; border-radius: 12px; padding: 12px; font-size: 16px; line-height: 1.45; cursor: pointer; color: inherit; font-family: inherit; }
+.ex-choice.is-on { border-color: #1f4a7d; background: #e8f0fb; }
+.ex-letter { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid #1f4a7d; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; color: #1f4a7d; }
+.ex-choice.is-on .ex-letter { background: #1f4a7d; color: #fff; }
+.ex-hint { font-size: 12px; color: #7a869a; margin: 10px 0 0; }
+.ex-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; gap: 8px; }
+.ex-muted { color: #55637a; font-size: 14px; }
+.ex-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 8px; margin: 14px 0; }
+.ex-num { position: relative; height: 48px; border: 1.5px dashed #8a97ad; border-radius: 8px; background: #fff; font-size: 16px; font-weight: 600; cursor: pointer; color: #1f4a7d; }
+.ex-num.is-ans { border-style: solid; background: #1f4a7d; color: #fff; border-color: #1f4a7d; }
+.ex-num.is-flag { box-shadow: 0 0 0 2px #e0a800; }
+.ex-flagmark { position: absolute; top: -2px; right: 3px; font-size: 12px; color: #e0a800; }
+.ex-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; margin-bottom: 16px; color: #55637a; }
+.ex-dot { display: inline-block; width: 12px; height: 12px; border: 1.5px dashed #8a97ad; border-radius: 3px; vertical-align: -1px; }
+.ex-dot.is-ans { background: #1f4a7d; border: 1.5px solid #1f4a7d; }
+.ex-dot.is-flag { border: 2px solid #e0a800; }
+.ex-modal { position: fixed; inset: 0; background: rgba(20,33,61,.55); display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 20; }
+.ex-modal-box { background: #fff; border-radius: 14px; padding: 20px; max-width: 420px; }
+.ex-modal-box h3 { margin-top: 0; }
+.ex-modal-btns { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+.ex-score { font-size: 72px; font-weight: 800; color: #1f4a7d; line-height: 1; margin: 8px 0; }
+.ex-score small { font-size: 24px; color: #55637a; margin-left: 6px; font-weight: 600; }
+.ex-breakdown { text-align: left; margin: 18px 0; }
+.ex-bar-row { display: grid; grid-template-columns: 1fr 90px 40px; gap: 8px; align-items: center; font-size: 13px; padding: 5px 0; }
+.ex-bar { height: 8px; background: #e3e9f3; border-radius: 4px; overflow: hidden; }
+.ex-bar i { display: block; height: 100%; background: #1f4a7d; }
+.ex-note { font-size: 12px; color: #7a869a; }
+@media (max-width: 420px) { .ex-bar-row { grid-template-columns: 1fr 60px 36px; } .ex-card { padding: 14px; } }
+.ex-rules { list-style: disc; } .ex-passage ul { list-style: disc; } .ex-score + p { margin-top: 0; } .ex-card .ex-btn-ghost:last-child { margin-top: 8px; }
+
+.hm-wrap{max-width:820px;margin:0 auto;padding:16px}.hm-head{text-align:center;margin:18px 0 22px}.hm-head h1{margin:6px 0;font-size:26px}.hm-head p{color:#55637a;margin:0}
+.hm-card{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #d5dce8;border-radius:14px;padding:16px;margin-bottom:12px}.hm-card h2{margin:0 0 4px;font-size:19px}.hm-meta{color:#55637a;font-size:14px;margin:4px 0 12px}.hm-tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;background:#e3f4e7;color:#1d6b34}.hm-tag.is-closed{background:#f3e0de;color:#a0291d}.hm-foot{text-align:center;color:#7a869a;font-size:12px;margin-top:24px}
+.ex-btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}.ex-btn-big{display:flex}
+
+.ex-img{margin:10px 0;text-align:center}.ex-img img{max-width:100%;height:auto;border:1px solid #e2e6ee;border-radius:8px;background:#fff}.ex-err{color:#b00020;margin:4px 0;min-height:1em;font-size:14px}.ex-send{margin:16px 0;padding:12px;border:1px solid #d6dce8;border-radius:10px;background:#fafbfd;display:flex;flex-direction:column;gap:8px}.ex-code{white-space:pre-wrap;word-break:break-word;font:13px/1.4 ui-monospace,Menlo,monospace;background:#fff;border:1px dashed #c3cbdb;border-radius:8px;padding:8px;margin:0;text-align:left}
+</style></head><body><div id="app"><div class="ex-shell"><p class="ex-muted">Loading…</p></div></div><script>window.__EX={
+ "slug": "dec5-2026",
+ "title": "SAT Reading and Writing Practice Exam",
+ "subtitle": "December 2026 · The December Shape Practice Set",
+ "modules": [
+  {
+   "minutes": 32
+  },
+  {
+   "minutes": 32
+  }
+ ],
+ "singleAttempt": true,
+ "whatsapp": "201142784253",
+ "questions": [
+  {
+   "id": "M1Q1",
+   "mod": 1,
+   "pos": 1,
+   "skill": "Words in Context",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The archive's cataloguing was ______. Each box carried a number stencilled in the same corner, each letter inside it was dated to the day it arrived, and every photograph had been copied twice, once for the reading room and once for the vault. A researcher who asked for a document by an old shelf mark could be handed it within minutes."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "scrupulous",
+    "desultory",
+    "perfunctory",
+    "fortuitous"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M1Q2",
+   "mod": 1,
+   "pos": 2,
+   "skill": "Words in Context",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Critics have called the new concert hall's geometry ______, pointing to the tilted floor and to a staircase whose last step arrives half a pace early. The architects do not dispute the description. The awkwardness, they say, is calculated: a room that keeps listeners faintly off balance stops them from settling into the comfortable half-attention that a symmetrical hall allows."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "elegant",
+    "derivative",
+    "clumsy",
+    "austere"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M1Q3",
+   "mod": 1,
+   "pos": 3,
+   "skill": "Words in Context",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The case against the two clerks rests on evidence that is ______ rather than conclusive: two of the letters bear no date, the third survives only in a copy made fifty years later, and no witness places either man in the city on the day the money moved. It is enough to justify a question, and not enough to answer one."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "negligible",
+    "comprehensive",
+    "inadmissible",
+    "circumstantial"
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M1Q4",
+   "mod": 1,
+   "pos": 4,
+   "skill": "Words in Context",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Far from being ______, the land reform met resistance at every stage. The ministry that had drafted the redistribution rules then left the registries unopened for four years; the provincial councils that were to administer the transfers seldom met; and the largest landlords had divided their estates among relatives before the first titles were issued."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "controversial",
+    "technical",
+    "overdue",
+    "popular"
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M1Q5",
+   "mod": 1,
+   "pos": 5,
+   "skill": "Text Structure and Purpose",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Most histories of the telegraph begin with the wire: the insulation, the repeaters, the cable laid across the Atlantic. But the wire was the least interesting part of the story. What changed behaviour was the price. Once a message cost pennies rather than shillings, families separated by emigration began sending news weekly instead of annually, and the telegram hardened into a genre with its own grammar: the dropped pronoun, the abbreviation, the full stop used as a comma. The technology made the message possible; the tariff made it ordinary."
+    }
+   ],
+   "prompt": "Which choice best states the main purpose of the text?",
+   "choices": [
+    "To explain why the cost of sending a message did more to change behaviour than the machinery that carried it.",
+    "To trace the technical development of the telegraph from insulated wire to transatlantic cable.",
+    "To argue that historians of the telegraph have neglected its effects on family life.",
+    "To compare the telegram with the letter as literary forms."
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M1Q6",
+   "mod": 1,
+   "pos": 6,
+   "skill": "Text Structure and Purpose",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Corals build their skeletons from calcium carbonate, and warmer, more acidic water makes that construction harder. Some researchers therefore expect reefs to thin as the oceans warm, and the expectation has shaped how bleaching events are reported. [[u]]But growth records from a reef in the northern Red Sea show the opposite: skeleton density there has risen slightly since 1990.[[/u]] The authors suggest that this reef's unusually warm baseline may already have removed the colonies least able to tolerate heat."
+    }
+   ],
+   "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": [
+    "It explains the mechanism by which warmer water affects coral growth.",
+    "It rejects the claim that ocean temperatures are rising.",
+    "It introduces a second study that confirms the prediction made earlier in the text.",
+    "It presents a finding that complicates the expectation described in the previous sentence."
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M1Q7",
+   "mod": 1,
+   "pos": 7,
+   "skill": "Cross-Text Connections",
+   "blocks": [
+    {
+     "t": "h",
+     "s": "Text 1"
+    },
+    {
+     "t": "p",
+     "s": "Reintroducing wolves to a national park is usually described as restoring a natural balance. There was no balance to restore. The park has been grazed, burned and culled for a century, and the elk the wolves now hunt were themselves held at artificial numbers by the shooting parties that came before them. What the wolves entered was a managed landscape, not a wilderness."
+    },
+    {
+     "t": "h",
+     "s": "Text 2"
+    },
+    {
+     "t": "p",
+     "s": "The objection that a landscape was already altered misses the point. Restoration is not a return to some original state, which never existed anywhere and could not be identified if it had; it is a decision about which processes we want running now. By that standard the wolves earn their place, and the fact that the park was managed before them is an argument for more management, not less."
+    }
+   ],
+   "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1?",
+   "choices": [
+    "By denying that the elk herds were ever held at artificial numbers.",
+    "By arguing that wolves should be reintroduced only where no human management has occurred.",
+    "By agreeing that the park was altered but arguing that this does not disqualify the reintroduction.",
+    "By conceding that restoration should aim at an original state."
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M1Q8",
+   "mod": 1,
+   "pos": 8,
+   "skill": "Central Ideas and Details",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Between 1880 and 1920 American cities built elevated railways, then subway lines, then the streetcar suburbs that the lines made possible, and each addition was justified by the promise of relief from congestion. Congestion did not fall. Travel times stayed roughly constant for fifty years while the distance a worker could live from the job grew, because the new capacity was absorbed by longer journeys rather than by shorter queues. The improvement was real; it simply took the form of more city rather than of faster trips."
+    }
+   ],
+   "prompt": "Which choice best states the main idea of the text?",
+   "choices": [
+    "New transport capacity was absorbed by longer journeys rather than by reduced congestion.",
+    "Elevated railways proved less effective than subway lines at relieving congestion.",
+    "Workers preferred longer commutes to shorter ones.",
+    "Travel times in American cities fell sharply between 1880 and 1920."
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M1Q9",
+   "mod": 1,
+   "pos": 9,
+   "skill": "Central Ideas and Details",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Maya blue, a pigment that survives for centuries in humid conditions that bleach most organic dyes, was long assumed to be a simple mixture of indigo and a clay mineral called palygorskite. In the 1960s chemists found that the colour could not be pulled out by the solvents that dissolve indigo, and structural work in the following decades explained why: the indigo molecules sit inside the channels of the clay's lattice, where water and acid cannot reach them. The paint's durability is a property of the architecture, not of the dye."
+    }
+   ],
+   "prompt": "According to the text, which choice best describes why Maya blue resists extraction?",
+   "choices": [
+    "It contains a mineral that ordinary solvents cannot dissolve.",
+    "Its indigo is bound inside channels in the clay's structure.",
+    "It was produced at temperatures that fuse the ingredients together.",
+    "Its colour comes from a plant that no longer grows in the region."
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M1Q10",
+   "mod": 1,
+   "pos": 10,
+   "skill": "Command of Evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Economists studying microcredit have argued that the timing of a small loan matters more than its size. A loan that arrives before a shock, they suggest, can be used to protect an income stream, keeping a cow, a stall or a season of school fees in place; a loan that arrives after one is spent replacing what was lost. On this view the same sum does different work depending on when it reaches the household."
+    }
+   ],
+   "prompt": "Which finding, if true, would most directly support this argument?",
+   "choices": [
+    "Households that received loans repaid them at a higher rate than households that did not.",
+    "The average size of a microcredit loan has fallen since 2010.",
+    "Households in the study said they preferred larger loans to smaller ones.",
+    "Households that received loans before a harvest failure kept their livestock, while those that received the same amount afterwards sold animals to repay."
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M1Q11",
+   "mod": 1,
+   "pos": 11,
+   "skill": "Command of Evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "In a six-year survey of one grassland, researchers counted impala before and after a pack of wild dogs recolonised the area. The count fell by a third in the two years that followed. The researchers argue that the dogs, and not the dry years that happened to coincide with their return, explain the fall: the pack took mostly juveniles, and the decline was steepest in the herds whose ranges the dogs crossed most often."
+    }
+   ],
+   "prompt": "Which finding, if true, would most directly support the researchers' argument?",
+   "choices": [
+    "The dogs' range overlaps with the ranges of several other antelope species.",
+    "Average rainfall in the survey area was lower during the six years than in the decade before.",
+    "Impala numbers fell in the two years after the dogs arrived and rose again once the pack moved on, while rainfall stayed close to average throughout.",
+    "Wild dogs had been absent from the grassland for forty years before the survey began."
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M1Q12",
+   "mod": 1,
+   "pos": 12,
+   "skill": "Command of Evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "A survey of 400 family farms recorded, for each of three jobs, whether one person did the work or several people shared it. The researchers concluded that on a single farm the division of labour can differ sharply from one job to the next."
+    },
+    {
+     "title": "Farms where several people share each job",
+     "head": [
+      "Job",
+      "Farms where several people share the work"
+     ],
+     "rows": [
+      [
+       "Planting",
+       "28%"
+      ],
+      [
+       "Watering",
+       "71%"
+      ],
+      [
+       "Harvesting",
+       "64%"
+      ]
+     ],
+     "t": "table"
+    }
+   ],
+   "prompt": "Which choice best describes data from the table that support the researchers' conclusion?",
+   "choices": [
+    "Watering is shared on 71 per cent of farms, more than harvesting at 64 per cent.",
+    "On most farms watering is shared by several people, while planting is usually done by one person.",
+    "Harvesting is shared by several people on 64 per cent of farms.",
+    "On 28 per cent of farms planting is done by several people rather than by one."
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M1Q13",
+   "mod": 1,
+   "pos": 13,
+   "skill": "Inferences",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Where copying is common, a group can persist at a poor food source long after the first fish to arrive has found nothing there, because each fish takes its cue from the one beside it rather than from the patch itself. In one experiment, researchers removed the earliest arrivals from a shoal feeding at a depleted site, and the remaining fish left within minutes. When the same fish were returned to the shoal, it reassembled at the site and stayed. This suggests that ______"
+    }
+   ],
+   "prompt": "Which choice most logically completes the text?",
+   "choices": [
+    "the earliest arrivals were the ones whose behaviour kept the group at the patch.",
+    "the remaining fish had learned to find food on their own.",
+    "the earliest arrivals had already found a better patch elsewhere.",
+    "shoals cannot locate food without their most experienced members."
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M1Q14",
+   "mod": 1,
+   "pos": 14,
+   "skill": "Inferences",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Some birds learn their song from neighbours rather than from their parents. Where two dialects meet, males near the boundary often sing a mixture of both. Females in the same population, however, respond most strongly to pure dialect songs: in playback experiments they approach mixed singers later and stay for less time. Over several generations, then, ______"
+    }
+   ],
+   "prompt": "Which choice most logically completes the text?",
+   "choices": [
+    "the two dialects are likely to merge into a single song.",
+    "males singing mixed songs near the boundary may leave fewer offspring than males singing a single dialect.",
+    "females will begin to sing both dialects themselves.",
+    "males will stop learning song from their neighbours."
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M1Q15",
+   "mod": 1,
+   "pos": 15,
+   "skill": "Boundaries",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The 1957 chart of the Atlantic ______ became the standard reference for two decades, though the ridge it showed was far too smooth to be real; the error was not corrected until sonar surveys of the 1960s revealed a mountain range creased by canyons."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    ", published by Tharp and Heezen,",
+    "published by Tharp and Heezen,",
+    "which published by Tharp and Heezen,",
+    ", it was published by Tharp and Heezen,"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M1Q16",
+   "mod": 1,
+   "pos": 16,
+   "skill": "Boundaries",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The expedition returned with three finds ______ a bronze lamp, a cache of glass beads, and a fragment of painted plaster that still carried the imprint of a rope. The catalogue that followed gave each object a number, a find-spot and a paragraph of description, and none of the three has ever been displayed."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    ":",
+    ",",
+    ";",
+    "(no punctuation)"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M1Q17",
+   "mod": 1,
+   "pos": 17,
+   "skill": "Boundaries",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The report ______ the committee released in March made no recommendation about funding, and the minority note attached to it recommended less. Both documents were read aloud at the April meeting, and neither was discussed again."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    ", which",
+    "that",
+    ", that",
+    "which"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M1Q18",
+   "mod": 1,
+   "pos": 18,
+   "skill": "Form, Structure, and Sense",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The team of researchers, working from three separate archives in two countries and comparing hands that no one had thought to compare before, ______ that the letters were written by a single person. The conclusion has since been challenged, but the archival work behind it has not."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "conclude",
+    "have concluded",
+    "concludes",
+    "were concluding"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M1Q19",
+   "mod": 1,
+   "pos": 19,
+   "skill": "Form, Structure, and Sense",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Neither the museum nor the trust would say when ______ would reopen the gallery. The delay has left the collection in storage for a third year, and the insurance on it now costs more than the building that houses it."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "they",
+    "it",
+    "them",
+    "their"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M1Q20",
+   "mod": 1,
+   "pos": 20,
+   "skill": "Form, Structure, and Sense",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "By the time the letters were catalogued in 1952, the ink ______ in several places, and two pages had been lost altogether. The archivist who repaired the rest noted that the damage had happened long before the bundle reached the library."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "faded",
+    "fades",
+    "had faded",
+    "was fading"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M1Q21",
+   "mod": 1,
+   "pos": 21,
+   "skill": "Form, Structure, and Sense",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The survey asked respondents to name the route they took, the time it took, and ______. The answers were then matched against the timetables the operator had published for the same week, which is how the researchers discovered that the published times were optimistic."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "what they paid",
+    "the fare they paid",
+    "paying a fare",
+    "how much the fare was"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M1Q22",
+   "mod": 1,
+   "pos": 22,
+   "skill": "Transitions",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The treaty said nothing about the river. ______, both delegations left the conference believing they had secured access to it, and each drafted its minutes accordingly. The ambiguity was not resolved until a second conference, three years later."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "For instance",
+    "In contrast",
+    "As a result",
+    "Nevertheless"
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M1Q23",
+   "mod": 1,
+   "pos": 23,
+   "skill": "Transitions",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The first printed maps of the ocean floor were guesses dressed as measurements. ______, a widely reproduced chart of 1957 showed a mid-ocean ridge so smooth that later sonar surveys revealed it to be a mountain range creased by canyons."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "Nevertheless",
+    "Similarly",
+    "Therefore",
+    "For example"
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M1Q24",
+   "mod": 1,
+   "pos": 24,
+   "skill": "Transitions",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The first surveys of the seabed took weeks and covered a few hundred miles. ______, modern sonar can map the same area in a single day, and the limitation now is the time it takes to interpret the data rather than the time it takes to collect it."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "By contrast",
+    "Similarly",
+    "Consequently",
+    "In addition"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M1Q25",
+   "mod": 1,
+   "pos": 25,
+   "skill": "Rhetorical Synthesis",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Petra, in Jordan, was carved into sandstone cliffs in the 4th century BCE.",
+      "It was abandoned by the 7th century CE and rediscovered in 1812 by the Swiss explorer J. L. Burckhardt.",
+      "Only about 15 per cent of the site has been excavated.",
+      "It receives roughly one million visitors a year."
+     ]
+    }
+   ],
+   "prompt": "The student wants to emphasise how little of Petra has been studied. Which choice best accomplishes that goal?",
+   "choices": [
+    "Petra was carved into sandstone cliffs in the 4th century BCE and abandoned by the 7th century CE.",
+    "The Swiss explorer J. L. Burckhardt rediscovered Petra in 1812.",
+    "Petra receives roughly a million visitors a year and was abandoned in the 7th century CE.",
+    "Although roughly a million people visit Petra each year, only about 15 per cent of the site has been excavated."
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M1Q26",
+   "mod": 1,
+   "pos": 26,
+   "skill": "Rhetorical Synthesis",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The Forth Bridge opened in 1890 and is a cantilever design.",
+      "The Forth Road Bridge opened in 1964 and is a suspension design.",
+      "A cantilever bridge carries load through triangular trusses.",
+      "A suspension bridge carries load through cables hung from towers."
+     ]
+    }
+   ],
+   "prompt": "The student wants to emphasise a difference in how the two bridges carry load. Which choice best accomplishes that goal?",
+   "choices": [
+    "The Forth Bridge, opened in 1890, is a cantilever design, while the Forth Road Bridge, opened in 1964, is a suspension design.",
+    "The cantilever bridge carries load through triangular trusses, whereas the suspension bridge carries it through cables hung from towers.",
+    "The Forth Bridge opened in 1890; the Forth Road Bridge opened in 1964.",
+    "Both bridges cross the same water, though they were built seventy-four years apart."
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M1Q27",
+   "mod": 1,
+   "pos": 27,
+   "skill": "Rhetorical Synthesis",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The language has fourteen noun cases.",
+      "Children acquire most of the cases by the age of four.",
+      "Adult learners rarely master more than six.",
+      "The 1990 census recorded 2,300 speakers."
+     ]
+    }
+   ],
+   "prompt": "The student wants to make a general point about how hard the language is for adults to learn. Which choice best accomplishes that goal?",
+   "choices": [
+    "The language has fourteen noun cases.",
+    "Children acquire most of the language's cases by the age of four.",
+    "Adult learners rarely master more than six of the fourteen cases, though children acquire most of them by the age of four.",
+    "The 1990 census recorded 2,300 speakers of the language."
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M2Q1",
+   "mod": 2,
+   "pos": 1,
+   "skill": "Words in Context",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The novelist's late style is ______ rather than ornate. Clauses are short, adjectives are rare, and almost nothing is explained: a death is reported in a sentence, and the mourning is left to the weather. Readers who admired the crowded paragraphs of the early books have complained of coldness, as though economy of means were a failure of feeling."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "spare",
+    "elaborate",
+    "lyrical",
+    "digressive"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M2Q2",
+   "mod": 2,
+   "pos": 2,
+   "skill": "Words in Context",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The committee's report was praised on all sides for its thoroughness. Its tone, however, was anything but ______: every criticism was wrapped in three qualifications, no agency was named, and the one paragraph that came closest to blame described \"a culture that had developed over many years\"."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "tentative",
+    "meticulous",
+    "blunt",
+    "conciliatory"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M2Q3",
+   "mod": 2,
+   "pos": 3,
+   "skill": "Words in Context",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Reviewers treated the composer's late works as ______ departures from her earlier style, and the programme notes duly announced a new language. In fact the same harmonic vocabulary runs through both periods; what changed was orchestration, and the impression of novelty comes from the brass."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "cautious",
+    "inadvertent",
+    "grudging",
+    "radical"
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M2Q4",
+   "mod": 2,
+   "pos": 4,
+   "skill": "Words in Context",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The senator's remarks were widely read as a ______ of the committee's authority. By praising the chair's diligence at length, and by wondering aloud whether so careful a man could be expected to finish before the session ended, she quietly suggested that the investigation had stalled."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "vindication",
+    "subversion",
+    "endorsement",
+    "summary"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M2Q5",
+   "mod": 2,
+   "pos": 5,
+   "skill": "Text Structure and Purpose",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Urban trees are promoted as a cheap remedy for summer heat, and the shade they cast is easy to photograph. A study of twelve neighbourhoods found that streets with a dense canopy were only 0.8°C cooler at midday than bare ones, and slightly warmer after dark, because the canopy that blocked the sun by day held the day's heat in by night. [[u]]Shade, in other words, is not the same thing as cooling.[[/u]] The distinction matters for cities that have budgeted for planting and not for watering."
+    }
+   ],
+   "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": [
+    "It identifies a weakness in the design of the study it describes.",
+    "It introduces a claim that the study's findings contradict.",
+    "It concedes a point that the author goes on to reject.",
+    "It restates the study's result in a way that draws out what that result means for a common assumption."
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M2Q6",
+   "mod": 2,
+   "pos": 6,
+   "skill": "Text Structure and Purpose",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Aunt Irma kept her husband's letters in a biscuit tin and read them, she said, only when the house was too quiet. She had memorised them years before; the reading was a way of hearing his voice in her own. When the tin was opened after her death, the letters were in perfect order, arranged by year and tied with string, and [[u]]the rubber band around the earliest bundle had perished to a thin brown line.[[/u]]"
+    }
+   ],
+   "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": [
+    "It resolves the ambiguity about whether Irma actually read the letters.",
+    "It contradicts the claim that Irma had memorised the letters years earlier.",
+    "It suggests, through the condition of the letters, how long and how carefully they had been kept.",
+    "It shifts the passage's focus from Irma's habits to the narrator's judgment of them."
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M2Q7",
+   "mod": 2,
+   "pos": 7,
+   "skill": "Cross-Text Connections",
+   "blocks": [
+    {
+     "t": "h",
+     "s": "Text 1"
+    },
+    {
+     "t": "p",
+     "s": "Museums that return looted objects often describe the transfer as a loan. The word flatters the receiving institution, which can announce a homecoming without conceding ownership, and it obscures the fact that nothing has changed hands. A loan, on this view, is a way of not deciding."
+    },
+    {
+     "t": "h",
+     "s": "Text 2"
+    },
+    {
+     "t": "p",
+     "s": "A loan is not a euphemism. It is a practical arrangement that lets an object travel while the legal question stays open, and it is often the only arrangement both governments can sign. In the meantime a public that has never seen the object sees it. Those who call the loan an evasion should say what better instrument they have in mind."
+    }
+   ],
+   "prompt": "Which choice best describes the relationship between the two texts?",
+   "choices": [
+    "Text 2 challenges Text 1's characterisation of a practice and offers a defence of it.",
+    "Text 2 accepts Text 1's argument and extends it to a new case.",
+    "Text 1 criticises a practice that Text 2 shows is no longer used.",
+    "Text 1 and Text 2 describe different practices that share a name."
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M2Q8",
+   "mod": 2,
+   "pos": 8,
+   "skill": "Cross-Text Connections",
+   "blocks": [
+    {
+     "t": "h",
+     "s": "Text 1"
+    },
+    {
+     "t": "p",
+     "s": "Digitised museum collections have made art history more democratic: a student in Cairo can study a drawing held in Chicago, at three in the morning, for nothing. But a photograph flattens. Scale, surface, the trace of the hand: none of it survives the scan, and what cannot be seen cannot be taught. The screen has widened the audience and narrowed the object."
+    },
+    {
+     "t": "h",
+     "s": "Text 2"
+    },
+    {
+     "t": "p",
+     "s": "Every reproduction loses something; that has been true since the engraving, and the lecture slide has done more for the teaching of art than any storeroom. What matters is not fidelity but circulation. A mediocre image seen by a million people does more for understanding than a perfect one locked in a basement, and the student in Cairo is not well served by being told to wait for the original."
+    }
+   ],
+   "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the concern raised in Text 1?",
+   "choices": [
+    "By denying that reproductions ever lose information about a work of art.",
+    "By arguing that the loss of detail matters less than the wider access that reproductions create.",
+    "By recommending that museums stop photographing works on paper.",
+    "By agreeing that digital collections should be limited to works already widely known."
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M2Q9",
+   "mod": 2,
+   "pos": 9,
+   "skill": "Central Ideas and Details",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The shipping container is often credited with globalising trade, and the photograph of stacked boxes has become the standard illustration of the idea. The container mattered, but the decisive change was procedural: customs officials agreed to clear goods at the port of origin rather than at every border they crossed, which removed weeks from a journey the container had already made cheaper. A box that could not be opened was worth little until it could also be trusted."
+    }
+   ],
+   "prompt": "Which choice best states the main idea of the text?",
+   "choices": [
+    "The container's effect on trade depended as much on a change in customs procedure as on the technology itself.",
+    "The container had no effect on the cost of shipping goods.",
+    "Customs procedures at national borders did not change until recently.",
+    "Ports of origin replaced ports of destination as the main point of inspection."
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M2Q10",
+   "mod": 2,
+   "pos": 10,
+   "skill": "Central Ideas and Details",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "When the garment workers struck in 1909, most observers gave the union a week. Its members were young, mostly immigrant and poor, and the strike fund could replace only a fraction of their wages. What held the strike together was not money but the neighbourhood: a striker who lived on the same block as another could not cross a picket line without meeting a neighbour on it, and the rent was paid by the same network of cousins and landladies that kept the strike fed."
+    }
+   ],
+   "prompt": "Which choice best states the main idea of the text?",
+   "choices": [
+    "Observers misjudged the strike because they misunderstood how the garment trade worked.",
+    "Immigrant workers were more willing to strike than workers born in the country.",
+    "The strike held together mainly because the strikers were bound to one another by where they lived.",
+    "The union's strike fund was too small to support the workers for more than a week."
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M2Q11",
+   "mod": 2,
+   "pos": 11,
+   "skill": "Command of Evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Excavations at a coastal settlement found that household pottery changed style sharply around 1200 BCE, a kind of change that usually signals the arrival of new people. The excavators argue that a new population settled the site at that date, noting that the shapes of cooking vessels, the temper of the clay and the design of storage jars all changed at once, three together being hard to explain by trade alone."
+    }
+   ],
+   "prompt": "Which finding, if true, would most weaken the excavators' argument?",
+   "choices": [
+    "The settlement's cooking vessels were, on average, smaller after 1200 BCE than before it.",
+    "The clay used at the site came from a river delta that was prone to seasonal flooding.",
+    "The excavators dated the change using radiocarbon samples from a single hearth.",
+    "A nearby inland site, whose population is known from written records to have been continuous, shows the same three changes at the same date."
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M2Q12",
+   "mod": 2,
+   "pos": 12,
+   "skill": "Command of Evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Students who took notes by hand scored better on a test of conceptual understanding than students who typed their notes, and the difference held across three lectures. The researchers conclude that handwriting forces students to summarise, and that summarising produces the gain. Their conclusion has been repeated in teacher-training courses ever since."
+    }
+   ],
+   "prompt": "Which finding, if true, would most weaken the researchers' conclusion?",
+   "choices": [
+    "Students who typed their notes into a screen area smaller than a page also summarised, and scored as well as the handwriting group.",
+    "Both groups took notes on the same lecture.",
+    "Some students in the typing group had used laptops for years.",
+    "Conceptual understanding is only one part of the material that was tested."
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M2Q13",
+   "mod": 2,
+   "pos": 13,
+   "skill": "Command of Evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "A biographer argues that her subject's caution was not timidity but a strategy: he rarely committed to a position in public until he had tested it in private correspondence with people who disagreed with him, and he treated publication as the last step of an argument rather than the first."
+    }
+   ],
+   "prompt": "Which quotation from the subject's letters would best illustrate the biographer's claim?",
+   "choices": [
+    "\"I have never been comfortable speaking before a crowd.\"",
+    "\"I have put the argument to four men who think me wrong, and I will not print it until I can answer them.\"",
+    "\"My critics are numerous and, I am told, energetic.\"",
+    "\"I began the essay in the spring and finished it in the autumn.\""
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M2Q14",
+   "mod": 2,
+   "pos": 14,
+   "skill": "Command of Evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Researchers asked residents of four towns how often they used a new bus route one year and three years after it opened. They concluded that use grew most where the journey was fastest."
+    },
+    {
+     "title": "Bus use one year and three years after the route opened",
+     "head": [
+      "Town",
+      "Average journey (minutes)",
+      "Use in year 1",
+      "Use in year 3"
+     ],
+     "rows": [
+      [
+       "Ashford",
+       "40",
+       "12%",
+       "18%"
+      ],
+      [
+       "Bere",
+       "25",
+       "22%",
+       "44%"
+      ],
+      [
+       "Corran",
+       "55",
+       "31%",
+       "36%"
+      ],
+      [
+       "Dunmore",
+       "35",
+       "9%",
+       "15%"
+      ]
+     ],
+     "t": "table"
+    }
+   ],
+   "prompt": "Which choice best describes data from the table that support the researchers' conclusion?",
+   "choices": [
+    "In Bere, where the journey took 25 minutes, use rose from 22 per cent to 44 per cent, a larger gain than in any other town.",
+    "Corran had the highest use in year 1, at 31 per cent.",
+    "Use rose in all four towns over the two years.",
+    "In Dunmore, use rose from 9 per cent to 15 per cent."
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M2Q15",
+   "mod": 2,
+   "pos": 15,
+   "skill": "Command of Evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Marine biologists compared two estuaries, one where seagrass was replanted and one left alone, and recorded the number of juvenile fish of three species. They concluded that replanting benefits species that shelter in seagrass but not species that feed in open water."
+    },
+    {
+     "title": "Juvenile fish counted in the two estuaries",
+     "head": [
+      "Species",
+      "Replanted estuary",
+      "Untouched estuary"
+     ],
+     "rows": [
+      [
+       "Pipefish (shelters in seagrass)",
+       "140",
+       "45"
+      ],
+      [
+       "Sand smelt (feeds in open water)",
+       "60",
+       "58"
+      ],
+      [
+       "Flounder (feeds in open water)",
+       "22",
+       "25"
+      ]
+     ],
+     "t": "table"
+    }
+   ],
+   "prompt": "Which choice best describes data from the table that support the researchers' conclusion?",
+   "choices": [
+    "Flounder numbers were slightly lower where seagrass was replanted.",
+    "Sand smelt numbers were nearly the same at both estuaries.",
+    "Pipefish numbers were three times higher where seagrass was replanted, while sand smelt and flounder numbers were nearly the same at both sites.",
+    "Pipefish were the most numerous species at the replanted site."
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M2Q16",
+   "mod": 2,
+   "pos": 16,
+   "skill": "Inferences",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "After 1834, when the British state compensated slave owners but not the enslaved, several colonial banks that had lent against enslaved people as collateral failed within a decade. Historians agree on the sequence and disagree about the cause. Some blame the terms of the compensation, which paid in stock rather than cash and so left the owners without the liquidity the banks had counted on; others point to the collapse in the price of the colony's main crop, which shrank the incomes against which the loans had been made."
+    }
+   ],
+   "prompt": "It can most reasonably be inferred from the text that ______",
+   "choices": [
+    "the compensation scheme was designed to ruin the banks.",
+    "the price of the colony's main crop rose after 1834.",
+    "slave owners received no payment at all.",
+    "the banks' difficulties had more than one plausible explanation."
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M2Q17",
+   "mod": 2,
+   "pos": 17,
+   "skill": "Boundaries",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The chart was accurate ______ however, its publisher delayed it for a year, and by the time it appeared a rival survey had been accepted as the standard. What the historians now argue about is the delay rather than the drawing."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    ",",
+    ";",
+    ", and",
+    "(no punctuation)"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M2Q18",
+   "mod": 2,
+   "pos": 18,
+   "skill": "Boundaries",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Her second novel ______ a thin volume of ninety pages ______ sold more copies than the other three combined, and it is still the one readers name when they name her at all."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    ", ... ,",
+    ", ... —",
+    "— ... ,",
+    "(no punctuation at either blank)"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M2Q19",
+   "mod": 2,
+   "pos": 19,
+   "skill": "Boundaries",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The author revised the manuscript for a decade ______ refusing to let anyone read it, and the first draft that reached a printer differed from the last by a single comma. Friends who asked to see it received the same polite refusal."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    ",",
+    ";",
+    "(no punctuation)",
+    ", and"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M2Q20",
+   "mod": 2,
+   "pos": 20,
+   "skill": "Form, Structure, and Sense",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Unlike most of her contemporaries, ______ She drew every contour herself, and she would not publish a chart until she had seen the seabed it described."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "Tharp's maps of the ocean floor were drawn by hand.",
+    "the maps of the ocean floor were drawn by Tharp by hand.",
+    "drawing maps of the ocean floor by hand was Tharp's method.",
+    "Tharp drew her maps of the ocean floor by hand."
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M2Q21",
+   "mod": 2,
+   "pos": 21,
+   "skill": "Form, Structure, and Sense",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The later maps were more accurate than ______ of the 1950s, which had relied on sparse soundings and a generous imagination. The difference shows most clearly in the deep ocean, where the older charts smoothed entire mountain ranges out of existence."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "that",
+    "those",
+    "them",
+    "it"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M2Q22",
+   "mod": 2,
+   "pos": 22,
+   "skill": "Form, Structure, and Sense",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "______ by the sheer scale of the soundings, Tharp spent two years plotting them by hand, and the chart she produced is still the one geologists reach for when they need to describe the shape of the Atlantic floor."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "Fascinating",
+    "To fascinate",
+    "Fascinated",
+    "Fascination"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M2Q23",
+   "mod": 2,
+   "pos": 23,
+   "skill": "Transitions",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Solid-state batteries promise faster charging, since their electrolytes tolerate higher currents than the liquids now in use. ______, they tend to crack as they swell and shrink with each cycle, which is why the team is testing a mesh that holds the material in place."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "Consequently",
+    "Similarly",
+    "Granted",
+    "In turn"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "M2Q24",
+   "mod": 2,
+   "pos": 24,
+   "skill": "Transitions",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The findings were not merely consistent with the earlier study. ______, they reproduced its central figure almost exactly, down to the second decimal place, using a sample drawn from a different decade and a different country."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "Indeed",
+    "Otherwise",
+    "Meanwhile",
+    "Granted"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "M2Q25",
+   "mod": 2,
+   "pos": 25,
+   "skill": "Rhetorical Synthesis",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The saiga is an antelope of the Central Asian steppe.",
+      "Its muzzle is unusually flexible and hangs over its mouth.",
+      "The flexible muzzle filters dust and warms air in winter.",
+      "Herds once numbered in the millions; a 2015 survey counted about 120,000."
+     ]
+    }
+   ],
+   "prompt": "The student wants to introduce the saiga to readers who have never heard of it. Which choice best accomplishes that goal?",
+   "choices": [
+    "Herds of saiga once numbered in the millions, though a 2015 survey counted about 120,000.",
+    "The saiga, an antelope of the Central Asian steppe, has a flexible muzzle that hangs over its mouth and filters dust from the air it breathes.",
+    "The saiga's muzzle is unusually flexible and hangs over its mouth, which helps it in winter.",
+    "A 2015 survey of the saiga counted about 120,000 animals."
+   ],
+   "ans": 1
+  },
+  {
+   "id": "M2Q26",
+   "mod": 2,
+   "pos": 26,
+   "skill": "Rhetorical Synthesis",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The lighthouse was built in 1821 and lit by a coal fire.",
+      "It was converted to oil in 1860.",
+      "It was electrified in 1938.",
+      "It was automated and the keeper withdrawn in 1988."
+     ]
+    }
+   ],
+   "prompt": "The student wants to show how the lighthouse's power source changed over time. Which choice best accomplishes that goal?",
+   "choices": [
+    "The lighthouse was automated and the keeper withdrawn in 1988.",
+    "The lighthouse, built in 1821, is one of many on this coast.",
+    "The keeper was withdrawn in 1988, long after the lighthouse was built.",
+    "The lighthouse was lit by coal in 1821, converted to oil in 1860, and electrified in 1938."
+   ],
+   "ans": 3
+  },
+  {
+   "id": "M2Q27",
+   "mod": 2,
+   "pos": 27,
+   "skill": "Rhetorical Synthesis",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The arctic tern migrates about 70,000 km a year.",
+      "It breeds in the Arctic and winters in the Antarctic.",
+      "It can live for more than 30 years.",
+      "It weighs about 100 grams."
+     ]
+    }
+   ],
+   "prompt": "The student wants to emphasise the distance the tern travels relative to its size. Which choice best accomplishes that goal?",
+   "choices": [
+    "The arctic tern weighs about 100 grams and can live for more than 30 years.",
+    "The arctic tern breeds in the Arctic and winters in the Antarctic.",
+    "An arctic tern of about 100 grams migrates roughly 70,000 km a year.",
+    "Arctic terns can live for more than 30 years."
+   ],
+   "ans": 2
+  }
+ ]
+};</script><script>(function(){
+const L=['A','B','C','D'];const app=document.getElementById('app');let EX,mods,answers={},name='',timer=null,CLOSE=Infinity,OPEN=-Infinity;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const rich=s=>esc(s).replace(/\[\[u\]\]/g,'<u>').replace(/\[\[\/u\]\]/g,'</u>');
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const SK=()=>'sat-attempt:'+EX.slug;const sget=()=>{try{return JSON.parse(localStorage.getItem(SK()));}catch(e){return null;}};const sset=o=>{try{localStorage.setItem(SK(),JSON.stringify(o));}catch(e){}};
+const closed=()=>Date.now()>=CLOSE;const notOpen=()=>Date.now()<OPEN;const BR='<div class="ex-brand">Mr. Salah Boraie’s SAT Course</div>';
+const wrap=h=>'<div class="ex-shell"><div class="ex-card ex-center">'+BR+h+'</div></div>';
+function block(b){if(b.t==='h')return '<p class="ex-text-label">'+esc(b.s)+'</p>';if(b.t==='p')return '<p>'+rich(b.s)+'</p>';
+if(b.t==='img')return '<div class="ex-img"><img src="'+b.src+'" alt="'+esc(b.alt||'')+'"></div>';
+if(b.t==='ul')return '<ul>'+b.items.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>';
+return '<div class="ex-table-wrap"><div class="ex-table-title">'+esc(b.title)+'</div><table><thead><tr>'+b.head.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+b.rows.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';}
+function notyet(){clearInterval(timer);app.innerHTML=wrap('<h1>'+esc(EX.title)+'<br>'+esc(EX.subtitle||'')+'</h1><p class="ex-muted">This exam is not open yet. It opens at <b>'+esc(EX.openLabel||'the opening time')+'</b>.</p><p class="ex-muted">Keep this page open. It will start by itself when the exam opens, or refresh it then.</p><p><a href="index.html">All exams</a></p>');timer=setInterval(()=>{if(!notOpen()){clearInterval(timer);intro();}},5000);}
+function ended(){clearInterval(timer);app.innerHTML=wrap('<h1>The exam has ended</h1><p class="ex-muted">This exam closed at '+esc(EX.closeLabel||'the closing time')+'. Please contact Mr. Salah Boraie.</p><p><a href="index.html">All exams</a></p>');}
+function intro(){const st=EX.singleAttempt?sget():null;if(st){name=st.name||'';answers=st.answers||{};return result(true);}if(notOpen())return notyet();if(closed())return ended();clearInterval(timer);
+const mi=EX.modules.map((m,i)=>'<li>Module '+(i+1)+': '+mods[i].length+' questions, '+m.minutes+' minutes. When time ends, it closes by itself.</li>').join('');
+app.innerHTML=wrap('<h1>'+esc(EX.title)+'<br>'+esc(EX.subtitle||'')+'</h1><div class="ex-facts"><div><b>'+EX.modules.length+'</b><span>modules</span></div><div><b>'+EX.questions.length+'</b><span>questions</span></div><div><b>'+EX.modules[0].minutes+'</b><span>minutes per module</span></div></div><ul class="ex-rules">'+mi+'<li>You can go back and change answers inside a module, but not after you finish it.</li><li>You see your score out of 800 at the end.</li>'+(EX.openLabel?'<li>The exam opened at '+esc(EX.openLabel)+'.</li>':'')+(EX.closeLabel?'<li>The exam closes at '+esc(EX.closeLabel)+'. Anything still open then is submitted automatically.</li>':'')+''+(EX.singleAttempt?'<li><b>One attempt only.</b> If you refresh, close the page or leave, your attempt ends and your score is counted from the answers you already gave.</li>':'<li>Do not refresh or close this page during the exam. The timer starts over if you do.</li>')+'</ul><label class="ex-label">Your full name'+(EX.singleAttempt?'':' (optional)')+'<input class="ex-input" id="nm" placeholder="Student name"></label><p class="ex-err" id="er"></p><button type="button" class="ex-btn ex-btn-big" id="go">Start Module 1</button>');
+document.getElementById('go').onclick=()=>{name=document.getElementById('nm').value.trim();if(EX.singleAttempt&&name.length<3){document.getElementById('er').textContent='Please write your full name first.';return;}answers={};if(EX.singleAttempt)sset({name:name,answers:{},started:Date.now(),done:false});module(0);};}
+function module(k){const qs=mods[k],n=k+1,last=k===mods.length-1;let idx=0,review=false,flags={},done=false;const end=Math.min(Date.now()+EX.modules[k].minutes*60000,CLOSE);
+const finish=()=>{if(done)return;done=true;clearInterval(timer);(!last&&!closed())?brk(k+1):result();};
+function draw(){const q=qs[idx];const ans=qs.filter(x=>answers[x.id]!==undefined).length;let h='<div class="ex-shell"><div class="ex-top"><div class="ex-top-l"><b>Module '+n+'</b><span>Reading and Writing</span></div><div class="ex-timer" id="tm">'+fmt(Math.max(0,Math.round((end-Date.now())/1000)))+'</div><button type="button" class="ex-btn ex-btn-ghost" id="rv">'+(review?'Back to question':'Question list')+'</button></div>';
+if(review){h+='<div class="ex-card"><h2>Module '+n+' questions</h2><p class="ex-muted">'+ans+' of '+qs.length+' answered. Tap a number to go to that question.</p><div class="ex-grid">'+qs.map((x,i)=>'<button type="button" data-i="'+i+'" class="ex-num'+(answers[x.id]!==undefined?' is-ans':'')+(flags[x.id]?' is-flag':'')+'">'+(i+1)+(flags[x.id]?'<span class="ex-flagmark">⚑</span>':'')+'</button>').join('')+'</div><div class="ex-legend"><span><i class="ex-dot is-ans"></i> Answered</span><span><i class="ex-dot"></i> Not answered</span><span><i class="ex-dot is-flag"></i> Marked for review</span></div><button type="button" class="ex-btn" id="fin">Finish Module '+n+'</button></div>';}
+else{h+='<div class="ex-card"><div class="ex-qhead"><span class="ex-qnum">'+(idx+1)+'</span><button type="button" id="mk" class="ex-mark'+(flags[q.id]?' is-on':'')+'">⚑ '+(flags[q.id]?'Marked for review':'Mark for review')+'</button></div><div class="ex-passage">'+q.blocks.map(block).join('')+'</div><p class="ex-prompt">'+esc(q.prompt)+'</p><div class="ex-choices">'+q.choices.map((c,i)=>'<button type="button" data-c="'+i+'" class="ex-choice'+(answers[q.id]===i?' is-on':'')+'"><span class="ex-letter">'+L[i]+'</span><span>'+esc(c)+'</span></button>').join('')+'</div><p class="ex-hint">Tap the chosen answer again to clear it.</p></div><div class="ex-nav"><button type="button" class="ex-btn ex-btn-ghost" id="bk"'+(idx===0?' disabled':'')+'>Back</button><span class="ex-muted">'+(idx+1)+' of '+qs.length+'</span>'+(idx<qs.length-1?'<button type="button" class="ex-btn" id="nx">Next</button>':'<button type="button" class="ex-btn" id="rw">Review</button>')+'</div>';}
+h+='</div>';app.innerHTML=h;window.scrollTo(0,0);
+const $=id=>document.getElementById(id);$('rv').onclick=()=>{review=!review;draw();};
+if(review){document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{idx=+b.dataset.i;review=false;draw();});
+$('fin').onclick=()=>{const m=document.createElement('div');m.className='ex-modal';m.innerHTML='<div class="ex-modal-box"><h3>Finish Module '+n+'?</h3><p>You answered '+ans+' of '+qs.length+' questions.'+(ans<qs.length?' '+(qs.length-ans)+' are still blank.':'')+' You cannot come back to this module after you finish it.</p><div class="ex-modal-btns"><button type="button" class="ex-btn ex-btn-ghost" id="no">Keep working</button><button type="button" class="ex-btn" id="yes">Yes, finish</button></div></div>';document.body.appendChild(m);$('no').onclick=()=>m.remove();$('yes').onclick=()=>{m.remove();finish();};};}
+else{document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const i=+b.dataset.c;if(answers[q.id]===i)delete answers[q.id];else answers[q.id]=i;if(EX.singleAttempt)sset({name:name,answers:answers,done:false});draw();});
+$('mk').onclick=()=>{flags[q.id]=!flags[q.id];draw();};$('bk').onclick=()=>{idx--;draw();};
+if($('nx'))$('nx').onclick=()=>{idx++;draw();};if($('rw'))$('rw').onclick=()=>{review=true;draw();};}}
+draw();
+timer=setInterval(()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));const t=document.getElementById('tm');if(t){t.textContent=fmt(s);t.classList.toggle('is-low',s<=300);}if(s<=0){document.querySelectorAll('.ex-modal').forEach(m=>m.remove());finish();}},500);}
+function brk(next){app.innerHTML=wrap('<h1>Module '+next+' is finished</h1><p class="ex-muted">Take a short breath. Your Module '+(next+1)+' timer starts only when you press the button.</p><button type="button" class="ex-btn ex-btn-big" id="nxm">Start Module '+(next+1)+' ('+EX.modules[next].minutes+' minutes)</button>');document.getElementById('nxm').onclick=()=>closed()?result():module(next);}
+function hash(t){let h=2166136261;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return h.toString(36).toUpperCase().padStart(7,'0').slice(0,6);}
+function result(again){const per=mods.map(m=>m.filter(q=>answers[q.id]===q.ans).length);const raw=per.reduce((a,b)=>a+b,0),tot=EX.questions.length;const score=Math.round((200+raw/tot*600)/10)*10;const sk={};
+EX.questions.forEach(q=>{const s=sk[q.skill]||(sk[q.skill]=[0,0]);s[1]++;if(answers[q.id]===q.ans)s[0]++;});
+if(EX.singleAttempt)sset({name:name,answers:answers,done:true,score:score});
+const ref=hash(EX.slug+'|'+name+'|'+score+'|'+per.join(','));
+const msg='Exam result - '+EX.title+' ('+(EX.subtitle||'')+')\nName: '+(name||'-')+'\nScore: '+score+' / 800\nCorrect: '+raw+' of '+tot+' (Module 1: '+per[0]+'/'+mods[0].length+', Module 2: '+per[1]+'/'+mods[1].length+')\nRef: '+ref;
+const wa=EX.whatsapp?'https://wa.me/'+String(EX.whatsapp).replace(/[^0-9]/g,'')+'?text='+encodeURIComponent(msg):'';
+app.innerHTML=wrap((again?'<p class="ex-muted"><b>You already took this exam on this device.</b> Here is your saved result.</p>':'')+'<h1>'+(name?esc(name)+', your':'Your')+' score</h1><div class="ex-score">'+score+'<small>/ 800</small></div><p class="ex-muted">'+raw+' of '+tot+' correct. '+per.map((p,i)=>'Module '+(i+1)+': '+p+' of '+mods[i].length).join('. ')+'.</p><div class="ex-breakdown">'+Object.entries(sk).map(([k,v])=>'<div class="ex-bar-row"><span>'+esc(k)+'</span><div class="ex-bar"><i style="width:'+(v[0]/v[1]*100)+'%"></i></div><b>'+v[0]+'/'+v[1]+'</b></div>').join('')+'</div><p class="ex-note">This is an estimate on a 200 to 800 scale from your total correct answers. The real Digital SAT scores each test differently, so treat it as a guide.</p>'+(EX.singleAttempt?'<div class="ex-send"><b>Send your result to Mr. Salah Boraie</b>'+(wa?'<a class="ex-btn ex-btn-big" style="text-decoration:none;display:block;text-align:center" href="'+wa+'" target="_blank" rel="noopener">Send on WhatsApp</a>':'')+'<button type="button" class="ex-btn ex-btn-ghost" id="cp">Copy my result</button><pre class="ex-code">'+esc(msg)+'</pre></div>':'<button type="button" class="ex-btn ex-btn-ghost" id="again">Take it again</button> ')+' <a class="ex-btn ex-btn-ghost" style="text-decoration:none;display:inline-block" href="index.html">All exams</a>');
+const a=document.getElementById('again');if(a)a.onclick=intro;
+const c=document.getElementById('cp');if(c)c.onclick=()=>{const done=()=>{c.textContent='Copied';};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(msg).then(done,()=>{});else{const t=document.createElement('textarea');t.value=msg;document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){}t.remove();}};}
+const slug=window.__EX?window.__EX.slug:(new URLSearchParams(location.search).get('e')||'');
+if(!/^[a-z0-9-]+$/.test(slug)){app.innerHTML=wrap('<h1>Exam not found</h1><p><a href="index.html">All exams</a></p>');}
+else (window.__EX?Promise.resolve(window.__EX):fetch('exams/'+slug+'.json').then(r=>{if(!r.ok)throw 0;return r.json();})).then(j=>{EX=j;if(EX.closeAt)CLOSE=Date.parse(EX.closeAt);if(EX.openAt)OPEN=Date.parse(EX.openAt);mods=EX.modules.map((_,i)=>EX.questions.filter(q=>q.mod===i+1).sort((a,b)=>a.pos-b.pos));document.title=EX.title+' - Mr. Salah Boraie';intro();}).catch(()=>{app.innerHTML=wrap('<h1>Exam not found</h1><p><a href="index.html">All exams</a></p>');});
+})();
+</script></body></html>

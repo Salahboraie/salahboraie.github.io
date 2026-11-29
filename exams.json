@@ -11,12 +11,20 @@
  {
   "slug": "sat-course-1",
   "title": "SAT Reading and Writing Practice Exam",
-  "subtitle": "Mr. Salah Boraie\u2019s SAT Course \u00b7 Practice Test",
+  "subtitle": "Mr. Salah Boraie’s SAT Course · Practice Test",
   "modules": 2,
   "questions": 54,
   "minutes": 32,
   "openAt": "2026-11-28T05:00:00Z",
   "openLabel": "7:00 AM",
   "closeAt": "2026-11-28T12:00:00Z"
+ },
+ {
+  "slug": "dec5-2026",
+  "title": "SAT Reading and Writing Practice Exam",
+  "subtitle": "December 2026 · The December Shape Practice Set",
+  "modules": 2,
+  "questions": 54,
+  "minutes": 32
  }
 ]
