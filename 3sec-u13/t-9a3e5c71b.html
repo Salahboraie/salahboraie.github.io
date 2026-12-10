@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f5c6b">
+<title>English Exam, Units 1-3 - Mr. Salah Boraie</title>
+<style>
+:root{--teal:#0f5c6b;--teal-d:#0a4551;--maroon:#8e1f2a;--ink:#17242b;--muted:#5d7079;--bg:#eef3f4;--card:#fff;--line:#d3dee1;--ok:#1c7a4a;--no:#b3261e;--soft:#f6fafb}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",Tahoma,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 120px}
+.brand{display:flex;align-items:center;gap:10px;margin:6px 0 12px}
+.brand .bd{background:var(--maroon);color:#fff;font-weight:700;font-size:14px;padding:6px 10px;border-radius:8px}
+.brand .sub{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+h1{font-size:24px;line-height:1.25;margin:0 0 6px}
+h2{font-size:19px;margin:0 0 12px}
+.ar{direction:rtl;text-align:right}
+.muted{color:var(--muted);font-size:14px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.fact{flex:1 1 28%;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.fact b{display:block;font-size:18px;color:var(--teal);white-space:nowrap}
+.fact span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.secs{margin:10px 0 0;padding:0;list-style:none}
+.secs li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:7px 0;font-size:15px}
+.secs li:last-child{border-bottom:0}
+label.nm{display:block;font-weight:600;margin:14px 0 6px}
+input[type=text]{width:100%;padding:13px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+input[type=text]:focus{outline:none;border-color:var(--teal)}
+button{font-family:inherit}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:15px;font-size:17px;font-weight:700;background:var(--teal);color:#fff;cursor:pointer}
+.btn:active{background:var(--teal-d)}
+.btn.maroon{background:var(--maroon)}
+.topbar{position:sticky;top:0;z-index:30;background:var(--teal);color:#fff;margin:-14px -14px 10px;padding:9px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.topbar .who{font-size:12px;opacity:.9;line-height:1.25}
+.topbar .who b{display:block;font-size:14px;opacity:1}
+.clock{font-variant-numeric:tabular-nums;font-size:21px;font-weight:800;background:rgba(255,255,255,.16);padding:4px 12px;border-radius:9px}
+.clock.low{background:var(--no)}
+.jump{display:flex;gap:7px;margin:0 0 12px}
+.jb{flex:1;text-align:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 0;font-weight:800;color:var(--teal);font-size:14px}
+.jb:active{background:#e8f2f4}
+.sechead{background:var(--teal-d);color:#fff;border-radius:10px;padding:10px 14px;margin:18px 0 10px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;scroll-margin-top:64px}
+.sechead b{font-size:16px}
+.sechead span{font-size:12px;opacity:.85}
+.item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px}
+.qhead{display:flex;gap:10px;align-items:flex-start}
+.qn{flex:0 0 auto;min-width:28px;height:28px;border-radius:50%;background:var(--soft);border:1px solid var(--line);color:var(--teal);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.qtxt{flex:1;font-size:16px}
+.blank{display:inline-block;min-width:88px;border-bottom:1.5px solid var(--ink);vertical-align:baseline;margin:0 2px}
+.opts{margin-top:10px;display:flex;flex-direction:column;gap:7px}
+.opt{display:flex;gap:9px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:10px 11px;font-size:15.5px;color:var(--ink);cursor:pointer;line-height:1.45}
+.opt .let{flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:var(--soft);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--teal);display:flex;align-items:center;justify-content:center;text-transform:uppercase}
+.opt.on{border-color:var(--teal);background:#e8f2f4;box-shadow:0 0 0 1px var(--teal) inset}
+.opt.on .let{background:var(--teal);color:#fff;border-color:var(--teal)}
+.opt.rtl{flex-direction:row-reverse}
+.opt.rtl .otxt{direction:rtl;text-align:right}
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;max-width:760px;margin:0 auto}
+.bottombar .left{flex:1;font-size:13px;color:var(--muted)}
+.bottombar .btn{width:auto;padding:13px 22px;font-size:16px;flex:0 0 auto}
+.score{text-align:center;padding:6px 0 2px}
+.score .big{font-size:52px;font-weight:800;color:var(--teal);line-height:1}
+.score .big .den{font-size:26px;color:var(--muted);font-weight:700}
+.score .of{color:var(--muted);font-size:14px;margin-top:2px}
+.bars{margin:16px 0 0}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:14px}
+.bar .lb{flex:0 0 108px;color:var(--muted);white-space:nowrap;font-size:13px}
+.bar .tr{flex:1;height:9px;background:#e6edef;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;background:var(--teal);border-radius:99px}
+.bar .vl{flex:0 0 62px;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.note{background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:11px 13px;font-size:14px;margin:12px 0 0}
+.rev{display:flex;gap:9px;align-items:flex-start;border-top:1px solid var(--line);padding:10px 0;font-size:14.5px}
+.rev:first-child{border-top:0}
+.rev .st{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff}
+.rev.ok .st{background:var(--ok)}
+.rev.no .st{background:var(--no)}
+.rev .bd{flex:1}
+.rev .a{color:var(--muted);font-size:13.5px;margin-top:3px}
+.rev .a b{color:var(--ink)}
+details{margin-top:6px}
+summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:6px 0}
+.leavebar{position:fixed;left:0;right:0;top:0;z-index:50;background:#b3261e;color:#fff;padding:10px 14px;font-size:14px;font-weight:600;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.leavebar button{background:#fff;color:#b3261e;border:0;border-radius:8px;padding:7px 12px;font-weight:700;font-size:13px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:70;background:#17242b;color:#fff;padding:11px 16px;border-radius:10px;font-size:14px;max-width:88%;text-align:center}
+.fschip{background:rgba(255,255,255,.16);border:0;color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;font-weight:700}
+@media(max-width:420px){.score .big{font-size:46px}.bar .lb{flex-basis:80px}}
+.logstat{margin-top:12px;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:700;display:none}
+.logstat.pending{display:block;background:#eef2ff;color:#243b7a}
+.logstat.ok{display:block;background:#e7f6ec;color:#1a7f37}
+.logstat.unconfirmed{display:block;background:#fff4e5;color:#8a4b00}
+.logstat.fail{display:block;background:#fdecea;color:#8a1c1c}
+.logfail{margin-top:10px;border:1px solid #f0c9c9;background:#fff8f8;border-radius:10px;padding:12px;font-size:14px}
+.logfail p{margin:6px 0 0;color:#6b1f1f}
+.logfail textarea{width:100%;font:inherit;font-size:13px;border:1px solid #e3c7c7;border-radius:8px;padding:8px;margin-top:8px;background:#fff;direction:ltr;text-align:left}
+.wr{width:100%;font:inherit;font-size:15px;line-height:1.7;border:1px solid #d8d8dc;border-radius:10px;padding:10px;margin-top:8px;background:#fff;resize:vertical;direction:ltr;text-align:left}
+.wcount{margin-top:6px;font-size:12px;color:#6b6b70}
+.wbox{margin-top:14px;border:1px solid #e3e3e6;border-radius:10px;padding:12px;background:#fafafa}
+.wtxt{margin:8px 0;white-space:pre-wrap;direction:ltr;text-align:left;background:#fff;border:1px solid #eee;border-radius:8px;padding:10px;font-size:14px}
+
+html.exam,html.exam body{overflow:hidden;height:100%;overscroll-behavior:none}
+.qscreen{position:fixed;inset:0;display:flex;flex-direction:column;background:#fff;z-index:40}
+.qbar{display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:#f4efe4;border-bottom:1px solid #e2d9c6;font-size:12px;font-weight:700;color:#5a4a2f}
+.qbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:8px 12px;overflow:hidden}
+.qstem{font-size:clamp(15px,4.2vw,21px);line-height:1.45;font-weight:600;color:#22202a;max-height:40vh;overflow:hidden}
+.optlist{display:flex;flex-direction:column;gap:7px;margin-top:12px;max-height:46vh;overflow:hidden}
+.opt.big{display:flex;gap:9px;align-items:flex-start;text-align:left;width:100%;padding:9px 10px;border:1.5px solid #d9d2c2;border-radius:11px;background:#fff;font-size:clamp(13px,3.6vw,17px);line-height:1.3;font-family:inherit;color:#22202a}
+.opt.big.on{border-color:#1f6f4a;background:#eaf5ee}
+.opt.big .let{font-weight:800;color:#8a6d1f;flex:0 0 auto}
+.nav{display:flex;gap:8px;padding:0 12px 8px}
+.nav .btn{flex:1;padding:11px 6px;font-size:14px}
+.qfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #e6dfd0;font-size:12px;color:#6b6355}
+.qfoot .btn{padding:9px 14px;font-size:13px;flex:0 0 auto;width:auto}
+.btn.ghost{background:#fff;color:#3a3428;border:1.5px solid #d9d2c2}
+.btn:disabled{opacity:.45}
+.qmap{position:fixed;inset:0;background:#fff;z-index:60;overflow:auto;padding:14px}
+.maph{font-weight:800;margin-bottom:10px}
+.mapg{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-bottom:14px}
+.mb{padding:9px 0;border:1.5px solid #d9d2c2;border-radius:9px;background:#fff;font-weight:700;font-size:13px;font-family:inherit}
+.mb.ans{background:#eaf5ee;border-color:#1f6f4a}
+.mb.cur{outline:3px solid #8a6d1f}
+
+.qscreen .topbar{margin:0 !important;border-radius:0 !important;padding-left:12px !important;padding-right:12px !important;display:flex;justify-content:space-between;align-items:center;gap:6px;padding:8px 10px;flex-wrap:nowrap}
+.qscreen .who{min-width:0;overflow:hidden;flex:1 1 auto}
+.qscreen .who b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+.qscreen #hprog{display:block;font-size:11px;opacity:.85;white-space:nowrap}
+.qscreen #lv{display:none}
+.qfoot span{white-space:nowrap;font-size:12px}
+</style>
+<body>
+<div id="app"></div>
+<script>
+/* This page carries no questions and no answers. The paper is stored encrypted in
+   exam.enc.json and can only be opened with the key published at the opening time. */
+var WIN={open:'2026-12-10T00:00:00+02:00',close:'2026-12-11T23:59:00+02:00'};
+var APP=document.getElementById('app');
+function en(d){return d.toLocaleString('en-GB',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});}
+function ar(d){return d.toLocaleString('ar-EG',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true});}
+function card(title,body){APP.innerHTML='<div class="wrap"><div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>'
+ +'<div class="card"><h1>English Exam</h1>'
+ +'<div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">UNITS 1 - 3</div>'
+ +'<div class="ar muted" style="margin-top:4px">امتحان اللغة الإنجليزية — الصف الثالث الثانوي</div>'
+ +'<h2 style="margin-top:18px">'+title+'</h2>'+body+'</div></div>';}
+function screenWait(note){
+  var o=new Date(WIN.open),c=new Date(WIN.close);
+  card('The exam is not open yet','<p>It opens on <b>'+en(o)+'</b> and closes at <b>'+en(c)+'</b> (Cairo time).</p>'
+   +'<p class="ar">الامتحان هيفتح يوم <b>'+ar(o)+'</b> بتوقيت القاهرة، ويقفل <b>'+ar(c)+'</b>. افتح اللينك في الميعاد وهتلاقي زرار البدء.</p>'
+   +'<p class="muted">When you start inside that day you get the full 1.5 hours. To get all of it, start by 22:29.</p>'
+   +(note?'<p class="muted">'+note+'</p>':''));
+}
+function screenClosed(){
+  var o=new Date(WIN.open),c=new Date(WIN.close);
+  card('This exam is closed now','<p>The exam opened on <b>'+en(o)+'</b> and closed at <b>'+en(c)+'</b> (Cairo time).</p>'
+   +'<p class="ar muted">الامتحان اتقفل. لو محتاج حاجة كلم مستر صلاح.</p>');
+}
+function b64(s){var bin=atob(s),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u;}
+async function run(){
+  var now=Date.now();
+  if(now>=Date.parse(WIN.close))return screenClosed();
+  if(now<Date.parse(WIN.open))return screenWait('');
+  var key,enc;
+  try{
+    var rk=await fetch('exam.key.json?x='+now,{cache:'no-store'});
+    if(!rk.ok){return screenWait('The paper is unlocking now. Refresh this page in a few seconds.');}
+    key=await rk.json();
+    var rc=await fetch('exam.enc.json?x='+now,{cache:'no-store'});
+    if(!rc.ok)throw new Error('no paper');
+    enc=await rc.json();
+  }catch(e){return screenWait('The paper is unlocking now. Refresh this page in a few seconds.');}
+  var k=await crypto.subtle.importKey('raw',b64(key.k),{name:'AES-GCM'},false,['decrypt']);
+  var pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(enc.iv)},k,b64(enc.ct));
+  startEngine(JSON.parse(new TextDecoder().decode(pt)));
+}
+function startEngine(DATA){
+const ST=DATA.storage||{};
+const WKEY=ST.wkey||'sb-u14-attempt-v1';
+const CK=ST.ck||'sb_u14';
+const DBN=ST.db||'sb-u14';
+const CPATH=ST.path||'/3sec-u13/';
+const app=document.getElementById('app');
+let WIN=DATA.window||null;
+let CLOSE=DATA.close?Date.parse(DATA.close):Date.parse('2099-01-01T00:00:00Z');
+function winOpen(){return WIN?Date.parse(WIN.open):0}
+function winClose(){return WIN?Date.parse(WIN.close):CLOSE}
+function winTxt(){
+  if(!WIN)return '';
+  const o=new Date(WIN.open),c=new Date(WIN.close);
+  const f=d=>d.toLocaleString('en-GB',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
+  const fa=d=>d.toLocaleString('ar-EG',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true});
+  return {o:f(o),c:f(c),oa:fa(o),ca:fa(c)};
+}
+async function loadWin(){
+  try{
+    const ctl=(typeof AbortController!=='undefined')?new AbortController():null;
+    const to=setTimeout(function(){try{if(ctl)ctl.abort()}catch(e){}},2500);
+    const r=await fetch('nowindow.json?x='+Date.now(),{cache:'no-store',signal:ctl?ctl.signal:undefined});
+    clearTimeout(to);
+    if(r.ok){const j=await r.json();
+      if(j&&j.open&&j.close){WIN={open:j.open,close:j.close}}}
+  }catch(e){}
+  if(WIN)CLOSE=Date.parse(WIN.close);
+  try{
+    if(!S||!S.started){
+      const now=Date.now();
+      if(now>=winClose())closedScreen();
+      else if(now<winOpen())waitingScreen();
+      else startScreen();
+    }
+  }catch(e){}
+}
+const ITEMS=DATA.items;
+const TOTAL=ITEMS.length;
+const WR=DATA.writing||null;
+const MC=ITEMS.length;
+const QN=MC+(WR?1:0);
+const MARKS=MC+(WR?WR.marks:0);
+const SECS=DATA.sections;
+const EXAM=DATA.exam||document.title;
+const LOG=(DATA.log||'').trim(); /* Google Apps Script web app URL for the score sheet */
+let logSeq=0,lastFinish=null;
+function logRow(payload){
+  return new Promise(function(resolve){
+    if(!/^https?:\/\//.test(LOG)){resolve({ok:false,reason:'nolog'});return}
+    const name='sbLog'+(++logSeq);let done=false;
+    const el=document.createElement('script');
+    function cleanup(){try{window[name]=undefined}catch(e){}try{if(el.parentNode)el.parentNode.removeChild(el)}catch(e){}}
+    const timer=setTimeout(function(){if(done)return;done=true;cleanup();resolve({ok:false,reason:'timeout'})},9000);
+    window[name]=function(res){if(done)return;done=true;clearTimeout(timer);cleanup();resolve(res&&res.ok?{ok:true,row:res.row}:{ok:false,reason:'bad'})};
+    el.onerror=function(){if(done)return;done=true;clearTimeout(timer);cleanup();resolve({ok:false,reason:'neterr'})};
+    el.src=LOG+(LOG.indexOf('?')>-1?'&':'?')+'cb='+name+'&d='+encodeURIComponent(JSON.stringify(payload))+'&t='+Date.now();
+    document.head.appendChild(el);
+  });
+}
+function logBeacon(payload){
+  const body=JSON.stringify(payload);
+  try{if(navigator.sendBeacon&&navigator.sendBeacon(LOG,new Blob([body],{type:'text/plain;charset=utf-8'})))return true}catch(e){}
+  try{fetch(LOG,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:body}).catch(function(){});return true}catch(e){}
+  return false;
+}
+const LOGTXT={
+  pending:['pending','بنسجل نتيجتك...'],
+  ok:['ok','تم الحفظ ✓ — درجتك اتسجلت عند مستر صلاح'],
+  unconfirmed:['unconfirmed','مش متأكدين إن درجتك وصلت'],
+  fail:['fail','درجتك ما وصلتش']
+};
+function setLogStat(kind){
+  const el=document.getElementById('logstat'),box=document.getElementById('logfail');
+  if(kind==='off'){if(el){el.style.display='none';el.textContent='';el.className='logstat'}if(box)box.hidden=true;return}
+  if(el){const t=LOGTXT[kind]||LOGTXT.pending;el.className='logstat '+t[0];el.textContent=t[1];el.style.display='block'}
+  if(box)box.hidden=(kind==='ok'||kind==='pending'||kind==='off');
+}
+function sendFinish(payload){
+  lastFinish=payload;
+  if(!/^https?:\/\//.test(LOG)){setLogStat('off');return}
+  setLogStat('pending');
+  logRow(payload).then(function(r){
+    if(r.ok){setLogStat('ok');return}
+    const queued=logBeacon(payload);
+    setLogStat(queued?'unconfirmed':'fail');
+  }).catch(function(){setLogStat('fail')});
+}
+let S=null;
+const DEV=(()=>{try{const s=[navigator.userAgent,screen.width+'x'+screen.height,Intl.DateTimeFormat().resolvedOptions().timeZone,navigator.language].join('|');let h=0;for(let i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0}return (h>>>0).toString(36)}catch(e){return 'x'}})();
+function lsGet(){try{const r=JSON.parse(localStorage.getItem(WKEY));return r&&r.v===1?r:null}catch(e){return null}}
+function ckGet(){try{const m=document.cookie.match(new RegExp('(?:^|;\\s*)'+CK+'=([^;]*)'));if(!m)return null;const o=JSON.parse(decodeURIComponent(m[1]));return o&&o.s?{v:1,name:o.n,started:o.s,ends:o.e,done:!!o.d,raw:o.r,dev:o.v}:null}catch(e){return null}}
+function ckPut(){try{const o={s:S.started,e:S.ends,d:S.done?1:0,r:S.raw,n:S.name,v:S.dev};document.cookie=CK+'='+encodeURIComponent(JSON.stringify(o))+';max-age=31536000;path='+CPATH+';SameSite=Lax'}catch(e){}}
+function idb(){return new Promise((res,rej)=>{try{const r=indexedDB.open(DBN,1);r.onupgradeneeded=()=>{try{r.result.createObjectStore('rec')}catch(e){}};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
+function idbGet(){return idb().then(db=>new Promise((res,rej)=>{try{const g=db.transaction('rec','readonly').objectStore('rec').get('attempt');g.onsuccess=()=>res(g.result||null);g.onerror=()=>rej(g.error)}catch(e){rej(e)}})).catch(()=>null)}
+function idbPut(o){idb().then(db=>{try{db.transaction('rec','readwrite').objectStore('rec').put(o,'attempt')}catch(e){}}).catch(()=>{})}
+function save(){try{localStorage.setItem(WKEY,JSON.stringify(S))}catch(e){}ckPut();idbPut(S)}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function isAr(s){return /[\u0600-\u06FF]/.test(s)}
+function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function stemHTML(t){return esc(t).split(/\.{5,}/).join('<span class="blank"></span>')}
+function secOf(n){return SECS.find(s=>n>=s.from&&n<=s.to)||SECS[SECS.length-1]}
+function secCount(k){return ITEMS.filter(q=>secOf(q.n).k===k).length}
+
+function alreadyTaken(){
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Exam · Units 1-3</span></div>
+    <div class="card"><h2>You have already taken this exam on this device</h2>
+    <p>This exam can be taken once. If you think something went wrong, contact Mr. Salah Boraie.</p></div></div>`;
+}
+function closedScreen(){
+  app.innerHTML=`
+  <div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Exam · Units 1-3</span></div>
+    <div class="card">
+      <h2>This exam is closed now</h2>
+      <p>The exam opens on <b>${esc((winTxt()||{}).o||'')}</b> and closes at <b>${esc((winTxt()||{}).c||'')}</b> (Cairo time). Outside that window no paper can be started.</p>
+      <p class="ar muted">الامتحان مقفول دلوقتي. بيفتح يوم ${esc((winTxt()||{}).oa||'')} بتوقيت القاهرة، ويقفل ${esc((winTxt()||{}).ca||'')}.</p>
+      <p class="muted">If you started your paper inside the open day, open the same link again to continue with the time you have left.</p>
+    </div>
+  </div>`;
+}
+function waitingScreen(){
+  const w=winTxt();
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>
+    <div class="card">
+      <h1>English Exam</h1>
+      <div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">UNITS 1 - 3</div>
+      <div class="ar muted" style="margin-top:4px">امتحان اللغة الإنجليزية — الصف الثالث الثانوي</div>
+      <h2 style="margin-top:18px">The exam is not open yet</h2>
+      <p>It opens on <b>${esc(w.o)}</b> and closes at <b>${esc(w.c)}</b> (Cairo time).</p>
+      <p class="ar">الامتحان هيفتح يوم <b>${esc(w.oa)}</b> بتوقيت القاهرة، ويقفل <b>${esc(w.ca)}</b>. افتح اللينك في الميعاد وهتلاقي زرار البدء.</p>
+      <p class="muted">When you start inside that day you get the full 1.5 hours.</p>
+    </div>
+  </div>`;
+}
+function startScreen(){
+  app.innerHTML=`
+  <div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>
+    <div class="card">
+      <h1>English Exam</h1>
+      <div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">UNITS 1 - 3</div>
+      <div class="ar muted" style="margin-top:4px">امتحان اللغة الإنجليزية — الصف الثالث الثانوي</div>
+      <div class="facts">
+        <div class="fact"><b>${DATA.minutes/60} hour${DATA.minutes===60?'':'s'}</b><span>Time allowed</span></div>
+        <div class="fact"><b>${QN}</b><span>Questions</span></div>
+        <div class="fact"><b>${MARKS}</b><span>Marks</span></div>
+      </div>
+      <ul class="secs">${SECS.map(s=>`<li><span>${s.t}</span><b>${secCount(s.k)} questions</b></li>`).join('')}${WR?`<li><span>D) Writing</span><b>1 question · ${WR.marks} marks</b></li>`:''}</ul>
+      <label class="nm" for="nm">Your name</label>
+      <input type="text" id="nm" placeholder="Write your full name" autocomplete="off">
+      <div style="margin-top:14px"><button class="btn" id="go">Start the exam</button></div>
+      <p style="margin:12px 0 0;background:#fdf6e3;border:1px solid #e6dfc4;border-radius:10px;padding:10px 12px;font-size:14px;color:#6b5a2a"><b>Starting late?</b> The exam closes at 23:59. To get the full 1 hour 30 minutes, start by 22:29. If you start later, your paper ends at 23:59 and you get only the time that is left.</p>
+      <p class="muted" style="margin:12px 0 0">The clock starts when you press Start and runs for ${DATA.minutes/60} hour${DATA.minutes===60?'':'s'}. Your score appears as soon as you submit. You can take this exam once on this device. It opens in full screen; leaving the page is recorded and shown with your result.</p>
+    </div>
+  </div>`;
+  document.getElementById('go').onclick=()=>{
+    if(Date.now()>=CLOSE){closedScreen();return}
+    const el=document.getElementById('nm'),nm=el.value.trim();
+    if(nm.length<3){el.style.borderColor='#b3261e';el.focus();return}
+    S={v:1,name:nm,ans:{},write:'',started:Date.now(),ends:Math.min(Date.now()+DATA.minutes*60000,CLOSE),done:false,dev:DEV,leaves:0};
+    save();fsAsk();examScreen();window.scrollTo(0,0);
+    logRow({t:'start',status:'started',exam:EXAM,sid:S.started+'|'+S.name,name:S.name,started:S.started,device:S.dev});
+  };
+}
+let FSREQ=false,away=false,lastToast=0;
+function fsAsk(){try{const el=document.documentElement;const p=el.requestFullscreen?el.requestFullscreen({navigationUI:'hide'}):(el.webkitRequestFullscreen?el.webkitRequestFullscreen():null);if(p&&p.then)p.then(()=>{FSREQ=true}).catch(()=>{});else if(p)FSREQ=true}catch(e){}}
+function toast(msg){const now=Date.now();if(now-lastToast<1500)return;lastToast=now;const d=document.createElement('div');d.className='toast';d.textContent=msg;document.body.appendChild(d);setTimeout(()=>{try{d.remove()}catch(e){}},2200)}
+function markAway(){
+  if(!S||S.done)return;
+  const bad=document.hidden||(!FSREQ?false:!document.fullscreenElement);
+  if(bad&&!away){away=true;S.leaves=(S.leaves||0)+1;save();paintLeave();}
+  if(!bad&&away){away=false;paintLeave();if(S.leaves>0)toast('You left the exam page. Recorded: '+S.leaves+'. This is shown with your result.');}
+}
+function paintLeave(){
+  const n=S?(S.leaves||0):0;
+  let bar=document.getElementById('leavebar');
+  if(away&&!S.done){
+    if(!bar){bar=document.createElement('div');bar.id='leavebar';bar.className='leavebar';document.body.appendChild(bar)}
+    bar.innerHTML='<span>You left the exam page. Recorded: '+n+'. This is shown with your result.</span><button id="backfs">Back to the exam</button>';
+    document.getElementById('backfs').onclick=()=>{fsAsk();window.scrollTo(0,0);setTimeout(markAway,300)};
+  } else if(bar){bar.remove()}
+  const chip=document.getElementById('lv');
+  if(chip)chip.innerHTML='Left page<br><b>'+n+'</b>';
+}
+document.addEventListener('visibilitychange',markAway);
+document.addEventListener('fullscreenchange',()=>{if(document.fullscreenElement)FSREQ=true;markAway()});
+window.addEventListener('focus',markAway);
+window.addEventListener('blur',()=>setTimeout(markAway,50));
+['copy','cut','paste','contextmenu','selectstart','dragstart'].forEach(ev=>document.addEventListener(ev,e=>{if(S&&!S.done){e.preventDefault();toast('Copying and pasting are not allowed in this exam.')}}));
+let CUR=1;
+function paintQ(){
+  const q=ITEMS[CUR-1], sec=secOf(q.n);
+  document.getElementById('qsec').textContent=sec.t;
+  document.getElementById('qpos').textContent='Question '+CUR+' of '+TOTAL;
+  const box=document.getElementById('qbox');
+  box.innerHTML=`<div class="qstem ${isAr(q.stem)?'ar':''}">${stemHTML(q.stem)}</div>
+    <div class="optlist">${q.c.map((c,i)=>`<button class="opt big ${S.ans[q.n]===i?'on':''} ${isAr(c)?'rtl':''}" data-i="${i}">
+      <span class="let">${'abcd'[i]}</span><span class="otxt">${esc(c)}</span></button>`).join('')}</div>`;
+  box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    S.ans[q.n]=+b.dataset.i;save();
+    box.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',+x.dataset.i===S.ans[q.n]));
+    prog();mapPaint();
+  });
+  document.getElementById('prev').disabled=CUR<=1;
+  document.getElementById('next').disabled=CUR>=TOTAL;
+  prog();
+}
+function go(n){CUR=Math.min(TOTAL,Math.max(1,n));paintQ();}
+function mapPaint(){
+  const g=document.getElementById('mapg');if(!g)return;
+  g.innerHTML=ITEMS.map((q,i)=>`<button class="mb ${S.ans[q.n]!==undefined?'ans':''} ${i+1===CUR?'cur':''}" data-n="${i+1}">${i+1}</button>`).join('');
+  g.querySelectorAll('.mb').forEach(b=>b.onclick=()=>{go(+b.dataset.n);mapClose()});
+}
+function mapOpen(){const m=document.getElementById('qmap');mapPaint();m.hidden=false}
+function mapClose(){document.getElementById('qmap').hidden=true}
+function examScreen(){
+  document.documentElement.classList.add('exam');
+  app.innerHTML=`<div class="qscreen">
+    <div class="topbar"><div class="who"><b>${esc(S.name)}</b><span id="hprog"></span></div>
+      <div style="display:flex;align-items:center;gap:8px"><span id="lv" style="font-size:11px;opacity:.9;text-align:right;line-height:1.2"></span><button class="fschip" id="fsb">Full screen</button><div class="clock" id="clock">--:--</div></div></div>
+    <div class="qbar"><span id="qsec"></span><span id="qpos"></span></div>
+    <div class="qbody"><div id="qbox"></div></div>
+    <div class="nav"><button class="btn ghost" id="prev">Back</button><button class="btn ghost" id="mapb">All questions</button><button class="btn" id="next">Next</button></div>
+    <div class="qfoot"><span id="bprog"></span><button class="btn maroon" id="sub">Submit</button></div>
+    <div class="qmap" id="qmap" hidden><div class="maph">Jump to any question</div><div class="mapg" id="mapg"></div><button class="btn" id="mapc">Close</button></div>
+  </div>`;
+  document.getElementById('prev').onclick=()=>go(CUR-1);
+  document.getElementById('next').onclick=()=>go(CUR+1);
+  document.getElementById('mapb').onclick=mapOpen;
+  document.getElementById('mapc').onclick=mapClose;
+  document.getElementById('sub').onclick=askSubmit;
+  const fsb=document.getElementById('fsb');if(fsb)fsb.onclick=()=>{fsAsk();setTimeout(markAway,400)};
+  paintQ();tick();paintLeave();
+  if(!window.__timer)window.__timer=setInterval(tick,1000);
+}
+function answeredCount(){
+  let n=Object.keys(S.ans).length;
+  if(WR&&S&&S.write&&S.write.trim().length>0)n++;
+  return n;
+}
+function prog(){
+  const a=answeredCount();
+  const p=document.getElementById('hprog'),b=document.getElementById('bprog');
+  if(p)p.textContent='Answered '+a+' of '+QN;
+  if(b)b.textContent=a<QN?(QN-a)+' question'+((QN-a)===1?'':'s')+' left':'All questions answered';
+}
+function tick(){
+  if(!S||S.done)return;
+  const left=(S.ends-Date.now())/1000,c=document.getElementById('clock');
+  if(c){c.textContent=fmt(left);c.className='clock'+(left<300?' low':'')}
+  if(left<=0)finish(true);
+}
+function askSubmit(){
+  if(Date.now()>=winClose()){finish(true);return}
+  const left=QN-answeredCount();
+  const t=left>0?'You still have '+left+' unanswered question'+(left===1?'':'s')+'. Submit anyway?':'Submit your exam now?';
+  if(confirm(t))finish(false);
+}
+function waText(st){
+  const parts=SECS.map(s=>s.k+' '+(st.by[s.k]||0)+'/'+secCount(s.k)).join(', ');
+  const lines=['English Exam — '+EXAM,'Name: '+st.name,'Score: '+st.raw+'/'+MC+' ('+parts+')'+(WR?' + writing ('+WR.marks+' marks)':'')];
+  if(WR&&st.write&&st.write.trim()){const w=st.write.trim();lines.push('Writing: '+(w.length>900?w.slice(0,900)+'…':w));}
+  lines.push('Device: '+(st.dev||DEV),'Left the exam page: '+(st.leaves||0)+' time(s)');
+  return lines.join('\n');
+}
+function waURL(st){
+  return 'https://wa.me/201142784253?text='+encodeURIComponent(waText(st));
+}
+function finish(auto){
+  if(!S||S.done)return;
+  S.done=true;S.auto=!!auto;S.finished=Date.now();
+  let raw=0;const by={};
+  SECS.forEach(s=>by[s.k]=0);
+  ITEMS.forEach(q=>{if(S.ans[q.n]===q.ans){raw++;by[secOf(q.n).k]++}});
+  S.raw=raw;S.by=by;save();
+  sendFinish({t:'finish',status:auto?'closed-auto':'finished',exam:EXAM,sid:S.started+'|'+S.name,name:S.name,raw:raw,total:MC,
+       a:by.A||0,b:by.B||0,c:by.C||0,leaves:S.leaves||0,started:S.started,finished:S.finished,device:S.dev,
+       write:(WR?(S.write||''):''),marks:MARKS});
+  if(window.__timer){clearInterval(window.__timer);window.__timer=null}
+  window.scrollTo(0,0);results(S);
+  setTimeout(()=>{try{window.location.href=waURL(S)}catch(e){}},900);
+}
+function results(st){
+  document.documentElement.classList.remove('exam');
+  const bars=SECS.map(s=>{
+    const got=st.by[s.k]||0,tot=secCount(s.k),pct=tot?Math.round(got/tot*100):0;
+    return `<div class="bar"><div class="lb">${s.t}</div><div class="tr"><div class="fl" style="width:${pct}%"></div></div><div class="vl">${got}/${tot}</div></div>`;
+  }).join('');
+  const revs=ITEMS.map(q=>{
+    const a=st.ans[q.n],ok=a===q.ans;
+    const sa=a===undefined?'No answer':('abcd'[a]+') '+q.c[a]);
+    const ca='abcd'[q.ans]+') '+q.c[q.ans];
+    return `<div class="rev ${ok?'ok':'no'}"><div class="st">${ok?'✓':'✗'}</div><div class="bd">
+      <div class="q"><b>${q.n}.</b> ${esc(q.stem.replace(/\.{5,}/,' ______ ')).slice(0,240)}</div>
+      <div class="a ${isAr(ca)?'ar':''}">Your answer: <b>${esc(sa)}</b><br>Correct answer: <b>${esc(ca)}</b></div></div></div>`;
+  }).join('');
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Exam · Units 1-3</span></div>
+    <div class="card">
+      <div class="score"><div class="big">${st.raw}<span class="den">/${MC}</span></div>
+      <div class="of">correct answers</div></div>
+      <div class="bars">${bars}</div>${WR?`<div class="wbox"><b>Writing (${WR.marks} marks)</b><p class="muted" style="margin:6px 0">This part is marked by Mr. Salah Boraie, so it is not included in the number above.</p><div class="wtxt">${st.write?esc(st.write):'<i>No answer written.</i>'}</div><button class="btn" id="wcopy" type="button">Copy my paragraph</button></div>`:''}
+      <div id="logstat" class="logstat"></div>
+      <div id="logfail" class="logfail" hidden>
+        <b>درجتك اتقالت لك هنا، بس مش متأكدين إنها وصلت لمستر صلاح.</b>
+        <p>ابعت الدرجة بنفسك بالزرار اللي تحت، أو دوس "حاول تاني".</p>
+        <textarea id="logtext" readonly rows="4"></textarea>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+          <button class="btn" id="logcopy" type="button">انسخ الدرجة</button>
+          <button class="btn maroon" id="logretry" type="button">حاول تاني</button>
+        </div>
+      </div>
+      <div class="note"><b>WhatsApp is opening with your result.</b> Press send there so Mr. Salah Boraie receives it. If it did not open, use the button below.</div>
+      <p class="muted" style="margin:10px 0 0">Times you left the exam page: <b>${st.leaves||0}</b>${(st.leaves||0)>0?' — this is included in the result you send.':''}</p>
+      <div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>
+    </div>
+    <div class="card">
+      <details><summary>Show the correct answers (${MC} questions)</summary><div style="margin-top:8px">${revs}</div></details>
+      <p class="muted" style="margin:10px 0 0">${st.auto?'Your time finished, so the exam was submitted automatically.':'Submitted'} ${new Date(st.finished).toLocaleString()}</p>
+    </div>
+  </div>`;
+  document.getElementById('wa').onclick=()=>{window.location.href=waURL(st)};
+  const tx=document.getElementById('logtext'); if(tx)tx.value=waText(st);
+  const rt=document.getElementById('logretry');
+  if(rt)rt.onclick=()=>{ if(lastFinish) sendFinish(lastFinish); };
+  const wcp=document.getElementById('wcopy');
+  if(wcp)wcp.onclick=()=>{const t=st.write||'';if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(function(){})}};
+  const cp=document.getElementById('logcopy');
+  if(cp)cp.onclick=()=>{
+    const t=waText(st);
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(function(){})}
+    else if(tx){tx.focus();tx.select();try{document.execCommand('copy')}catch(e){}}
+  };
+  if(st.done&&st.finished&&typeof st.raw==='number'&&st.name&&st.started){
+    if(!lastFinish)sendFinish({t:'finish',status:'finished',exam:EXAM,sid:st.started+'|'+st.name,name:st.name,raw:st.raw,total:MC,
+      a:(st.by&&st.by.A)||0,b:(st.by&&st.by.B)||0,c:(st.by&&st.by.C)||0,leaves:st.leaves||0,started:st.started,finished:st.finished,device:st.dev,
+      write:(WR?(st.write||''):''),marks:MARKS});
+  }
+}
+(async function boot(){
+  loadWin();
+  const recs=[lsGet(),ckGet(),await idbGet()].filter(Boolean);
+  if(!recs.length){
+    if(Date.now()>=winClose())closedScreen();
+    else if(Date.now()<winOpen())waitingScreen();
+    else startScreen();
+    return}
+  recs.sort((a,b)=>(a.started||0)-(b.started||0));
+  const base={v:1,name:'',ans:{},started:0,ends:0,done:false};
+  recs.forEach(r=>{
+    if(r.name&&!base.name)base.name=r.name;
+    if(r.started&&(!base.started||r.started<base.started))base.started=r.started;
+    if(r.ans&&Object.keys(r.ans).length>Object.keys(base.ans).length)base.ans=r.ans;
+    if(r.done)base.done=true;
+    if(typeof r.raw==='number')base.raw=r.raw;
+    if(r.by)base.by=r.by;
+    if(r.finished)base.finished=r.finished;
+    if(r.auto)base.auto=r.auto;
+    if(r.dev)base.dev=r.dev;
+    if(typeof r.write==='string'&&r.write.length>0)base.write=r.write;
+  });
+  if(!base.dev)base.dev=DEV;
+  if(!base.ends)base.ends=(base.started||Date.now())+DATA.minutes*60000;
+  S=base;
+  if(S.done)return (typeof S.raw==='number')?results(S):alreadyTaken();
+  if(S.name&&S.started)return examScreen();
+  if(Date.now()>=winClose())return closedScreen();
+  if(Date.now()<winOpen())return waitingScreen();
+  startScreen();
+})();
+
+}
+run();
+</script>
+</body></html>
