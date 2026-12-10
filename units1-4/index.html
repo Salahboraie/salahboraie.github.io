@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f5c6b">
+<title>English Exam, Units 1-4 - Mr. Salah Boraie</title>
+<style>
+:root{--teal:#0f5c6b;--teal-d:#0a4551;--maroon:#8e1f2a;--ink:#17242b;--muted:#5d7079;--bg:#eef3f4;--card:#fff;--line:#d3dee1;--ok:#1c7a4a;--no:#b3261e;--soft:#f6fafb}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",Tahoma,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 120px}
+.brand{display:flex;align-items:center;gap:10px;margin:6px 0 12px}
+.brand .bd{background:var(--maroon);color:#fff;font-weight:700;font-size:14px;padding:6px 10px;border-radius:8px}
+.brand .sub{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+h1{font-size:24px;line-height:1.25;margin:0 0 6px}
+h2{font-size:19px;margin:0 0 12px}
+.ar{direction:rtl;text-align:right}
+.muted{color:var(--muted);font-size:14px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.fact{flex:1 1 28%;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.fact b{display:block;font-size:18px;color:var(--teal);white-space:nowrap}
+.fact span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.secs{margin:10px 0 0;padding:0;list-style:none}
+.secs li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:7px 0;font-size:15px}
+.secs li:last-child{border-bottom:0}
+label.nm{display:block;font-weight:600;margin:14px 0 6px}
+input[type=text]{width:100%;padding:13px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+input[type=text]:focus{outline:none;border-color:var(--teal)}
+button{font-family:inherit}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:15px;font-size:17px;font-weight:700;background:var(--teal);color:#fff;cursor:pointer}
+.btn:active{background:var(--teal-d)}
+.btn.maroon{background:var(--maroon)}
+.topbar{position:sticky;top:0;z-index:30;background:var(--teal);color:#fff;margin:-14px -14px 10px;padding:9px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.topbar .who{font-size:12px;opacity:.9;line-height:1.25}
+.topbar .who b{display:block;font-size:14px;opacity:1}
+.clock{font-variant-numeric:tabular-nums;font-size:21px;font-weight:800;background:rgba(255,255,255,.16);padding:4px 12px;border-radius:9px}
+.clock.low{background:var(--no)}
+.jump{display:flex;gap:7px;margin:0 0 12px}
+.jb{flex:1;text-align:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 0;font-weight:800;color:var(--teal);font-size:14px}
+.jb:active{background:#e8f2f4}
+.sechead{background:var(--teal-d);color:#fff;border-radius:10px;padding:10px 14px;margin:18px 0 10px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;scroll-margin-top:64px}
+.sechead b{font-size:16px}
+.sechead span{font-size:12px;opacity:.85}
+.item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px}
+.qhead{display:flex;gap:10px;align-items:flex-start}
+.qn{flex:0 0 auto;min-width:28px;height:28px;border-radius:50%;background:var(--soft);border:1px solid var(--line);color:var(--teal);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.qtxt{flex:1;font-size:16px}
+.blank{display:inline-block;min-width:88px;border-bottom:1.5px solid var(--ink);vertical-align:baseline;margin:0 2px}
+.opts{margin-top:10px;display:flex;flex-direction:column;gap:7px}
+.opt{display:flex;gap:9px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:10px 11px;font-size:15.5px;color:var(--ink);cursor:pointer;line-height:1.45}
+.opt .let{flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:var(--soft);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--teal);display:flex;align-items:center;justify-content:center;text-transform:uppercase}
+.opt.on{border-color:var(--teal);background:#e8f2f4;box-shadow:0 0 0 1px var(--teal) inset}
+.opt.on .let{background:var(--teal);color:#fff;border-color:var(--teal)}
+.opt.rtl{flex-direction:row-reverse}
+.opt.rtl .otxt{direction:rtl;text-align:right}
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;max-width:760px;margin:0 auto}
+.bottombar .left{flex:1;font-size:13px;color:var(--muted)}
+.bottombar .btn{width:auto;padding:13px 22px;font-size:16px;flex:0 0 auto}
+.score{text-align:center;padding:6px 0 2px}
+.score .big{font-size:52px;font-weight:800;color:var(--teal);line-height:1}
+.score .big .den{font-size:26px;color:var(--muted);font-weight:700}
+.score .of{color:var(--muted);font-size:14px;margin-top:2px}
+.bars{margin:16px 0 0}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:14px}
+.bar .lb{flex:0 0 108px;color:var(--muted);white-space:nowrap;font-size:13px}
+.bar .tr{flex:1;height:9px;background:#e6edef;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;background:var(--teal);border-radius:99px}
+.bar .vl{flex:0 0 62px;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.note{background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:11px 13px;font-size:14px;margin:12px 0 0}
+.rev{display:flex;gap:9px;align-items:flex-start;border-top:1px solid var(--line);padding:10px 0;font-size:14.5px}
+.rev:first-child{border-top:0}
+.rev .st{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff}
+.rev.ok .st{background:var(--ok)}
+.rev.no .st{background:var(--no)}
+.rev .bd{flex:1}
+.rev .a{color:var(--muted);font-size:13.5px;margin-top:3px}
+.rev .a b{color:var(--ink)}
+details{margin-top:6px}
+summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:6px 0}
+.leavebar{position:fixed;left:0;right:0;top:0;z-index:50;background:#b3261e;color:#fff;padding:10px 14px;font-size:14px;font-weight:600;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.leavebar button{background:#fff;color:#b3261e;border:0;border-radius:8px;padding:7px 12px;font-weight:700;font-size:13px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:70;background:#17242b;color:#fff;padding:11px 16px;border-radius:10px;font-size:14px;max-width:88%;text-align:center}
+.fschip{background:rgba(255,255,255,.16);border:0;color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;font-weight:700}
+@media(max-width:420px){.score .big{font-size:46px}.bar .lb{flex-basis:80px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const DATA = {"minutes": 60, "items": [{"n": 1, "sec": "A", "stem": "Even years later, she still spoke of her old teacher with........., never forgetting the extra hours he had given her after school.", "c": ["generosity", "ingratitude", "arrogance", "gratitude"], "ans": 3, "src": 1}, {"n": 2, "sec": "A", "stem": "The doctor's handwriting was so unclear that the pharmacist had to ring the clinic to check the......... before she could dispense anything.", "c": ["description", "prescription", "subscription", "recipe"], "ans": 1, "src": 2}, {"n": 3, "sec": "A", "stem": "The......... man was helped into the ambulance, his arm bandaged and his face still white with shock.", "c": ["injuring", "injured", "injury", "injurious"], "ans": 1, "src": 3}, {"n": 4, "sec": "A", "stem": "Doctors warned him that if he ignored the pain and kept training, the condition would only..........", "c": ["worsen", "heal", "cure", "relieve"], "ans": 0, "src": 4}, {"n": 5, "sec": "A", "stem": "She answered every question straight away and never paused to search for the right word, without a moment's........., as though she had rehearsed the whole interview.", "c": ["reservation", "permission", "hesitation", "announcement"], "ans": 2, "src": 5}, {"n": 6, "sec": "A", "stem": "All implants are manufactured under strictly......... conditions to rule out any risk of infection.", "c": ["toxic", "infected", "contagious", "sterile"], "ans": 3, "src": 6}, {"n": 7, "sec": "A", "stem": "Before the injection, the nurse wiped the skin with an......... to kill any bacteria on the surface.", "c": ["antiseptic", "antidote", "antibiotic", "anaesthetic"], "ans": 0, "src": 7}, {"n": 8, "sec": "A", "stem": "The moment the doctor said the scan was clear, she........., all the tension of the past month pouring out at once.", "c": ["went the extra mile", "kept her chin up", "lost her temper", "wept with relief"], "ans": 3, "src": 8}, {"n": 9, "sec": "A", "stem": "After missing two deadlines, he knew he was......... with the manager and that a third would cost him his job.", "c": ["on the ball", "on thin ice", "on second thoughts", "on the safe side"], "ans": 1, "src": 9}, {"n": 10, "sec": "A", "stem": "The warehouse is now so automated that one operator can dispatch a thousand parcels a day. The synonym of 'automated' here is..........", "c": ["mechanized", "manual", "labour-intensive", "old-fashioned"], "ans": 0, "src": 10}, {"n": 11, "sec": "A", "stem": "The report blamed the......... of the campaign on poor planning rather than on a shortage of money: the adverts were cheap and well made, but they persuaded nobody.", "c": ["effectiveness", "inefficiency", "ineffectiveness", "efficiency"], "ans": 2, "src": 11}, {"n": 12, "sec": "A", "stem": "Cameras......... the whole building day and night, and every movement is recorded for the guards to check.", "c": ["monitor", "maintain", "manage", "manufacture"], "ans": 0, "src": 12}, {"n": 13, "sec": "A", "stem": "A fault that small is easy to........., and the machine will go on running until the damage becomes serious.", "c": ["detect", "overlook", "inspect", "examine"], "ans": 1, "src": 13}, {"n": 14, "sec": "A", "stem": "The company has......... the entire packing process, so two technicians now do the work that twenty used to do.", "c": ["automatic", "automation", "automated", "automate"], "ans": 2, "src": 14}, {"n": 15, "sec": "A", "stem": "He could not revise at home, where every ring of the phone was a..........", "c": ["distraction", "attraction", "destruction", "instruction"], "ans": 0, "src": 15}, {"n": 16, "sec": "A", "stem": "A single fault in the software brought the whole production line to a......... for six hours.", "c": ["standby", "standpoint", "standstill", "standing"], "ans": 2, "src": 16}, {"n": 17, "sec": "A", "stem": "With temperatures above 45°C for eleven days, the country suffered its worst......... in fifty years: hospitals reported hundreds of heatstroke cases and the tarmac melted on the roads.", "c": ["drought", "blizzard", "earthquake", "heatwave"], "ans": 3, "src": 17}, {"n": 18, "sec": "A", "stem": "Rather than giving students the answers, the best teachers......... them to think and decide for themselves, building their confidence until they no longer need to be told what to conclude.", "c": ["empower", "forbid", "compel", "restrict"], "ans": 0, "src": 18}, {"n": 19, "sec": "A", "stem": "He is far too......... to be discouraged by one rejection; he is already filling in the next application.", "c": ["pessimistic", "careless", "hesitant", "optimistic"], "ans": 3, "src": 19}, {"n": 20, "sec": "A", "stem": "Her grandmother's letters had a......... influence on the way she saw her own life: she quoted them for the rest of her days.", "c": ["shallow", "slight", "brief", "profound"], "ans": 3, "src": 20}, {"n": 21, "sec": "A", "stem": "Nothing survived in the garden; the......... sun had burnt the grass to straw within a week.", "c": ["shining", "scorching", "rising", "glowing"], "ans": 1, "src": 21}, {"n": 22, "sec": "A", "stem": "After her father's accident, she had to......... of running the family business as well as her own.", "c": ["take the credit", "give a hand", "shoulder the burden", "make a fortune"], "ans": 2, "src": 22}, {"n": 23, "sec": "A", "stem": "The training programme left the women feeling......... rather than dependent on their employers.", "c": ["excluded", "neglected", "empowered", "overlooked"], "ans": 2, "src": 23}, {"n": 24, "sec": "A", "stem": "The cathedral is truly........., with a dome that can be seen from every hill in the city.", "c": ["magnificent", "magnified", "magnitude", "magnify"], "ans": 0, "src": 24}, {"n": 25, "sec": "A", "stem": "Critics found the sequel......... compared with the original, with none of its scale or surprise.", "c": ["stunning", "unimpressive", "breathtaking", "inspiring"], "ans": 1, "src": 25}, {"n": 26, "sec": "A", "stem": "The mechanism is so......... that a single grain of sand can stop it.", "c": ["sturdy", "delicate", "solid", "durable"], "ans": 1, "src": 26}, {"n": 27, "sec": "A", "stem": "Without shade or water, the young trees slowly........., and by August nothing was left but dry sticks.", "c": ["deteriorated", "flourished", "thrived", "developed"], "ans": 0, "src": 27}, {"n": 28, "sec": "A", "stem": "Nobody sends a fax any more; in most offices the machine is..........", "c": ["out of the question", "a thing of the past", "on the rise", "in demand"], "ans": 1, "src": 28}, {"n": 29, "sec": "A", "stem": "Fix the leak now, before the wall is ruined —..........", "c": ["better late than never", "actions speak louder than words", "all's well that ends well", "a stitch in time saves nine"], "ans": 3, "src": 29}, {"n": 30, "sec": "B", "stem": "It is the third time this month that she......... her keys, and we are all tired of waiting for the locksmith.", "c": ["has lost", "lost", "has been losing", "had lost"], "ans": 0, "src": 31}, {"n": 31, "sec": "B", "stem": "Now that the main problem........., there is not much left to do.", "c": ["has solved", "is solving", "had solved", "has been solved"], "ans": 3, "src": 32}, {"n": 32, "sec": "B", "stem": "Neither of the witnesses......... yet, which has delayed the trial.", "c": ["have been questioned", "was questioned", "had been questioned", "has been questioned"], "ans": 3, "src": 33}, {"n": 33, "sec": "B", "stem": "Italy......... into second place, and a win on Sunday would put them top.", "c": ["has moved", "had moved", "has been moving", "moves"], "ans": 0, "src": 34}, {"n": 34, "sec": "B", "stem": "'He has just gone out.' This means he went out..........", "c": ["a long time ago", "before we arrived", "a moment ago", "every evening"], "ans": 2, "src": 35}, {"n": 35, "sec": "B", "stem": "Nada said to Aya, 'You stole my wallet.' Nada......... Aya of having stolen her wallet.", "c": ["blamed", "charged", "criticized", "accused"], "ans": 3, "src": 36}, {"n": 36, "sec": "B", "stem": "He warned me......... crossing the road at that point.", "c": ["against", "from", "to", "for"], "ans": 0, "src": 37}, {"n": 37, "sec": "B", "stem": "He said, 'I will leave now.' He insisted......... then.", "c": ["to leave", "on leaving", "that he leaves", "on to leave"], "ans": 1, "src": 38}, {"n": 38, "sec": "B", "stem": "She said, 'Let's be honest about our feelings.' She suggested......... honest about our feelings.", "c": ["to be", "be", "being", "that being"], "ans": 2, "src": 39}, {"n": 39, "sec": "B", "stem": "The coach said, 'You mustn't touch any of the equipment.' The coach forbade the players......... any of the equipment.", "c": ["to touch", "from touching", "touching", "not to touch"], "ans": 1, "src": 40}, {"n": 40, "sec": "B", "stem": "The path is soaked and there are puddles everywhere; it......... rained heavily during the night.", "c": ["can't have", "should have", "needn't have", "must have"], "ans": 3, "src": 41}, {"n": 41, "sec": "B", "stem": "She......... be over forty; she was at school with my daughter.", "c": ["can't", "mustn't", "shouldn't", "wouldn't"], "ans": 0, "src": 42}, {"n": 42, "sec": "B", "stem": "The streets are flooded and the drains are full. There......... a storm of some kind last night.", "c": ["can't have been", "must have been", "should have been", "might be"], "ans": 1, "src": 43}, {"n": 43, "sec": "B", "stem": "He was in Cairo all week, so he......... been at the meeting in Alexandria on Tuesday.", "c": ["mustn't have", "needn't have", "shouldn't have", "couldn't have"], "ans": 3, "src": 44}, {"n": 44, "sec": "B", "stem": "Nobody ever saw him open a book, and he failed every paper. He......... a hard-working student.", "c": ["must have been", "could have been", "can't have been", "should have been"], "ans": 2, "src": 45}, {"n": 45, "sec": "B", "stem": "Don't worry about the car; it......... by the time you get back from holiday.", "c": ["will have repaired", "will be repairing", "will have been repaired", "is repaired"], "ans": 2, "src": 46}, {"n": 46, "sec": "B", "stem": "By the end of the decade, a cure for the disease........., according to the researchers.", "c": ["will have found", "will have been found", "will be finding", "is found"], "ans": 1, "src": 47}, {"n": 47, "sec": "B", "stem": "Don't call at nine; I......... the children ready for school.", "c": ["will get", "will be getting", "will have got", "am getting"], "ans": 1, "src": 48}, {"n": 48, "sec": "B", "stem": "Phone after eight; we......... dinner by then, so we can talk properly.", "c": ["will be finishing", "will finish", "will have finished", "have finished"], "ans": 2, "src": 49}, {"n": 49, "sec": "B", "stem": "By this time next month, the builders......... the roof, and we should be able to move in.", "c": ["will have completed", "will be completing", "will have been completed", "will complete"], "ans": 0, "src": 50}, {"n": 50, "sec": "B", "stem": "My uncle......... Cairo since 2019, and he says he will never live anywhere else.", "c": ["has been in", "has been to", "has gone to", "have been in"], "ans": 0, "src": 51}, {"n": 51, "sec": "B", "stem": "You can't speak to Mr Fathy now: he......... Alexandria, and he is staying there until Friday.", "c": ["has been in", "has been to", "have been to", "has gone to"], "ans": 3, "src": 52}, {"n": 52, "sec": "B", "stem": "'I will finish the report tomorrow,' she said. She said.........", "c": ["she would finish the report the following day", "that she would finish the report tomorrow", "she will finish the report the following day", "that she will finish the report tomorrow"], "ans": 0, "src": 53}, {"n": 53, "sec": "B", "stem": "'I bought this camera yesterday,' Omar told me. Omar told me.........", "c": ["he had bought that camera the day before", "that he bought that camera the day before", "he had bought this camera yesterday", "that he has bought that camera the day before"], "ans": 0, "src": 54}, {"n": 54, "sec": "B", "stem": "'He says he can run forty kilometres without stopping.' 'You......... be serious! Nobody can do that.'", "c": ["must", "can't", "shouldn't", "might"], "ans": 1, "src": 55}, {"n": 55, "sec": "B", "stem": "If you have time this evening, you might help your sister with her project. Here the modal 'might' expresses.........", "c": ["possibility", "strong deduction", "a suggestion", "an ability"], "ans": 2, "src": 56}, {"n": 56, "sec": "B", "stem": "A heated argument......... between the two ministers, and the meeting ended without any agreement.", "c": ["raise", "rise", "arise", "arose"], "ans": 3, "src": 57}, {"n": 57, "sec": "C", "stem": "However ambitious your plans for the future are, you will achieve them only through hard work and patience, and you should never forget that good planning and determination are the keys to success.", "c": ["مهما كانت خططك للمستقبل طموحة، فلن تحققها إلا بالعمل الجاد والسرعة، ولا ينبغي أن تنسى أبدًا أن التخطيط الجيد والإصرار هما مفتاح النجاح.", "مهما كانت خططك الحالية طموحة، فلن تحققها إلا بالعمل الجاد والصبر، ولا ينبغي أن تنسى أبدًا أن التخطيط الجيد والإصرار هما مفتاح النجاح.", "مهما كانت خططك للمستقبل طموحة، فلن تحققها إلا بالعمل الجاد والصبر، ولا ينبغي أن تنسى أبدًا أن التخطيط الجيد والإصرار هما مفتاح النجاح.", "مهما كانت خططك للمستقبل طموحة، فسوف تحققها بالعمل الجاد والصبر، ولا ينبغي أن تنسى أبدًا أن التخطيط الجيد والحظ هما مفتاح النجاح."], "ans": 2, "src": 58}, {"n": 58, "sec": "C", "stem": "تقوم الحكومة بتنفيذ عدد كبير من المشروعات القومية العملاقة في كل أنحاء البلاد، وتهدف هذه المشروعات إلى توفير فرص عمل للمواطنين وزيادة الإنتاج المحلي والقضاء على البطالة.", "c": ["The government is carrying out a large number of giant national projects all over the country. These projects aim to provide job opportunities for citizens, increase local production and eliminate unemployment.", "The government is carrying out a large number of giant international projects all over the world. These projects aim to provide job opportunities for citizens, increase local production and eliminate unemployment.", "The government is carrying out a large number of giant national projects all over the country. These projects aim to provide job opportunities for citizens, increase local production and reduce unemployment.", "The government is carrying out a large number of national projects all over the country. These projects aim to provide training opportunities for citizens, increase local production and eliminate unemployment."], "ans": 0, "src": 59}, {"n": 59, "sec": "C", "stem": "In the face of rapid urban expansion, cities must adapt by adopting sustainable infrastructure solutions if they are to cope with population growth and environmental pressures.", "c": ["في مواجهة التوسع الريفي السريع، يجب على المدن أن تتكيف بتبني حلول البنية التحتية المستدامة إذا أرادت أن تتعامل مع النمو السكاني والضغوط البيئية.", "في مواجهة التوسع العمراني السريع، يجب على المدن أن تتكيف بتبني حلول البناء المستدام إذا أرادت أن تتعامل مع النمو السكاني والضغوط البيئية.", "في مواجهة التوسع العمراني السريع، يجب على المدن أن تتكيف بتبني حلول البنية التحتية المستدامة رغم عدم قدرتها على التعامل مع النمو السكاني والضغوط البيئية.", "في مواجهة التوسع العمراني السريع، يجب على المدن أن تتكيف بتبني حلول البنية التحتية المستدامة إذا أرادت أن تتعامل مع النمو السكاني والضغوط البيئية."], "ans": 3, "src": 60}, {"n": 60, "sec": "C", "stem": "أدى التوسع السريع في منصات التعلم عبر الإنترنت إلى إحداث تحول في مجال التعليم، حيث توفر للطلاب إمكانية الوصول إلى محتوى عالي الجودة وجداول تعلم مرنة وفرصًا للتفاعل مع خبراء من جميع أنحاء العالم.", "c": ["The rapid expansion of traditional classroom teaching has brought about a transformation in education, as it provides students with access to high-quality content, flexible learning schedules and opportunities to interact with experts from all over the world.", "The rapid expansion of online learning platforms has brought about a transformation in education, as it provides students with access to high-quality content, flexible learning schedules and opportunities to interact with experts from all over the world.", "The rapid expansion of online learning platforms has brought about a transformation in education, as it provides students with access to high-quantity content, flexible learning schedules and opportunities to interact with experts from all over the world.", "The rapid expansion of online learning platforms has brought about a transformation in education, as it provides students with access to high-quality content, rigid learning schedules and opportunities to interact with experts from all over the world."], "ans": 1, "src": 61}], "sections": [{"k": "A", "t": "A) Vocabulary", "from": 1, "to": 29}, {"k": "B", "t": "B) Grammar", "from": 30, "to": 56}, {"k": "C", "t": "C) Translation", "from": 57, "to": 60}]};
+const WKEY='sb-u14-attempt-v1';
+const CK='sb_u14';
+const app=document.getElementById('app');
+const CLOSE=Date.parse('2026-12-08T22:00:00Z'); /* 2026-12-08 00:00 Cairo (UTC+2) */
+const ITEMS=DATA.items;
+const TOTAL=ITEMS.length;
+const SECS=DATA.sections;
+let S=null;
+const DEV=(()=>{try{const s=[navigator.userAgent,screen.width+'x'+screen.height,Intl.DateTimeFormat().resolvedOptions().timeZone,navigator.language].join('|');let h=0;for(let i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0}return (h>>>0).toString(36)}catch(e){return 'x'}})();
+function lsGet(){try{const r=JSON.parse(localStorage.getItem(WKEY));return r&&r.v===1?r:null}catch(e){return null}}
+function ckGet(){try{const m=document.cookie.match(/(?:^|;\s*)sb_u14=([^;]*)/);if(!m)return null;const o=JSON.parse(decodeURIComponent(m[1]));return o&&o.s?{v:1,name:o.n,started:o.s,ends:o.e,done:!!o.d,raw:o.r,dev:o.v}:null}catch(e){return null}}
+function ckPut(){try{const o={s:S.started,e:S.ends,d:S.done?1:0,r:S.raw,n:S.name,v:S.dev};document.cookie='sb_u14='+encodeURIComponent(JSON.stringify(o))+';max-age=31536000;path=/units1-4/;SameSite=Lax'}catch(e){}}
+function idb(){return new Promise((res,rej)=>{try{const r=indexedDB.open('sb-u14',1);r.onupgradeneeded=()=>{try{r.result.createObjectStore('rec')}catch(e){}};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
+function idbGet(){return idb().then(db=>new Promise((res,rej)=>{try{const g=db.transaction('rec','readonly').objectStore('rec').get('attempt');g.onsuccess=()=>res(g.result||null);g.onerror=()=>rej(g.error)}catch(e){rej(e)}})).catch(()=>null)}
+function idbPut(o){idb().then(db=>{try{db.transaction('rec','readwrite').objectStore('rec').put(o,'attempt')}catch(e){}}).catch(()=>{})}
+function save(){try{localStorage.setItem(WKEY,JSON.stringify(S))}catch(e){}ckPut();idbPut(S)}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function isAr(s){return /[\u0600-\u06FF]/.test(s)}
+function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function stemHTML(t){return esc(t).split(/\.{5,}/).join('<span class="blank"></span>')}
+function secOf(n){return SECS.find(s=>n>=s.from&&n<=s.to)||SECS[SECS.length-1]}
+function secCount(k){return ITEMS.filter(q=>secOf(q.n).k===k).length}
+
+function alreadyTaken(){
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Exam · Units 1-4</span></div>
+    <div class="card"><h2>You have already taken this exam on this device</h2>
+    <p>This exam can be taken once. If you think something went wrong, contact Mr. Salah Boraie.</p></div></div>`;
+}
+function closedScreen(){
+  app.innerHTML=`
+  <div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Exam · Units 1-4</span></div>
+    <div class="card">
+      <h2>This exam is closed</h2>
+      <p>The Units 1-4 exam closed at midnight on 9 December 2026 and is not accepting any more papers.</p>
+      <p class="ar muted">الامتحان اتقفل خلاص. لو محتاج حاجة كلم مستر صلاح.</p>
+      <p class="muted">Mr. Salah Boraie will announce when it opens again.</p>
+    </div>
+  </div>`;
+}
+function startScreen(){
+  app.innerHTML=`
+  <div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>
+    <div class="card">
+      <h1>English Exam</h1>
+      <div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">UNITS 1 - 4</div>
+      <div class="ar muted" style="margin-top:4px">امتحان اللغة الإنجليزية — الصف الثالث الثانوي</div>
+      <div class="facts">
+        <div class="fact"><b>1 hour</b><span>Time allowed</span></div>
+        <div class="fact"><b>${TOTAL}</b><span>Questions</span></div>
+        <div class="fact"><b>${TOTAL}</b><span>Marks</span></div>
+      </div>
+      <ul class="secs">${SECS.map(s=>`<li><span>${s.t}</span><b>${secCount(s.k)} questions</b></li>`).join('')}</ul>
+      <label class="nm" for="nm">Your name</label>
+      <input type="text" id="nm" placeholder="Write your full name" autocomplete="off">
+      <div style="margin-top:14px"><button class="btn" id="go">Start the exam</button></div>
+      <p class="muted" style="margin:12px 0 0">The clock starts when you press Start and runs for 1 hour. Your score appears as soon as you submit. You can take this exam once on this device. It opens in full screen; leaving the page is recorded and shown with your result.</p>
+    </div>
+  </div>`;
+  document.getElementById('go').onclick=()=>{
+    if(Date.now()>=CLOSE){closedScreen();return}
+    const el=document.getElementById('nm'),nm=el.value.trim();
+    if(nm.length<3){el.style.borderColor='#b3261e';el.focus();return}
+    S={v:1,name:nm,ans:{},started:Date.now(),ends:Math.min(Date.now()+DATA.minutes*60000,CLOSE),done:false,dev:DEV,leaves:0};
+    save();fsAsk();examScreen();window.scrollTo(0,0);
+  };
+}
+let FSREQ=false,away=false,lastToast=0;
+function fsAsk(){try{const el=document.documentElement;const p=el.requestFullscreen?el.requestFullscreen({navigationUI:'hide'}):(el.webkitRequestFullscreen?el.webkitRequestFullscreen():null);if(p&&p.then)p.then(()=>{FSREQ=true}).catch(()=>{});else if(p)FSREQ=true}catch(e){}}
+function toast(msg){const now=Date.now();if(now-lastToast<1500)return;lastToast=now;const d=document.createElement('div');d.className='toast';d.textContent=msg;document.body.appendChild(d);setTimeout(()=>{try{d.remove()}catch(e){}},2200)}
+function markAway(){
+  if(!S||S.done)return;
+  const bad=document.hidden||(!FSREQ?false:!document.fullscreenElement);
+  if(bad&&!away){away=true;S.leaves=(S.leaves||0)+1;save();paintLeave();}
+  if(!bad&&away){away=false;paintLeave();if(S.leaves>0)toast('You left the exam page. Recorded: '+S.leaves+'. This is shown with your result.');}
+}
+function paintLeave(){
+  const n=S?(S.leaves||0):0;
+  let bar=document.getElementById('leavebar');
+  if(away&&!S.done){
+    if(!bar){bar=document.createElement('div');bar.id='leavebar';bar.className='leavebar';document.body.appendChild(bar)}
+    bar.innerHTML='<span>You left the exam page. Recorded: '+n+'. This is shown with your result.</span><button id="backfs">Back to the exam</button>';
+    document.getElementById('backfs').onclick=()=>{fsAsk();window.scrollTo(0,0);setTimeout(markAway,300)};
+  } else if(bar){bar.remove()}
+  const chip=document.getElementById('lv');
+  if(chip)chip.innerHTML='Left page<br><b>'+n+'</b>';
+}
+document.addEventListener('visibilitychange',markAway);
+document.addEventListener('fullscreenchange',()=>{if(document.fullscreenElement)FSREQ=true;markAway()});
+window.addEventListener('focus',markAway);
+window.addEventListener('blur',()=>setTimeout(markAway,50));
+['copy','cut','paste','contextmenu','selectstart','dragstart'].forEach(ev=>document.addEventListener(ev,e=>{if(S&&!S.done){e.preventDefault();toast('Copying and pasting are not allowed in this exam.')}}));
+function examScreen(){
+  let html=`<div class="wrap"><div class="topbar">
+    <div class="who"><b>${esc(S.name)}</b><span id="hprog"></span></div>
+    <div style="display:flex;align-items:center;gap:8px"><span id="lv" style="font-size:11px;opacity:.9;text-align:right;line-height:1.2"></span><button class="fschip" id="fsb">Full screen</button><div class="clock" id="clock">--:--</div></div>
+  </div>
+
+  <div class="jump">${SECS.map(s=>`<a href="#sec-${s.k}" class="jb">${s.k}</a>`).join('')}</div>`;
+  SECS.forEach(sec=>{
+    const qs=ITEMS.filter(q=>q.n>=sec.from&&q.n<=sec.to);
+    html+=`<div class="sechead" id="sec-${sec.k}"><b>${sec.t}</b><span>${qs.length} questions · ${qs.length} marks</span></div>`;
+    qs.forEach(q=>{
+      html+=`<div class="item" id="q${q.n}">
+        <div class="qhead"><div class="qn">${q.n}</div><div class="qtxt ${isAr(q.stem)?'ar':''}">${stemHTML(q.stem)}</div></div>
+        <div class="opts">${q.c.map((c,i)=>`<button class="opt ${S.ans[q.n]===i?'on':''} ${isAr(c)?'rtl':''}" data-n="${q.n}" data-i="${i}">
+          <span class="let">${'abcd'[i]}</span><span class="otxt">${esc(c)}</span></button>`).join('')}</div></div>`;
+    });
+  });
+  html+=`<p class="muted">Your answers are kept on this device, and the clock keeps running. If your phone closes the page, open the same link again and you will come back to where you stopped with the time you have left. This exam can be taken once on this device.</p></div>
+  <div class="bottombar"><div class="left" id="bprog"></div><button class="btn" id="sub">Submit</button></div>`;
+  app.innerHTML=html;
+  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    const n=+b.dataset.n,i=+b.dataset.i;
+    S.ans[n]=i;save();
+    app.querySelectorAll('.opt[data-n="'+n+'"]').forEach(x=>x.classList.toggle('on',+x.dataset.i===i));
+    prog();
+  });
+  document.getElementById('sub').onclick=askSubmit;
+  const fsb=document.getElementById('fsb');if(fsb)fsb.onclick=()=>{fsAsk();setTimeout(markAway,400)};
+  prog();tick();paintLeave();
+  if(!window.__timer)window.__timer=setInterval(tick,1000);
+}
+function prog(){
+  const a=Object.keys(S.ans).length;
+  const p=document.getElementById('hprog'),b=document.getElementById('bprog');
+  if(p)p.textContent='Answered '+a+' of '+TOTAL;
+  if(b)b.textContent=a<TOTAL?(TOTAL-a)+' question'+((TOTAL-a)===1?'':'s')+' left':'All questions answered';
+}
+function tick(){
+  if(!S||S.done)return;
+  const left=(S.ends-Date.now())/1000,c=document.getElementById('clock');
+  if(c){c.textContent=fmt(left);c.className='clock'+(left<300?' low':'')}
+  if(left<=0)finish(true);
+}
+function askSubmit(){
+  if(Date.now()>=CLOSE){finish(true);return}
+  const left=TOTAL-Object.keys(S.ans).length;
+  const t=left>0?'You still have '+left+' unanswered question'+(left===1?'':'s')+'. Submit anyway?':'Submit your exam now?';
+  if(confirm(t))finish(false);
+}
+function waURL(st){
+  const parts=SECS.map(s=>s.k+' '+(st.by[s.k]||0)+'/'+secCount(s.k)).join(', ');
+  const body=['English Exam, Units 1-4','Name: '+st.name,'Score: '+st.raw+'/'+TOTAL+' ('+parts+')','Device: '+(st.dev||DEV),'Left the exam page: '+(st.leaves||0)+' time(s)'].join('\n');
+  return 'https://wa.me/201142784253?text='+encodeURIComponent(body);
+}
+function finish(auto){
+  if(!S||S.done)return;
+  S.done=true;S.auto=!!auto;S.finished=Date.now();
+  let raw=0;const by={};
+  SECS.forEach(s=>by[s.k]=0);
+  ITEMS.forEach(q=>{if(S.ans[q.n]===q.ans){raw++;by[secOf(q.n).k]++}});
+  S.raw=raw;S.by=by;save();
+  if(window.__timer){clearInterval(window.__timer);window.__timer=null}
+  window.scrollTo(0,0);results(S);
+  setTimeout(()=>{try{window.location.href=waURL(S)}catch(e){}},900);
+}
+function results(st){
+  const bars=SECS.map(s=>{
+    const got=st.by[s.k]||0,tot=secCount(s.k),pct=tot?Math.round(got/tot*100):0;
+    return `<div class="bar"><div class="lb">${s.t}</div><div class="tr"><div class="fl" style="width:${pct}%"></div></div><div class="vl">${got}/${tot}</div></div>`;
+  }).join('');
+  const revs=ITEMS.map(q=>{
+    const a=st.ans[q.n],ok=a===q.ans;
+    const sa=a===undefined?'No answer':('abcd'[a]+') '+q.c[a]);
+    const ca='abcd'[q.ans]+') '+q.c[q.ans];
+    return `<div class="rev ${ok?'ok':'no'}"><div class="st">${ok?'✓':'✗'}</div><div class="bd">
+      <div class="q"><b>${q.n}.</b> ${esc(q.stem.replace(/\.{5,}/,' ______ ')).slice(0,240)}</div>
+      <div class="a ${isAr(ca)?'ar':''}">Your answer: <b>${esc(sa)}</b><br>Correct answer: <b>${esc(ca)}</b></div></div></div>`;
+  }).join('');
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Exam · Units 1-4</span></div>
+    <div class="card">
+      <div class="score"><div class="big">${st.raw}<span class="den">/${TOTAL}</span></div>
+      <div class="of">correct answers</div></div>
+      <div class="bars">${bars}</div>
+      <div class="note"><b>WhatsApp is opening with your result.</b> Press send there so Mr. Salah Boraie receives it. If it did not open, use the button below.</div>
+      <p class="muted" style="margin:10px 0 0">Times you left the exam page: <b>${st.leaves||0}</b>${(st.leaves||0)>0?' — this is included in the result you send.':''}</p>
+      <div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>
+    </div>
+    <div class="card">
+      <details><summary>Show the correct answers (${TOTAL} questions)</summary><div style="margin-top:8px">${revs}</div></details>
+      <p class="muted" style="margin:10px 0 0">${st.auto?'Your time finished, so the exam was submitted automatically.':'Submitted'} ${new Date(st.finished).toLocaleString()}</p>
+    </div>
+  </div>`;
+  document.getElementById('wa').onclick=()=>{window.location.href=waURL(st)};
+}
+(async function boot(){
+  const recs=[lsGet(),ckGet(),await idbGet()].filter(Boolean);
+  if(!recs.length){if(Date.now()>=CLOSE)closedScreen();else startScreen();return}
+  recs.sort((a,b)=>(a.started||0)-(b.started||0));
+  const base={v:1,name:'',ans:{},started:0,ends:0,done:false};
+  recs.forEach(r=>{
+    if(r.name&&!base.name)base.name=r.name;
+    if(r.started&&(!base.started||r.started<base.started))base.started=r.started;
+    if(r.ans&&Object.keys(r.ans).length>Object.keys(base.ans).length)base.ans=r.ans;
+    if(r.done)base.done=true;
+    if(typeof r.raw==='number')base.raw=r.raw;
+    if(r.by)base.by=r.by;
+    if(r.finished)base.finished=r.finished;
+    if(r.auto)base.auto=r.auto;
+    if(r.dev)base.dev=r.dev;
+  });
+  if(!base.dev)base.dev=DEV;
+  if(!base.ends)base.ends=(base.started||Date.now())+DATA.minutes*60000;
+  S=base;
+  if(S.done)return (typeof S.raw==='number')?results(S):alreadyTaken();
+  if(Date.now()>=CLOSE)return finish(true);
+  if(S.name&&S.started)return examScreen();
+  startScreen();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ربط شيت الدرجات — Mr. Salah Boraie</title>
+<style>
+:root{--maroon:#6d1b26;--ink:#1d1d1f;--muted:#6b6b70;--line:#e3e3e6;--bg:#eef1f2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+.brand{background:var(--maroon);color:#fff;border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.brand b{font-size:15px}
+.card{background:#fff;border-radius:14px;padding:18px;margin-top:14px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+h1{font-size:20px;margin:0 0 6px}
+h2{font-size:16px;margin:22px 0 6px}
+p{margin:8px 0}
+.lead{color:var(--muted);font-size:14px}
+.step{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.step:first-of-type{border-top:0;padding-top:0;margin-top:6px}
+.n{display:inline-block;background:var(--maroon);color:#fff;width:26px;height:26px;border-radius:50%;text-align:center;line-height:26px;font-size:14px;font-weight:700;margin-inline-end:8px}
+code,kbd{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:#f3f3f5;padding:2px 6px;border-radius:6px;direction:ltr;display:inline-block}
+pre{direction:ltr;text-align:left;background:#1f1f22;color:#e9e9ec;padding:14px;border-radius:10px;overflow:auto;font-size:12px;line-height:1.55;max-height:320px}
+button{font:inherit;font-weight:700;background:var(--maroon);color:#fff;border:0;border-radius:10px;padding:11px 16px;margin-top:10px;cursor:pointer}
+button.ghost{background:#fff;color:var(--maroon);border:1px solid var(--maroon)}
+.hint{background:#fff8e6;border:1px solid #f0dca8;border-radius:10px;padding:10px 12px;font-size:14px;margin-top:12px}
+.ok{color:#1a7f37;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><b>Mr. Salah Boraie</b><span>ربط شيت الدرجات</span></div>
+
+  <div class="card">
+    <h1>خطوة واحدة على الكمبيوتر (5 دقايق)</h1>
+    <p class="lead">بعدها كل امتحان أونلاين هيبعت نتيجته لوحده في شيت جوجل: اسم الطالب، الدرجة، درجة كل جزء، وقت التسليم، وكمان صف لكل واحد بدأ ومكمّلش.</p>
+
+    <div class="step">
+      <p><span class="n">1</span>افتح الرابط ده على الكمبيوتر:</p>
+      <p><a href="https://sheets.new" target="_blank" style="display:inline-block;background:#f3f3f5;border-radius:8px;padding:10px 16px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;color:#6d1b26;text-decoration:none;direction:ltr">sheets.new</a></p>
+      <p class="lead">هيفتح شيت جديد فاضي. سمّيه مثلاً: نتايج الامتحانات.</p>
+    </div>
+
+    <div class="step">
+      <p><span class="n">2</span>من القائمة اللي فوق: <b>Extensions</b> ← <b>Apps Script</b>.</p>
+      <p class="lead">هيفتح صفحة فيها كود جاهز صغير.</p>
+    </div>
+
+    <div class="step">
+      <p><span class="n">3</span>امسح الكود اللي موجود كله، والصق الكود ده مكانه:</p>
+      <pre id="code">var KEY = &#x27;k-2180de1397c529ba6111&#x27;;
+
+function writeRow(d, source) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  ss.setSpreadsheetTimeZone(&#x27;Africa/Cairo&#x27;);
+  var sh = ss.getSheetByName(&#x27;Scores&#x27;);
+  if (!sh) { sh = ss.insertSheet(&#x27;Scores&#x27;); }
+  if (sh.getLastRow() === 0) {
+    var head = [&#x27;ID&#x27;,&#x27;Exam&#x27;,&#x27;Status&#x27;,&#x27;Student&#x27;,&#x27;Score&#x27;,&#x27;Out of&#x27;,&#x27;A&#x27;,&#x27;B&#x27;,&#x27;C&#x27;,&#x27;Left page&#x27;,&#x27;Started&#x27;,&#x27;Finished&#x27;,&#x27;Received&#x27;,&#x27;Device&#x27;,&#x27;Verified&#x27;,&#x27;Source&#x27;,&#x27;Writing&#x27;];
+    sh.appendRow(head);
+    sh.getRange(1,1,1,head.length).setFontWeight(&#x27;bold&#x27;).setBackground(&#x27;#eee2d0&#x27;);
+    sh.setFrozenRows(1);
+    sh.getRange(2,11,sh.getMaxRows()-1,3).setNumberFormat(&#x27;yyyy-mm-dd hh:mm:ss&#x27;);
+    sh.setColumnWidth(1,10);
+  }
+  var id = String(d.sid || &#x27;&#x27;);
+  var row = 0, keepVerified = &#x27;no&#x27;;
+  var last = sh.getLastRow();
+  if (id &amp;&amp; last &gt; 1) {
+    var ids = sh.getRange(2,1,last-1,1).getValues();
+    for (var i=0;i&lt;ids.length;i++){ if (String(ids[i][0]) === id) { row = i+2; keepVerified = sh.getRange(row,15).getValue() || &#x27;no&#x27;; break; } }
+  }
+  var vals = [id, d.exam||&#x27;&#x27;, d.status||&#x27;&#x27;, d.name||&#x27;&#x27;,
+              (d.raw===undefined?&#x27;&#x27;:d.raw), (d.total||&#x27;&#x27;),
+              (d.a===undefined?&#x27;&#x27;:d.a), (d.b===undefined?&#x27;&#x27;:d.b), (d.c===undefined?&#x27;&#x27;:d.c),
+              (d.leaves===undefined?&#x27;&#x27;:d.leaves),
+              (d.started?new Date(d.started):&#x27;&#x27;), (d.finished?new Date(d.finished):&#x27;&#x27;),
+              new Date(), d.device||&#x27;&#x27;, keepVerified, source||&#x27;web&#x27;, d.write||&#x27;&#x27;];
+  if (row) { sh.getRange(row,1,1,vals.length).setValues([vals]); }
+  else { sh.appendRow(vals); row = sh.getLastRow(); }
+  sh.getRange(row,11,1,3).setNumberFormat(&#x27;yyyy-mm-dd hh:mm:ss&#x27;);
+  return row;
+}
+
+function jsonOut(o) {
+  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}
+
+function doGet(e) {
+  var p = (e &amp;&amp; e.parameter) ? e.parameter : {};
+  if (p.d) {
+    var d = {};
+    try { d = JSON.parse(p.d); } catch (err) { d = {}; }
+    var r = writeRow(d, &#x27;web&#x27;);
+    var cb = String(p.cb || &#x27;&#x27;);
+    if (/^[A-Za-z_][A-Za-z0-9_]*$/.test(cb)) {
+      return ContentService.createTextOutput(cb + &#x27;(&#x27; + JSON.stringify({ok:true, row:r}) + &#x27;)&#x27;)
+        .setMimeType(ContentService.MimeType.JAVASCRIPT);
+    }
+    return jsonOut({ok:true, row:r});
+  }
+  if (p.cleanup &amp;&amp; p.key === KEY) {
+    var sh0 = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(&#x27;Scores&#x27;);
+    var removed = 0;
+    if (sh0 &amp;&amp; sh0.getLastRow() &gt; 1) {
+      var v0 = sh0.getRange(2,1,sh0.getLastRow()-1,17).getValues();
+      for (var k=v0.length-1;k&gt;=0;k--) {
+        var nm = String(v0[k][3]||&#x27;&#x27;), ex = String(v0[k][1]||&#x27;&#x27;);
+        if (nm.indexOf(&#x27;TEST&#x27;) === 0 || ex.indexOf(&#x27;TEST&#x27;) === 0) { sh0.deleteRow(k+2); removed++; }
+      }
+    }
+    return jsonOut({ok:true, removed:removed});
+  }
+  var sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(&#x27;Scores&#x27;);
+  var rows = sh ? Math.max(0, sh.getLastRow()-1) : 0;
+  if (p.key === KEY &amp;&amp; sh &amp;&amp; sh.getLastRow() &gt; 1) {
+    var v = sh.getRange(2,1,sh.getLastRow()-1,17).getValues();
+    var out = [];
+    for (var i=0;i&lt;v.length;i++) {
+      out.push({exam:v[i][1], status:v[i][2], name:v[i][3], score:v[i][4], outOf:v[i][5],
+                a:v[i][6], b:v[i][7], c:v[i][8], leaves:v[i][9],
+                started:v[i][10], finished:v[i][11], received:v[i][12],
+                device:v[i][13], verified:v[i][14], write:v[i][16]});
+    }
+    return jsonOut({ok:true, rows:out});
+  }
+  return jsonOut({ok:true, rows:rows});
+}
+
+function doPost(e) {
+  var d = {};
+  try { d = JSON.parse(e.postData.contents); } catch (err) { d = {}; }
+  return jsonOut({ok:true, row:writeRow(d, &#x27;web-post&#x27;)});
+}</pre>
+      <button id="copy">انسخ الكود</button>
+      <p class="lead" id="copied" style="display:none" class="ok">اتنسخ. الصقه في الصفحة (Ctrl+V).</p>
+    </div>
+
+    <div class="step">
+      <p><span class="n">4</span>دوس <b>Deploy</b> ← <b>New deployment</b> ← دوس على العجلة ⚙ جنب "Select type" واختار <b>Web app</b>.</p>
+      <p>في <b>Execute as</b> اختار <b>Me</b>، وفي <b>Who has access</b> اختار <b>Anyone</b>. بعدين <b>Deploy</b>.</p>
+      <p class="lead">هيطلب منك توافق على الأذونات: اختار حسابك ← Advanced ← Go to project (unsafe) ← Allow. ده طبيعي لأنه كودك انت.</p>
+    </div>
+
+    <div class="step">
+      <p><span class="n">5</span>هيطلعلك لينك طويل آخره <code>/exec</code> — انسخه وابعته لـ Instinct على واتساب.</p>
+      <p class="lead">أنا هركّبه في الامتحان، وهرسل صف تجريبي يتأكد إنه بيوصل، وبعدها كل امتحان جديد يتسجل لوحده.</p>
+    </div>
+
+    <div class="hint">
+      لو حصلت مشكلة في أي خطوة، ابعتهالي على واتساب وأنا أقولك بالظبط فين.
+    </div>
+  </div>
+</div>
+<script>
+document.getElementById('copy').onclick=function(){
+  var t=document.getElementById('code').innerText;
+  function done(){document.getElementById('copied').style.display='block'}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,fallback)}else{fallback()}
+  function fallback(){
+    var r=document.createRange();r.selectNodeContents(document.getElementById('code'));
+    var s=window.getSelection();s.removeAllRanges();s.addRange(r);
+    try{document.execCommand('copy')}catch(e){}
+    done();
+  }
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f5c6b">
+<title>English Exam - Mr. Salah Boraie</title>
+<style>
+:root{--teal:#0f5c6b;--teal-d:#0a4551;--maroon:#8e1f2a;--ink:#17242b;--muted:#5d7079;--bg:#eef3f4;--card:#fff;--line:#d3dee1;--ok:#1c7a4a;--no:#b3261e;--soft:#f6fafb}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",Tahoma,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 120px}
+.brand{display:flex;align-items:center;gap:10px;margin:6px 0 12px}
+.brand .bd{background:var(--maroon);color:#fff;font-weight:700;font-size:14px;padding:6px 10px;border-radius:8px}
+.brand .sub{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+h1{font-size:24px;line-height:1.25;margin:0 0 6px}
+h2{font-size:19px;margin:0 0 12px}
+.ar{direction:rtl;text-align:right}
+.muted{color:var(--muted);font-size:14px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.fact{flex:1 1 28%;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.fact b{display:block;font-size:18px;color:var(--teal);white-space:nowrap}
+.fact span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.secs{margin:10px 0 0;padding:0;list-style:none}
+.secs li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:7px 0;font-size:15px}
+.secs li:last-child{border-bottom:0}
+label.nm{display:block;font-weight:600;margin:14px 0 6px}
+input[type=text]{width:100%;padding:13px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+input[type=text]:focus{outline:none;border-color:var(--teal)}
+button{font-family:inherit}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:15px;font-size:17px;font-weight:700;background:var(--teal);color:#fff;cursor:pointer}
+.btn:active{background:var(--teal-d)}
+.btn.maroon{background:var(--maroon)}
+.topbar{position:sticky;top:0;z-index:30;background:var(--teal);color:#fff;margin:-14px -14px 10px;padding:9px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.topbar .who{font-size:12px;opacity:.9;line-height:1.25}
+.topbar .who b{display:block;font-size:14px;opacity:1}
+.clock{font-variant-numeric:tabular-nums;font-size:21px;font-weight:800;background:rgba(255,255,255,.16);padding:4px 12px;border-radius:9px}
+.clock.low{background:var(--no)}
+.jump{display:flex;gap:7px;margin:0 0 12px}
+.jb{flex:1;text-align:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 0;font-weight:800;color:var(--teal);font-size:14px}
+.jb:active{background:#e8f2f4}
+.sechead{background:var(--teal-d);color:#fff;border-radius:10px;padding:10px 14px;margin:18px 0 10px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;scroll-margin-top:64px}
+.sechead b{font-size:16px}
+.sechead span{font-size:12px;opacity:.85}
+.item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px}
+.qhead{display:flex;gap:10px;align-items:flex-start}
+.qn{flex:0 0 auto;min-width:28px;height:28px;border-radius:50%;background:var(--soft);border:1px solid var(--line);color:var(--teal);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.qtxt{flex:1;font-size:16px}
+.blank{display:inline-block;min-width:88px;border-bottom:1.5px solid var(--ink);vertical-align:baseline;margin:0 2px}
+.opts{margin-top:10px;display:flex;flex-direction:column;gap:7px}
+.opt{display:flex;gap:9px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:10px 11px;font-size:15.5px;color:var(--ink);cursor:pointer;line-height:1.45}
+.opt .let{flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:var(--soft);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--teal);display:flex;align-items:center;justify-content:center;text-transform:uppercase}
+.opt.on{border-color:var(--teal);background:#e8f2f4;box-shadow:0 0 0 1px var(--teal) inset}
+.opt.on .let{background:var(--teal);color:#fff;border-color:var(--teal)}
+.opt.rtl{flex-direction:row-reverse}
+.opt.rtl .otxt{direction:rtl;text-align:right}
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;max-width:760px;margin:0 auto}
+.bottombar .left{flex:1;font-size:13px;color:var(--muted)}
+.bottombar .btn{width:auto;padding:13px 22px;font-size:16px;flex:0 0 auto}
+.score{text-align:center;padding:6px 0 2px}
+.score .big{font-size:52px;font-weight:800;color:var(--teal);line-height:1}
+.score .big .den{font-size:26px;color:var(--muted);font-weight:700}
+.score .of{color:var(--muted);font-size:14px;margin-top:2px}
+.bars{margin:16px 0 0}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:14px}
+.bar .lb{flex:0 0 108px;color:var(--muted);white-space:nowrap;font-size:13px}
+.bar .tr{flex:1;height:9px;background:#e6edef;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;background:var(--teal);border-radius:99px}
+.bar .vl{flex:0 0 62px;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.note{background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:11px 13px;font-size:14px;margin:12px 0 0}
+.rev{display:flex;gap:9px;align-items:flex-start;border-top:1px solid var(--line);padding:10px 0;font-size:14.5px}
+.rev:first-child{border-top:0}
+.rev .st{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff}
+.rev.ok .st{background:var(--ok)}
+.rev.no .st{background:var(--no)}
+.rev .bd{flex:1}
+.rev .a{color:var(--muted);font-size:13.5px;margin-top:3px}
+.rev .a b{color:var(--ink)}
+details{margin-top:6px}
+summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:6px 0}
+.leavebar{position:fixed;left:0;right:0;top:0;z-index:50;background:#b3261e;color:#fff;padding:10px 14px;font-size:14px;font-weight:600;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.leavebar button{background:#fff;color:#b3261e;border:0;border-radius:8px;padding:7px 12px;font-weight:700;font-size:13px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:70;background:#17242b;color:#fff;padding:11px 16px;border-radius:10px;font-size:14px;max-width:88%;text-align:center}
+.fschip{background:rgba(255,255,255,.16);border:0;color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;font-weight:700}
+@media(max-width:420px){.score .big{font-size:46px}.bar .lb{flex-basis:80px}}
+.logstat{margin-top:12px;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:700;display:none}
+.logstat.pending{display:block;background:#eef2ff;color:#243b7a}
+.logstat.ok{display:block;background:#e7f6ec;color:#1a7f37}
+.logstat.unconfirmed{display:block;background:#fff4e5;color:#8a4b00}
+.logstat.fail{display:block;background:#fdecea;color:#8a1c1c}
+.logfail{margin-top:10px;border:1px solid #f0c9c9;background:#fff8f8;border-radius:10px;padding:12px;font-size:14px}
+.logfail p{margin:6px 0 0;color:#6b1f1f}
+.logfail textarea{width:100%;font:inherit;font-size:13px;border:1px solid #e3c7c7;border-radius:8px;padding:8px;margin-top:8px;background:#fff;direction:ltr;text-align:left}
+.wr{width:100%;font:inherit;font-size:15px;line-height:1.7;border:1px solid #d8d8dc;border-radius:10px;padding:10px;margin-top:8px;background:#fff;resize:vertical;direction:ltr;text-align:left}
+.wcount{margin-top:6px;font-size:12px;color:#6b6b70}
+.wbox{margin-top:14px;border:1px solid #e3e3e6;border-radius:10px;padding:12px;background:#fafafa}
+.wtxt{margin:8px 0;white-space:pre-wrap;direction:ltr;text-align:left;background:#fff;border:1px solid #eee;border-radius:8px;padding:10px;font-size:14px}
+
+html.exam,html.exam body{overflow:hidden;height:100%;overscroll-behavior:none}
+.qscreen{position:fixed;inset:0;display:flex;flex-direction:column;background:#fff;z-index:40}
+.qbar{display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:#f4efe4;border-bottom:1px solid #e2d9c6;font-size:12px;font-weight:700;color:#5a4a2f}
+.qbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:8px 12px;overflow:hidden}
+.qstem{font-size:clamp(15px,4.2vw,21px);line-height:1.45;font-weight:600;color:#22202a;max-height:40vh;overflow:hidden}
+.optlist{display:flex;flex-direction:column;gap:7px;margin-top:12px;max-height:46vh;overflow:hidden}
+.opt.big{display:flex;gap:9px;align-items:flex-start;text-align:left;width:100%;padding:9px 10px;border:1.5px solid #d9d2c2;border-radius:11px;background:#fff;font-size:clamp(13px,3.6vw,17px);line-height:1.3;font-family:inherit;color:#22202a}
+.opt.big.on{border-color:#1f6f4a;background:#eaf5ee}
+.opt.big .let{font-weight:800;color:#8a6d1f;flex:0 0 auto}
+.nav{display:flex;gap:8px;padding:0 12px 8px}
+.nav .btn{flex:1;padding:11px 6px;font-size:14px}
+.qfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #e6dfd0;font-size:12px;color:#6b6355}
+.qfoot .btn{padding:9px 14px;font-size:13px}
+.btn.ghost{background:#fff;color:#3a3428;border:1.5px solid #d9d2c2}
+.btn:disabled{opacity:.45}
+.qmap{position:fixed;inset:0;background:#fff;z-index:60;overflow:auto;padding:14px}
+.maph{font-weight:800;margin-bottom:10px}
+.mapg{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-bottom:14px}
+.mb{padding:9px 0;border:1.5px solid #d9d2c2;border-radius:9px;background:#fff;font-weight:700;font-size:13px;font-family:inherit}
+.mb.ans{background:#eaf5ee;border-color:#1f6f4a}
+.mb.cur{outline:3px solid #8a6d1f}
+
+.qscreen .topbar{margin:0 !important;border-radius:0 !important;padding-left:12px !important;padding-right:12px !important;display:flex;justify-content:space-between;align-items:center;gap:6px;padding:8px 10px;flex-wrap:nowrap}
+.qscreen .who{min-width:0;overflow:hidden;flex:1 1 auto}
+.qscreen .who b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+.qscreen #hprog{display:block;font-size:11px;opacity:.85;white-space:nowrap}
+.qscreen #lv{display:none}
+.qfoot span{white-space:nowrap;font-size:12px}
+
+.ctxbox{flex:0 1 auto;max-height:46vh;overflow-y:auto;-webkit-overflow-scrolling:touch;border:1px solid #e2d9c6;background:#fbf8f1;border-radius:10px;padding:8px 10px;margin-bottom:8px}
+.ctxt{font-size:15px;line-height:1.4;color:#33303a}
+.ctxt.ar{direction:rtl;text-align:right}
+.ctxhint{font-size:11px;color:#8a8171;margin:-4px 0 8px 2px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const DATA = {"minutes": 180, "items": [{"sec": "A", "stem": "The ancient Egyptians developed relationships with other countries through .......... .", "c": ["sacrifice", "pollution", "trade", "traffic"], "ans": 2, "n": 1}, {"sec": "A", "stem": "Many families make great .......... to provide their children with a better future.", "c": ["identities", "sacrifices", "generations", "preservation"], "ans": 1, "n": 2}, {"sec": "A", "stem": "There is a large sports club in our .......... where young people can exercise.", "c": ["neighborhood", "monument", "merchant", "heritage"], "ans": 0, "n": 3}, {"sec": "A", "stem": "Visitors usually spend hours exploring the historical .......... of Luxor.", "c": ["floods", "professions", "crossroads", "monuments"], "ans": 3, "n": 4}, {"sec": "A", "stem": "In the past, .......... traveled long distances to buy and sell valuable goods.", "c": ["historians", "citizens", "merchants", "tourists"], "ans": 2, "n": 5}, {"sec": "A", "stem": "Museums help us to protect our culture .......... and teach it to future generations.", "c": ["pollution", "sacrifice", "traffic", "heritage"], "ans": 3, "n": 6}, {"sec": "A", "stem": "The ancient Egyptian ...... left behind many buildings, temples, and valuable objects.", "c": ["bridge", "civilization", "citizenship", "monument"], "ans": 1, "n": 7}, {"sec": "A", "stem": "You should be careful when driving through a busy .......... .", "c": ["wall", "historian", "identity", "crossroads"], "ans": 3, "n": 8}, {"sec": "A", "stem": "The museum carefully ....... ancient objects so that people can see them in the future.", "c": ["observes", "exchanges", "preserves", "deserves"], "ans": 2, "n": 9}, {"sec": "A", "stem": "Traditional clothes are an important part of a country's cultural .......... .", "c": ["sacrifice", "heritage", "temple", "restoring"], "ans": 1, "n": 10}, {"sec": "A", "stem": "A group of experts is .......... an old temple that was damaged many years ago.", "c": ["restoring", "exchanging", "polluting", "destroying"], "ans": 0, "n": 11}, {"sec": "A", "stem": "The witness could .......... the criminal well.", "c": ["identity", "identifiable", "identification", "identify"], "ans": 3, "n": 12}, {"sec": "A", "stem": "With its new projects and modern cities, Egypt is .......... a brighter future.", "c": ["ignoring", "shaping", "destroying", "losing"], "ans": 1, "n": 13}, {"sec": "A", "stem": "The young woman felt proud of her Egyptian .......... and wanted to learn more about her country's history.", "c": ["economy", "identity", "traffic", "sacrifice"], "ans": 1, "n": 14}, {"sec": "A", "stem": "Standing in front of the ancient pyramids filled the tourists with a great sense of ...... .", "c": ["progress", "culture", "pride", "citizen"], "ans": 2, "n": 15}, {"sec": "A", "stem": "After months of hard work, Ahmed made remarkable .......... in learning English.", "c": ["culture", "progress", "citizen", "courage"], "ans": 1, "n": 16}, {"sec": "A", "stem": "With enough .......... , you can overcome many challenges and achieve your goals.", "c": ["determination", "economy", "collection", "discouragement"], "ans": 0, "n": 17}, {"sec": "A", "stem": "Every .......... has both rights and responsibilities toward their country.", "c": ["sacrifice", "identity", "citizen", "progress"], "ans": 2, "n": 18}, {"sec": "A", "stem": "Parents make many .......... to give their children better lives.", "c": ["civilizations", "temples", "sacrifices", "papyrus"], "ans": 2, "n": 19}, {"sec": "A", "stem": "Glasses help people with bad .......... to see well.", "c": ["hearing", "vision", "taste", "smell"], "ans": 1, "n": 20}, {"sec": "A", "stem": "The pyramids are the most famous .......... in Egypt", "c": ["crossroads", "merchants", "neighbourhoods", "monuments"], "ans": 3, "n": 21}, {"sec": "A", "stem": "Leaders must use .......... when making important decisions.", "c": ["risky", "wisdom", "pollution", "admiration"], "ans": 1, "n": 22}, {"sec": "A", "stem": "Our ancestors’ .......... in writing and medicine were gifts to the world.", "c": ["sacrifice", "traffic", "achievements", "responsibilities"], "ans": 2, "n": 23}, {"sec": "A", "stem": "Egypt is one of the oldest and greatest .......... in the world.", "c": ["civilizations", "authors", "expressions", "traditions"], "ans": 0, "n": 24}, {"sec": "A", "stem": "Stories of success can .......... people to work harder and succeed.", "c": ["inherit", "prevent", "respect", "inspire"], "ans": 3, "n": 25}, {"sec": "A", "stem": "After winning the competition, Ahmed's .......... increased greatly.", "c": ["fear", "confidence", "weakness", "sadness"], "ans": 1, "n": 26}, {"sec": "A", "stem": "Good friends always .......... each other when they face difficulties.", "c": ["avoid", "ignore", "support", "destroy"], "ans": 2, "n": 27}, {"sec": "A", "stem": "The colours of the old photograph started to .......... after many years.", "c": ["fade", "improve", "support", "rescue"], "ans": 0, "n": 28}, {"sec": "A", "stem": ".......... can make people expect bad things to happen in the future.", "c": ["Confidence", "Optimism", "Pessimism", "Happiness"], "ans": 2, "n": 29}, {"sec": "A", "stem": "Regular practice can help you .......... your English skills.", "c": ["lose", "improve", "fade", "damage"], "ans": 1, "n": 30}, {"sec": "A", "stem": "The firefighters managed to .......... the fire before it spread to nearby buildings.", "c": ["start", "put out", "look at", "give up"], "ans": 1, "n": 31}, {"sec": "A", "stem": "Before giving your speech, take a moment to .......... deeply and relax.", "c": ["breath", "breathe", "duty", "risk"], "ans": 1, "n": 32}, {"sec": "A", "stem": "You should know what to do in case of a/an .......... .", "c": ["bravery", "obligation", "duty", "emergency"], "ans": 3, "n": 33}, {"sec": "A", "stem": "She decided to .......... at the animal shelter on weekends.", "c": ["volunteer", "volunteers", "volunteering", "voluntary"], "ans": 0, "n": 34}, {"sec": "A", "stem": "The organization aims to .......... food and shelter to those in need.", "c": ["providing", "provides", "provide", "provided"], "ans": 2, "n": 35}, {"sec": "A", "stem": "Students should show .......... for their teachers by listening attentively.", "c": ["respect", "respects", "respecting", "respected"], "ans": 0, "n": 36}, {"sec": "A", "stem": "The antique vase was so .......... that it was kept in a secure display.", "c": ["valued", "value", "valuing", "valuable"], "ans": 3, "n": 37}, {"sec": "A", "stem": "Participation in the charity event is completely .......... .", "c": ["volunteering", "volunteer", "voluntary", "voluntarily"], "ans": 2, "n": 38}, {"sec": "A", "stem": "Hard work often leads to great .......... in life.", "c": ["reward", "rewards", "rewarding", "rewarded"], "ans": 0, "n": 39}, {"sec": "A", "stem": "Showing .......... helps people feel understood during difficult times.", "c": ["empathy", "empathize", "empathetic", "empathizing"], "ans": 0, "n": 40}, {"sec": "A", "stem": "People should reduce .......... to protect the environment.", "c": ["energy", "water", "pollution", "waste"], "ans": 2, "n": 41}, {"sec": "A", "stem": "Taking part in school activities can help students develop their ..........", "c": ["experiment", "confidence", "weakness", "fear"], "ans": 1, "n": 42}, {"sec": "A", "stem": "The soldiers were prepared to defend the city against any sudden ..........", "c": ["rescue", "trust", "obligation", "attack"], "ans": 3, "n": 43}, {"sec": "A", "stem": "Everyone should work together to .......... the environment from pollution.", "c": ["damage", "waste", "protect", "destroy"], "ans": 2, "n": 44}, {"sec": "A", "stem": "You can always .......... your best friend to keep your secrets.", "c": ["attack", "situation", "trust", "rescue"], "ans": 2, "n": 45}, {"sec": "A", "stem": "The lifeguard jumped into the sea to .......... the drowning swimmer.", "c": ["attack", "rescue", "trust", "kill"], "ans": 1, "n": 46}, {"sec": "A", "stem": "It is our .......... to follow the rules and respect other people.", "c": ["situation", "attack", "obligation", "breath"], "ans": 2, "n": 47}, {"sec": "A", "stem": "The company does not accept .......... from its employees.", "c": ["kindness", "honesty", "generosity", "dishonesty"], "ans": 3, "n": 48}, {"sec": "A", "stem": "Sara felt .......... when her best friend told others about her private message.", "c": ["excited", "joyful", "betrayed", "proud"], "ans": 2, "n": 49}, {"sec": "A", "stem": "My classmates were very .......... when I was having problems with my schoolwork.", "c": ["supportive", "unkind", "selfish", "dishonest"], "ans": 0, "n": 50}, {"sec": "A", "stem": "It is always important to be .......... when talking to your friends about their mistakes.", "c": ["dishonest", "honest", "selfish", "greedy"], "ans": 1, "n": 51}, {"sec": "A", "stem": "The team used different .......... to win the difficult match.", "c": ["exploit", "disappear", "tactics", "platform"], "ans": 2, "n": 52}, {"sec": "A", "stem": "Criminals may try to .......... people’s trust to get their money or personal information.", "c": ["platform", "exploit", "scam", "disappear"], "ans": 1, "n": 53}, {"sec": "A", "stem": "Helping an elderly person cross the street is an example of ..........", "c": ["kindness", "lie", "workplace", "hide"], "ans": 0, "n": 54}, {"sec": "A", "stem": "Time is a .......... resource, so we should use it wisely.", "c": ["workplace", "valuable", "kindness", "lie"], "ans": 1, "n": 55}, {"sec": "A", "stem": "Employees should respect each other and create a friendly ..........", "c": ["lie", "valuable", "kindness", "workplace"], "ans": 3, "n": 56}, {"sec": "A", "stem": "Telling a .......... can cause people to lose trust in you.", "c": ["hide", "workplace", "lie", "valuable"], "ans": 2, "n": 57}, {"sec": "A", "stem": "You should .......... all the facts before making an important decision.", "c": ["fake", "consider", "deceive", "appearance"], "ans": 1, "n": 58}, {"sec": "A", "stem": "Some dishonest websites try to.......customers by offering products that do not exist.", "c": ["appearance", "fake", "consider", "deceive"], "ans": 3, "n": 59}, {"sec": "A", "stem": "After discovering that his business partner had lied to him, Ali felt completely ..........", "c": ["betrayed", "reassured", "retired", "retried"], "ans": 0, "n": 60}, {"sec": "A", "stem": "A successful advertisement can .......... people's decisions about what to buy.", "c": ["weaken", "influence", "betray", "ruin"], "ans": 1, "n": 61}, {"sec": "A", "stem": "Everyone listens carefully when our teacher speaks because she is very..........", "c": ["deceitful", "cautious", "careless", "wise"], "ans": 3, "n": 62}, {"sec": "A", "stem": "The fire destroyed several houses, leaving dozens of .......... without a place to live.", "c": ["experts", "traps", "victims", "tanks"], "ans": 2, "n": 63}, {"sec": "A", "stem": "Many people lose their money because of online .......... that promise easy profits.", "c": ["interactions", "appearances", "scams", "emotions"], "ans": 2, "n": 64}, {"sec": "A", "stem": "When she gave the stranger her bank details, she realized later that she had been .......... .", "c": ["verified", "deceived", "trusted", "protected"], "ans": 1, "n": 65}, {"sec": "A", "stem": "He thought the website was safe, but he soon realized he had been ...... without knowing it.", "c": ["caught in a trap", "trusted by others", "given a reward", "treated kindly"], "ans": 0, "n": 66}, {"sec": "A", "stem": "Spreading false information about someone can seriously damage their .......... .", "c": ["reputation", "tactics", "traps", "exploitation"], "ans": 0, "n": 67}, {"sec": "A", "stem": "The advice “......” reminds us that we should check information before accepting it as true.", "c": ["Trust, but verify", "Wolves in sheep's clothing", "Caught in a trap", "Actions speak loudly"], "ans": 0, "n": 68}, {"sec": "A", "stem": "Fear, anger, and sadness are powerful..........that can affect the decisions we make.", "c": ["tactics", "invasions", "emotions", "scams"], "ans": 2, "n": 69}, {"sec": "A", "stem": "The criminal used clever .......... to convince people that his fake website was trustworthy.", "c": ["scans", "honesty", "reputation", "tactics"], "ans": 3, "n": 70}, {"sec": "A", "stem": "Some people appear friendly and honest, but they are actually ......... who are waiting for a chance to deceive others.", "c": ["reliable friends", "trustworthy people", "wolves in sheep's clothing", "careful customers"], "ans": 2, "n": 71}, {"sec": "A", "stem": "You still .......... your friend an apology for what you said yesterday.", "c": ["own", "lend", "owe", "take"], "ans": 2, "n": 72}, {"sec": "A", "stem": "A good teacher can .......... students' attitudes towards learning.", "c": ["effect", "reflect", "affect", "defuse"], "ans": 2, "n": 73}, {"sec": "A", "stem": "All passengers are .......... to show their tickets before getting on the train.", "c": ["saying", "obliged", "telling", "inquiring"], "ans": 1, "n": 74}, {"sec": "A", "stem": "We should raise people's ..........of the dangers of online scams.", "c": ["awareness", "deception", "reputation", "appearance"], "ans": 0, "n": 75}, {"sec": "A", "stem": "Criminals use attractive advertisements to .......... people into giving them their money.", "c": ["reassure", "deceive", "support", "protect"], "ans": 1, "n": 76}, {"sec": "A", "stem": "The company asked customers to .......... their information before making any payment.", "c": ["spread", "verify", "betray", "damage"], "ans": 1, "n": 77}, {"sec": "A", "stem": "Helping an elderly neighbour carry her shopping is a small act of ..........", "c": ["deception", "evil", "scams", "kindness"], "ans": 3, "n": 78}, {"sec": "A", "stem": "False stories can damage a person's .......... and make others lose respect for them.", "c": ["reputation", "kindness", "confidence", "influence"], "ans": 0, "n": 79}, {"sec": "A", "stem": "A broken pipe may .......... and waste much water.", "c": ["scam", "lie", "trap", "leak"], "ans": 3, "n": 80}, {"sec": "A", "stem": "The company has a clear .......... to help the poor.", "c": ["scam", "destroy", "mission", "deceive"], "ans": 2, "n": 81}, {"sec": "A", "stem": "The flood left huge .......... to houses and roads.", "c": ["tactic", "luxury", "scam", "damage"], "ans": 3, "n": 82}, {"sec": "A", "stem": "Recycling helps .......... waste in cities.", "c": ["reduce", "betray", "ruin", "weaken"], "ans": 0, "n": 83}, {"sec": "A", "stem": "We should make a .......... to protect the planet.", "c": ["scam", "boundary", "lie", "commitment"], "ans": 3, "n": 84}, {"sec": "A", "stem": "Smoking can .......... your health seriously.", "c": ["respect", "motivate", "harm", "support"], "ans": 2, "n": 85}, {"sec": "A", "stem": "The .......... of water is a serious global problem.", "c": ["depletion", "rumor", "luxury", "scam"], "ans": 0, "n": 86}, {"sec": "A", "stem": "The students' .......... was to reduce waste in the school.", "c": ["mistake", "connection", "notice", "mission"], "ans": 3, "n": 87}, {"sec": "A", "stem": "The teacher asked the class to write down their .......... in a notebook.", "c": ["looks", "observations", "books", "libraries"], "ans": 1, "n": 88}, {"sec": "A", "stem": "Climate change is a global .......... for scientists.", "c": ["scam", "concern", "luxury", "scam"], "ans": 1, "n": 89}, {"sec": "A", "stem": "We must save natural .......... for future generations.", "c": ["resources", "traps", "scams", "wolves"], "ans": 0, "n": 90}, {"sec": "A", "stem": "The results were based on their research .......... .", "c": ["traps", "rumors", "findings", "lies"], "ans": 2, "n": 91}, {"sec": "A", "stem": "The principal spoke during the school .......... .", "c": ["assembly", "trap", "scam", "wolf"], "ans": 0, "n": 92}, {"sec": "A", "stem": "The school started a/an.........to clean the school playground and the surroundings.", "c": ["initiative", "rumors", "scam", "methods"], "ans": 0, "n": 93}, {"sec": "A", "stem": "The company has to run advertising .......... to encourage their new products.", "c": ["concerns", "campaigns", "camps", "profits"], "ans": 1, "n": 94}, {"sec": "A", "stem": "We need to find a/an .......... solution to the problem of pollution.", "c": ["doubtful", "unseen", "alternative", "unwanted"], "ans": 2, "n": 95}, {"sec": "A", "stem": "We should .......... plastic bottles to reduce the amount of new plastic needed.", "c": ["introduce", "produce", "misuse", "reuse"], "ans": 3, "n": 96}, {"sec": "A", "stem": "Don't .......... a decision when you are nervous.", "c": ["make", "have", "cause", "get"], "ans": 0, "n": 97}, {"sec": "A", "stem": ".......... describes the feeling of being very tired.", "c": ["Amazed", "Interested", "Exhausted", "Pleased"], "ans": 2, "n": 98}, {"sec": "A", "stem": "She is a .......... speaker of English. She's from Britain.", "c": ["foreign", "native", "digital", "tolerant"], "ans": 1, "n": 99}, {"sec": "A", "stem": "The teacher will .......... more time to weak students.", "c": ["dedicate", "hesitate", "confuse", "collapse"], "ans": 0, "n": 100}, {"sec": "A", "stem": "You should show.......... to other opinions.", "c": ["hesitation", "impatience", "tolerance", "accident"], "ans": 2, "n": 101}, {"sec": "A", "stem": "I .......... to answer the question but then I raised my hand.", "c": ["hesitated", "collaborated", "expanded", "collapsed"], "ans": 0, "n": 102}, {"sec": "A", "stem": "London is a/an .......... city with many cultures.", "c": ["impatient", "multicultural", "accidental", "hesitant"], "ans": 1, "n": 103}, {"sec": "A", "stem": "Working abroad is a great .......... for young people to earn money.", "c": ["opportunity", "process", "operation", "position"], "ans": 0, "n": 104}, {"sec": "A", "stem": "The .......... of his voice made people trust him at once.", "c": ["confidence", "confident", "confidently", "confidential"], "ans": 0, "n": 105}, {"sec": "A", "stem": "I believe anything my mother says. I......... her.", "c": ["disobey", "treat", "trust", "cheat"], "ans": 2, "n": 106}, {"sec": "B", "stem": ".......... comes after the introduction.", "c": ["Title", "Conclusion", "Body paragraph", "Summary"], "ans": 2, "n": 107}, {"sec": "B", "stem": "The conclusion is the .......... paragraph in an essay.", "c": ["first", "body", "last", "middle"], "ans": 2, "n": 108}, {"sec": "B", "stem": "Each body paragraph starts with a .......... sentence.", "c": ["long", "topic", "closing", "question"], "ans": 1, "n": 109}, {"sec": "B", "stem": "The .......... is the opening sentence that catches the reader’s attention.", "c": ["background", "thesis", "hook", "body paragraph"], "ans": 2, "n": 110}, {"sec": "B", "stem": "In an essay, the .......... presents the main idea and gives background information.", "c": ["hook", "introduction", "conclusion", "body paragraph"], "ans": 1, "n": 111}, {"sec": "B", "stem": "When you close an essay, you say ..........", "c": ["moreover", "in addition to", "to start", "to sum up"], "ans": 3, "n": 112}, {"sec": "B", "stem": "A/An .......... essay is a piece of writing where you use words to create a picture for the reader.", "c": ["narrative", "descriptive", "expository", "persuasive"], "ans": 1, "n": 113}, {"sec": "B", "stem": "A descriptive essay helps the reader .......... .", "c": ["write a summary", "solve their problems", "imagine a person, place or thing", "make favorite lists"], "ans": 2, "n": 114}, {"sec": "B", "stem": "What should the conclusion of a descriptive essay do?", "c": ["Introduce new ideas", "Repeat the introduction word by word", "Summarize the main impressions and feelings", "Provide a list of vocabulary used"], "ans": 2, "n": 115}, {"sec": "B", "stem": "Summary of ideas, rephrased thesis and final insight are in the .......... paragraph.", "c": ["introduction", "body", "conclusion", "purpose"], "ans": 2, "n": 116}, {"sec": "B", "stem": ".......... \" is a typical closing for a formal email.", "c": ["Hi,", "Dear Mr Khalid", "Yours sincerely", "Love"], "ans": 2, "n": 117}, {"sec": "B", "stem": ".......... should be avoided in a formal E- mail.", "c": ["Full sentence", "Emojis and slang", "Polite closing", "Clear subject line"], "ans": 1, "n": 118}, {"sec": "B", "stem": "Which is appropriate for a formal email greeting?", "c": ["\"Hey there!\"", "\"Dear Mr. Ahmed,\"", "\"Hello friend,\"", "\"Hi!\""], "ans": 1, "n": 119}, {"sec": "B", "stem": "Which greeting is most suitable for an informal email?", "c": ["Dear Sir / Madam", "Hi Sara,", "To whom it may concern", "Dear Mr. Ahmed"], "ans": 1, "n": 120}, {"sec": "B", "stem": "A resume is a document that shows your .......... .", "c": ["hobbies and relatives", "favorite color", "contact details", "education, skills and experience"], "ans": 3, "n": 121}, {"sec": "B", "stem": "Abilities that can be measured and learned, such as computer skills, are .......... .", "c": ["vitality", "hard skills", "cooperation", "soft skills"], "ans": 1, "n": 122}, {"sec": "B", "stem": "Communication, teamwork and leadership are sort of .......... in the CV.", "c": ["hard skills", "work section skills", "soft skills", "interests skills"], "ans": 2, "n": 123}, {"sec": "B", "stem": "In a CV, you can add a section for your .......... and hobbies.", "c": ["tasks", "interests", "rules", "assignments"], "ans": 1, "n": 124}, {"sec": "B", "stem": "The first sentence of a body paragraph is the ..........", "c": ["topic sentence", "hook", "summary", "trivial idea"], "ans": 0, "n": 125}, {"sec": "B", "stem": "A descriptive essay mainly aims to .......... .", "c": ["tell a story", "explain how to do something", "create a picture with words", "give an opinion"], "ans": 2, "n": 126}, {"sec": "B", "stem": "The main purpose of the introduction in an essay is to .......... .", "c": ["present the topic and thesis statement", "list references", "summarize the conclusion", "include dialogue"], "ans": 0, "n": 127}, {"sec": "C", "stem": "When Adham was at university, he always ..... the bus to attend his morning lectures.", "c": ["takes", "was taking", "took", "is taking"], "ans": 2, "n": 128}, {"sec": "C", "stem": "We .......... several interesting historical sites during our trip to Luxor last summer.", "c": ["visited", "visit", "are visiting", "have visited"], "ans": 0, "n": 129}, {"sec": "C", "stem": "My family .......... to Aswan during the winter holiday in 2018.", "c": ["travelled", "travels", "will travel", "is travelling"], "ans": 0, "n": 130}, {"sec": "C", "stem": "After the long journey, we .......... extremely tired when we arrived at the hotel.", "c": ["had", "were", "are", "was"], "ans": 1, "n": 131}, {"sec": "C", "stem": "I’d rather you .......... now. I’m busy.", "c": ["coming", "don’t come", "doesn’t come", "didn’t come"], "ans": 3, "n": 132}, {"sec": "C", "stem": "How long .......... did you study English?", "c": ["ago", "since", "when", "while"], "ans": 0, "n": 133}, {"sec": "C", "stem": "I used to play football when I was young, but now I .......... .", "c": ["am not", "don’t", "didn’t", "wasn’t"], "ans": 1, "n": 134}, {"sec": "C", "stem": "It is time we .......... our lesson.", "c": ["study", "will study", "studying", "studied"], "ans": 3, "n": 135}, {"sec": "C", "stem": "He used to be calm, but now he .......... .", "c": ["doesn’t", "isn’t", "is", "does"], "ans": 1, "n": 136}, {"sec": "C", "stem": "On .......... the policeman, the thief escaped.", "c": ["to see", "saw", "seeing", "see"], "ans": 2, "n": 137}, {"sec": "C", "stem": ".......... the match, he broke his leg.", "c": ["While", "On", "When", "During"], "ans": 3, "n": 138}, {"sec": "C", "stem": "I would rather you .......... football with us.", "c": ["play", "played", "plays", "playing"], "ans": 1, "n": 139}, {"sec": "C", "stem": "Mona.........at school yesterday as she was absent.", "c": ["didn’t see", "doesn't see", "wasn’t seen", "isn’t seen"], "ans": 2, "n": 140}, {"sec": "C", "stem": "Omar .......... .That's why he is always fit.", "c": ["smoke", "don't smokes", "doesn't smokes", "never smokes"], "ans": 3, "n": 141}, {"sec": "C", "stem": "Someone stole the mobile while I .......... .", "c": ["was sleeping", "was slept", "sleeping", "slept"], "ans": 0, "n": 142}, {"sec": "C", "stem": "Ali always.......... to work when he was young.", "c": ["is walking", "walks", "walked", "was walking"], "ans": 2, "n": 143}, {"sec": "C", "stem": "While dinner ........., the phone rang.", "c": ["cooks", "was being cooked", "cooked", "was cooking"], "ans": 1, "n": 144}, {"sec": "C", "stem": "You .......... eat too much fast food because it can harm your health.", "c": ["must", "haven’t", "should", "shouldn't"], "ans": 3, "n": 145}, {"sec": "C", "stem": "From 5 to 7 last night, my uncle .......... at home.", "c": ["had visited", "was visited", "was visiting", "was being visited"], "ans": 2, "n": 146}, {"sec": "C", "stem": "I wish you .......... your decision before making a final choice.", "c": ["delay", "had delayed", "are delaying", "will delay"], "ans": 1, "n": 147}, {"sec": "C", "stem": "Students .......... waste their time before important exams.", "c": ["shouldn't", "should", "must", "don’t have"], "ans": 0, "n": 148}, {"sec": "C", "stem": "You .......... park your car here. It is against the law.", "c": ["should", "can", "mustn't", "mightn’t"], "ans": 2, "n": 149}, {"sec": "C", "stem": "My brother .......... get up early every day because his school starts at 8 o'clock.", "c": ["didn't have to", "had to", "doesn't have to", "has to"], "ans": 3, "n": 150}, {"sec": "C", "stem": "Mona .......... get up early to catch the train.", "c": ["have to", "must", "need", "shouldn't"], "ans": 1, "n": 151}, {"sec": "C", "stem": "You .......... drink the water from the pond. It's polluted.", "c": ["mustn't", "can", "need to", "haven't"], "ans": 0, "n": 152}, {"sec": "C", "stem": "We .......... sleep early to get up early.", "c": ["have to", "had", "can't", "need"], "ans": 0, "n": 153}, {"sec": "C", "stem": "I .......... tidy my room or my mother would be angry.", "c": ["have", "must", "can't", "shouldn't"], "ans": 1, "n": 154}, {"sec": "C", "stem": "You .......... do your homework regularly.", "c": ["can't", "mustn't", "should", "need"], "ans": 2, "n": 155}, {"sec": "C", "stem": "He .......... go to school on time nowadays.", "c": ["didn’t have to", "had to", "has to", "doesn't have"], "ans": 2, "n": 156}, {"sec": "C", "stem": "We .......... eat so much fats as that’s unhealthy.", "c": ["have to", "must", "should", "shouldn't"], "ans": 3, "n": 157}, {"sec": "C", "stem": "You .......... stay up too late at night.", "c": ["shouldn't", "should", "have", "must"], "ans": 0, "n": 158}, {"sec": "C", "stem": "You .......... take photographs here. It's against the law.", "c": ["can", "mustn't", "have to", "might not"], "ans": 1, "n": 159}, {"sec": "C", "stem": "If I had more free time, I .......... a new language.", "c": ["learn", "learned", "would learn", "will learn"], "ans": 2, "n": 160}, {"sec": "C", "stem": "If we finish our homework early, we .......... a movie tonight.", "c": ["watched", "would watch", "will watch", "watch"], "ans": 2, "n": 161}, {"sec": "C", "stem": "If you run fast, you .......... the bus before it leaves.", "c": ["miss", "will catch", "would lose", "caught"], "ans": 1, "n": 162}, {"sec": "C", "stem": "My eyes usually .......... tired after I read for a long time.", "c": ["will get", "get", "am getting", "got"], "ans": 1, "n": 163}, {"sec": "C", "stem": ".......... you to study hard, you would get higher marks.", "c": ["Unless", "If", "Were", "In case of"], "ans": 2, "n": 164}, {"sec": "C", "stem": "When you .......... sugar in hot water, it dissolves quickly.", "c": ["mixed", "mixing", "mixes", "mix"], "ans": 3, "n": 165}, {"sec": "C", "stem": "If Karim .......... the instructions carefully, he will know what to do.", "c": ["follows", "will follow", "followed", "following"], "ans": 0, "n": 166}, {"sec": "C", "stem": "If I .......... a famous singer, I would help children in need.", "c": ["am", "were", "had", "had been"], "ans": 1, "n": 167}, {"sec": "C", "stem": ".......... hard work, you won't achieve your goals.", "c": ["If", "Without", "Unless", "In case of"], "ans": 1, "n": 168}, {"sec": "C", "stem": "..........coming late, you won't attend the meeting.", "c": ["If", "Without", "Unless", "In case of"], "ans": 3, "n": 169}, {"sec": "C", "stem": "If she studied the map carefully, she .......... the correct way to the village.", "c": ["will know", "would know", "knows", "knew"], "ans": 1, "n": 170}, {"sec": "C", "stem": "We prefer watching TV to ..........to the cinema.", "c": ["go", "to go", "gone", "going"], "ans": 3, "n": 171}, {"sec": "C", "stem": "If my brother didn't come with us, I .......... to the party.", "c": ["won't go", "wouldn't go", "don't go", "hadn't gone"], "ans": 1, "n": 172}, {"sec": "C", "stem": "They would buy a new car if they .......... enough money.", "c": ["would have", "will have", "had", "have had"], "ans": 2, "n": 173}, {"sec": "C", "stem": "If you checked the website carefully, you .......... that it was fake.", "c": ["will know", "knew", "would know", "know"], "ans": 2, "n": 174}, {"sec": "C", "stem": "If I were in your place, I .......... the message immediately.", "c": ["delete", "will delete", "deleted", "would delete"], "ans": 3, "n": 175}, {"sec": "C", "stem": "Don’t forget .......... the letter before going to school.", "c": ["to post", "posting", "posted", "posts"], "ans": 0, "n": 176}, {"sec": "C", "stem": "Scientists refuse .......... without evidence.", "c": ["to guess", "guessed", "to guessing", "guess"], "ans": 0, "n": 177}, {"sec": "C", "stem": "Many people enjoy .......... black holes as portals.", "c": ["to imagine", "imagining", "to imagining", "imagine"], "ans": 1, "n": 178}, {"sec": "C", "stem": "Astronomers hope .......... new discoveries soon.", "c": ["revealing", "to reveal", "to revealing", "reveal"], "ans": 1, "n": 179}, {"sec": "C", "stem": "She is used to .......... her lessons alone.", "c": ["studying", "study", "studies", "studied"], "ans": 0, "n": 180}, {"sec": "C", "stem": "The boy denied .......... the window.", "c": ["broke", "breaking", "break", "to break"], "ans": 1, "n": 181}, {"sec": "C", "stem": "Huda intended .......... a new dress for her birthday party.", "c": ["will buy", "would buy", "to buy", "buy"], "ans": 2, "n": 182}, {"sec": "C", "stem": "Don’t forget .......... the letter before going home.", "c": ["to post", "posting", "posted", "posts"], "ans": 0, "n": 183}, {"sec": "C", "stem": "Kareem finished .......... his dinner at 6.30.", "c": ["eat", "to eat", "eating", "eaten"], "ans": 2, "n": 184}, {"sec": "C", "stem": "Do you regret not .......... the museum when you were in Cairo?", "c": ["to visit", "visited", "visit", "visiting"], "ans": 3, "n": 185}, {"sec": "C", "stem": "You should practise .......... English all the time.", "c": ["speak", "to speak", "speaking", "speaks"], "ans": 2, "n": 186}, {"sec": "C", "stem": "Money! What money? I don’t remember .......... anything from you.", "c": ["taken", "to take", "taking", "take"], "ans": 2, "n": 187}, {"sec": "C", "stem": "I am looking forward to.......a well- known club to do sport.", "c": ["join", "joined", "have joined", "joining"], "ans": 3, "n": 188}, {"sec": "C", "stem": "I can’t stand .......... the exam result.", "c": ["to wait", "you waited", "wait", "waiting"], "ans": 3, "n": 189}, {"sec": "C", "stem": "He suggested that we .......... to the zoo.", "c": ["go", "to go", "gone", "going"], "ans": 0, "n": 190}, {"sec": "C", "stem": "Asmaa suggested.......... to the zoo to see the giraffe.", "c": ["go", "to going", "to go", "going"], "ans": 3, "n": 191}, {"sec": "C", "stem": "You should avoid ..........friends with such cruel people.", "c": ["to make", "making", "makes", "to making"], "ans": 1, "n": 192}, {"sec": "C", "stem": "There isn’t .......... money left in my account.", "c": ["a few", "much", "several", "many"], "ans": 1, "n": 193}, {"sec": "C", "stem": "She has .......... good ideas.", "c": ["any", "much", "a little", "many"], "ans": 3, "n": 194}, {"sec": "C", "stem": "How .......... sugar do you want in your tea?", "c": ["some", "much", "a few", "many"], "ans": 1, "n": 195}, {"sec": "C", "stem": "I'm sorry, but I speak .......... French. Can't we communicate in English?", "c": ["a little", "few", "a few", "little"], "ans": 0, "n": 196}, {"sec": "C", "stem": "Would you like .......... tea?", "c": ["a few", "little", "a little", "few"], "ans": 2, "n": 197}, {"sec": "C", "stem": "Ten kilometres .......... a long way to walk to work everyday.", "c": ["have", "are", "is", "been"], "ans": 2, "n": 198}, {"sec": "C", "stem": "This species of animals .......... in danger of being extinct nowadays.", "c": ["is", "are", "has", "have"], "ans": 0, "n": 199}, {"sec": "C", "stem": "Asmaa just wants .......... salt on her potatoes.", "c": ["little", "a lot", "many", "a few"], "ans": 0, "n": 200}, {"sec": "C", "stem": "My brother is .......... engineer.", "c": ["a", "an", "the", "no article"], "ans": 1, "n": 201}, {"sec": "C", "stem": "My friend lives in........old house in a small village.", "c": ["an", "a", "the", "no article"], "ans": 0, "n": 202}, {"sec": "C", "stem": ".......... Paris is the capital of France.", "c": ["A", "The", "No article", "An"], "ans": 2, "n": 203}, {"sec": "C", "stem": "There is .......... beautiful garden behind my house.", "c": ["an", "a", "the", "no article"], "ans": 1, "n": 204}, {"sec": "C", "stem": "We went to .......... restaurant yesterday.", "c": ["an", "a", "the", "no article"], "ans": 1, "n": 205}, {"sec": "C", "stem": "We went to .......... theatre yesterday to see the new play.", "c": ["the", "a", "an", "no article"], "ans": 0, "n": 206}, {"sec": "C", "stem": "She took a sandwich and a piece of cake, but she didn’t eat .......... cake.", "c": ["an", "a", "no article", "the"], "ans": 3, "n": 207}, {"sec": "C", "stem": "Do you go to .......... cinema very often?", "c": ["an", "a", "the", "no article"], "ans": 2, "n": 208}, {"sec": "C", "stem": "He plays .......... piano beautifully.", "c": ["the", "an", "a", "no article"], "ans": 0, "n": 209}, {"sec": "C", "stem": ".......... driver of the car was not hurt.", "c": ["A", "An", "The", "No article"], "ans": 2, "n": 210}, {"sec": "C", "stem": "......... mobile phone was invented in 1947.", "c": ["The", "An", "A", "Some"], "ans": 0, "n": 211}, {"sec": "C", "stem": "Tom was tired so he went to .......... bed early.", "c": ["an", "a", "the", "no article"], "ans": 3, "n": 212}, {"sec": "D", "stem": "The passage mainly discusses the rise of smart technology and its ..........", "c": ["dangers only", "history only", "uses and challenges", "disappearance"], "ans": 2, "ctx": "In recent years, smart technology has become a major part of our daily lives. From mobile phones and smart watches to advanced home systems, these inventions are designed to make daily tasks easier, faster, and more accurate. Many people now depend on voice-controlled assistants to play music, set reminders, control lights, or search for information online. These assistants are able to develop over time because they study how users interact with them and respond more accurately. Smart technology is also transforming the way modern cities operate. In some cities, smart traffic lights change their timing according to traffic conditions to reduce congestion and save time. Other cities rely on smart systems and digital sensors to manage public services more effectively and reduce unnecessary waste of resources. Despite these advantages, smart technology brings some challenges. Many users worry about their personal data and fear that smart devices may collect too much private information. Others believe that depending too much on technology could reduce human activity and social interaction. Even with these concerns, most experts agree that smart technology will continue to develop. In the future, smarter schools, hospitals, and transportation systems may improve quality of life. The main aim is not to take the place of humans, but to assist them and make life more efficient.", "n": 213}, {"sec": "D", "stem": "Smart technology helps cities by using sensors to .......... water and electricity.", "c": ["destroy", "monitor", "waste", "ignore"], "ans": 1, "ctx": "In recent years, smart technology has become a major part of our daily lives. From mobile phones and smart watches to advanced home systems, these inventions are designed to make daily tasks easier, faster, and more accurate. Many people now depend on voice-controlled assistants to play music, set reminders, control lights, or search for information online. These assistants are able to develop over time because they study how users interact with them and respond more accurately. Smart technology is also transforming the way modern cities operate. In some cities, smart traffic lights change their timing according to traffic conditions to reduce congestion and save time. Other cities rely on smart systems and digital sensors to manage public services more effectively and reduce unnecessary waste of resources. Despite these advantages, smart technology brings some challenges. Many users worry about their personal data and fear that smart devices may collect too much private information. Others believe that depending too much on technology could reduce human activity and social interaction. Even with these concerns, most experts agree that smart technology will continue to develop. In the future, smarter schools, hospitals, and transportation systems may improve quality of life. The main aim is not to take the place of humans, but to assist them and make life more efficient.", "n": 214}, {"sec": "D", "stem": "Smart assistants improve because they learn from users’ ..........", "c": ["mistakes", "clothes", "age", "habits"], "ans": 3, "ctx": "In recent years, smart technology has become a major part of our daily lives. From mobile phones and smart watches to advanced home systems, these inventions are designed to make daily tasks easier, faster, and more accurate. Many people now depend on voice-controlled assistants to play music, set reminders, control lights, or search for information online. These assistants are able to develop over time because they study how users interact with them and respond more accurately. Smart technology is also transforming the way modern cities operate. In some cities, smart traffic lights change their timing according to traffic conditions to reduce congestion and save time. Other cities rely on smart systems and digital sensors to manage public services more effectively and reduce unnecessary waste of resources. Despite these advantages, smart technology brings some challenges. Many users worry about their personal data and fear that smart devices may collect too much private information. Others believe that depending too much on technology could reduce human activity and social interaction. Even with these concerns, most experts agree that smart technology will continue to develop. In the future, smarter schools, hospitals, and transportation systems may improve quality of life. The main aim is not to take the place of humans, but to assist them and make life more efficient.", "n": 215}, {"sec": "D", "stem": "A possible problem with smart devices is related to users’ ..........", "c": ["privacy", "travel", "height", "sports"], "ans": 0, "ctx": "In recent years, smart technology has become a major part of our daily lives. From mobile phones and smart watches to advanced home systems, these inventions are designed to make daily tasks easier, faster, and more accurate. Many people now depend on voice-controlled assistants to play music, set reminders, control lights, or search for information online. These assistants are able to develop over time because they study how users interact with them and respond more accurately. Smart technology is also transforming the way modern cities operate. In some cities, smart traffic lights change their timing according to traffic conditions to reduce congestion and save time. Other cities rely on smart systems and digital sensors to manage public services more effectively and reduce unnecessary waste of resources. Despite these advantages, smart technology brings some challenges. Many users worry about their personal data and fear that smart devices may collect too much private information. Others believe that depending too much on technology could reduce human activity and social interaction. Even with these concerns, most experts agree that smart technology will continue to develop. In the future, smarter schools, hospitals, and transportation systems may improve quality of life. The main aim is not to take the place of humans, but to assist them and make life more efficient.", "n": 216}, {"sec": "D", "stem": "The writer predicts that future technology will make life more ..........", "c": ["difficult", "expensive", "efficient", "boring"], "ans": 2, "ctx": "In recent years, smart technology has become a major part of our daily lives. From mobile phones and smart watches to advanced home systems, these inventions are designed to make daily tasks easier, faster, and more accurate. Many people now depend on voice-controlled assistants to play music, set reminders, control lights, or search for information online. These assistants are able to develop over time because they study how users interact with them and respond more accurately. Smart technology is also transforming the way modern cities operate. In some cities, smart traffic lights change their timing according to traffic conditions to reduce congestion and save time. Other cities rely on smart systems and digital sensors to manage public services more effectively and reduce unnecessary waste of resources. Despite these advantages, smart technology brings some challenges. Many users worry about their personal data and fear that smart devices may collect too much private information. Others believe that depending too much on technology could reduce human activity and social interaction. Even with these concerns, most experts agree that smart technology will continue to develop. In the future, smarter schools, hospitals, and transportation systems may improve quality of life. The main aim is not to take the place of humans, but to assist them and make life more efficient.", "n": 217}, {"sec": "D", "stem": "The word “adapt” in the passage is closest in meaning to ..........", "c": ["stop", "change", "reject", "cancel"], "ans": 1, "ctx": "In recent years, smart technology has become a major part of our daily lives. From mobile phones and smart watches to advanced home systems, these inventions are designed to make daily tasks easier, faster, and more accurate. Many people now depend on voice-controlled assistants to play music, set reminders, control lights, or search for information online. These assistants are able to develop over time because they study how users interact with them and respond more accurately. Smart technology is also transforming the way modern cities operate. In some cities, smart traffic lights change their timing according to traffic conditions to reduce congestion and save time. Other cities rely on smart systems and digital sensors to manage public services more effectively and reduce unnecessary waste of resources. Despite these advantages, smart technology brings some challenges. Many users worry about their personal data and fear that smart devices may collect too much private information. Others believe that depending too much on technology could reduce human activity and social interaction. Even with these concerns, most experts agree that smart technology will continue to develop. In the future, smarter schools, hospitals, and transportation systems may improve quality of life. The main aim is not to take the place of humans, but to assist them and make life more efficient.", "n": 218}, {"sec": "D", "stem": "Smart technology aims to support humans rather than .......... them.", "c": ["entertain", "follow", "punish", "replace"], "ans": 3, "ctx": "In recent years, smart technology has become a major part of our daily lives. From mobile phones and smart watches to advanced home systems, these inventions are designed to make daily tasks easier, faster, and more accurate. Many people now depend on voice-controlled assistants to play music, set reminders, control lights, or search for information online. These assistants are able to develop over time because they study how users interact with them and respond more accurately. Smart technology is also transforming the way modern cities operate. In some cities, smart traffic lights change their timing according to traffic conditions to reduce congestion and save time. Other cities rely on smart systems and digital sensors to manage public services more effectively and reduce unnecessary waste of resources. Despite these advantages, smart technology brings some challenges. Many users worry about their personal data and fear that smart devices may collect too much private information. Others believe that depending too much on technology could reduce human activity and social interaction. Even with these concerns, most experts agree that smart technology will continue to develop. In the future, smarter schools, hospitals, and transportation systems may improve quality of life. The main aim is not to take the place of humans, but to assist them and make life more efficient.", "n": 219}], "sections": [{"k": "A", "t": "A) Vocabulary", "from": 1, "to": 106}, {"k": "B", "t": "B) Essay, Email & CV", "from": 107, "to": 127}, {"k": "C", "t": "C) Grammar", "from": 128, "to": 212}, {"k": "D", "t": "D) Reading", "from": 213, "to": 219}], "exam": "English Exam", "badge": "FIRST YEAR SECONDARY", "subtitle": "امتحان اللغة الإنجليزية — الصف الأول الثانوي", "log": "", "close": "", "writing": null, "storage": {"wkey": "sb-1sec-u16-attempt-v1", "ck": "sb_1sec_u16", "db": "sb_1sec_u16", "path": "/1sec-u1-6/"}, "window": {"open": "2026-12-10T00:00:00+02:00", "close": "2026-12-10T23:59:00+02:00"}};
+const ST=DATA.storage||{};
+const WKEY=ST.wkey||'sb-u14-attempt-v1';
+const CK=ST.ck||'sb_u14';
+const DBN=ST.db||'sb-u14';
+const CPATH=ST.path||'/units1-4/';
+const app=document.getElementById('app');
+let WIN=DATA.window||null;
+let CLOSE=DATA.close?Date.parse(DATA.close):Date.parse('2099-01-01T00:00:00Z');
+function winOpen(){return WIN?Date.parse(WIN.open):0}
+function winClose(){return WIN?Date.parse(WIN.close):CLOSE}
+function winTxt(){
+  if(!WIN)return '';
+  const o=new Date(WIN.open),c=new Date(WIN.close);
+  const f=d=>d.toLocaleString('en-GB',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true});
+  return {o:f(o),c:f(c)};
+}
+async function loadWin(){
+  try{
+    const ctl=(typeof AbortController!=='undefined')?new AbortController():null;
+    const to=setTimeout(function(){try{if(ctl)ctl.abort()}catch(e){}},2500);
+    const r=await fetch('window.json?x='+Date.now(),{cache:'no-store',signal:ctl?ctl.signal:undefined});
+    clearTimeout(to);
+    if(r.ok){const j=await r.json();
+      if(j&&j.open&&j.close){WIN={open:j.open,close:j.close}}}
+  }catch(e){}
+  if(WIN)CLOSE=Date.parse(WIN.close);
+  try{
+    if(!S||!S.started){
+      const now=Date.now();
+      if(now>=winClose())closedScreen();
+      else if(now<winOpen())waitingScreen();
+      else startScreen();
+    }
+  }catch(e){}
+}
+const ITEMS=DATA.items;
+const TOTAL=ITEMS.length;
+const WR=DATA.writing||null;
+const MC=ITEMS.length;
+const QN=MC+(WR?1:0);
+const MARKS=MC+(WR?WR.marks:0);
+const SECS=DATA.sections;
+const EXAM=DATA.exam||document.title;
+const LOG=(DATA.log||'').trim(); /* Google Apps Script web app URL for the score sheet */
+let logSeq=0,lastFinish=null;
+function logRow(payload){
+  return new Promise(function(resolve){
+    if(!/^https?:\/\//.test(LOG)){resolve({ok:false,reason:'nolog'});return}
+    const name='sbLog'+(++logSeq);let done=false;
+    const el=document.createElement('script');
+    function cleanup(){try{window[name]=undefined}catch(e){}try{if(el.parentNode)el.parentNode.removeChild(el)}catch(e){}}
+    const timer=setTimeout(function(){if(done)return;done=true;cleanup();resolve({ok:false,reason:'timeout'})},9000);
+    window[name]=function(res){if(done)return;done=true;clearTimeout(timer);cleanup();resolve(res&&res.ok?{ok:true,row:res.row}:{ok:false,reason:'bad'})};
+    el.onerror=function(){if(done)return;done=true;clearTimeout(timer);cleanup();resolve({ok:false,reason:'neterr'})};
+    el.src=LOG+(LOG.indexOf('?')>-1?'&':'?')+'cb='+name+'&d='+encodeURIComponent(JSON.stringify(payload))+'&t='+Date.now();
+    document.head.appendChild(el);
+  });
+}
+function logBeacon(payload){
+  const body=JSON.stringify(payload);
+  try{if(navigator.sendBeacon&&navigator.sendBeacon(LOG,new Blob([body],{type:'text/plain;charset=utf-8'})))return true}catch(e){}
+  try{fetch(LOG,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:body}).catch(function(){});return true}catch(e){}
+  return false;
+}
+const LOGTXT={
+  pending:['pending','بنسجل نتيجتك...'],
+  ok:['ok','تم الحفظ ✓ — درجتك اتسجلت عند مستر صلاح'],
+  unconfirmed:['unconfirmed','مش متأكدين إن درجتك وصلت'],
+  fail:['fail','درجتك ما وصلتش']
+};
+function setLogStat(kind){
+  const el=document.getElementById('logstat'),box=document.getElementById('logfail');
+  if(kind==='off'){if(el){el.style.display='none';el.textContent='';el.className='logstat'}if(box)box.hidden=true;return}
+  if(el){const t=LOGTXT[kind]||LOGTXT.pending;el.className='logstat '+t[0];el.textContent=t[1];el.style.display='block'}
+  if(box)box.hidden=(kind==='ok'||kind==='pending'||kind==='off');
+}
+function sendFinish(payload){
+  lastFinish=payload;
+  if(!/^https?:\/\//.test(LOG)){setLogStat('off');return}
+  setLogStat('pending');
+  logRow(payload).then(function(r){
+    if(r.ok){setLogStat('ok');return}
+    const queued=logBeacon(payload);
+    setLogStat(queued?'unconfirmed':'fail');
+  }).catch(function(){setLogStat('fail')});
+}
+let S=null;
+const DEV=(()=>{try{const s=[navigator.userAgent,screen.width+'x'+screen.height,Intl.DateTimeFormat().resolvedOptions().timeZone,navigator.language].join('|');let h=0;for(let i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0}return (h>>>0).toString(36)}catch(e){return 'x'}})();
+function lsGet(){try{const r=JSON.parse(localStorage.getItem(WKEY));return r&&r.v===1?r:null}catch(e){return null}}
+function ckGet(){try{const m=document.cookie.match(new RegExp('(?:^|;\\s*)'+CK+'=([^;]*)'));if(!m)return null;const o=JSON.parse(decodeURIComponent(m[1]));return o&&o.s?{v:1,name:o.n,started:o.s,ends:o.e,done:!!o.d,raw:o.r,dev:o.v}:null}catch(e){return null}}
+function ckPut(){try{const o={s:S.started,e:S.ends,d:S.done?1:0,r:S.raw,n:S.name,v:S.dev};document.cookie=CK+'='+encodeURIComponent(JSON.stringify(o))+';max-age=31536000;path='+CPATH+';SameSite=Lax'}catch(e){}}
+function idb(){return new Promise((res,rej)=>{try{const r=indexedDB.open(DBN,1);r.onupgradeneeded=()=>{try{r.result.createObjectStore('rec')}catch(e){}};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
+function idbGet(){return idb().then(db=>new Promise((res,rej)=>{try{const g=db.transaction('rec','readonly').objectStore('rec').get('attempt');g.onsuccess=()=>res(g.result||null);g.onerror=()=>rej(g.error)}catch(e){rej(e)}})).catch(()=>null)}
+function idbPut(o){idb().then(db=>{try{db.transaction('rec','readwrite').objectStore('rec').put(o,'attempt')}catch(e){}}).catch(()=>{})}
+function save(){try{localStorage.setItem(WKEY,JSON.stringify(S))}catch(e){}ckPut();idbPut(S)}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function isAr(s){return /[\u0600-\u06FF]/.test(s)}
+function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function stemHTML(t){return esc(t).split(/\.{5,}/).join('<span class="blank"></span>')}
+function secOf(n){return SECS.find(s=>n>=s.from&&n<=s.to)||SECS[SECS.length-1]}
+function secCount(k){return ITEMS.filter(q=>secOf(q.n).k===k).length}
+
+function alreadyTaken(){
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">${DATA.badge}</span></div>
+    <div class="card"><h2>You have already taken this exam on this device</h2>
+    <p>This exam can be taken once. If you think something went wrong, contact Mr. Salah Boraie.</p></div></div>`;
+}
+function closedScreen(){
+  app.innerHTML=`
+  <div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">${DATA.badge}</span></div>
+    <div class="card">
+      <h2>This exam is closed now</h2>
+      <p>The exam opens on <b>${esc((winTxt()||{}).o||'')}</b> and closes at <b>${esc((winTxt()||{}).c||'')}</b> (Cairo time). Outside that window no paper can be started.</p>
+      <p class="ar muted">الامتحان مقفول دلوقتي. بيفتح يوم ${esc((winTxt()||{}).o||'')} بتوقيت القاهرة ويقفل ${esc((winTxt()||{}).c||'')}.</p>
+      <p class="muted">If you started your paper inside the open day, open the same link again to continue with the time you have left.</p>
+    </div>
+  </div>`;
+}
+function waitingScreen(){
+  const w=winTxt();
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>
+    <div class="card">
+      <h1>English Exam</h1>
+      <div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">${DATA.badge}</div>
+      <div class="ar muted" style="margin-top:4px">${DATA.subtitle}</div>
+      <h2 style="margin-top:18px">The exam is not open yet</h2>
+      <p>It opens on <b>${esc(w.o)}</b> and closes at <b>${esc(w.c)}</b> (Cairo time).</p>
+      <p class="ar">الامتحان هيفتح يوم <b>${esc(w.o)}</b> بتوقيت القاهرة، ويقفل <b>${esc(w.c)}</b>. افتح اللينك في الميعاد وهتلاقي زرار البدء.</p>
+      <p class="muted">When you start inside that day you get the full ${DATA.minutes>=60?(DATA.minutes/60)+" hours":DATA.minutes+" minutes"}.</p>
+    </div>
+  </div>`;
+}
+function startScreen(){
+  let closingNote='';
+  try{
+    const cEnd=winClose();
+    if(isFinite(cEnd)){
+      const need=cEnd-DATA.minutes*60000;
+      const hm=function(d){return new Date(d).toLocaleTimeString('en-GB',{timeZone:'Africa/Cairo',hour:'numeric',minute:'2-digit',hour12:true})};
+      closingNote='<p class="muted" style="margin:6px 0 0">A sitting always ends at '+hm(cEnd)+' today, whichever comes first. To get the full '+DATA.minutes/60+' hour'+(DATA.minutes===60?'':'s')+', start by '+hm(need)+'.</p>';
+    }
+  }catch(e){}
+  app.innerHTML=`
+  <div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>
+    <div class="card">
+      <h1>English Exam</h1>
+      <div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">${DATA.badge}</div>
+      <div class="ar muted" style="margin-top:4px">${DATA.subtitle}</div>
+      <div class="facts">
+        <div class="fact"><b>${DATA.minutes/60} hour${DATA.minutes===60?'':'s'}</b><span>Time allowed</span></div>
+        <div class="fact"><b>${QN}</b><span>Questions</span></div>
+        <div class="fact"><b>${MARKS}</b><span>Marks</span></div>
+      </div>
+      <ul class="secs">${SECS.map(s=>`<li><span>${s.t}</span><b>${secCount(s.k)} questions</b></li>`).join('')}${WR?`<li><span>D) Writing</span><b>1 question · ${WR.marks} marks</b></li>`:''}</ul>
+      <label class="nm" for="nm">Your name</label>
+      <input type="text" id="nm" placeholder="Write your full name" autocomplete="off">
+      <div style="margin-top:14px"><button class="btn" id="go">Start the exam</button></div>
+      <p class="muted" style="margin:12px 0 0">The clock starts when you press Start and runs for ${DATA.minutes/60} hour${DATA.minutes===60?'':'s'}. Your score appears as soon as you submit. You can take this exam once on this device. It opens in full screen; leaving the page is recorded and shown with your result.</p>${closingNote}
+    </div>
+  </div>`;
+  document.getElementById('go').onclick=()=>{
+    if(Date.now()>=CLOSE){closedScreen();return}
+    const el=document.getElementById('nm'),nm=el.value.trim();
+    if(nm.length<3){el.style.borderColor='#b3261e';el.focus();return}
+    S={v:1,name:nm,ans:{},write:'',started:Date.now(),ends:Math.min(Date.now()+DATA.minutes*60000,CLOSE),done:false,dev:DEV,leaves:0};
+    save();fsAsk();examScreen();window.scrollTo(0,0);
+    logRow({t:'start',status:'started',exam:EXAM,sid:S.started+'|'+S.name,name:S.name,started:S.started,device:S.dev});
+  };
+}
+let FSREQ=false,away=false,lastToast=0;
+function fsAsk(){try{const el=document.documentElement;const p=el.requestFullscreen?el.requestFullscreen({navigationUI:'hide'}):(el.webkitRequestFullscreen?el.webkitRequestFullscreen():null);if(p&&p.then)p.then(()=>{FSREQ=true}).catch(()=>{});else if(p)FSREQ=true}catch(e){}}
+function toast(msg){const now=Date.now();if(now-lastToast<1500)return;lastToast=now;const d=document.createElement('div');d.className='toast';d.textContent=msg;document.body.appendChild(d);setTimeout(()=>{try{d.remove()}catch(e){}},2200)}
+function markAway(){
+  if(!S||S.done)return;
+  const bad=document.hidden||(!FSREQ?false:!document.fullscreenElement);
+  if(bad&&!away){away=true;S.leaves=(S.leaves||0)+1;save();paintLeave();}
+  if(!bad&&away){away=false;paintLeave();if(S.leaves>0)toast('You left the exam page. Recorded: '+S.leaves+'. This is shown with your result.');}
+}
+function paintLeave(){
+  const n=S?(S.leaves||0):0;
+  let bar=document.getElementById('leavebar');
+  if(away&&!S.done){
+    if(!bar){bar=document.createElement('div');bar.id='leavebar';bar.className='leavebar';document.body.appendChild(bar)}
+    bar.innerHTML='<span>You left the exam page. Recorded: '+n+'. This is shown with your result.</span><button id="backfs">Back to the exam</button>';
+    document.getElementById('backfs').onclick=()=>{fsAsk();window.scrollTo(0,0);setTimeout(markAway,300)};
+  } else if(bar){bar.remove()}
+  const chip=document.getElementById('lv');
+  if(chip)chip.innerHTML='Left page<br><b>'+n+'</b>';
+}
+document.addEventListener('visibilitychange',markAway);
+document.addEventListener('fullscreenchange',()=>{if(document.fullscreenElement)FSREQ=true;markAway()});
+window.addEventListener('focus',markAway);
+window.addEventListener('blur',()=>setTimeout(markAway,50));
+['copy','cut','paste','contextmenu','selectstart','dragstart'].forEach(ev=>document.addEventListener(ev,e=>{if(S&&!S.done){e.preventDefault();toast('Copying and pasting are not allowed in this exam.')}}));
+let CUR=1;
+function paintQ(){
+  const q=ITEMS[CUR-1], sec=secOf(q.n);
+  document.getElementById('qsec').textContent=sec.t;
+  document.getElementById('qpos').textContent='Question '+CUR+' of '+TOTAL;
+  const box=document.getElementById('qbox');
+  box.innerHTML=`${q.ctx?`<div class="ctxbox" id="ctx"><div class="ctxt ${isAr(q.ctx)?'ar':''}">${esc(q.ctx).replace(/\n/g,'<br>')}</div></div><div class="ctxhint" id="ctxhint" hidden>Scroll inside the box to read the rest of the passage</div>`:''}<div class="qstem ${isAr(q.stem)?'ar':''}">${stemHTML(q.stem)}</div>
+    <div class="optlist">${q.c.map((c,i)=>`<button class="opt big ${S.ans[q.n]===i?'on':''} ${isAr(c)?'rtl':''}" data-i="${i}">
+      <span class="let">${'abcd'[i]}</span><span class="otxt">${esc(c)}</span></button>`).join('')}</div>`;
+  box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    S.ans[q.n]=+b.dataset.i;save();
+    box.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',+x.dataset.i===S.ans[q.n]));
+    prog();mapPaint();
+  });
+  requestAnimationFrame(fitCtx);
+  document.getElementById('prev').disabled=CUR<=1;
+  document.getElementById('next').disabled=CUR>=TOTAL;
+  prog();
+}
+function fitCtx(){
+  const b=document.getElementById('ctx'); if(!b)return;
+  const tx=b.querySelector('.ctxt');
+  const body=document.querySelector('.qbody');
+  const hint=document.getElementById('ctxhint');
+  for(let fs=15;fs>=11;fs-=0.5){
+    tx.style.fontSize=fs+'px';
+    const fitsPage=!body||body.scrollHeight<=body.clientHeight+1;
+    if(fitsPage)break;
+  }
+  if(hint)hint.hidden=!(tx.scrollHeight>b.clientHeight+3);
+}
+function go(n){CUR=Math.min(TOTAL,Math.max(1,n));paintQ();}
+function mapPaint(){
+  const g=document.getElementById('mapg');if(!g)return;
+  g.innerHTML=ITEMS.map((q,i)=>`<button class="mb ${S.ans[q.n]!==undefined?'ans':''} ${i+1===CUR?'cur':''}" data-n="${i+1}">${i+1}</button>`).join('');
+  g.querySelectorAll('.mb').forEach(b=>b.onclick=()=>{go(+b.dataset.n);mapClose()});
+}
+function mapOpen(){const m=document.getElementById('qmap');mapPaint();m.hidden=false}
+function mapClose(){document.getElementById('qmap').hidden=true}
+function examScreen(){
+  document.documentElement.classList.add('exam');
+  app.innerHTML=`<div class="qscreen">
+    <div class="topbar"><div class="who"><b>${esc(S.name)}</b><span id="hprog"></span></div>
+      <div style="display:flex;align-items:center;gap:8px"><span id="lv" style="font-size:11px;opacity:.9;text-align:right;line-height:1.2"></span><button class="fschip" id="fsb">Full screen</button><div class="clock" id="clock">--:--</div></div></div>
+    <div class="qbar"><span id="qsec"></span><span id="qpos"></span></div>
+    <div class="qbody"><div id="qbox"></div></div>
+    <div class="nav"><button class="btn ghost" id="prev">Back</button><button class="btn ghost" id="mapb">All questions</button><button class="btn" id="next">Next</button></div>
+    <div class="qfoot"><span id="bprog"></span><button class="btn maroon" id="sub">Submit</button></div>
+    <div class="qmap" id="qmap" hidden><div class="maph">Jump to any question</div><div class="mapg" id="mapg"></div><button class="btn" id="mapc">Close</button></div>
+  </div>`;
+  document.getElementById('prev').onclick=()=>go(CUR-1);
+  document.getElementById('next').onclick=()=>go(CUR+1);
+  document.getElementById('mapb').onclick=mapOpen;
+  document.getElementById('mapc').onclick=mapClose;
+  document.getElementById('sub').onclick=askSubmit;
+  const fsb=document.getElementById('fsb');if(fsb)fsb.onclick=()=>{fsAsk();setTimeout(markAway,400)};
+  paintQ();tick();paintLeave();
+  if(!window.__timer)window.__timer=setInterval(tick,1000);
+}
+function answeredCount(){
+  let n=Object.keys(S.ans).length;
+  if(WR&&S&&S.write&&S.write.trim().length>0)n++;
+  return n;
+}
+function prog(){
+  const a=answeredCount();
+  const p=document.getElementById('hprog'),b=document.getElementById('bprog');
+  if(p)p.textContent='Answered '+a+' of '+QN;
+  if(b)b.textContent=a<QN?(QN-a)+' question'+((QN-a)===1?'':'s')+' left':'All questions answered';
+}
+function tick(){
+  if(!S||S.done)return;
+  const left=(S.ends-Date.now())/1000,c=document.getElementById('clock');
+  if(c){c.textContent=fmt(left);c.className='clock'+(left<300?' low':'')}
+  if(left<=0)finish(true);
+}
+function askSubmit(){
+  if(Date.now()>=winClose()){finish(true);return}
+  const left=QN-answeredCount();
+  const t=left>0?'You still have '+left+' unanswered question'+(left===1?'':'s')+'. Submit anyway?':'Submit your exam now?';
+  if(confirm(t))finish(false);
+}
+function waText(st){
+  const parts=SECS.map(s=>s.k+' '+(st.by[s.k]||0)+'/'+secCount(s.k)).join(', ');
+  const lines=['English Exam — '+EXAM,'Name: '+st.name,'Score: '+st.raw+'/'+MC+' ('+parts+')'+(WR?' + writing ('+WR.marks+' marks)':'')];
+  if(WR&&st.write&&st.write.trim()){const w=st.write.trim();lines.push('Writing: '+(w.length>900?w.slice(0,900)+'…':w));}
+  lines.push('Device: '+(st.dev||DEV),'Left the exam page: '+(st.leaves||0)+' time(s)');
+  return lines.join('\n');
+}
+function waURL(st){
+  return 'https://wa.me/201142784253?text='+encodeURIComponent(waText(st));
+}
+function finish(auto){
+  if(!S||S.done)return;
+  S.done=true;S.auto=!!auto;S.finished=Date.now();
+  let raw=0;const by={};
+  SECS.forEach(s=>by[s.k]=0);
+  ITEMS.forEach(q=>{if(S.ans[q.n]===q.ans){raw++;by[secOf(q.n).k]++}});
+  S.raw=raw;S.by=by;save();
+  sendFinish({t:'finish',status:auto?'closed-auto':'finished',exam:EXAM,sid:S.started+'|'+S.name,name:S.name,raw:raw,total:MC,
+       a:by.A||0,b:by.B||0,c:by.C||0,leaves:S.leaves||0,started:S.started,finished:S.finished,device:S.dev,
+       write:(WR?(S.write||''):''),marks:MARKS});
+  if(window.__timer){clearInterval(window.__timer);window.__timer=null}
+  window.scrollTo(0,0);results(S);
+  setTimeout(()=>{try{window.location.href=waURL(S)}catch(e){}},900);
+}
+function results(st){
+  document.documentElement.classList.remove('exam');
+  const bars=SECS.map(s=>{
+    const got=st.by[s.k]||0,tot=secCount(s.k),pct=tot?Math.round(got/tot*100):0;
+    return `<div class="bar"><div class="lb">${s.t}</div><div class="tr"><div class="fl" style="width:${pct}%"></div></div><div class="vl">${got}/${tot}</div></div>`;
+  }).join('');
+  const revs=ITEMS.map(q=>{
+    const a=st.ans[q.n],ok=a===q.ans;
+    const sa=a===undefined?'No answer':('abcd'[a]+') '+q.c[a]);
+    const ca='abcd'[q.ans]+') '+q.c[q.ans];
+    return `<div class="rev ${ok?'ok':'no'}"><div class="st">${ok?'✓':'✗'}</div><div class="bd">
+      <div class="q"><b>${q.n}.</b> ${esc(q.stem.replace(/\.{5,}/,' ______ ')).slice(0,240)}</div>
+      <div class="a ${isAr(ca)?'ar':''}">Your answer: <b>${esc(sa)}</b><br>Correct answer: <b>${esc(ca)}</b></div></div></div>`;
+  }).join('');
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">${DATA.badge}</span></div>
+    <div class="card">
+      <div class="score"><div class="big">${st.raw}<span class="den">/${MC}</span></div>
+      <div class="of">correct answers</div></div>
+      <div class="bars">${bars}</div>${WR?`<div class="wbox"><b>Writing (${WR.marks} marks)</b><p class="muted" style="margin:6px 0">This part is marked by Mr. Salah Boraie, so it is not included in the number above.</p><div class="wtxt">${st.write?esc(st.write):'<i>No answer written.</i>'}</div><button class="btn" id="wcopy" type="button">Copy my paragraph</button></div>`:''}
+      <div id="logstat" class="logstat"></div>
+      <div id="logfail" class="logfail" hidden>
+        <b>درجتك اتقالت لك هنا، بس مش متأكدين إنها وصلت لمستر صلاح.</b>
+        <p>ابعت الدرجة بنفسك بالزرار اللي تحت، أو دوس "حاول تاني".</p>
+        <textarea id="logtext" readonly rows="4"></textarea>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+          <button class="btn" id="logcopy" type="button">انسخ الدرجة</button>
+          <button class="btn maroon" id="logretry" type="button">حاول تاني</button>
+        </div>
+      </div>
+      <div class="note"><b>WhatsApp is opening with your result.</b> Press send there so Mr. Salah Boraie receives it. If it did not open, use the button below.</div>
+      <p class="muted" style="margin:10px 0 0">Times you left the exam page: <b>${st.leaves||0}</b>${(st.leaves||0)>0?' — this is included in the result you send.':''}</p>
+      <div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>
+    </div>
+    <div class="card">
+      <details><summary>Show the correct answers (${MC} questions)</summary><div style="margin-top:8px">${revs}</div></details>
+      <p class="muted" style="margin:10px 0 0">${st.auto?'Your time finished, so the exam was submitted automatically.':'Submitted'} ${new Date(st.finished).toLocaleString()}</p>
+    </div>
+  </div>`;
+  document.getElementById('wa').onclick=()=>{window.location.href=waURL(st)};
+  const tx=document.getElementById('logtext'); if(tx)tx.value=waText(st);
+  const rt=document.getElementById('logretry');
+  if(rt)rt.onclick=()=>{ if(lastFinish) sendFinish(lastFinish); };
+  const wcp=document.getElementById('wcopy');
+  if(wcp)wcp.onclick=()=>{const t=st.write||'';if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(function(){})}};
+  const cp=document.getElementById('logcopy');
+  if(cp)cp.onclick=()=>{
+    const t=waText(st);
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(function(){})}
+    else if(tx){tx.focus();tx.select();try{document.execCommand('copy')}catch(e){}}
+  };
+  if(st.done&&st.finished&&typeof st.raw==='number'&&st.name&&st.started){
+    if(!lastFinish)sendFinish({t:'finish',status:'finished',exam:EXAM,sid:st.started+'|'+st.name,name:st.name,raw:st.raw,total:MC,
+      a:(st.by&&st.by.A)||0,b:(st.by&&st.by.B)||0,c:(st.by&&st.by.C)||0,leaves:st.leaves||0,started:st.started,finished:st.finished,device:st.dev,
+      write:(WR?(st.write||''):''),marks:MARKS});
+  }
+}
+(async function boot(){
+  loadWin();
+  const recs=[lsGet(),ckGet(),await idbGet()].filter(Boolean);
+  if(!recs.length){
+    if(Date.now()>=winClose())closedScreen();
+    else if(Date.now()<winOpen())waitingScreen();
+    else startScreen();
+    return}
+  recs.sort((a,b)=>(a.started||0)-(b.started||0));
+  const base={v:1,name:'',ans:{},started:0,ends:0,done:false};
+  recs.forEach(r=>{
+    if(r.name&&!base.name)base.name=r.name;
+    if(r.started&&(!base.started||r.started<base.started))base.started=r.started;
+    if(r.ans&&Object.keys(r.ans).length>Object.keys(base.ans).length)base.ans=r.ans;
+    if(r.done)base.done=true;
+    if(typeof r.raw==='number')base.raw=r.raw;
+    if(r.by)base.by=r.by;
+    if(r.finished)base.finished=r.finished;
+    if(r.auto)base.auto=r.auto;
+    if(r.dev)base.dev=r.dev;
+    if(typeof r.write==='string'&&r.write.length>0)base.write=r.write;
+  });
+  if(!base.dev)base.dev=DEV;
+  if(!base.ends)base.ends=(base.started||Date.now())+DATA.minutes*60000;
+  S=base;
+  if(S.done)return (typeof S.raw==='number')?results(S):alreadyTaken();
+  if(S.name&&S.started)return examScreen();
+  if(Date.now()>=winClose())return closedScreen();
+  if(Date.now()<winOpen())return waitingScreen();
+  startScreen();
+})();
+</script>
+</body>
+</html>

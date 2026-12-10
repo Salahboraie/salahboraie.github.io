@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset</title>
+<style>body{margin:0;background:#eef3f4;color:#17242b;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Tahoma,sans-serif;font-size:16px;line-height:1.55}
+.w{max-width:520px;margin:12vh auto;padding:0 16px}.c{background:#fff;border:1px solid #d3dee1;border-radius:14px;padding:20px}
+h1{font-size:20px;margin:0 0 8px}.b{display:block;width:100%;border:0;border-radius:12px;padding:15px;font-size:17px;font-weight:700;background:#0f5c6b;color:#fff;text-decoration:none;text-align:center;margin-top:14px}
+.m{color:#5d7079;font-size:14px}li{margin:4px 0}</style></head><body>
+<div class="w"><div class="c">
+<h1 id="h">Clearing this device…</h1>
+<p class="m" id="m">Removing the saved attempt from this browser only.</p>
+<ul class="m" id="l"></ul>
+<a class="b" href="index.html" id="go" style="display:none">Open the exam</a>
+</div></div>
+<script>
+(function(){
+  var out=document.getElementById('l'), done=0, need=3;
+  function tick(t,ok){var li=document.createElement('li');li.textContent=t+(ok?' - done':' - failed');out.appendChild(li);if(++done>=need)finish();}
+  try{localStorage.removeItem('sb-3sec-u13-attempt-v1');localStorage.removeItem('sb_3u13');tick('Local storage',true)}catch(e){tick('Local storage',false)}
+  try{['/3sec-u13/','/'].forEach(function(p){document.cookie='sb_3u13=;max-age=0;path='+p});tick('Cookie',true)}catch(e){tick('Cookie',false)}
+  try{var r=indexedDB.deleteDatabase('sb-3sec-u13');r.onsuccess=function(){tick('Saved attempt database',true)};r.onerror=function(){tick('Saved attempt database',false)};r.onblocked=function(){tick('Saved attempt database',false)}}catch(e){tick('Saved attempt database',false)}
+  function finish(){document.getElementById('h').textContent='This device is cleared';document.getElementById('m').textContent='The saved attempt has been removed from this browser. The exam will start from the beginning on this device.';document.getElementById('go').style.display='block'}
+  setTimeout(finish,2500);
+})();
+</script></body></html>

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f5c6b">
+<title>EST Reading &amp; Writing — Mr. Salah Boraie</title>
+<style>
+:root{--teal:#0f5c6b;--teal-d:#0a4551;--maroon:#8e1f2a;--ink:#17242b;--muted:#5d7079;--bg:#eef3f4;--card:#fff;--line:#d3dee1;--ok:#1c7a4a;--no:#b3261e;--soft:#f6fafb;--paper:#fffdf8;--paperline:#e2d9c6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",Tahoma,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 120px}
+.brand{display:flex;align-items:center;gap:10px;margin:6px 0 12px}
+.brand .bd{background:var(--maroon);color:#fff;font-weight:700;font-size:14px;padding:6px 10px;border-radius:8px}
+.brand .sub{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+h1{font-size:24px;line-height:1.25;margin:0 0 6px}
+h2{font-size:19px;margin:0 0 12px}
+.ar{direction:rtl;text-align:right}
+.muted{color:var(--muted);font-size:14px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.fact{flex:1 1 28%;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.fact b{display:block;font-size:18px;color:var(--teal);white-space:nowrap}
+.fact span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.secs{margin:10px 0 0;padding:0;list-style:none}
+.secs li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding:7px 0;font-size:15px}
+.secs li:last-child{border-bottom:0}
+label.nm{display:block;font-weight:600;margin:14px 0 6px}
+input[type=text]{width:100%;padding:13px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+input[type=text]:focus{outline:none;border-color:var(--teal)}
+button{font-family:inherit}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:15px;font-size:17px;font-weight:700;background:var(--teal);color:#fff;cursor:pointer}
+.btn:active{background:var(--teal-d)}
+.btn.maroon{background:var(--maroon)}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn:disabled{opacity:.45}
+.topbar{position:sticky;top:0;z-index:30;background:var(--teal);color:#fff;padding:8px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 2px 8px rgba(0,0,0,.14)}
+.topbar .who{font-size:11px;opacity:.9;line-height:1.25;min-width:0;overflow:hidden}
+.topbar .who b{display:block;font-size:14px;opacity:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.clock{font-variant-numeric:tabular-nums;font-size:20px;font-weight:800;background:rgba(255,255,255,.16);padding:3px 11px;border-radius:9px;white-space:nowrap}
+.clock.low{background:var(--no)}
+.tbbtn{background:rgba(255,255,255,.18);border:0;color:#fff;font-size:12px;font-weight:700;padding:7px 10px;border-radius:8px;cursor:pointer;white-space:nowrap}
+.paper{max-width:1080px;margin:0 auto;padding:12px 12px 130px}
+.mhead{background:var(--teal-d);color:#fff;border-radius:10px;padding:10px 14px;margin:20px 0 12px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;scroll-margin-top:64px}
+.mhead:first-child{margin-top:6px}
+.mhead b{font-size:16px}
+.mhead span{font-size:12px;opacity:.85;white-space:nowrap}
+.passage{background:var(--paper);border:1px solid var(--paperline);border-radius:12px;padding:12px 14px;font-size:15.5px;line-height:1.6;color:#2b2a30}
+.passage .plab{font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#8a6d1f;margin-bottom:6px}
+.passage u{text-decoration:underline;text-underline-offset:3px}
+.ntag{display:inline-block;min-width:19px;padding:0 4px;margin:0 2px 0 3px;border:1px solid #b08a2a;border-radius:5px;background:#fdf3d7;color:#6b5210;font-size:12px;font-weight:800;line-height:17px;text-align:center;vertical-align:baseline}
+.m1{display:grid;grid-template-columns:minmax(0,46%) minmax(0,54%);gap:16px;align-items:start;margin-bottom:24px}
+.m1 .passage{position:sticky;top:60px;max-height:calc(100vh - 76px);overflow:auto}
+.m2{margin-bottom:26px}
+.m2 .passage{margin-bottom:14px}
+.m2qs{columns:2;column-gap:22px}
+.m3{margin-bottom:24px;max-width:760px}
+.m3 .passage{margin-bottom:12px}
+.pfig{margin:0 0 10px}
+.pfig img{display:block;max-width:100%;height:auto;margin:0 auto}
+.pfig figcaption{font-size:12px;text-align:center;color:#6b6355;margin-top:4px;font-weight:600}
+.qs{min-width:0}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 13px;margin-bottom:12px;break-inside:avoid;scroll-margin-top:64px}
+.qhead{display:flex;gap:9px;align-items:flex-start}
+.qn{flex:0 0 auto;min-width:26px;height:26px;padding:0 4px;border-radius:50%;background:var(--soft);border:1px solid var(--line);color:var(--teal);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+.qtxt{flex:1;font-size:15.5px;line-height:1.45}
+.blank{display:inline-block;min-width:84px;border-bottom:1.5px solid var(--ink);vertical-align:baseline;margin:0 2px}
+.opts{margin-top:9px;display:flex;flex-direction:column;gap:6px}
+.opt{display:flex;gap:8px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:9px;padding:8px 10px;font-size:15px;color:var(--ink);cursor:pointer;line-height:1.4}
+.opt .let{flex:0 0 auto;width:21px;height:21px;border-radius:5px;background:var(--soft);border:1px solid var(--line);font-size:12px;font-weight:800;color:var(--teal);display:flex;align-items:center;justify-content:center}
+.opt.on{border-color:var(--teal);background:#e8f2f4;box-shadow:0 0 0 1px var(--teal) inset}
+.opt.on .let{background:var(--teal);color:#fff;border-color:var(--teal)}
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;max-width:1080px;margin:0 auto}
+.bottombar .left{flex:1;font-size:13px;color:var(--muted)}
+.bottombar .btn{width:auto;padding:12px 18px;font-size:15px;flex:0 0 auto}
+.qmap{position:fixed;inset:0;background:#fff;z-index:60;overflow:auto;padding:14px}
+.maph{font-weight:800;margin-bottom:4px}
+.mapg{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:12px 0 14px}
+.mb{padding:8px 0;border:1.5px solid var(--line);border-radius:8px;background:#fff;font-weight:700;font-size:12.5px;font-family:inherit;color:var(--ink)}
+.mb.ans{background:#e8f2f4;border-color:var(--teal);color:var(--teal)}
+.mapsec{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;margin:12px 0 0}
+.score{text-align:center;padding:6px 0 2px}
+.score .big{font-size:52px;font-weight:800;color:var(--teal);line-height:1}
+.score .big .den{font-size:26px;color:var(--muted);font-weight:700}
+.score .of{color:var(--muted);font-size:14px;margin-top:2px}
+.score .ar{font-size:19px;font-weight:800;color:var(--ink);margin-top:8px;text-align:center}
+.score .ar b{color:var(--teal)}
+.score .apx{color:var(--muted);font-size:13px;margin-top:3px;text-align:center}
+.bars{margin:16px 0 0}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:14px}
+.bar .lb{flex:0 0 108px;color:var(--muted);white-space:nowrap;font-size:13px}
+.bar .tr{flex:1;height:9px;background:#e6edef;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;background:var(--teal);border-radius:99px}
+.bar .vl{flex:0 0 62px;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.note{background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:11px 13px;font-size:14px;margin:12px 0 0}
+.rev{display:flex;gap:9px;align-items:flex-start;border-top:1px solid var(--line);padding:10px 0;font-size:14.5px}
+.rev:first-child{border-top:0}
+.rev .st{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff}
+.rev.ok .st{background:var(--ok)}
+.rev.no .st{background:var(--no)}
+.rev .bd{flex:1;min-width:0}
+.rev .a{color:var(--muted);font-size:13.5px;margin-top:3px}
+.rev .a b{color:var(--ink)}
+details{margin-top:6px}
+summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:6px 0}
+.leavebar{position:fixed;left:0;right:0;top:0;z-index:70;background:var(--no);color:#fff;padding:10px 14px;font-size:14px;font-weight:600;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.leavebar button{background:#fff;color:var(--no);border:0;border-radius:8px;padding:7px 12px;font-weight:700;font-size:13px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:92px;z-index:80;background:#17242b;color:#fff;padding:11px 16px;border-radius:10px;font-size:14px;max-width:88%;text-align:center}
+@media(max-width:860px){
+  .m1{grid-template-columns:1fr;gap:10px}
+  .m1 .passage{position:sticky;top:56px;max-height:34vh;overflow:auto;z-index:5;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+  .m2qs{columns:1}
+  .mapg{grid-template-columns:repeat(5,1fr)}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const DATA = {"minutes":90,"exam":"EST — Reading & Writing","ready":true,"window":{"open":"2026-12-09T14:00:00+02:00","close":"2026-12-09T23:59:00+02:00"},"storage":{"wkey":"sb-est-9dec-v1","ck":"sb_est_9dec","db":"sb-est-9dec","path":"/est-dec9/"},"modules":[{"t":"Module 1","note":"3 passages · 35 questions","layout":"two","passages":[{"label":"Passage 1","text":"Madame Bovary [edited]\nby Gustave Flaubert, translated by Eleanor Marx Aveling\n\nThe guests arrived early in carriages, in one- -wheeled wagons, old open gigs, waggonettes with leather hoods, [[1]] yet the young people from the nearer villages in carts, in which they stood up in rows, holding on to the sides so as not to fall, going at a trot and well shaken up. {{Some came from a distance of thirty miles, from Goderville, from Normanville, and from Cany,|2}} All the relatives of both families had been invited, quarrels between friends rekindled, acquaintances long since lost sight of written to.\n\nFrom time to time, one heard the crack of a whip behind the hedge; {{nevertheless,|3}} the gates opened, and a chaise entered. Galloping up to the foot of the steps, it stopped short and emptied its load. They got down from all sides, {{rubbed knees and stretch arms.|4}}\n\nThe ladies, wearing bonnets, had on dresses in the town fashion, gold watch chains, capes with the ends tucked into belts, or little colored shawls fastened at the back with a pin, leaving the neck bare. The lads, dressed like their papas, {{seeming|5}} uncomfortable in their new clothes (many wearing their first pair of boots), and by their sides, in lengthened white dresses, were the girls of fourteen or sixteen, cousins or elder sisters no doubt, bewildered, their hair greasy with rose pomade, and very much afraid of dirtying their gloves. As there were not enough stable-boys to unharness all the carriages, {{the gentlemen did not offer any assistance.|6}} According to their different social positions they wore tail-coats, overcoats, shooting jackets, cutaway-coats, fine tail-coats, reflective of family respectability, that only came out of the wardrobe on solemn occasions; overcoats with long tails billowing in the wind, round collars, and pockets as wide as sacks; shooting jackets of coarse cloth, generally worn with a cap with a brass-bound peak; very short cutaway-coats with two small buttons in the back, close together like a pair of eyes, and the tails of which seemed cut out of one piece of fabric by a {{carpenters'|7}} hatchet. Some, too {{; but these, you may be sure, would sit at the far end of the table,|8}} wore their best blouses, with collars turned down over the shoulders, backs gathered in small pleats, and the waist cinched low with a sewn-in belt.\n\nAnd the shirts on their chests bulged like breastplates! {{Anybody|9}} was freshly shorn; their ears stood out from the heads. They were clean-shaven; some who had even gotten up before dawn, not having been able to see clearly to shave, had diagonal scars under their noses, or along their jaws, patches of skin as wide as a three-franc coin, which had been enflamed by the open air during the journey, marbled all those big white blooming faces with little pinkish patches.\n\nThe town hall was a mile and a half from the farm, and they went thither on foot, returning in the same way after the ceremony. The procession, at first a single unified sash of color, undulating across the countryside, along the narrow path winding between the green wheat, soon lengthened, and broke into different groups that {{loitered|10}} to talk. The minstrel walked in front with his violin, cheerful with ribbons at its pegs. Then came the married pair, the parents, and the relations and friends all following at random. {{The children stayed behind, amusing themselves by plucking the bell-flowers from oat-ears, or playing amongst themselves unseen.|11}} Emma's dress, too long, trailed a little on the ground. From time to time, she stopped to pull it up, and then delicately, with her gloved hands, {{I|12}} picked off the coarse grass and the thistles, while Charles, empty-handed, waited until she had finished.","qs":[{"n":1,"stem":"Which word works best in this context?","c":["NO CHANGE","but","and","or"],"ans":2},{"n":2,"stem":"Which choice is the most concise and precise?","c":["NO CHANGE","Guests came from near and far to attend the celebration","It was unknown where the invitees were traveling from","People planned their journey to join the occasion"],"ans":0,"flag":"A keeps the precision the question asks for; B is shorter but vague"},{"n":3,"stem":"Which option provides the most logical transition?","c":["NO CHANGE","additionally","since","then"],"ans":3},{"n":4,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","rubbing knees and stretching arms","rub knees and stretching arms","rubbing knees and stretched arms"],"ans":1},{"n":5,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","seem","seemed","seems"],"ans":2},{"n":6,"stem":"Which phrase best supports the sentence?","c":["NO CHANGE","the gentlemen were hesitant to contribute.","the gentlemen turned up their sleeves and set about it themselves.","the gentlemen hastily moved on."],"ans":2},{"n":7,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","carpenters","carpenters'","carpenter's"],"ans":3},{"n":8,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","(but these, you may be sure, would sit at the far end of the table)",": but these, you may be sure, would sit at the far end of the table—",", but these, you may be sure, would sit at the far end of the table;"],"ans":1},{"n":9,"stem":"Which word works best in this context?","c":["NO CHANGE","Someone","Everyone","Nobody"],"ans":2},{"n":10,"stem":"Which word best fits the style and tone of the passage?","c":["NO CHANGE","ambled","crept","marched"],"ans":0},{"n":11,"stem":"Which of the following best supports the passage?","c":["NO CHANGE","The children caused commotion everywhere they went.","The children were very well dressed and well mannered.","The children waited patiently for the celebration to begin."],"ans":0},{"n":12,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","they","it","she"],"ans":3}]},{"label":"Passage 2","text":"Domestic Animals [edited]\nby Richard Lamb Allen\n\n{{Strictly speaking, there are no sheep indigenous to North America; except the Ovis Montana, or Rocky Mountain sheep.|13}} Before the introduction of the improved European breeds, during the present century, our sheep were generally a hardy, long-legged, coarse, open-fleeced animal, which yielded, according to attention and feed, from 1½ to 4 lbs. of indifferent wool. We have seen numerous flocks within the last 20 years of the pure-bred native, {{where|14}} bellies were entirely destitute of wool, and sometimes the whole carcass was bare, {{except a mere strip or ridge like a mane reaching from the head to the tail.|15}} The wool which was retained on the neck, back, and sides was frequently matted almost as firmly as a leather apron, and that on the thighs, and sometimes on the sides, was often composed almost wholly of long hair.\n\n{{In contrast,|16}} indifferently formed in comparison with the best breeds of the present day, being thin in the breast and back, light quartered, and slow in coming to maturity, they yet possessed some good qualities. {{They were prolific, excellent nurses, tallowed well, and yielded good mutton.|17}} There were, occasionally, some smutty-nosed or bruckle-faced sheep among them, distinguished by their additional size, superior merits, and courage. These were usually the leaders of the flock, in their {{ruining|18}} expeditions on their neighbor's domains; and in common with the others, they were eminently adapted to purvey for themselves on the frontier settlements. There were, besides, some black or dark chocolate-brown members in every flock, which were much valued by the thrifty housewife for {{its|19}} wool, which afforded an economical mixture for jackets, hose, and trousers, known as sheep's gray.\n\nOur original stock was principally derived from England, where their counterparts may be seen at the present day, in the refuse breeds of that country. When these sheep were {{well selected and properly bred,|20}} there was rapid and satisfactory improvement, and from such flocks, mixed with some of the more recently improved varieties, have sprung many valuable animals.\n\nThere was but one exception to this general character of the native flocks, so far as our observation extended, which was a considerably numerous, and, probably, accidental variety, known as the Otter breed, or Creepers. 1. These were an excessively duck-legged {{animals,|21}} with well-formed bodies, full chest, broad backs, yielding a close heavy fleece of medium quality of wool. 2. They were deserved favorites where indifferent stone or wood fences existed, as their power of locomotion was absolutely limited to their enclosures, if protected by a fence not less than two feet high. {{22}} 3. The quality of their mutton was equal, while their aptitude to fatten was decidedly superior to their longer-legged contemporaries. {{23}} 4. They are probably now nearly or quite extinct.\n\nAn excellent variety was produced by General Washington, from a cross of a Persian ram, upon the Bakewell, which bore wool 14 inches in length, soft and silky, and admirably suited to combing. They were called the Arlington sheep, {{but since a long time ago, they have been associated with other sheep in the country.|24}}","qs":[{"n":13,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","Strictly speaking, there are no sheep indigenous to North America, except the Ovis Montana, or Rocky Mountain sheep.","Strictly speaking there are no sheep indigenous to North America except the Ovis Montana, or Rocky Mountain sheep.","Strictly speaking, there are no sheep indigenous to North America, except the Ovis Montana; or Rocky Mountain sheep."],"ans":1},{"n":14,"stem":"Which word works best in this context?","c":["NO CHANGE","what","who's","whose"],"ans":3},{"n":15,"stem":"Which choice is the most concise?","c":["NO CHANGE","with a barely noticeable line that resembled a mane","with the exception of a long strip","except a mane that was plainly visible"],"ans":2},{"n":16,"stem":"Which option provides the most logical transition?","c":["NO CHANGE","Since","Although","While"],"ans":2},{"n":17,"stem":"The author is considering deleting the underlined sentence. Should it be kept or deleted?","c":["Kept, it provides elaboration to the previous sentence.","Kept, it defines a key term in the paragraph.","Deleted, it is not relevant to the paragraph.","Deleted, it introduces a new idea in the paragraph."],"ans":0},{"n":18,"stem":"Which word works best in this context?","c":["NO CHANGE","marauding","firing","dismissing"],"ans":1},{"n":19,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","my","their","our"],"ans":2},{"n":20,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","well select and properly bred","well selecting and properly breed","well selected and properly breeding"],"ans":0},{"n":21,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","animals'","animal","animal's"],"ans":3,"flag":"printed sentence is 'These were an excessively duck-legged animals'; no option makes it fully grammatical"},{"n":22,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","The quality of their mutton was equal, while, their aptitude to fatten was decidedly superior to their longer-legged contemporaries.","The quality of their mutton was equal. While their aptitude to fatten was decidedly superior, to their longer-legged contemporaries.","The quality of their mutton was equal, while their aptitude to fatten was decidedly superior to their longer-legged contemporaries."],"ans":0,"flag":"option D looks identical to NO CHANGE in the scan; needs his check"},{"n":23,"stem":"To make this paragraph most logical, sentence 4 should be placed","c":["where it is now.","before sentence 1.","before sentence 2.","before sentence 3."],"ans":1},{"n":24,"stem":"Which of the following best reflects the mood of the passage?","c":["NO CHANGE","but they have long since become incorporated with the other flocks of the country.","however, it has been established they belong to other flocks.","and many believe they are also part of a different flock."],"ans":1}]},{"label":"Passage 3","text":"Aristocracy and Evolution [edited]\nby W. H. Mallock\n\nNow since no food is producible without labor, a population which does not labor is just as impossible a conception as a population which does not require to eat. No practical conclusions can be arrived at by supposing it to exist. Populations which have {{developed and submit|25}} themselves to no great men, {{not only can exist,|26}} but have existed, {{so|27}} do exist today. Thus we are reasoning in a completely practical way when we consider what would be produced by the average men if the great man ceased to direct them, but we are reasoning to no practical purpose at all by considering what would happen if the average man ceased to labor. The latter {{, or the majority of them—would|28}} have to labor in any case, whether there were any great man to direct their labor or not. The supposition of their laboring is bound up with the supposition of their existence. The sole practical alternatives which can in the present case be understood and reasoned from are average men laboring under the direction of the great man's talents, or the same men laboring blindly as best they can by themselves.\n\n{{These alternatives are being constantly exemplified in the actual life of communities.|29}} We may see men today, not only amongst savages, but amongst the peasantries of civilized countries, such as Russia, India, and parts of Ireland and the Scottish islands, who are still almost independent of any {{perception|30}} superior to their own, and who maintain themselves by the use of man's commonest abilities only. We may see again populations who have been in the same condition, but who, under great {{mens'|31}} guidance, become agents in producing a civilization which they could by themselves not only not produce, but could, by themselves, hardly even imagine. Again we may see how in more than one country the energies of the great man, having worked these wonders for a time, become paralyzed by fear under a brutal and predatory tyranny, and how, as {{their|32}} action ceases, the masses relapse again into their former condition of relative inefficiency.\n\nAccordingly, though the productivity of the average men, as distinct from the great men, will be different in one race or region from what it is in another, just as their diet will be and the other necessities of existence, {{yet|33}} within each community experience furnishes us with comparisons which show us, roughly at all events, how much the average men produce without the aid of the great men, and how much the great men, by directing the average men, add to this. {{To calculate these amounts with any approach to exactness will, no doubt, be more difficult in some cases than others, just as is the case with book-keeping in various businesses.|34}} But it is enough to have shown the reader that, despite Mill's claim to the contrary, the calculation is one which is based on the simplest and most indisputable principles, and that not only in a theoretical, but in the most purely practical sense, what great men produce, when they cooperate with average men by directing them, is the amount or degree in which the total result produced exceeds or excels that which was produced by average men when unaided, and would be again produced by them were the great man's aid {{withdrew.|35}}","qs":[{"n":25,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","developed and submitted","develop and submitting","developing and submit"],"ans":1},{"n":26,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","can only not exist","not can exist only","only not can exist"],"ans":0},{"n":27,"stem":"Which word works best in this context?","c":["NO CHANGE","but","and","or"],"ans":2},{"n":28,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","—or the majority of them—",": or the majority of them—","—or the majority of them;"],"ans":1},{"n":29,"stem":"Which option provides the most logical introduction?","c":["NO CHANGE","Several factors show how society has developed over time.","Sometimes, change is inevitable, and progress is slow.","Changes occur, but they do not reflect reality."],"ans":0},{"n":30,"stem":"Which word works best in this context?","c":["NO CHANGE","brainpower","intellect","ability"],"ans":2},{"n":31,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","mens's","mens","men's"],"ans":3},{"n":32,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","my","its","his"],"ans":3},{"n":33,"stem":"Which option provides the most logical transition?","c":["NO CHANGE","conversely","moreover","therefore"],"ans":0},{"n":34,"stem":"The author is considering removing the underlined sentence. Should it be kept or deleted?","c":["Kept, the sentence is a key detail in the paragraph.","Kept, the sentence provides context for the following sentence.","Deleted, the sentence is redundant.","Deleted, the sentence is not relevant to the paragraph."],"ans":1},{"n":35,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","withdraw","withdrawn","withdrawing"],"ans":2}]}]},{"t":"Module 2","note":"2 passages · 25 questions","layout":"split","passages":[{"label":"Passage 1","img":"img/watersnake.png","caption":"WATER SNAKE. Swallowing Her Young.","text":"Intelligence in Plants and Animals [edited]\nby Thomas G. Gentry\n\nAn extremely common snake in the Eastern United States is the Water Snake. Nerodia sipedon is the name by which it is known to the naturalist. There is in Michigan an allied form, known as the Red-bellied Water Snake, which is quite as common, while several other species abound in other localities. They are all inoffensive creatures and prey upon small animals. The female shows the same regard for her young as other kinds, suffering them, even when three or four inches long, to take shelter in her throat, when she will clumsily turn in search of some place of concealment.\n\nWater-snakes generally affect water-courses, often hanging from the branches of trees over streams, into which they drop when disturbed. Dr. Bell, an English naturalist of distinction, once tamed a European species of this genus. This pet could distinguish him among a crowd, and would crawl to him, passing into his sleeve, where it would curl up for a nap. Every morning found it at the doctor's table for its share of milk. For strangers it had an aversion, flying and hissing at them when any familiarities were attempted.\n\nWere these groveling creatures better known, there would be found much in them to admire and commend. They are not the hideous beings they are represented to be. The feeling of hatred against them, an instinctive and unappeasable enmity, is perfectly natural, and has grown out of superstitions. Fear, disgust, and aversion are man's experiences at the sight of a snake, and there is at once a disposition to seize a stick or stone, or to make use of his heel, if well protected, to deal a fatal stroke. War to the death seems to be the cry between the highest of the mammals and the serpent tribe. It is not at all surprising, therefore, that the snake, seeing a human enemy, should either glide hastily off into the bushes, or, being thwarted, should coil itself up and hiss or throw itself forward in attack. Man would do well to protect the snakes about his domains, and treat them as friends, for they do him invaluable service in the destruction of vermin that make havoc with his crops.\n\nAnts, bees, spiders, and many fishes, animals that are lower down in the scale than the snake, it is claimed, show far more forecast, ingenuity and architectural ability than it, but asserters of such an opinion forget that the snake is never studied under favorable conditions. Long ages of persecution have made him fearful of man, from whose presence he flees as from a pestilence or scourge, and there is consequently no chance to learn his better nature. Even man, until recently, has shown no inclination to make his acquaintance, being controlled by a dread which it appears well-nigh impossible to overcome. Where the animal has been made to partake of the milk of human kindness, and has learned to regard man as a friend and not an enemy, he has shown remarkable susceptibility to culture and enlightenment. Let it be hoped that a modicum of the wisdom which has been attributed to him from the earliest of times, when he was made the object of homage and the insignia of the physician, shall at least be found to remain to the credit of science and truth.","qs":[{"n":1,"stem":"Suppose a new species of water snake is discovered in a different region of the United States. Based on the passage, which of the following is the most reasonable assumption about this new species?","c":["It may share behavioral traits with existing water snake species, but its diet is unlikely to include small animals.","It is likely to be similar in behavior and diet to other water snake species found in different regions.","Unlike other water snake species, it is likely to be highly territorial and aggressive toward larger animals.","Its presence suggests that water snakes are exclusive to the Eastern and Midwestern United States."],"ans":1},{"n":2,"stem":"Based on the passage, \"inoffensive\" most nearly means","c":["harmless.","invisible.","aggressive.","deceptive."],"ans":0},{"n":3,"stem":"What can be inferred about the water snake's behavior when faced with danger?","c":["It aggressively defends itself against predators using its fangs.","It primarily relies on its ability to blend into its surroundings to avoid detection.","It seeks shelter in concealed locations when sensing a threat.","It often flees into the water when pursued by predators."],"ans":2,"flag":"C and D both defensible; book has no key"},{"n":4,"stem":"What is the impact of the phrase \"an English naturalist of distinction\" in the passage?","c":["It establishes Dr. Bell as a respected expert in the study of nature.","It suggests that Dr. Bell worked exclusively with European species.","It implies that Dr. Bell trained his pet snake to drink milk every morning.","It highlights Dr. Bell's discovery that water snakes drop into streams when disturbed."],"ans":0},{"n":5,"stem":"Which choice best supports the idea that the tamed water snake was able to recognize and trust its owner?","c":["Water snakes typically live near bodies of water and drop into streams when disturbed.","The snake was able to identify Dr. Bell in a crowd and would seek him out for comfort.","It developed a routine of coming to the doctor's table each morning for milk.","The snake reacted negatively to strangers, showing signs of distress when approached."],"ans":1},{"n":6,"stem":"Which detail best supports the idea that the snake was not comfortable around unfamiliar people?","c":["Water snakes generally live near bodies of water and drop into streams when disturbed.","The snake had a habit of drinking milk from Dr. Bell's table each morning.","The snake would hiss and flee when strangers tried to interact with it.","Water snakes often rest on tree branches above streams."],"ans":2},{"n":7,"stem":"What is the purpose of paragraph 3?","c":["To explain why snakes are misunderstood","To describe the physical characteristics of snakes","To argue that all snakes have many enemies","To provide instructions on how to safely handle snakes"],"ans":0},{"n":8,"stem":"What is the most likely reason people instinctively react with fear when they see a snake?","c":["Most snakes are highly aggressive and will attack on sight.","Snakes have venom that makes them a serious threat to humans.","They have been taught to associate snakes with danger and evil.","People have little exposure to snakes and therefore find them strange."],"ans":2},{"n":9,"stem":"As used in paragraph 3, \"unappeasable\" most nearly means","c":["irreversible.","uncontrollable.","permanent.","irrational."],"ans":1},{"n":10,"stem":"Which choice best describes the author's perspective on snakes?","c":["The author views snakes as misunderstood creatures that should be respected rather than feared.","The author believes that snakes pose a legitimate danger and should be eradicated.","The author sees snakes as unpredictable animals that humans should avoid at all costs.","The author presents an objective and neutral stance without favoring one side over the other."],"ans":0},{"n":11,"stem":"What can be reasonably inferred from paragraph 4 about why snakes are often perceived negatively?","c":["Snakes have always been aggressive toward humans, consequently leading to a natural fear of them.","Snakes are less intelligent than other animals, which causes people to see them as unworthy of study.","Long-standing intimidation of snakes have prevented people from understanding their true nature.","People avoid studying snakes because they are too dangerous to be observed closely."],"ans":2},{"n":12,"stem":"How are the historical and modern attitudes toward snakes compared in the passage?","c":["Both ancient and modern societies have viewed snakes as symbols of evil and danger with no indication of its link to culture.","People in the past tried to domesticate snakes, but modern science has proven that they are too wild to be tamed.","Modern society has completely eliminated fear of snakes due to scientific advancement.","In the past, snakes were reviled yet associated with wisdom, whereas today, they are primarily feared and shunned."],"ans":3},{"n":13,"stem":"What misconception about water snakes might arise from the image, and how does the text clarify their true nature?","c":["The image shows a dangerous predator, while the text confirms that water snakes attack humans frequently.","The image indicates that water snakes live on land, but the text states they avoid water.","The image suggests that water snakes are aggressive, while the text describes them as having no survival instincts.","The image suggests that the mother water snake is eating her young, but the text explains that they take shelter in her throat for protection."],"ans":3}]},{"label":"Passage 2","img":"img/anopheles.png","caption":"ANOPHELES.","text":"Health on the Farm: A Manual of Rural Sanitation and Hygiene [edited]\nby H. F. Harris\n\nThe Anopheles mosquito, which is the one that transmits malaria, often exists in localities where the more common varieties do not occur, and on account of the habits of this insect, their presence is liable to be overlooked. They seldom attempt to bite during the day, and it is only rarely the case that they try to do so at night in a well-lighted room;—particularly where movement of any kind is going on. During the day, this mosquito remains perfectly quiet in the dark corners of the house, and is very fond of resting on cobwebs, presenting, when doing so, an appearance strikingly similar to that of fragments of leaves, soot or of other natural objects that are frequently found suspended on such structures. On account of these peculiarities and for the further reason that the insect bites mainly just following daybreak, when the victim is profoundly unconscious in sleep, its presence often remains undetected, and as a consequence we occasionally hear from those who do not take the trouble to inform themselves that malaria exists in this or that locality where mosquitoes do not occur.\n\nThe yellow-fever mosquito bites for the most part during the day, but will do so at any time when there is light. In districts where this disease occurs, it is quite as important to prevent its entrance as that of the malarial mosquito. Not only does screening prevent malaria and yellow fever, but it keeps out flies and other insects that unquestionably bring with them the germs of other diseases.\n\nThere now remains no doubt that several affections, notably typhoid fever and dysentery, are frequently communicated by means of the common house-fly, which spends its time alternately on the fecal material around privies or in other filth, and in our kitchens and dining-rooms; it is one of the most astounding evidences of the power of habit, in the face of common sense and ordinary decency, that we have not long ago taken active steps to rid ourselves of its disgusting presence. Fortunately, in screens we have a perfect barrier to the entrance of flies, and no house can be considered complete without being thoroughly equipped with these all-necessary appliances.\n\nIt is scarcely possible to overestimate the economy that results from the use of screens; among the various means employed for conserving the public health they take first rank, and undoubtedly insure those who live in houses to which they have been added an immunity against the costly effects of disease that could scarcely be computed. A house would be more habitable without chairs, beds, or tables than screens, since in the absence of the former we may be healthy, though somewhat uncomfortable, but without the latter serious disorders are pretty certain, sooner or later, to make their appearance.\n\nIt is of considerable importance to use a screen the mesh of which is sufficiently fine. Where mosquitoes exist, the screen should be of such fineness that at least sixteen, or better eighteen meshes be in each inch of the gauze. Where it is absolutely certain that mosquitoes are not to be feared, the spaces may be somewhat larger—but always of such size as will prevent the entrance of the smallest fly.","qs":[{"n":14,"stem":"What is the central idea of the passage?","c":["Many people mistakenly believe that malaria exists in areas without mosquitoes because the Anopheles mosquito is often unnoticed.","Properly screened houses are vital for preventing insect-borne diseases and protecting public health.","Screens are needed to keep homes clean and increase comfort.","The appearance and behavior of the Anopheles mosquito make it easy to mistake for harmless insects."],"ans":1},{"n":15,"stem":"Which choice best supports the claim that the Anopheles mosquito is often overlooked, even in areas where malaria is present?","c":["It rarely bites during the day or in darkened environments at night.","It bites primarily just after dawn, when people are still asleep and unaware.","It tends to rest quietly in dark corners of homes, often blending in with its surroundings.","People often report that malaria is present in places where no mosquitoes seem to exist."],"ans":1,"flag":"B also defensible; book has no key"},{"n":16,"stem":"Which choice best describes the reasoning the author presents regarding the claim that malaria exists in areas where mosquitoes do not occur?","c":["The reasoning is based on a misunderstanding since the Anopheles mosquito's behavior makes it hard to detect, even in areas where malaria is present.","The reasoning is flawed because the presence of mosquitoes is not the sole factor in the spread of malaria.","The reasoning is logical, as the absence of mosquitoes directly correlates to the absence of malaria.","The reasoning is sound, as the public is generally well-informed about malaria transmission."],"ans":0},{"n":17,"stem":"Which choice best describes the point of view in paragraph 2?","c":["The author adopts a scientific perspective to emphasize the need for detailed research into mosquito behavior.","The author uses a neutral tone to inform readers about the behaviors of mosquitoes and their impact.","The author uses emotional appeal and expresses concern about the safety of people in districts affected by mosquito-borne diseases.","The author uses a persuasive tone to argue that the spread of disease is inevitable without drastic measures to control mosquitoes."],"ans":1},{"n":18,"stem":"What does paragraph 2 suggest about the importance of controlling mosquitoes?","c":["The paragraph suggests that mosquitoes should only be controlled during the night to prevent disease.","The paragraph suggests that screening not only prevents mosquito-borne diseases but also protects against other disease-carrying insects.","The paragraph suggests that mosquitoes are less dangerous during the day than at night.","The paragraph suggests that preventing mosquitoes from entering specific areas is not as important as other health measures."],"ans":1},{"n":19,"stem":"As used in paragraph 2, \"unquestionably\" most nearly means","c":["unpredictably","inconsistently.","undeniably.","unreliably."],"ans":2},{"n":20,"stem":"What is the purpose of the first sentence in paragraph 3?","c":["To introduce a controversial opinion that is later disproved by scientific findings","To question whether houseflies contribute to disease transmission","To present information that sets up the author's argument for eliminating houseflies","To describe a common household problem without offering any solution"],"ans":2},{"n":21,"stem":"How does the phrase \"its disgusting presence\" contribute to the tone of the passage?","c":["It adds a humorous tone that downplays the seriousness of the issue.","It reinforces a critical tone by emphasizing the author's strong dislike for houseflies.","It contributes to a sarcastic tone by exaggerating the nuisance caused by flies.","It creates a formal tone that highlights scientific objectivity."],"ans":1},{"n":22,"stem":"How does the last sentence in paragraph 3 contribute to the paragraph's central idea?","c":["It introduces a contrasting viewpoint that questions the seriousness of housefly-borne diseases.","It summarizes the dangers of houseflies without offering any recommendations.","It shifts focus away from disease prevention to stating where it can be found in the house.","It provides a practical solution to the health risks described earlier in the paragraph."],"ans":3},{"n":23,"stem":"How does the visual most effectively support the information in the passage?","c":["It shows the mosquito in a feeding position, emphasizing its danger to humans.","It compares the Anopheles to other mosquito species for identification.","It highlights the anatomical structure of the mosquito used in disease transmission.","It illustrates the mosquito's resting position, helping readers understand why it often goes undetected."],"ans":3},{"n":24,"stem":"As used in paragraph 4, \"computed\" most nearly means","c":["calculated.","processed.","evaluated.","assessed."],"ans":0},{"n":25,"stem":"Which choice best evaluates the logic of the author's recommendation regarding screen mesh size?","c":["The recommendation is practical because it suggests that any mesh will prevent insect entry.","The recommendation is logical because it provides specific measurements that directly relate to preventing mosquito entry.","The recommendation is flawed because it does not explain how to measure mesh size in practical terms.","The recommendation is irrelevant since mosquitoes can be repelled using lights instead of screens."],"ans":1}]}]},{"t":"Module 3","note":"10 short passages · 25 questions","layout":"short","passages":[{"label":"Passage 1","text":"Nature\nby Ralph Waldo Emerson\n\nThe stars awaken a certain reverence, because though always present, they are inaccessible; but all natural objects make a kindred impression, when the mind is open to their influence. Nature never wears a mean appearance. Neither does the wisest man extort her secret, and lose his curiosity by finding out all her perfection. Nature never became a toy to a wise spirit. The flowers, the animals, the mountains, reflected the wisdom of his best hour, as much as they had delighted the simplicity of his childhood.","qs":[{"n":1,"stem":"What is the author's primary purpose in this passage?","c":["To explain scientific reasons why humans cannot fully understand nature","To persuade readers that nature inspires lasting wonder and respect","To describe how people's understanding of nature improves with age","To argue that wisdom comes only from studying natural objects"],"ans":1},{"n":2,"stem":"Which detail supports the idea that nature continues to inspire wonder throughout a person's life?","c":["The description of the stars creating a sense of reverence because they cannot be reached","The claim that nature never appears ordinary or inferior","The idea that even the wisest person cannot fully uncover nature's secrets or lose curiosity","The comparison showing that flowers, animals, and mountains inspire both childhood delight and adult wisdom"],"ans":3},{"n":3,"stem":"How does the idea that nature is \"never a toy to a wise spirit\" relate to the idea that nature never loses its mystery?","c":["It suggests that wise people control nature instead of appreciating it.","It explains that wisdom eliminates curiosity about nature.","It shows that respect for nature preserves curiosity and wonder.","It argues that nature is valuable only during childhood."],"ans":2}]},{"label":"Passage 2","text":"The Dawn of Reason; or, Mental Traits in the Lower Animals\nby James Weir, Jr.\n\nThe crayfish can see quite {{good|4}}. It has been thought that this creature uses its sense of smell more than its sense of sight in the procurement of its food. This is undoubtedly true where the animal is surrounded by water that is muddy, or that is otherwise rendered opaque. The {{redolence|5}} particles coming from the food being carried to the creature by the water, it follows them until it arrives at this source.","qs":[{"n":4,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","well","keen","clear"],"ans":1},{"n":5,"stem":"Which word works best in this context?","c":["NO CHANGE","aromatic","odoriferous","unscented"],"ans":2}]},{"label":"Passage 3","text":"The Loyal Mountaineers of Tennessee [edited]\nby Thomas William Humes\n\nHis speech was not well received by many of those who heard it. At one time, being rudely interrupted by a man in the crowd, he peremptorily silenced the intruder. Before concluding his discourse, a note was handed to him. Having read it, he asked the writer to come upon the platform. [[6]] {{The note conveyed a desire to know if, in the event of Mr. Lincoln's election to the Presidency, Mr. Yancey would favor the secession of the Southern States from the Union and|}} {{compulsory|7}} resistance to the Federal Government?","qs":[{"n":6,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","The note, conveyed a desire to know if in the event of Mr. Lincoln's election to the Presidency, would Mr. Yancey favor the secession of the Southern States from the Union","The note conveyed a desire to know if, in the event of Mr. Lincoln's election to the Presidency would Mr. Yancey, favor the secession of the Southern States from the Union","The note conveyed, a desire to know if, in the event of Mr. Lincoln's election to the Presidency, would Mr. Yancey favor the secession of the Southern States from the Union"],"ans":0},{"n":7,"stem":"Which word works best in this context?","c":["NO CHANGE","forceful","coercive","forcible"],"ans":3}]},{"label":"Passage 4","text":"Eccentricities of Genius: Memories of Famous Men and Women of the Platform and Stage\nby James B. Pond\n\n\"Mark Twain\" became a lecturer in California in 1869, after he had returned to San Francisco from the Sandwich Islands. He had written from there a series of {{picturesque|9}} and humorous letters for the Sacramento Union, a California journal, and was asked to lecture about the islands. He tells of his first experience with great glee. He had written the lecture and committed it to memory, and was satisfied with it. Still, he dreaded a failure on the first night, as he had had no experience in addressing audiences.","qs":[{"n":8,"stem":"Which detail supports the idea that Mark Twain felt uncertain about becoming a lecturer?","c":["He was asked to lecture about the Sandwich Islands after writing letters for a newspaper.","He carefully prepared his lecture by writing it out and memorizing it.","He feared being unsuccessful in his first lecture because he lacked the experience of speaking to audiences.","He returned to San Francisco before beginning his career as a lecturer."],"ans":2},{"n":9,"stem":"As used in the passage, \"picturesque\" most nearly means","c":["vivid.","scenic.","pictorial.","pretty."],"ans":0,"flag":"A (vivid) is also defensible for letters; book has no key"},{"n":10,"stem":"How does the author most effectively develop the understanding of Mark Twain's early lecturing experience?","c":["By listing the locations Twain visited before becoming a lecturer","By combining background information with a personal reaction to his first lecture","By comparing Twain's lecturing career to his work as a newspaper writer","By focusing mainly on the public's response to Twain's lectures"],"ans":1}]},{"label":"Passage 5","text":"The Life and Treason of Benedict Arnold\nby Jared Sparks\n\nThe family spread out into several branches. One of {{theirs|11}} was established at Newport, from which place two brothers [[12]] ; Benedict Arnold and Oliver Arnold, emigrated to Norwich in Connecticut, the former about the year 1730, or perhaps a little earlier, the latter several years afterwards. They were coopers by trade, but Benedict {{revived|13}} that occupation soon after his removal to Norwich, and engaged in commerce.","qs":[{"n":11,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","that","whom","these"],"ans":3},{"n":12,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","Benedict Arnold and Oliver Arnold",", Benedict Arnold and Oliver Arnold,",", Benedict Arnold and Oliver Arnold;"],"ans":2},{"n":13,"stem":"Which word works best in this context?","c":["NO CHANGE","interrupted","expelled","discontinued"],"ans":3}]},{"label":"Passage 6","text":"Barrier Beaches of the Atlantic Coast\nby Frederick J. H. Merrill\n\nThe beach of Sandy Hook forms the northern extremity of the New Jersey sea-coast. Previous to 1778, it was connected with the base of the Navesink Highlands by a sandy isthmus, the mouths of the Navesink and Shrewsbury Rivers being open to the east; but from that date until about 1830, and from 1848 until 1889, it has been united with the mainland at Monmouth Beach by a narrow strip of sand.","qs":[{"n":14,"stem":"Which statement best evaluates the author's reasoning about Sandy Hook's connection to the mainland?","c":["The author uses specific dates and locations to logically explain how Sandy Hook's connection changed over time.","The author relies on personal observations to argue that Sandy Hook was usually isolated from the mainland.","The author compares Sandy Hook to other coastal areas to prove its geographic importance.","The author emphasizes emotional language to persuade readers of Sandy Hook's historical value."],"ans":0},{"n":15,"stem":"What can be inferred about the rivers near Sandy Hook?","c":["The Navesink and Shrewsbury Rivers influenced Sandy Hook's connection to the mainland.","The rivers made Sandy Hook permanently isolated from the New Jersey coast.","The rivers only became important after 1830 for the formation of Sandy Hook.","The rivers were rerouted by humans to create a sandy isthmus."],"ans":0}]},{"label":"Passage 7","text":"The Railway Man and His Children [edited]\nby Mrs. Oliphant\n\n[[16]] {{He went away the next day at precisely 8:17 a.m., traveling on the westbound express from Edinburgh to Glasgow, noting the exact angles of the railway sleepers and the distances between every station.|}} \"We do things better in India,\" he said. He was very {{insolent|17}} about going away, sorry to leave her, and anxious that she should have everything that was possible to amuse her while he was gone; and exceedingly proud, {{thus|18}} distressed, that she should insist upon coming to the railway with him.","qs":[{"n":16,"stem":"Which option best introduces the paragraph?","c":["NO CHANGE","He went away the next day, taking the train to Glasgow, not without sundry expressions of contempt for the arrangement of the Scotch trains, and the construction of the railways.","He went away the next day, happily praising the efficiency of the Scottish trains and marveling at the smoothness of the railway construction.","He left soon after, feeling something about the way things were set up there."],"ans":1},{"n":17,"stem":"Which word works best in this context?","c":["NO CHANGE","content","indifferent","compunctious"],"ans":3},{"n":18,"stem":"Which option provides the most logical transition?","c":["NO CHANGE","while","yet","and"],"ans":2}]},{"label":"Passage 8","text":"The Life of Abdel Kader, ex-sultan of the Arabs of Algeria [edited]\nby Charles Henry Churchill\n\nAs an {{equestrian|19}}, none approached him. Not only was he a graceful rider, but his marvelous superiority in all those feats of horsemanship which require the nicest eye, the steadiest hand, and the greatest efforts of muscular power, was the theme of all who knew him. Touching his horse's shoulder with his chest, he would place one hand on its back, and vault over to the other side.","qs":[{"n":19,"stem":"As used in the passage, \"equestrian\" most nearly means","c":["a person with many hobbies.","a person skilled at riding horses.","a person who trains jockeys.","a person who is competitive."],"ans":1},{"n":20,"stem":"What is the central idea of the passage?","c":["The man was considered an exceptional horse rider, admired for his skill and physical magnitude.","The man trained other riders to reach the same level of skill in horsemanship.","The man's horses were naturally well-trained, making his feats easy to perform.","Equestrian skills require bravery more than physical coordination or control."],"ans":0}]},{"label":"Passage 9","text":"The Lady's Mile [edited]\nby M. E. Braddon\n\nLady Cecil went out upon the seashore after an early cup of tea on the morning that was to witness Hector {{Gordon|21}} arrival. She {{has arranged|22}} a pile of dewy plums nestling in their dark green leaves, and a basket of hothouse grapes, with her own hands, for she had the magical touch whereby some women can impart beauty to common things. She had surveyed the breakfast-table, and had given orders as to the moment at which the tea and coffee were to be made and {{put the fish|23}} into the frying-pan.","qs":[{"n":21,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","Gordons'","Gordons's","Gordon's"],"ans":3},{"n":22,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","had arranged","arranged","would arrange"],"ans":1},{"n":23,"stem":"Which option is the most grammatically correct?","c":["NO CHANGE","putting the fish","the fish put","the fish had been put"],"ans":2}]},{"label":"Passage 10","text":"Psychology: Briefer Course\nby William James\n\nIncoming nerve-currents are the only agents which normally affect the brain. The human nerve-centers are surrounded by many dense wrappings of which the effect is to protect them from the direct action of the forces of the outer world. The hair, the thick skin of the scalp, the skull, and two membranes at least, one of them a tough one, surround the brain; and this organ moreover, like the spinal cord, is bathed by a serous fluid in which it floats suspended.","qs":[{"n":24,"stem":"Which statement best evaluates the logic of the evidence presented about the brain's protection?","c":["The author logically lists multiple protective structures to support the claim that the brain is shielded from external forces.","The author relies on personal anecdotes to show that the brain can be affected by outside forces.","The author uses emotional language to persuade the reader that the brain is delicate.","The author compares the brain's protection to that of other organs in order to prove its superiority."],"ans":0},{"n":25,"stem":"What is the tone of the passage?","c":["Informative","Cautionary","Playful","Emotional"],"ans":0}]}]}]};
+const ST=DATA.storage||{};
+const WKEY=ST.wkey||'sb-est-attempt-v1';
+const CK=ST.ck||'sb_est';
+const DBN=ST.db||'sb-est';
+const CPATH=ST.path||'/est-dec9/';
+const app=document.getElementById('app');
+const WIN=DATA.window||null;
+const CLOSE=WIN?Date.parse(WIN.close):Date.parse('2099-01-01T00:00:00Z');
+const MODS=DATA.modules||[];
+const MIN=DATA.minutes||90;
+const EXAM=DATA.exam||'EST — Reading & Writing';
+const READY=DATA.ready!==false;
+const ALL=[];
+MODS.forEach((m,mi)=>m.passages.forEach(p=>p.qs.forEach(q=>{q.mod=mi;q.uid=mi+'_'+q.n;ALL.push(q)})));
+ALL.sort((a,b)=>a.mod-b.mod||a.n-b.n);
+const TOTAL=ALL.length;
+const BY={};ALL.forEach(q=>BY[q.uid]=q);
+function modQs(mi){return ALL.filter(q=>q.mod===mi)}
+function modOf(u){return MODS[BY[u].mod]}
+function winOpen(){return WIN?Date.parse(WIN.open):0}
+function winClose(){return CLOSE}
+function fmtD(ts){return new Date(ts).toLocaleString('en-GB',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true})}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function tag(s){
+  return esc(s)
+    .replace(/\{\{([^|{}]*)\|(\d*)\}\}/g,(m,t,n)=>'<u>'+t+'</u>'+(n?'<span class="ntag">'+n+'</span>':''))
+    .replace(/\[\[(\d+)\]\]/g,(m,n)=>'<span class="ntag">'+n+'</span>')
+    .replace(/\.{4,}/g,'<span class="blank"></span>')
+    .replace(/\n/g,'<br>');
+}
+const DEV=(()=>{try{const s=[navigator.userAgent,screen.width+'x'+screen.height,Intl.DateTimeFormat().resolvedOptions().timeZone,navigator.language].join('|');let h=0;for(let i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0}return (h>>>0).toString(36)}catch(e){return 'x'}})();
+function lsGet(){try{const r=JSON.parse(localStorage.getItem(WKEY));return r&&r.v===1?r:null}catch(e){return null}}
+function ckGet(){try{const m=document.cookie.match(new RegExp('(?:^|;\\s*)'+CK+'=([^;]*)'));if(!m)return null;const o=JSON.parse(decodeURIComponent(m[1]));return o&&o.s?{v:1,name:o.n,started:o.s,ends:o.e,done:!!o.d,raw:o.r,dev:o.v}:null}catch(e){return null}}
+function ckPut(){try{const o={s:S.started,e:S.ends,d:S.done?1:0,r:S.raw,n:S.name,v:S.dev};document.cookie=CK+'='+encodeURIComponent(JSON.stringify(o))+';max-age=31536000;path='+CPATH+';SameSite=Lax'}catch(e){}}
+function idb(){return new Promise((res,rej)=>{try{const r=indexedDB.open(DBN,1);r.onupgradeneeded=()=>{try{r.result.createObjectStore('rec')}catch(e){}};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
+function idbGet(){return idb().then(db=>new Promise((res,rej)=>{try{const g=db.transaction('rec','readonly').objectStore('rec').get('attempt');g.onsuccess=()=>res(g.result||null);g.onerror=()=>rej(g.error)}catch(e){rej(e)}})).catch(()=>null)}
+function idbPut(o){idb().then(db=>{try{db.transaction('rec','readwrite').objectStore('rec').put(o,'attempt')}catch(e){}}).catch(()=>{})}
+function save(){try{localStorage.setItem(WKEY,JSON.stringify(S))}catch(e){}ckPut();idbPut(S)}
+function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function fmtT(ts){return new Date(ts).toLocaleTimeString('en-GB',{timeZone:'Africa/Cairo',hour:'2-digit',minute:'2-digit',hour12:true})}
+let S=null,FSREQ=false,away=false,lastToast=0,CUR=1;
+
+/* ---------- screens ---------- */
+function head(sub){return '<div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">'+esc(sub)+'</span></div>'}
+function notReady(){
+  app.innerHTML='<div class="wrap">'+head('EST — Reading & Writing')+
+  '<div class="card"><h2>This exam is not open yet</h2>'+
+  '<p>The paper is still being prepared. Open this link again in a few minutes.</p>'+
+  '<p class="ar">الامتحان لسه بيتجهز. افتح اللينك تاني بعد شوية.</p></div></div>';
+}
+function waitingScreen(){
+  app.innerHTML='<div class="wrap">'+head('EST — Reading & Writing')+
+  '<div class="card"><h1>EST — Reading &amp; Writing</h1>'+
+  '<div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">FULL EXAM · 3 MODULES</div>'+
+  '<div class="ar muted" style="margin-top:4px">امتحان EST كامل — ريدينج ورايتينج</div>'+
+  '<h2 style="margin-top:18px">The exam is not open yet</h2>'+
+  '<p>It opens on <b>'+esc(fmtD(winOpen()))+'</b> and closes at <b>'+esc(fmtD(winClose()))+'</b> (Cairo time).</p>'+
+  '<p class="ar">الامتحان هيفتح <b>'+esc(fmtD(winOpen()))+'</b> بتوقيت القاهرة، ويقفل <b>'+esc(fmtD(winClose()))+'</b>. افتح اللينك في الميعاد وهتلاقي زرار البدء.</p>'+
+  '<p class="muted">The clock stops when the window closes at '+esc(fmtT(winClose()))+', even if you started late. To get the full '+MIN+' minutes, start by '+esc(fmtT(winClose()-MIN*60000))+'.</p></div></div>';
+}
+function closedScreen(){
+  app.innerHTML='<div class="wrap">'+head('EST — Reading & Writing')+
+  '<div class="card"><h2>This exam is closed now</h2>'+
+  '<p>The exam opened on <b>'+esc(fmtD(winOpen()))+'</b> and closed at <b>'+esc(fmtD(winClose()))+'</b> (Cairo time).</p>'+
+  '<p class="ar muted">الامتحان مقفول دلوقتي. كان بيفتح '+esc(fmtD(winOpen()))+' ويقفل '+esc(fmtD(winClose()))+' بتوقيت القاهرة.</p>'+
+  '<p class="muted">If you started your paper inside the open window, open the same link again to continue with the time you have left.</p></div></div>';
+}
+function alreadyTaken(){
+  app.innerHTML='<div class="wrap">'+head('EST — Reading & Writing')+
+  '<div class="card"><h2>You have already taken this exam on this device</h2>'+
+  '<p>This exam can be taken once. If you think something went wrong, contact Mr. Salah Boraie.</p>'+
+  '<p class="ar muted">الامتحان ده بيتعمله مرة واحدة على كل جهاز. لو حصلت مشكلة كلم مستر صلاح.</p></div></div>';
+}
+function startScreen(){
+  const rows=MODS.map((m,i)=>{const q=modQs(i);return '<li><span>'+esc(m.t)+(m.note?' — '+esc(m.note):'')+'</span><b>'+q.length+' questions</b></li>'}).join('');
+  app.innerHTML='<div class="wrap">'+head('EST — Reading & Writing')+
+  '<div class="card"><h1>EST — Reading &amp; Writing</h1>'+
+  '<div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">FULL EXAM · 3 MODULES</div>'+
+  '<div class="ar muted" style="margin-top:4px">امتحان EST كامل — ريدينج ورايتينج</div>'+
+  '<div class="facts"><div class="fact"><b>'+MIN+' minutes</b><span>Time allowed</span></div>'+
+  '<div class="fact"><b>'+TOTAL+'</b><span>Questions</span></div>'+
+  '<div class="fact"><b>3</b><span>Modules</span></div></div>'+
+  '<ul class="secs">'+rows+'</ul>'+
+  '<label class="nm" for="nm">Your name</label>'+
+  '<input type="text" id="nm" placeholder="Write your full name" autocomplete="off">'+
+  '<div style="margin-top:14px"><button class="btn" id="go">Start the exam</button></div>'+
+  '<p class="muted" style="margin:12px 0 0">The clock starts when you press Start and runs for '+MIN+' minutes, and it stops at '+esc(fmtD(winClose()))+'. Your score appears as soon as you submit. You can take this exam once on this device. It opens in full screen; leaving the page is recorded and shown with your result.</p>'+
+  '<p class="ar muted" style="margin:8px 0 0">الامتحان بيتفتح مرة واحدة على كل جهاز، والوقت '+MIN+' دقيقة. لو خرجت من الصفحة بيتسجل ويتظهر مع نتيجتك.</p>'+
+  '</div></div>';
+  document.getElementById('go').onclick=()=>{
+    if(Date.now()>=winClose()){closedScreen();return}
+    const el=document.getElementById('nm'),nm=el.value.trim();
+    if(nm.length<3){el.style.borderColor='#b3261e';el.focus();return}
+    S={v:1,name:nm,ans:{},started:Date.now(),ends:Math.min(Date.now()+MIN*60000,winClose()),done:false,dev:DEV,leaves:0};
+    save();fsAsk();examScreen();window.scrollTo(0,0);
+  };
+}
+function fsAsk(){try{const el=document.documentElement;const p=el.requestFullscreen?el.requestFullscreen({navigationUI:'hide'}):(el.webkitRequestFullscreen?el.webkitRequestFullscreen():null);if(p&&p.then)p.then(()=>{FSREQ=true}).catch(()=>{});else if(p)FSREQ=true}catch(e){}}
+function toast(msg){const now=Date.now();if(now-lastToast<1500)return;lastToast=now;const d=document.createElement('div');d.className='toast';d.textContent=msg;document.body.appendChild(d);setTimeout(()=>{try{d.remove()}catch(e){}},2200)}
+function markAway(){
+  if(!S||S.done)return;
+  const bad=document.hidden||(!FSREQ?false:!document.fullscreenElement);
+  if(bad&&!away){away=true;S.leaves=(S.leaves||0)+1;save();paintLeave();}
+  if(!bad&&away){away=false;paintLeave();if(S.leaves>0)toast('You left the exam page. Recorded: '+S.leaves+'. This is shown with your result.');}
+}
+function paintLeave(){
+  const n=S?(S.leaves||0):0;
+  let bar=document.getElementById('leavebar');
+  if(away&&S&&!S.done){
+    if(!bar){bar=document.createElement('div');bar.id='leavebar';bar.className='leavebar';document.body.appendChild(bar)}
+    bar.innerHTML='<span>You left the exam page. Recorded: '+n+'. This is shown with your result.</span><button id="backfs">Back to the exam</button>';
+    document.getElementById('backfs').onclick=()=>{fsAsk();window.scrollTo(0,0);setTimeout(markAway,300)};
+  } else if(bar){bar.remove()}
+}
+
+/* ---------- paper ---------- */
+function qCard(q){
+  const a=S.ans[q.uid];
+  return '<div class="qcard" id="q'+q.uid+'"><div class="qhead"><span class="qn">'+q.n+'</span>'+
+    '<div class="qtxt">'+tag(q.stem)+'</div></div>'+
+    '<div class="opts">'+q.c.map((c,i)=>'<button class="opt'+(a===i?' on':'')+'" data-uid="'+q.uid+'" data-i="'+i+'"><span class="let">'+'ABCD'[i]+'</span><span class="otxt">'+esc(c)+'</span></button>').join('')+'</div></div>';
+}
+function passageCard(p,cls){
+  return '<div class="passage '+cls+'">'+(p.label?'<div class="plab">'+esc(p.label)+'</div>':'')+
+    (p.img?'<figure class="pfig"><img src="'+p.img+'" alt="">'+(p.caption?'<figcaption>'+esc(p.caption)+'</figcaption>':'')+'</figure>':'')+
+    tag(p.text)+'</div>';
+}
+function paperHTML(){
+  let h='';
+  MODS.forEach((m,mi)=>{
+    const qs=modQs(mi);
+    h+='<div class="mhead" id="m'+mi+'"><b>'+esc(m.t)+'</b><span>Questions '+qs[0].n+'–'+qs[qs.length-1].n+'</span></div>';
+    m.passages.forEach(p=>{
+      if(m.layout==='two'){
+        h+='<div class="m1">'+passageCard(p,'left')+'<div class="qs">'+p.qs.map(qCard).join('')+'</div></div>';
+      }else if(m.layout==='split'){
+        h+='<div class="m2">'+passageCard(p,'wide')+'<div class="m2qs">'+p.qs.map(qCard).join('')+'</div></div>';
+      }else{
+        h+='<div class="m3">'+passageCard(p,'short')+'<div class="qs">'+p.qs.map(qCard).join('')+'</div></div>';
+      }
+    });
+  });
+  return h;
+}
+function examScreen(){
+  app.innerHTML='<div class="topbar"><div class="who"><b>'+esc(S.name)+'</b><span id="hprog"></span></div>'+
+    '<div style="display:flex;align-items:center;gap:7px"><button class="tbbtn" id="mapb">Questions</button><div class="clock" id="clock">--:--</div></div></div>'+
+    '<div class="paper" id="paper">'+paperHTML()+'</div>'+
+    '<div class="bottombar"><div class="left" id="bprog"></div><button class="btn" id="mapb2">Questions</button><button class="btn maroon" id="sub">Submit</button></div>'+
+    '<div class="qmap" id="qmap" hidden><div class="maph">Jump to any question</div><div class="muted" id="mapstat"></div><div id="mapbody"></div><button class="btn" id="mapc" style="margin-top:6px">Close</button></div>';
+  document.getElementById('mapb').onclick=mapOpen;
+  document.getElementById('mapb2').onclick=mapOpen;
+  document.getElementById('mapc').onclick=mapClose;
+  document.getElementById('sub').onclick=askSubmit;
+  document.getElementById('paper').addEventListener('click',e=>{
+    const b=e.target.closest('.opt');if(!b)return;
+    const u=b.dataset.uid,i=+b.dataset.i;
+    S.ans[u]=i;save();
+    const card=b.closest('.qcard');
+    card.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',+x.dataset.i===i));
+    prog();mapPaint();
+  });
+  prog();tick();paintLeave();
+  if(!window.__timer)window.__timer=setInterval(tick,1000);
+}
+function answered(){return Object.keys(S.ans).length}
+function prog(){
+  const a=answered();
+  const p=document.getElementById('hprog'),b=document.getElementById('bprog');
+  if(p)p.textContent='Answered '+a+' of '+TOTAL;
+  if(b)b.textContent=a<TOTAL?(TOTAL-a)+' question'+((TOTAL-a)===1?'':'s')+' left':'All questions answered';
+}
+function mapPaint(){
+  const body=document.getElementById('mapbody');if(!body)return;
+  let h='';
+  MODS.forEach((m,mi)=>{
+    const qs=modQs(mi);
+    h+='<div class="mapsec">'+esc(m.t)+' · '+qs.length+' questions</div><div class="mapg">'+
+      qs.map(q=>'<button class="mb'+(S.ans[q.uid]!==undefined?' ans':'')+'" data-uid="'+q.uid+'">'+q.n+'</button>').join('')+'</div>';
+  });
+  body.innerHTML=h;
+  body.querySelectorAll('.mb').forEach(b=>b.onclick=()=>{go(b.dataset.uid);mapClose()});
+  const st=document.getElementById('mapstat');if(st)st.textContent='Answered '+answered()+' of '+TOTAL;
+}
+function mapOpen(){const m=document.getElementById('qmap');mapPaint();m.hidden=false}
+function mapClose(){document.getElementById('qmap').hidden=true}
+function go(u){
+  const el=document.getElementById('q'+u);
+  if(el){el.scrollIntoView({block:'center',behavior:'smooth'});el.style.transition='box-shadow .4s';el.style.boxShadow='0 0 0 3px rgba(15,92,107,.35)';setTimeout(()=>{el.style.boxShadow=''},1200)}
+}
+function tick(){
+  if(!S||S.done)return;
+  const left=(S.ends-Date.now())/1000,c=document.getElementById('clock');
+  if(c){c.textContent=fmt(left);c.className='clock'+(left<300?' low':'')}
+  if(left<=0)finish(true);
+}
+function askSubmit(){
+  if(Date.now()>=winClose()){finish(true);return}
+  const left=TOTAL-answered();
+  const t=left>0?'You still have '+left+' unanswered question'+(left===1?'':'s')+'. Submit anyway?':'Submit your exam now?';
+  if(confirm(t))finish(false);
+}
+/* ---------- results ---------- */
+function waText(st){
+  const parts=MODS.map((m,mi)=>m.t+' '+(st.by[mi]||0)+'/'+modQs(mi).length).join(', ');
+  const sc=Math.round(st.raw*800/TOTAL);
+  return ['EST — Reading & Writing','Name: '+st.name,'إجابات صحيحة: '+st.raw+' من '+TOTAL,'درجة تقريبية للتدريب: '+sc+' من 800 (مش درجة EST الرسمية)',parts,
+    'Device: '+(st.dev||DEV),'Left the exam page: '+(st.leaves||0)+' time(s)'].join('\n');
+}
+function waURL(st){return 'https://wa.me/201142784253?text='+encodeURIComponent(waText(st))}
+function finish(auto){
+  if(!S||S.done)return;
+  S.done=true;S.auto=!!auto;S.finished=Date.now();
+  let raw=0;const by={};
+  MODS.forEach((m,mi)=>by[mi]=0);
+  ALL.forEach(q=>{if(S.ans[q.uid]===q.ans){raw++;by[q.mod]++}});
+  S.raw=raw;S.by=by;save();
+  if(window.__timer){clearInterval(window.__timer);window.__timer=null}
+  window.scrollTo(0,0);results(S);
+  setTimeout(()=>{try{window.location.href=waURL(S)}catch(e){}},900);
+}
+function results(st){
+  const bars=MODS.map((m,mi)=>{
+    const got=st.by[mi]||0,tot=modQs(mi).length,pct=tot?Math.round(got/tot*100):0;
+    return '<div class="bar"><div class="lb">'+esc(m.t)+'</div><div class="tr"><div class="fl" style="width:'+pct+'%"></div></div><div class="vl">'+got+'/'+tot+'</div></div>';
+  }).join('');
+  let revs='';
+  MODS.forEach((m,mi)=>{
+    revs+='<div class="mapsec" style="margin-top:14px">'+esc(m.t)+'</div>'+modQs(mi).map(q=>{
+      const a=st.ans[q.uid],ok=a===q.ans;
+      const sa=a===undefined?'No answer':('ABCD'[a]+') '+q.c[a]);
+      const ca='ABCD'[q.ans]+') '+q.c[q.ans];
+      return '<div class="rev '+(ok?'ok':'no')+'"><div class="st">'+(ok?'✓':'✗')+'</div><div class="bd">'+
+        '<div><b>'+q.n+'.</b> '+esc(String(q.stem).replace(/\{\{[^|{}]*\|(\d+)\}\}/g,'').replace(/\.{4,}/g,' ______ ')).slice(0,240)+'</div>'+
+        '<div class="a">Your answer: <b>'+esc(sa)+'</b><br>Correct answer: <b>'+esc(ca)+'</b></div></div></div>';
+    }).join('');
+  });
+  const sc800=Math.round(st.raw*800/TOTAL);
+  app.innerHTML='<div class="wrap">'+head('EST — Reading & Writing')+
+  '<div class="card"><div class="score"><div class="big">'+st.raw+'<span class="den">/'+TOTAL+'</span></div>'+
+  '<div class="of">إجابات صحيحة من '+TOTAL+' · correct answers</div>'+
+  '<div class="ar" dir="rtl">درجة تقريبية للتدريب: <b>'+sc800+'</b> من 800</div>'+
+  '<div class="apx" dir="rtl">مش درجة EST الرسمية</div></div><div class="bars">'+bars+'</div>'+
+  '<div class="note"><b>WhatsApp is opening with your result.</b> Press send there so Mr. Salah Boraie receives it. If it did not open, use the button below.</div>'+
+  '<p class="muted" style="margin:10px 0 0">Times you left the exam page: <b>'+(st.leaves||0)+'</b>'+((st.leaves||0)>0?' — this is included in the result you send.':'')+'</p>'+
+  '<div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div></div>'+
+  '<div class="card"><details><summary>Show the correct answers ('+TOTAL+' questions)</summary><div style="margin-top:8px">'+revs+'</div></details>'+
+  '<p class="muted" style="margin:10px 0 0">'+(st.auto?'Your time finished, so the exam was submitted automatically.':'Submitted')+' '+new Date(st.finished).toLocaleString()+'</p></div></div>';
+  document.getElementById('wa').onclick=()=>{window.location.href=waURL(st)};
+}
+/* ---------- boot ---------- */
+document.addEventListener('visibilitychange',markAway);
+document.addEventListener('fullscreenchange',()=>{if(document.fullscreenElement)FSREQ=true;markAway()});
+window.addEventListener('focus',markAway);
+window.addEventListener('blur',()=>setTimeout(markAway,50));
+['copy','cut','paste','contextmenu','selectstart','dragstart'].forEach(ev=>document.addEventListener(ev,e=>{if(S&&!S.done){e.preventDefault();toast('Copying and pasting are not allowed in this exam.')}}));
+(async function boot(){
+  if(DATA.preview){S={v:1,name:'Preview Student',ans:{'0_1':0,'0_2':1,'1_14':2},started:Date.now(),ends:Date.now()+MIN*60000,done:false,dev:DEV,leaves:0};examScreen();if(DATA.previewAt){const el=document.getElementById('q'+DATA.previewAt);if(el)el.scrollIntoView({block:'start'})}return}
+  if(!READY){notReady();return}
+  const recs=[lsGet(),ckGet(),await idbGet()].filter(Boolean);
+  if(!recs.length){
+    if(Date.now()>=winClose())closedScreen();
+    else if(Date.now()<winOpen())waitingScreen();
+    else startScreen();
+    return}
+  recs.sort((a,b)=>(a.started||0)-(b.started||0));
+  const base={v:1,name:'',ans:{},started:0,ends:0,done:false};
+  recs.forEach(r=>{
+    if(r.name&&!base.name)base.name=r.name;
+    if(r.started&&(!base.started||r.started<base.started))base.started=r.started;
+    if(r.ans&&Object.keys(r.ans).length>Object.keys(base.ans).length)base.ans=r.ans;
+    if(r.done)base.done=true;
+    if(typeof r.raw==='number')base.raw=r.raw;
+    if(r.by)base.by=r.by;
+    if(r.finished)base.finished=r.finished;
+    if(r.auto)base.auto=r.auto;
+    if(r.dev)base.dev=r.dev;
+  });
+  if(!base.dev)base.dev=DEV;
+  if(!base.ends)base.ends=(base.started||Date.now())+MIN*60000;
+  S=base;
+  if(S.done)return (typeof S.raw==='number')?results(S):alreadyTaken();
+  if(S.name&&S.started)return examScreen();
+  if(Date.now()>=winClose())return closedScreen();
+  if(Date.now()<winOpen())return waitingScreen();
+  startScreen();
+})();
+</script>
+</body>
+</html>
