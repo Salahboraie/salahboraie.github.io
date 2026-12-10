@@ -193,7 +193,7 @@ async function loadWin(){
   try{
     const ctl=(typeof AbortController!=='undefined')?new AbortController():null;
     const to=setTimeout(function(){try{if(ctl)ctl.abort()}catch(e){}},2500);
-    const r=await fetch('window.json?x='+Date.now(),{cache:'no-store',signal:ctl?ctl.signal:undefined});
+    const r=await fetch('nowindow.json?x='+Date.now(),{cache:'no-store',signal:ctl?ctl.signal:undefined});
     clearTimeout(to);
     if(r.ok){const j=await r.json();
       if(j&&j.open&&j.close){WIN={open:j.open,close:j.close}}}
