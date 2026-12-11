@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ربط شيت الدرجات — Mr. Salah Boraie</title>
+<style>
+:root{--maroon:#6d1b26;--ink:#1d1d1f;--muted:#6b6b70;--line:#e3e3e6;--bg:#eef1f2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+.brand{background:var(--maroon);color:#fff;border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.brand b{font-size:15px}
+.card{background:#fff;border-radius:14px;padding:18px;margin-top:14px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+h1{font-size:20px;margin:0 0 6px}
+h2{font-size:16px;margin:22px 0 6px}
+p{margin:8px 0}
+.lead{color:var(--muted);font-size:14px}
+.step{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.step:first-of-type{border-top:0;padding-top:0;margin-top:6px}
+.n{display:inline-block;background:var(--maroon);color:#fff;width:26px;height:26px;border-radius:50%;text-align:center;line-height:26px;font-size:14px;font-weight:700;margin-inline-end:8px}
+code,kbd{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:#f3f3f5;padding:2px 6px;border-radius:6px;direction:ltr;display:inline-block}
+pre{direction:ltr;text-align:left;background:#1f1f22;color:#e9e9ec;padding:14px;border-radius:10px;overflow:auto;font-size:12px;line-height:1.55;max-height:320px}
+button{font:inherit;font-weight:700;background:var(--maroon);color:#fff;border:0;border-radius:10px;padding:11px 16px;margin-top:10px;cursor:pointer}
+button.ghost{background:#fff;color:var(--maroon);border:1px solid var(--maroon)}
+.hint{background:#fff8e6;border:1px solid #f0dca8;border-radius:10px;padding:10px 12px;font-size:14px;margin-top:12px}
+.ok{color:#1a7f37;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><b>Mr. Salah Boraie</b><span>ربط شيت الدرجات</span></div>
+
+  <div class="card">
+    <h1>ربط شيت الدرجات</h1>
+    <p class="lead">بعد الخطوة دي مرة واحدة، كل طالب يسلّم امتحان أونلاين تتسجل درجته لوحدها في شيت جوجل اللي في حسابك: الاسم، الدرجة، درجة كل جزء، ووقت التسليم. الطالب مش بيعمل أي حاجة.</p>
+    <div class="hint">الخطوة على الكمبيوتر، حوالي 5 دقايق. محتاجة حساب جوجل بتاعك.</div>
+
+    <div class="step"><h2><span class="n">1</span>افتح شيت جديد</h2>
+      <p>من الكمبيوتر افتح <code>sheets.new</code> وسمّي الملف: <b>نتايج الامتحانات</b>.</p>
+    </div>
+
+    <div class="step"><h2><span class="n">2</span>افتح Apps Script</h2>
+      <p>من القائمة اللي فوق في الشيت: <b>Extensions</b> ← <b>Apps Script</b>. هيفتح صفحة فيها كود صغير.</p>
+    </div>
+
+    <div class="step"><h2><span class="n">3</span>الصق الكود</h2>
+      <p>امسح الكود اللي موجود كله (Ctrl+A ثم Delete)، وبعدين الصق الكود ده مكانه:</p>
+      <pre id="code">var KEY = &#x27;wk-sb-2f7d91c4&#x27;;
+
+function doGet(e) {
+  var p = e.parameter || {};
+  if (p.d) {
+    var res = write(JSON.parse(p.d), p.k);
+    return out(p.cb, res);
+  }
+  return ContentService.createTextOutput(&#x27;ok&#x27;);
+}
+
+function doPost(e) {
+  var p = e.parameter || {};
+  var d = {};
+  try { d = JSON.parse((e.postData &amp;&amp; e.postData.contents) || &#x27;{}&#x27;); } catch (err) {}
+  return ContentService.createTextOutput(JSON.stringify(write(d, p.k)))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function out(cb, res) {
+  var body = JSON.stringify(res);
+  if (cb) return ContentService.createTextOutput(cb + &#x27;(&#x27; + body + &#x27;)&#x27;)
+    .setMimeType(ContentService.MimeType.JAVASCRIPT);
+  return ContentService.createTextOutput(body).setMimeType(ContentService.MimeType.JSON);
+}
+
+function write(d, k) {
+  if (k !== KEY) return { ok: false, err: &#x27;key&#x27; };
+  if (!d || !d.sid) return { ok: false, err: &#x27;data&#x27; };
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  ss.setSpreadsheetTimeZone(&#x27;Africa/Cairo&#x27;);
+  var sh = ss.getSheetByName(&#x27;Scores&#x27;);
+  if (!sh) sh = ss.insertSheet(&#x27;Scores&#x27;);
+  var lock = LockService.getScriptLock();
+  try { lock.waitLock(20000); } catch (err) { return { ok: false, err: &#x27;busy&#x27; }; }
+  try {
+    if (sh.getLastRow() === 0) {
+      sh.appendRow([&#x27;Time&#x27;,&#x27;Exam&#x27;,&#x27;Status&#x27;,&#x27;Student&#x27;,&#x27;Score&#x27;,&#x27;Total&#x27;,&#x27;A&#x27;,&#x27;B&#x27;,&#x27;C&#x27;,&#x27;Left page&#x27;,&#x27;Started&#x27;,&#x27;Finished&#x27;,&#x27;SID&#x27;]);
+      sh.setFrozenRows(1);
+    }
+    var n = sh.getLastRow();
+    if (n &gt; 1) {
+      var rows = sh.getRange(2, 1, n - 1, 13).getValues();
+      for (var i = rows.length - 1; i &gt;= 0; i--) {
+        if (String(rows[i][12]) === String(d.sid) &amp;&amp; String(rows[i][2]) === String(d.status || &#x27;&#x27;)) {
+          return { ok: true, dup: true };
+        }
+      }
+    }
+    sh.appendRow([new Date(), d.exam || &#x27;&#x27;, d.status || &#x27;&#x27;, d.name || &#x27;&#x27;,
+      (d.raw === undefined ? &#x27;&#x27; : d.raw), (d.total || &#x27;&#x27;),
+      (d.a === undefined ? &#x27;&#x27; : d.a), (d.b === undefined ? &#x27;&#x27; : d.b), (d.c === undefined ? &#x27;&#x27; : d.c),
+      (d.leaves === undefined ? &#x27;&#x27; : d.leaves),
+      (d.started ? new Date(d.started) : &#x27;&#x27;), (d.finished ? new Date(d.finished) : &#x27;&#x27;), String(d.sid)]);
+    return { ok: true, row: sh.getLastRow() };
+  } finally { try { lock.releaseLock(); } catch (err) {} }
+}</pre>
+      <button onclick="copyCode()">انسخ الكود</button>
+      <p class="hint" style="margin-top:10px">بعد اللصق اضغط <b>Ctrl+S</b> للحفظ.</p>
+    </div>
+
+    <div class="step"><h2><span class="n">4</span>اعمل Deploy</h2>
+      <p>اضغط <b>Deploy</b> ← <b>New deployment</b> ← من علامة الترس ⚙️ اختار <b>Web app</b>.</p>
+      <p>في الخانتين:</p>
+      <p>• <b>Execute as</b>: <b>Me</b><br>• <b>Who has access</b>: <b>Anyone</b></p>
+      <p>اضغط <b>Deploy</b>، وبعدين <b>Authorize access</b> واختار حسابك، ولو ظهرت شاشة تحذير اضغط <b>Advanced</b> ← <b>Go to project (unsafe)</b> ← <b>Allow</b>.</p>
+    </div>
+
+    <div class="step"><h2><span class="n">5</span>ابعت الرابط</h2>
+      <p>هيظهرلك <b>Web app URL</b> شكله بيبدأ بـ <code>https://script.google.com/macros/s/</code>. انسخه وابعته لـ Instinct على واتساب، وخلاص.</p>
+      <div class="hint">الرابط ده خاص بالكتابة بس — محدش يقدر يقرأ منه الدرجات. القراءة بتحصل من الشيت نفسه في حسابك.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>إيه اللي هيحصل بعد كده</h2>
+    <p>Instinct هيحط الرابط في صفحات الامتحانات. من اللحظة دي، أي طالب يبدأ أو يسلّم امتحان أونلاين، الصف بتاعه يتكتب في الشيت لوحده، وInstinct تبعتلك الدرجة على واتساب أول ما تسجل.</p>
+    <p class="muted">لو الكود اتغير أو الرابط اتشال، التسجيل بيقف ويفضل الطالب يشوف درجته ويبعتها لك بزرار واتساب زي الأول.</p>
+  </div>
+</div>
+<script>
+function copyCode(){
+  var t=document.getElementById('code').textContent;
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){alert('تم النسخ')}).catch(function(){alert('اضغط مطول على الكود وانسخه')})}
+  else{alert('اضغط مطول على الكود وانسخه')}
+}
+</script>
+</body>
+</html>
