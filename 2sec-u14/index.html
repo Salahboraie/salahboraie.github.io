@@ -159,7 +159,7 @@ async function loadWin(){
   }catch(e){}
   if(WIN)CLOSE=Date.parse(WIN.close);
   try{
-    if(!S||!S.started)route();
+    if(BOOTED)route();
   }catch(e){}
 }
 const ITEMS=DATA.items;
@@ -224,13 +224,16 @@ function sendFinish(payload){
     setLogStat(queued?'unconfirmed':'fail');
   }).catch(function(){setLogStat('fail')});
 }
-let S=null;
+let S=null,BOOTED=false;
 const DEV=(()=>{try{const s=[navigator.userAgent,screen.width+'x'+screen.height,Intl.DateTimeFormat().resolvedOptions().timeZone,navigator.language].join('|');let h=0;for(let i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0}return (h>>>0).toString(36)}catch(e){return 'x'}})();
 function lsGet(){try{const r=JSON.parse(localStorage.getItem(WKEY));return r&&r.v===1?r:null}catch(e){return null}}
 function ckGet(){try{const m=document.cookie.match(new RegExp('(?:^|;\\s*)'+CK+'=([^;]*)'));if(!m)return null;const o=JSON.parse(decodeURIComponent(m[1]));return o&&o.s?{v:1,name:o.n,started:o.s,ends:o.e,done:!!o.d,raw:o.r,dev:o.v}:null}catch(e){return null}}
 function ckPut(){try{const o={s:S.started,e:S.ends,d:S.done?1:0,r:S.raw,n:S.name,v:S.dev};document.cookie=CK+'='+encodeURIComponent(JSON.stringify(o))+';max-age=31536000;path='+CPATH+';SameSite=Lax'}catch(e){}}
 function idb(){return new Promise((res,rej)=>{try{const r=indexedDB.open(DBN,1);r.onupgradeneeded=()=>{try{r.result.createObjectStore('rec')}catch(e){}};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
-function idbGet(){return idb().then(db=>new Promise((res,rej)=>{try{const g=db.transaction('rec','readonly').objectStore('rec').get('attempt');g.onsuccess=()=>res(g.result||null);g.onerror=()=>rej(g.error)}catch(e){rej(e)}})).catch(()=>null)}
+function idbGet(){
+  const p=idb().then(db=>new Promise((res,rej)=>{try{const g=db.transaction('rec','readonly').objectStore('rec').get('attempt');g.onsuccess=()=>res(g.result||null);g.onerror=()=>rej(g.error)}catch(e){rej(e)}})).catch(()=>null);
+  return Promise.race([p,new Promise(res=>setTimeout(()=>res(null),2500))]);
+}
 function idbPut(o){idb().then(db=>{try{db.transaction('rec','readwrite').objectStore('rec').put(o,'attempt')}catch(e){}}).catch(()=>{})}
 function save(){try{localStorage.setItem(WKEY,JSON.stringify(S))}catch(e){}ckPut();idbPut(S)}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
@@ -510,6 +513,7 @@ function results(st){
   if(!base.dev)base.dev=DEV;
   if(!base.ends)base.ends=(base.started||Date.now())+DATA.minutes*60000;
   S=base;
+  BOOTED=true;
   route();
 })();
 </script>
