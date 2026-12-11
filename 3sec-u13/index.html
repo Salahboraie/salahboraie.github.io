@@ -216,7 +216,7 @@ const QN=MC+(WR?1:0);
 const MARKS=MC+(WR?WR.marks:0);
 const SECS=DATA.sections;
 const EXAM=DATA.exam||document.title;
-const LOG=((DATA.log||'').trim()||'https://ntfy.sh/sb-exam-7d3f9a2c5e1b8460'); /* Google Apps Script web app URL for the score sheet */
+const LOG=(DATA.log||'').trim(); /* Google Apps Script web app URL for the score sheet */
 let logSeq=0,lastFinish=null;
 function logRow(payload){
   return new Promise(function(resolve){
