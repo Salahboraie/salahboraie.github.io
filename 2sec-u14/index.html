@@ -159,12 +159,7 @@ async function loadWin(){
   }catch(e){}
   if(WIN)CLOSE=Date.parse(WIN.close);
   try{
-    if(!S||!S.started){
-      const now=Date.now();
-      if(now>=winClose())closedScreen();
-      else if(now<winOpen())waitingScreen();
-      else startScreen();
-    }
+    if(!S||!S.started)route();
   }catch(e){}
 }
 const ITEMS=DATA.items;
@@ -251,15 +246,26 @@ function alreadyTaken(){
     <div class="card"><h2>You have already taken this exam on this device</h2>
     <p>This exam can be taken once. If you think something went wrong, contact Mr. Salah Boraie.</p></div></div>`;
 }
-function closedScreen(){
+function inProgress(){return !!(S&&S.started&&!S.done)}
+function route(){
+  const now=Date.now();
+  if(S&&S.done)return (typeof S.raw==='number')?results(S):alreadyTaken();
+  if(inProgress())return examScreen();
+  if(now>=winClose())return closedScreen();
+  if(now<winOpen())return waitingScreen();
+  return startScreen();
+}
+function closedScreen(refused){
+  const w=winTxt()||{};
   app.innerHTML=`
   <div class="wrap">
     <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Exam · Units 1-4</span></div>
     <div class="card">
-      <h2>This exam is closed now</h2>
-      <p>The exam opens on <b>${esc((winTxt()||{}).o||'')}</b> and closes at <b>${esc((winTxt()||{}).c||'')}</b> (Cairo time). Outside that window no paper can be started.</p>
-      <p class="ar muted">الامتحان مقفول دلوقتي. بيفتح يوم ${esc((winTxt()||{}).o||'')} بتوقيت القاهرة ويقفل ${esc((winTxt()||{}).c||'')}.</p>
-      <p class="muted">If you started your paper inside the open day, open the same link again to continue with the time you have left.</p>
+      <h2>${refused?'The exam is closed: you cannot start now':'This exam is closed now'}</h2>
+      ${refused?'<p><b>Your paper was not started.</b> A paper can only be started inside the exam day, and that time is over.</p>':''}
+      <p>The exam opened on <b>${esc(w.o||'')}</b> and closed at <b>${esc(w.c||'')}</b> (Cairo time). After the closing time no new paper can be started.</p>
+      <p class="ar muted">الامتحان مقفول دلوقتي. بيفتح يوم ${esc(w.o||'')} بتوقيت القاهرة ويقفل ${esc(w.c||'')}. مش ممكن تبدأ ورقة جديدة بعد ميعاد القفل.</p>
+      <p class="muted">If you started your paper before the closing time, open the same link again: you keep the full ${DATA.minutes/60} hour${DATA.minutes===60?'':'s'} from the moment you started, even if it runs after midnight.</p>
     </div>
   </div>`;
 }
@@ -299,10 +305,10 @@ function startScreen(){
     </div>
   </div>`;
   document.getElementById('go').onclick=()=>{
-    if(Date.now()>=CLOSE){closedScreen();return}
+    if(Date.now()>=winClose()){closedScreen(true);return}
     const el=document.getElementById('nm'),nm=el.value.trim();
     if(nm.length<3){el.style.borderColor='#b3261e';el.focus();return}
-    S={v:1,name:nm,ans:{},write:'',started:Date.now(),ends:Math.min(Date.now()+DATA.minutes*60000,CLOSE),done:false,dev:DEV,leaves:0};
+    S={v:1,name:nm,ans:{},write:'',started:Date.now(),ends:Date.now()+DATA.minutes*60000,done:false,dev:DEV,leaves:0};
     save();fsAsk();examScreen();window.scrollTo(0,0);
     logRow({t:'start',status:'started',exam:EXAM,sid:S.started+'|'+S.name,name:S.name,started:S.started,device:S.dev});
   };
@@ -396,7 +402,6 @@ function tick(){
   if(left<=0)finish(true);
 }
 function askSubmit(){
-  if(Date.now()>=winClose()){finish(true);return}
   const left=QN-answeredCount();
   const t=left>0?'You still have '+left+' unanswered question'+(left===1?'':'s')+'. Submit anyway?':'Submit your exam now?';
   if(confirm(t))finish(false);
@@ -486,9 +491,7 @@ function results(st){
   loadWin();
   const recs=[lsGet(),ckGet(),await idbGet()].filter(Boolean);
   if(!recs.length){
-    if(Date.now()>=winClose())closedScreen();
-    else if(Date.now()<winOpen())waitingScreen();
-    else startScreen();
+    route();
     return}
   recs.sort((a,b)=>(a.started||0)-(b.started||0));
   const base={v:1,name:'',ans:{},started:0,ends:0,done:false};
@@ -507,12 +510,9 @@ function results(st){
   if(!base.dev)base.dev=DEV;
   if(!base.ends)base.ends=(base.started||Date.now())+DATA.minutes*60000;
   S=base;
-  if(S.done)return (typeof S.raw==='number')?results(S):alreadyTaken();
-  if(S.name&&S.started)return examScreen();
-  if(Date.now()>=winClose())return closedScreen();
-  if(Date.now()<winOpen())return waitingScreen();
-  startScreen();
+  route();
 })();
 </script>
 </body>
 </html>
+
