@@ -283,7 +283,7 @@ function waitingScreen(){
       <h2 style="margin-top:18px">The exam is not open yet</h2>
       <p>It opens on <b>${esc(w.o)}</b> and closes at <b>${esc(w.c)}</b> (Cairo time).</p>
       <p class="ar">الامتحان هيفتح يوم <b>${esc(w.o)}</b> بتوقيت القاهرة، ويقفل <b>${esc(w.c)}</b>. افتح اللينك في الميعاد وهتلاقي زرار البدء.</p>
-      <p class="muted">When you start inside that day you get the full 1.5 hours.</p>
+      <p class="muted">When you start inside that day you get the full ${DATA.minutes/60} hour${DATA.minutes===60?'':'s'}.</p>
     </div>
   </div>`;
 }
