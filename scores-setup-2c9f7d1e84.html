@@ -34,11 +34,12 @@ button.ghost{background:#fff;color:var(--maroon);border:1px solid var(--maroon)}
 
   <div class="card">
     <h1>ربط شيت الدرجات</h1>
-    <p class="lead">بعد الخطوة دي مرة واحدة، كل طالب يسلّم امتحان أونلاين تتسجل درجته لوحدها في شيت جوجل اللي في حسابك: الاسم، الدرجة، درجة كل جزء، ووقت التسليم. الطالب مش بيعمل أي حاجة.</p>
-    <div class="hint">الخطوة على الكمبيوتر، حوالي 5 دقايق. محتاجة حساب جوجل بتاعك.</div>
+    <p class="lead">بعد الخطوة دي مرة واحدة، كل طالب يسلّم امتحان أونلاين تتسجل درجته في شيت جوجل اللي في حسابك: الاسم، الدرجة، درجة كل جزء، ووقت التسليم. الطالب مش بيعمل أي حاجة.</p>
+    <div class="hint">الخطوة على الكمبيوتر، حوالي 5 دقايق، ومحتاجة حساب جوجل بتاعك.</div>
 
     <div class="step"><h2><span class="n">1</span>افتح شيت جديد</h2>
       <p>من الكمبيوتر افتح <code>sheets.new</code> وسمّي الملف: <b>نتايج الامتحانات</b>.</p>
+      <p class="hint">سيب الشيت خاص بيك. متعملهوش مشاركة ومتشيلش عنه الخصوصية: السكربت بيكتب فيه باسمك، ومحدش تاني بيحتاج يفتحه.</p>
     </div>
 
     <div class="step"><h2><span class="n">2</span>افتح Apps Script</h2>
@@ -47,62 +48,134 @@ button.ghost{background:#fff;color:var(--maroon);border:1px solid var(--maroon)}
 
     <div class="step"><h2><span class="n">3</span>الصق الكود</h2>
       <p>امسح الكود اللي موجود كله (Ctrl+A ثم Delete)، وبعدين الصق الكود ده مكانه:</p>
-      <pre id="code">var KEY = &#x27;wk-sb-2f7d91c4&#x27;;
+      <pre id="code">/**
+ * Exam score receiver.
+ * One row per submission in this spreadsheet. Nothing is read from the URL.
+ * The sheet stays private to its owner; this script writes to it as the owner.
+ */
+var MAX_BODY = 4000;
+var STATUSES = [&#x27;started&#x27;, &#x27;finished&#x27;, &#x27;closed-auto&#x27;];
+var SHEET = &#x27;Scores&#x27;;
+var HEAD = [&#x27;Time&#x27;, &#x27;Exam&#x27;, &#x27;Status&#x27;, &#x27;Student&#x27;, &#x27;Score&#x27;, &#x27;Total&#x27;, &#x27;A&#x27;, &#x27;B&#x27;, &#x27;C&#x27;,
+            &#x27;Left page&#x27;, &#x27;Started&#x27;, &#x27;Finished&#x27;, &#x27;Source&#x27;, &#x27;Verified&#x27;, &#x27;SID&#x27;];
 
 function doGet(e) {
-  var p = e.parameter || {};
-  if (p.d) {
-    var res = write(JSON.parse(p.d), p.k);
-    return out(p.cb, res);
-  }
+  // Deliberately no data in the query string and nothing readable here.
   return ContentService.createTextOutput(&#x27;ok&#x27;);
 }
 
 function doPost(e) {
-  var p = e.parameter || {};
-  var d = {};
-  try { d = JSON.parse((e.postData &amp;&amp; e.postData.contents) || &#x27;{}&#x27;); } catch (err) {}
-  return ContentService.createTextOutput(JSON.stringify(write(d, p.k)))
+  var body = (e &amp;&amp; e.postData &amp;&amp; e.postData.contents) || &#x27;&#x27;;
+  var res;
+  try { res = handle(body); } catch (err) { res = { ok: false, err: &#x27;server&#x27; }; }
+  return ContentService.createTextOutput(JSON.stringify(res))
     .setMimeType(ContentService.MimeType.JSON);
 }
 
-function out(cb, res) {
-  var body = JSON.stringify(res);
-  if (cb) return ContentService.createTextOutput(cb + &#x27;(&#x27; + body + &#x27;)&#x27;)
-    .setMimeType(ContentService.MimeType.JAVASCRIPT);
-  return ContentService.createTextOutput(body).setMimeType(ContentService.MimeType.JSON);
-}
+function handle(body) {
+  if (!body || body.length &gt; MAX_BODY) return { ok: false, err: &#x27;size&#x27; };
+  var d;
+  try { d = JSON.parse(body); } catch (err) { return { ok: false, err: &#x27;json&#x27; }; }
+  var row = clean(d);
+  if (!row) return { ok: false, err: &#x27;invalid&#x27; };
 
-function write(d, k) {
-  if (k !== KEY) return { ok: false, err: &#x27;key&#x27; };
-  if (!d || !d.sid) return { ok: false, err: &#x27;data&#x27; };
   var ss = SpreadsheetApp.getActiveSpreadsheet();
   ss.setSpreadsheetTimeZone(&#x27;Africa/Cairo&#x27;);
-  var sh = ss.getSheetByName(&#x27;Scores&#x27;);
-  if (!sh) sh = ss.insertSheet(&#x27;Scores&#x27;);
+  var sh = ss.getSheetByName(SHEET);
+  if (!sh) sh = ss.insertSheet(SHEET);
+
   var lock = LockService.getScriptLock();
   try { lock.waitLock(20000); } catch (err) { return { ok: false, err: &#x27;busy&#x27; }; }
   try {
     if (sh.getLastRow() === 0) {
-      sh.appendRow([&#x27;Time&#x27;,&#x27;Exam&#x27;,&#x27;Status&#x27;,&#x27;Student&#x27;,&#x27;Score&#x27;,&#x27;Total&#x27;,&#x27;A&#x27;,&#x27;B&#x27;,&#x27;C&#x27;,&#x27;Left page&#x27;,&#x27;Started&#x27;,&#x27;Finished&#x27;,&#x27;SID&#x27;]);
+      sh.appendRow(HEAD);
       sh.setFrozenRows(1);
     }
     var n = sh.getLastRow();
     if (n &gt; 1) {
-      var rows = sh.getRange(2, 1, n - 1, 13).getValues();
+      var rows = sh.getRange(2, 1, n - 1, HEAD.length).getValues();
       for (var i = rows.length - 1; i &gt;= 0; i--) {
-        if (String(rows[i][12]) === String(d.sid) &amp;&amp; String(rows[i][2]) === String(d.status || &#x27;&#x27;)) {
+        if (String(rows[i][14]) === row.sid &amp;&amp; String(rows[i][2]) === row.status) {
           return { ok: true, dup: true };
         }
       }
     }
-    sh.appendRow([new Date(), d.exam || &#x27;&#x27;, d.status || &#x27;&#x27;, d.name || &#x27;&#x27;,
-      (d.raw === undefined ? &#x27;&#x27; : d.raw), (d.total || &#x27;&#x27;),
-      (d.a === undefined ? &#x27;&#x27; : d.a), (d.b === undefined ? &#x27;&#x27; : d.b), (d.c === undefined ? &#x27;&#x27; : d.c),
-      (d.leaves === undefined ? &#x27;&#x27; : d.leaves),
-      (d.started ? new Date(d.started) : &#x27;&#x27;), (d.finished ? new Date(d.finished) : &#x27;&#x27;), String(d.sid)]);
+    sh.appendRow([new Date(), row.exam, row.status, row.name, row.score, row.total,
+      row.a, row.b, row.c, row.leaves, row.started, row.finished, &#x27;browser&#x27;, &#x27;no&#x27;, row.sid]);
     return { ok: true, row: sh.getLastRow() };
-  } finally { try { lock.releaseLock(); } catch (err) {} }
+  } finally {
+    try { lock.releaseLock(); } catch (err) {}
+  }
+}
+
+/** Returns a validated row object, or null. Nothing unvalidated reaches the sheet. */
+function clean(d) {
+  if (!d || typeof d !== &#x27;object&#x27; || Array.isArray(d)) return null;
+
+  var name = text(d.name, 60);
+  if (!name || name.length &lt; 2) return null;
+
+  var exam = text(d.exam, 40);
+  if (!exam) return null;
+
+  var status = String(d.status || &#x27;&#x27;);
+  if (STATUSES.indexOf(status) &lt; 0) return null;
+
+  var total = &#x27;&#x27;, score = &#x27;&#x27;, a = &#x27;&#x27;, b = &#x27;&#x27;, c = &#x27;&#x27;;
+  if (status !== &#x27;started&#x27;) {
+    total = whole(d.total, 1, 300);
+    if (total === null) return null;
+    score = whole(d.raw, 0, total);
+    if (score === null) return null;
+    a = whole(d.a === undefined ? 0 : d.a, 0, total);
+    b = whole(d.b === undefined ? 0 : d.b, 0, total);
+    c = whole(d.c === undefined ? 0 : d.c, 0, total);
+    if (a === null || b === null || c === null) return null;
+    if (a + b + c !== score) return null;
+  }
+
+  var leaves = whole(d.leaves === undefined ? 0 : d.leaves, 0, 500);
+  if (leaves === null) return null;
+
+  var started = stamp(d.started);
+  var finished = stamp(d.finished);
+  if (started === null) return null;
+  if (status === &#x27;started&#x27;) {
+    finished = &#x27;&#x27;;
+  } else {
+    if (finished === null || finished &lt; started) return null;
+  }
+
+  var sid = String(d.sid || &#x27;&#x27;).replace(/[^A-Za-z0-9| ._-]/g, &#x27;&#x27;).slice(0, 80);
+  if (sid.length &lt; 3) return null;
+
+  return { name: name, exam: exam, status: status, score: score, total: total,
+           a: a, b: b, c: c, leaves: leaves, started: started, finished: finished, sid: sid };
+}
+
+/** Trimmed, single-line, length-capped text that cannot start a spreadsheet formula. */
+function text(v, max) {
+  if (typeof v !== &#x27;string&#x27;) return &#x27;&#x27;;
+  var s = v.replace(/[\u0000-\u001f\u007f]/g, &#x27; &#x27;).replace(/\s+/g, &#x27; &#x27;).trim();
+  s = s.replace(/^[=+\-@&#x27;\u200b\u200e\u200f]+/, &#x27;&#x27;).trim();
+  if (s.length &gt; max) s = s.slice(0, max).trim();
+  return s;
+}
+
+function whole(v, min, max) {
+  if (typeof v === &#x27;string&#x27;) { if (!/^\d{1,6}$/.test(v.trim())) return null; v = Number(v.trim()); }
+  if (typeof v !== &#x27;number&#x27; || !isFinite(v) || Math.floor(v) !== v) return null;
+  if (v &lt; min || v &gt; max) return null;
+  return v;
+}
+
+function stamp(v) {
+  if (typeof v === &#x27;string&#x27;) { if (!/^\d{10,16}$/.test(v.trim())) return null; v = Number(v.trim()); }
+  if (typeof v !== &#x27;number&#x27; || !isFinite(v)) return null;
+  var d = new Date(v);
+  var t = d.getTime();
+  if (!(t &gt; 1700000000000 &amp;&amp; t &lt; 2000000000000)) return null;
+  return d;
 }</pre>
       <button onclick="copyCode()">انسخ الكود</button>
       <p class="hint" style="margin-top:10px">بعد اللصق اضغط <b>Ctrl+S</b> للحفظ.</p>
@@ -110,21 +183,22 @@ function write(d, k) {
 
     <div class="step"><h2><span class="n">4</span>اعمل Deploy</h2>
       <p>اضغط <b>Deploy</b> ← <b>New deployment</b> ← من علامة الترس ⚙️ اختار <b>Web app</b>.</p>
-      <p>في الخانتين:</p>
       <p>• <b>Execute as</b>: <b>Me</b><br>• <b>Who has access</b>: <b>Anyone</b></p>
       <p>اضغط <b>Deploy</b>، وبعدين <b>Authorize access</b> واختار حسابك، ولو ظهرت شاشة تحذير اضغط <b>Advanced</b> ← <b>Go to project (unsafe)</b> ← <b>Allow</b>.</p>
+      <p class="hint">كلمة Anyone هنا معناها إن أي طالب يقدر <b>يبعت</b> نتيجته للسكربت. مش معناها إن حد يقدر يفتح الشيت أو يقراه: الشيت فضل خاص بيك، والرابط مش بيرجّع أي درجات.</p>
     </div>
 
     <div class="step"><h2><span class="n">5</span>ابعت الرابط</h2>
       <p>هيظهرلك <b>Web app URL</b> شكله بيبدأ بـ <code>https://script.google.com/macros/s/</code>. انسخه وابعته لـ Instinct على واتساب، وخلاص.</p>
-      <div class="hint">الرابط ده خاص بالكتابة بس — محدش يقدر يقرأ منه الدرجات. القراءة بتحصل من الشيت نفسه في حسابك.</div>
+      <p class="hint">الرابط ده للكتابة بس: مفيش أي بيانات أو أسماء أو درجات جواه، ولو حد فتحه مش هيلاقي غير كلمة ok.</p>
     </div>
   </div>
 
   <div class="card">
-    <h2>إيه اللي هيحصل بعد كده</h2>
-    <p>Instinct هيحط الرابط في صفحات الامتحانات. من اللحظة دي، أي طالب يبدأ أو يسلّم امتحان أونلاين، الصف بتاعه يتكتب في الشيت لوحده، وInstinct تبعتلك الدرجة على واتساب أول ما تسجل.</p>
-    <p class="muted">لو الكود اتغير أو الرابط اتشال، التسجيل بيقف ويفضل الطالب يشوف درجته ويبعتها لك بزرار واتساب زي الأول.</p>
+    <h2>إيه اللي بيتسجل في الشيت</h2>
+    <p>لكل طالب صف فيه: الوقت، الامتحان، الحالة (بدأ / سلّم / قفل بالوقت)، الاسم، الدرجة، الدرجة من كام، درجة كل جزء، عدد مرات خروجه من الصفحة، وقت البدء، وقت التسليم.</p>
+    <p>وفي عمودين مهمين: <b>Source</b> و<b>Verified</b>. الدرجة اللي بتيجي من متصفح الطالب بتتكتب <b>browser</b> و<b>no</b>، يعني درجة مُبلَّغة من المتصفح ومش موثقة. أي صف مش عدّى الفحص (اسم فاضي، درجة أكبر من عدد الأسئلة، أجزاء مش مطابقة للدرجة، وقت غلط) بيترفض ومايدخلش الشيت.</p>
+    <p class="muted">لو الرابط اتشال أو السكربت اتوقف، التسجيل بيقف، والطالب يفضل يشوف درجته ويبعتها لك بزرار واتساب زي الأول.</p>
   </div>
 </div>
 <script>
