@@ -145,7 +145,7 @@ function screenWait(note){
   var o=new Date(WIN.open),c=new Date(WIN.close);
   card('The exam is not open yet','<p>It opens on <b>'+en(o)+'</b> and closes at <b>'+en(c)+'</b> (Cairo time).</p>'
    +'<p class="ar">الامتحان هيفتح يوم <b>'+ar(o)+'</b> بتوقيت القاهرة، ويقفل <b>'+ar(c)+'</b>. افتح اللينك في الميعاد وهتلاقي زرار البدء.</p>'
-   +'<p class="muted">When you start inside that day you get the full 1.5 hours. To get all of it, start by 22:29.</p>'
+   +'<p class="muted">When you start inside that window you get the full 1.5 hours. To get all of it, start by 13:30 on 17 December.</p>'
    +(note?'<p class="muted">'+note+'</p>':''));
 }
 function screenClosed(){
@@ -350,7 +350,7 @@ function startScreen(){
       <label class="nm" for="nm">Your name</label>
       <input type="text" id="nm" placeholder="Write your full name" autocomplete="off">
       <div style="margin-top:14px"><button class="btn" id="go">Start the exam</button></div>
-      <p style="margin:12px 0 0;background:#fdf6e3;border:1px solid #e6dfc4;border-radius:10px;padding:10px 12px;font-size:14px;color:#6b5a2a"><b>Starting late?</b> The exam closes at 23:59. To get the full 1 hour 30 minutes, start by 22:29. If you start later, your paper ends at 23:59 and you get only the time that is left.</p>
+      <p style="margin:12px 0 0;background:#fdf6e3;border:1px solid #e6dfc4;border-radius:10px;padding:10px 12px;font-size:14px;color:#6b5a2a"><b>Starting late?</b> The exam closes at 15:00 on Thursday 17 December. To get the full 1 hour 30 minutes, start by 13:30 that day. If you start later, your paper ends at 15:00 and you get only the time that is left.</p>
       <p class="muted" style="margin:12px 0 0">The clock starts when you press Start and runs for ${DATA.minutes/60} hour${DATA.minutes===60?'':'s'}. Your score appears as soon as you submit. You can take this exam once on this device. It opens in full screen; leaving the page is recorded and shown with your result.</p>
     </div>
   </div>`;
