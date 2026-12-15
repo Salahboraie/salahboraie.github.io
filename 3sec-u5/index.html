@@ -479,7 +479,7 @@ function finish(auto){
        write:(WR?(S.write||''):''),marks:MARKS});
   if(window.__timer){clearInterval(window.__timer);window.__timer=null}
   window.scrollTo(0,0);results(S);
-  setTimeout(()=>{try{window.location.href=waURL(S)}catch(e){}},900);
+  /* no auto redirect to WhatsApp: the result is emailed automatically, and the button below still sends it */
 }
 function results(st){
   document.documentElement.classList.remove('exam');
@@ -511,7 +511,7 @@ function results(st){
           <button class="btn maroon" id="logretry" type="button">حاول تاني</button>
         </div>
       </div>
-      <div class="note"><b>WhatsApp is opening with your result.</b> Press send there so Mr. Salah Boraie receives it. If it did not open, use the button below.</div>
+      <div class="note"><b>Your result goes to Mr. Salah Boraie automatically.</b> You can also send it yourself with the button below.</div>
       <p class="muted" style="margin:10px 0 0">Times you left the exam page: <b>${st.leaves||0}</b>${(st.leaves||0)>0?' — this is included in the result you send.':''}</p>
       <div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>
     </div>
