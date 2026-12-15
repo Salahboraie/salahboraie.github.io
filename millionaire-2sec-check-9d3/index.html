@@ -248,7 +248,7 @@ function blockedScreen(){
      +'<div class="ar" style="font-size:16px;color:#f6c945;font-weight:700;margin-bottom:2px">من سيربح المليون؟</div>'
      +'<h2 style="margin:16px 0 6px">'+(notYet?'The game is not open yet':'This game is closed now')+'</h2>'
      +'<p>The game opens on <b>'+fmtWin((WIN||{}).open)+'</b> and closes at <b>'+fmtWin((WIN||{}).close)+'</b> (Cairo time).</p>'
-     +'<p class="ar muted">اللعبة '+(notYet?'هتفتح يوم':'كانت مفتوحة لحد')+' <b>'+fmtWin((WIN||{}).open)+'</b> وتقفل <b>'+fmtWin((WIN||{}).close)+'</b> بتوقيت القاهرة.</p>'
+     +'<p class="ar muted">'+(notYet?'اللعبة هتفتح يوم <b>'+fmtWin((WIN||{}).open)+'</b> وتقفل <b>'+fmtWin((WIN||{}).close)+'</b> بتوقيت القاهرة.':'اللعبة كانت مفتوحة من <b>'+fmtWin((WIN||{}).open)+'</b> لحد <b>'+fmtWin((WIN||{}).close)+'</b> بتوقيت القاهرة، ومقفولة دلوقتي.')+'</p>'
    +'</div></div>';
 }
 
