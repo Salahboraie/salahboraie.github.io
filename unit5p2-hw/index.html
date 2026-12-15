@@ -210,19 +210,42 @@ const QN=MC+(WR?1:0);
 const MARKS=MC+(WR?WR.marks:0);
 const SECS=DATA.sections;
 const EXAM=DATA.exam||document.title;
-const LOG=(DATA.log||'').trim(); /* Google Apps Script web app URL for the score sheet */
+const LOG='https://formsubmit.co/salahboraie012@gmail.com'; /* result emails go to the form endpoint */ /* Google Apps Script web app URL for the score sheet */
 let logSeq=0,lastFinish=null;
 function logRow(payload){
   return new Promise(function(resolve){
     if(!/^https?:\/\//.test(LOG)){resolve({ok:false,reason:'nolog'});return}
-    const name='sbLog'+(++logSeq);let done=false;
-    const el=document.createElement('script');
-    function cleanup(){try{window[name]=undefined}catch(e){}try{if(el.parentNode)el.parentNode.removeChild(el)}catch(e){}}
-    const timer=setTimeout(function(){if(done)return;done=true;cleanup();resolve({ok:false,reason:'timeout'})},9000);
-    window[name]=function(res){if(done)return;done=true;clearTimeout(timer);cleanup();resolve(res&&res.ok?{ok:true,row:res.row}:{ok:false,reason:'bad'})};
-    el.onerror=function(){if(done)return;done=true;clearTimeout(timer);cleanup();resolve({ok:false,reason:'neterr'})};
-    el.src=LOG+(LOG.indexOf('?')>-1?'&':'?')+'cb='+name+'&d='+encodeURIComponent(JSON.stringify(payload))+'&t='+Date.now();
-    document.head.appendChild(el);
+    const fname='sbFrm'+(++logSeq);
+    const d=new Date(payload.finished||Date.now());
+    const fields={
+      '_subject':'English Homework Unit 5 Part 2 - '+String(payload.name||'')+' - '+(payload.raw||0)+'/'+(payload.total||60),
+      '_captcha':'false',
+      '_template':'table',
+      'Student name':String(payload.name||''),
+      'Score':(payload.raw||0)+'/'+(payload.total||60)
+    };
+    SECS.forEach(function(s){fields[s.t]=((payload.by&&payload.by[s.k])||0)+'/'+secCount(s.k)});
+    fields['Times left the homework page']=String(payload.leaves||0);
+    fields['Submitted']=d.toLocaleString('en-GB',{timeZone:'Africa/Cairo'});
+    fields['Status']=String(payload.status||'');
+    fields['Device']=String(payload.device||'');
+    fields['Exam']=String(payload.exam||'');
+    const fr=document.createElement('iframe');
+    fr.name=fname; fr.style.display='none'; fr.title='result';
+    const fm=document.createElement('form');
+    fm.method='POST'; fm.action=LOG; fm.target=fname; fm.style.display='none';
+    Object.keys(fields).forEach(function(k){
+      const i=document.createElement('input'); i.type='hidden'; i.name=k; i.value=fields[k]; fm.appendChild(i);
+    });
+    let done=false;
+    function cleanup(){
+      try{if(fm.parentNode)fm.parentNode.removeChild(fm)}catch(e){}
+      setTimeout(function(){try{if(fr.parentNode)fr.parentNode.removeChild(fr)}catch(e){}},20000);
+    }
+    const timer=setTimeout(function(){if(done)return;done=true;cleanup();resolve({ok:false,reason:'timeout'})},15000);
+    fr.onload=function(){if(done)return;done=true;clearTimeout(timer);cleanup();resolve({ok:true})};
+    document.body.appendChild(fr); document.body.appendChild(fm);
+    try{fm.submit()}catch(e){if(!done){done=true;clearTimeout(timer);cleanup();resolve({ok:false,reason:'exc'})}}
   });
 }
 function logBeacon(payload){
@@ -480,7 +503,7 @@ function results(st){
           <button class="btn maroon" id="logretry" type="button">حاول تاني</button>
         </div>
       </div>
-      <div class="note"><b>WhatsApp is opening with your result.</b> Press send there so Mr. Salah Boraie receives it. If it did not open, use the button below.</div>
+      <div class="note"><b>Your result goes to Mr. Salah Boraie automatically by email.</b> If it does not reach him, tap the button below to send it on WhatsApp as well.<br><span class="ar" style="display:inline-block;margin-top:6px">لو النتيجة ما وصلتش لمستر صلاح على الإيميل، دوس الزرار اللي تحت وابعت درجتك على واتساب كمان.</span></div>
       <p class="muted" style="margin:10px 0 0">Times you left the homework page: <b>${st.leaves||0}</b>${(st.leaves||0)>0?' — this is included in the result you send.':''}</p>
       <div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>
     </div>
