@@ -346,7 +346,7 @@ function paintLeave(){
   let bar=document.getElementById('leavebar');
   if(away&&!S.done){
     if(!bar){bar=document.createElement('div');bar.id='leavebar';bar.className='leavebar';document.body.appendChild(bar)}
-    bar.innerHTML='<span>You left the homework page. Recorded: '+n+'. This is shown with your result.</span><button id="backfs">Back to the exam</button>';
+    bar.innerHTML='<span>You left the homework page. Recorded: '+n+'. This is shown with your result.</span><button id="backfs">Back to the homework</button>';
     document.getElementById('backfs').onclick=()=>{fsAsk();window.scrollTo(0,0);setTimeout(markAway,300)};
   } else if(bar){bar.remove()}
   const chip=document.getElementById('lv');
@@ -430,7 +430,7 @@ function waText(st){
   const parts=SECS.map(s=>s.k+' '+(st.by[s.k]||0)+'/'+secCount(s.k)).join(', ');
   const lines=['English Homework — '+EXAM,'Name: '+st.name,'Score: '+st.raw+'/'+MC+' ('+parts+')'+(WR?' + writing ('+WR.marks+' marks)':'')];
   if(WR&&st.write&&st.write.trim()){const w=st.write.trim();lines.push('Writing: '+(w.length>900?w.slice(0,900)+'…':w));}
-  lines.push('Device: '+(st.dev||DEV),'Left the exam page: '+(st.leaves||0)+' time(s)');
+  lines.push('Device: '+(st.dev||DEV),'Left the homework page: '+(st.leaves||0)+' time(s)');
   return lines.join('\n');
 }
 function waURL(st){
@@ -481,12 +481,12 @@ function results(st){
         </div>
       </div>
       <div class="note"><b>WhatsApp is opening with your result.</b> Press send there so Mr. Salah Boraie receives it. If it did not open, use the button below.</div>
-      <p class="muted" style="margin:10px 0 0">Times you left the exam page: <b>${st.leaves||0}</b>${(st.leaves||0)>0?' — this is included in the result you send.':''}</p>
+      <p class="muted" style="margin:10px 0 0">Times you left the homework page: <b>${st.leaves||0}</b>${(st.leaves||0)>0?' — this is included in the result you send.':''}</p>
       <div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>
     </div>
     <div class="card">
       <details><summary>Show the correct answers (${MC} questions)</summary><div style="margin-top:8px">${revs}</div></details>
-      <p class="muted" style="margin:10px 0 0">${st.auto?'Your time finished, so the exam was submitted automatically.':'Submitted'} ${new Date(st.finished).toLocaleString()}</p>
+      <p class="muted" style="margin:10px 0 0">${st.auto?'Your time finished, so the homework was submitted automatically.':'Submitted'} ${new Date(st.finished).toLocaleString()}</p>
     </div>
   </div>`;
   document.getElementById('wa').onclick=()=>{window.location.href=waURL(st)};
