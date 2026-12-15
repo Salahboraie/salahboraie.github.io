@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a1033">
+<title>Who Wants to Be a Millionaire? - Mr. Salah Boraie</title>
+<style>
+:root{
+  --navy:#070c26; --navy2:#111a4a; --gold:#f6c945; --gold2:#b98b12;
+  --ink:#f2f4ff; --muted:#9aa6d4; --green:#1f9d55; --red:#c62828;
+  --line:#2a356e; --card:#0d1440;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",Tahoma,sans-serif;
+  color:var(--ink); font-size:16px; line-height:1.5; min-height:100vh;
+  background:radial-gradient(120% 90% at 50% 0%,#1b2a6d 0%,#0b1140 45%,#04061a 100%) fixed;
+}
+.wrap{max-width:1000px;margin:0 auto;padding:12px 12px 30px}
+.ar{direction:rtl;text-align:right;font-family:"Noto Naskh Arabic",Tahoma,system-ui,sans-serif}
+.muted{color:var(--muted)}
+.gold{color:var(--gold)}
+.center{text-align:center}
+h1{font-size:clamp(22px,5vw,32px);margin:0 0 6px;line-height:1.2}
+h2{font-size:clamp(18px,4vw,22px);margin:0 0 10px}
+p{margin:0 0 10px}
+.card{background:linear-gradient(180deg,rgba(23,34,90,.92),rgba(9,14,44,.96));border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 12px 34px rgba(0,0,0,.35)}
+.brand{display:flex;align-items:center;gap:10px;margin:4px 0 14px;flex-wrap:wrap}
+.brand .bd{background:linear-gradient(180deg,#f6c945,#c9961a);color:#231a00;font-weight:800;font-size:13px;padding:6px 11px;border-radius:8px;letter-spacing:.02em}
+.brand .sub{color:var(--muted);font-size:12px}
+.title{font-size:clamp(24px,6.4vw,40px);font-weight:900;letter-spacing:.01em;margin:2px 0 2px;
+  background:linear-gradient(180deg,#fff6cf,#f6c945 55%,#b98b12);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{color:var(--muted);font-size:14px;margin-bottom:14px}
+label.nm{display:block;font-weight:700;margin:16px 0 6px;font-size:14px;letter-spacing:.02em}
+input[type=text]{width:100%;padding:14px;border-radius:12px;border:2px solid var(--line);background:#070c26;color:#fff;font-size:17px;font-family:inherit}
+input[type=text]:focus{outline:none;border-color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:14px 18px;font-size:16px;font-weight:800;font-family:inherit;cursor:pointer;
+  background:linear-gradient(180deg,#f6c945,#c9961a);color:#231a00;width:100%}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn.small{padding:10px 14px;font-size:14px;width:auto}
+.err{color:#ff8f8f;font-size:14px;margin-top:8px;min-height:18px}
+.rules{list-style:none;padding:0;margin:14px 0 0}
+.rules li{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed rgba(154,166,212,.22);font-size:14px}
+.rules li:last-child{border-bottom:0}
+.rules .n{flex:0 0 22px;height:22px;border-radius:50%;background:rgba(246,201,69,.16);color:var(--gold);font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.who{font-size:12px;color:var(--muted)}
+.who b{display:block;font-size:15px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:52vw}
+.pill{background:rgba(246,201,69,.14);border:1px solid rgba(246,201,69,.45);color:var(--gold);font-weight:800;font-size:13px;padding:7px 12px;border-radius:999px;white-space:nowrap}
+.stage{display:grid;grid-template-columns:1fr 236px;gap:14px;align-items:start}
+@media(max-width:800px){.stage{grid-template-columns:1fr}}
+.qcard{position:relative}
+.qmeta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}
+.qmeta .tag{color:var(--gold)}
+.timerbar{height:8px;border-radius:99px;background:rgba(255,255,255,.10);overflow:hidden;margin-bottom:14px}
+.timerbar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#f6c945,#ffe98a);transition:width .95s linear}
+.timerbar.low i{background:linear-gradient(90deg,#c62828,#ff6b6b)}
+.qtext{font-size:clamp(17px,4.4vw,23px);font-weight:700;line-height:1.45;margin:0 0 16px}
+.opts{display:grid;gap:9px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font-family:inherit;font-size:clamp(15px,3.9vw,18px);line-height:1.3;font-weight:600;
+  padding:12px 14px;border-radius:12px;border:2px solid #33408a;cursor:pointer;color:var(--ink);
+  background:linear-gradient(180deg,#141d55,#0b1136)}
+.opt .let{flex:0 0 30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;
+  background:rgba(246,201,69,.14);color:var(--gold);border:1px solid rgba(246,201,69,.5)}
+.opt:hover:not(:disabled){border-color:var(--gold)}
+.opt.on{border-color:var(--gold);background:linear-gradient(180deg,#3a2f06,#231a00);box-shadow:0 0 0 2px rgba(246,201,69,.25) inset}
+.opt.on .let{background:var(--gold);color:#231a00}
+.opt.correct{border-color:#31c46f;background:linear-gradient(180deg,#0f4d2c,#0a3a21)}
+.opt.correct .let{background:#31c46f;color:#04210f}
+.opt.wrong{border-color:#ff5a5a;background:linear-gradient(180deg,#5a1414,#3a0d0d)}
+.opt.wrong .let{background:#ff5a5a;color:#2a0000}
+.opt.gone{opacity:.22;text-decoration:line-through}
+.actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.actions .btn{flex:1 1 160px;width:auto}
+.lifelines{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.life{flex:1 1 0;min-width:92px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 6px;border-radius:12px;cursor:pointer;
+  background:rgba(255,255,255,.05);border:1.5px solid var(--line);color:var(--ink);font-family:inherit;font-weight:800;font-size:13px}
+.life .ic{font-size:15px;line-height:1;display:flex;align-items:center;justify-content:center;height:20px}
+.life .ic svg{display:block}
+.life:disabled{opacity:.3;cursor:not-allowed}
+.life.used{opacity:.28;text-decoration:line-through}
+.ladder{display:flex;flex-direction:column-reverse;gap:3px;background:rgba(4,7,25,.7);border:1px solid var(--line);border-radius:14px;padding:8px}
+.rung{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:5px 9px;border-radius:8px;font-size:13px;font-variant-numeric:tabular-nums}
+.rung .num{color:var(--muted);font-size:11px;width:18px}
+.rung .amt{font-weight:700}
+.rung.safe .amt{color:var(--gold)}
+.rung.done{color:#6f7a9e}
+.rung.cur{background:linear-gradient(90deg,#f6c945,#c9961a);color:#231a00;font-weight:900}
+.rung.cur .num{color:#3a2b00}
+.rung.cur .amt{color:#231a00}
+.rung.done .amt{color:#6f7a9e}
+.ladderbox{position:relative}
+@media(max-width:800px){
+  .ladderbox{display:none}
+  .ladderbox.open{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;max-height:72vh;overflow:auto;background:#05081f;border-top:2px solid var(--gold);padding:10px 12px calc(12px + env(safe-area-inset-bottom))}
+}
+.audience{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-items:end;height:120px;margin:14px 0 4px}
+.abar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:100%}
+.abar .bar{width:100%;border-radius:8px 8px 0 0;background:linear-gradient(180deg,#5f7cff,#2c3ba0);min-height:6px;transition:height .5s ease}
+.abar .pct{font-size:12px;font-weight:800;color:var(--gold)}
+.abar .lbl{font-size:12px;color:var(--muted)}
+.friend{margin-top:12px;padding:12px;border-radius:12px;background:rgba(95,124,255,.12);border:1px solid rgba(95,124,255,.4);font-size:14px}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.note b{color:var(--ink)}
+.big{font-size:clamp(28px,8vw,44px);font-weight:900;margin:6px 0;
+  background:linear-gradient(180deg,#fff6cf,#f6c945 55%,#b98b12);-webkit-background-clip:text;background-clip:text;color:transparent}
+.result{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.rbox{flex:1 1 30%;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.rbox b{display:block;font-size:19px;color:var(--gold)}
+.rbox span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.stars{font-size:30px;letter-spacing:.28em;color:var(--gold);margin:2px 0 2px}
+.ladderBtn{display:none}
+@media(max-width:800px){.ladderBtn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.07);border:1.5px solid var(--line);color:var(--ink);font-family:inherit;font-weight:700;font-size:13px;padding:8px 12px;border-radius:999px;cursor:pointer}}
+/* ---------- certificate ---------- */
+.certwrap{position:fixed;inset:0;z-index:200;background:#1a1a1a;display:none;overflow:auto;padding:14px}
+.certwrap.show{display:block}
+.certbar{max-width:1000px;margin:0 auto 10px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.cert{
+  width:100%;max-width:1000px;margin:0 auto;background:#fffdf6;color:#1d2330;border-radius:4px;
+  padding:clamp(16px,3vw,34px);box-shadow:0 20px 60px rgba(0,0,0,.5);position:relative;
+  font-family:Georgia,"Times New Roman",serif;
+}
+.cert .frame{border:8px double #b98b12;padding:clamp(20px,2.8vw,34px);position:relative;background:
+  radial-gradient(120% 100% at 50% 0%,#fffdf6 0%,#fdf6e3 100%)}
+.cert .frame{display:flex;flex-direction:column}
+.certTop{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center}
+.cert .corner{position:absolute;width:26px;height:26px;border:3px solid #b98b12}
+.cert .c1{top:8px;left:8px;border-right:0;border-bottom:0}
+.cert .c2{top:8px;right:8px;border-left:0;border-bottom:0}
+.cert .c3{bottom:8px;left:8px;border-right:0;border-top:0}
+.cert .c4{bottom:8px;right:8px;border-left:0;border-top:0}
+.cert .brandline{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8a6d1f;font-weight:700;text-align:center}
+.cert h2{font-size:clamp(20px,3.4vw,34px);letter-spacing:.14em;text-transform:uppercase;text-align:center;margin:12px 0 2px;color:#1d2330}
+.cert .arh{text-align:center;direction:rtl;font-family:"Noto Naskh Arabic",Tahoma,sans-serif;font-size:clamp(15px,2.4vw,22px);color:#8a6d1f;margin:0 0 12px}
+.cert .lead{text-align:center;font-size:clamp(13px,1.8vw,16px);color:#4a5262;margin:10px 0 4px}
+.cert .name{text-align:center;font-family:"Segoe Script","Brush Script MT",cursive;font-size:clamp(28px,5.4vw,50px);color:#8a1f2a;margin:6px 0 8px;line-height:1.15;word-break:break-word}
+.cert .rule{height:2px;background:linear-gradient(90deg,transparent,#b98b12,transparent);margin:6px auto 12px;max-width:70%}
+.cert .body{text-align:center;font-size:clamp(13px,1.9vw,17px);line-height:1.6;color:#2b3242;margin:0 auto;max-width:78%}
+.cert .arbody{text-align:center;direction:rtl;font-family:"Noto Naskh Arabic",Tahoma,sans-serif;font-size:clamp(12px,1.8vw,16px);color:#4a5262;margin:8px auto 0;max-width:82%;line-height:1.7}
+.cert .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:clamp(6px,1.6vw,18px);margin-top:clamp(16px,3vw,34px)}
+.cert .foot .sig{flex:1 1 0;min-width:0}
+.cert .foot .sig .line{min-width:0;width:100%}
+.cert .role{display:block;font-size:clamp(10px,1.4vw,12px);color:#6a7285;letter-spacing:.04em;margin-top:2px}
+.cert .sig{text-align:center;font-size:clamp(11px,1.6vw,14px);color:#2b3242}
+.cert .sig .line{border-top:1.5px solid #7c8496;padding-top:6px;margin-top:26px;overflow:hidden}
+.cert .sig b{display:block;font-size:clamp(12px,1.8vw,16px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cert .seal{flex:0 0 auto;width:clamp(72px,11vw,104px);height:clamp(72px,11vw,104px);border-radius:50%;
+  border:3px solid #b98b12;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#8a6d1f;
+  background:radial-gradient(circle,#fff8dd,#f2e2b0);font-size:10px;letter-spacing:.08em;text-align:center;line-height:1.15;font-weight:700}
+.cert .seal .star{font-size:clamp(18px,3vw,26px);line-height:1;color:#b98b12}
+.cert .date{text-align:center;font-size:clamp(11px,1.6vw,13px);color:#6a7285;margin-top:10px}
+@media(max-width:560px){
+  .cert .foot{flex-direction:column;align-items:center;gap:12px}
+  .cert .foot .sig{text-align:center !important;width:100%}
+  .cert .seal{order:-1}
+  .cert .sig .line{margin-top:14px}
+}
+@media print{
+  html,body{background:#fff !important}
+  #app,.certbar{display:none !important}
+  .certwrap{position:static !important;display:block !important;background:#fff !important;padding:0 !important;overflow:visible !important}
+  .cert{box-shadow:none;max-width:none;width:100%;padding:0;min-height:196mm;display:flex}
+  .cert .frame{flex:1;display:flex;flex-direction:column}
+  .cert .foot{margin-top:auto}
+  @page{size:A4 landscape;margin:6mm}
+}
+</style>
+</head>
+<body>
+<div id="app"><div class="wrap"><div class="card center"><h1 class="gold">Loading the game...</h1><p class="muted">One moment.</p></div></div></div>
+
+<div class="certwrap" id="certwrap">
+  <div class="certbar">
+    <button class="btn small" id="printBtn">Print / Save as PDF</button>
+    <button class="btn small ghost" id="closeCert">Back to the game</button>
+  </div>
+  <div class="cert" id="cert">
+    <div class="frame">
+      <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+      <div class="certTop">
+      <div class="brandline">Mr. Salah Boraie &middot; English Language Teacher</div>
+      <h2>Certificate of Appreciation</h2>
+      <div class="arh">شهادة تقدير</div>
+      <div class="lead">This certificate is proudly presented to</div>
+      <div class="name" id="certName">-</div>
+      <div class="rule"></div>
+      <div class="body">for winning <b>ONE MILLION</b> in the<br><b>Who Wants to Be a Millionaire</b> Challenge<br>Vocabulary &amp; Grammar &middot; First Term &middot; Third Secondary</div>
+      <div class="arbody">لفوزه بالمليون في لعبة «من سيربح المليون» للمفردات والقواعد &mdash; الترم الأول &mdash; الصف الثالث الثانوي</div>
+      </div>
+      <div class="foot">
+        <div class="sig" style="text-align:left">
+          <div class="line"><b id="certDate">-</b><span class="role">Date of award</span></div>
+        </div>
+        <div class="seal"><span class="star">&#9733;</span><span>MILLION<br>WINNER</span></div>
+        <div class="sig" style="text-align:right">
+          <div class="line"><b>Mr. Salah Boraie</b><span class="role">English Language Teacher</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* The paper is encrypted in exam.enc.json and opened with the key in exam.key.json. */
+var KEY_URL='exam.key.json', ENC_URL='exam.enc.json';
+var LOG='https://formsubmit.co/salahboraie012@gmail.com';
+var WA='https://wa.me/201142784253?text=';
+var app=document.getElementById('app');
+var DATA=null, S={}, TIMER=null;
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function money(n){return Number(n).toLocaleString('en-US')}
+function b64(s){var bin=atob(s),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function clock(sec){var m=Math.floor(sec/60),s=sec%60;return m+':'+(s<10?'0':'')+s}
+function mmss(ms){var t=Math.round(ms/1000);return clock(t)}
+
+function loadFail(){
+  app.innerHTML='<div class="wrap"><div class="card center">'
+   +'<h1 class="gold">The game is loading...</h1>'
+   +'<p class="muted">If this message stays, refresh the page in a few seconds.</p>'
+   +'<p class="ar muted">اللعبة بتفتح. لو الرسالة دي فضلت ظاهرة، اعمل refresh للصفحة بعد ثانيتين.</p>'
+   +'</div></div>';
+}
+
+async function boot(){
+  try{
+    var rk=await fetch(KEY_URL+'?x='+Date.now(),{cache:'no-store'});
+    var rc=await fetch(ENC_URL+'?x='+Date.now(),{cache:'no-store'});
+    if(!rk.ok||!rc.ok) throw new Error('missing');
+    var key=await rk.json(), enc=await rc.json();
+    var k=await crypto.subtle.importKey('raw',b64(key.k),{name:'AES-GCM'},false,['decrypt']);
+    var pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(enc.iv)},k,b64(enc.ct));
+    DATA=JSON.parse(new TextDecoder().decode(pt));
+    startScreen();
+  }catch(e){ loadFail(); }
+}
+
+/* ---------- local device stats ---------- */
+function stats(){try{return JSON.parse(localStorage.getItem('sb-millionaire-v1')||'{}')||{}}catch(e){return {}}}
+function bump(field){var s=stats();s[field]=(s[field]||0)+1;try{localStorage.setItem('sb-millionaire-v1',JSON.stringify(s))}catch(e){}return s[field]}
+
+/* ---------- start ---------- */
+function startScreen(){
+  var st=stats();
+  var wins=st.wins||0, plays=st.plays||0;
+  app.innerHTML='<div class="wrap">'
+   +'<div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>'
+   +'<div class="card">'
+     +'<div class="title">Who Wants to Be a Millionaire?</div>'
+     +'<div class="ar" style="font-size:16px;color:#f6c945;font-weight:700;margin-bottom:2px">من سيربح المليون؟</div>'
+     +'<div class="subtitle">Vocabulary &amp; Grammar Challenge &middot; First Term &middot; Third Secondary</div>'
+     +'<p class="ar muted" style="font-size:14px">لعبة على مفردات وقواعد الترم الأول. اكتب اسمك، واطلع السلم لحد المليون، ولو كسبت هتطلع شهادة تقدير باسمك.</p>'
+     +'<label class="nm" for="nm">Your name (it goes on the certificate)</label>'
+     +'<input type="text" id="nm" maxlength="40" autocomplete="name" placeholder="اكتب اسمك هنا" value="">'
+     +'<div class="err" id="err"></div>'
+     +'<button class="btn" id="go" style="margin-top:8px">Start the game</button>'
+     +'<ul class="rules">'
+       +'<li><span class="n">1</span><span><b>15 questions</b>, from 100 up to <b class="gold">1,000,000</b>. Each one gets harder.</span></li>'
+       +'<li><span class="n">2</span><span><b>Three lifelines:</b> 50:50, ask the audience, and phone a friend. One use each.</span></li>'
+       +'<li><span class="n">3</span><span><b>Safe havens</b> at 1,000 (question 5) and 32,000 (question 10). If you fall after them, that money is yours.</span></li>'
+       +'<li><span class="n">4</span><span><b>60 seconds</b> a question. Running out of time counts as a wrong answer.</span></li>'
+       +'<li><span class="n">5</span><span><b>Win the million</b> and print your <b>certificate of appreciation</b> with your name on it.</span></li>'
+     +'</ul>'
+     +'<p class="ar muted" style="font-size:13px;margin-top:12px">كل سؤال ليه ٦٠ ثانية. تقدر تنسحب بالمبلغ اللي وصلت له في أي وقت. المليون هنا للعبة مش فلوس حقيقية 🙂</p>'
+     +((plays||wins)?'<div class="note">On this device: <b>'+plays+'</b> game'+(plays===1?'':'s')+' played, <b>'+wins+'</b> million win'+(wins===1?'':'s')+'.</div>':'')
+   +'</div></div>';
+  var inp=document.getElementById('nm');
+  var go=document.getElementById('go');
+  function launch(){
+    var n=inp.value.replace(/\s+/g,' ').trim();
+    if(n.length<2){document.getElementById('err').textContent='Please write your name first.';inp.focus();return}
+    beginGame(n.slice(0,40));
+  }
+  go.addEventListener('click',launch);
+  inp.addEventListener('keydown',function(e){if(e.key==='Enter')launch()});
+  setTimeout(function(){try{inp.focus()}catch(e){}},200);
+}
+
+/* ---------- paper ---------- */
+function buildPaper(){
+  function pick(pool,n){return shuffle(pool.slice()).slice(0,n)}
+  var easy=pick(DATA.pools.easy,5), mid=pick(DATA.pools.mid,5), hard=pick(DATA.pools.hard,5);
+  return easy.concat(mid,hard).map(function(it){
+    var opts=shuffle(it.c.map(function(t,i){return {t:t,ok:i===it.a}}));
+    return {q:it.q,tag:it.tag||'',opts:opts,ans:opts.findIndex(function(o){return o.ok})};
+  });
+}
+
+function beginGame(name){
+  S={name:name,i:0,score:0,chosen:null,locked:false,used:{fifty:false,aud:false,friend:false},
+     qs:buildPaper(),started:Date.now(),over:false,attempt:bump('plays')};
+  renderQ();
+}
+
+/* ---------- game screen ---------- */
+function ladderHTML(){
+  var rungs=DATA.rungs, safe=DATA.safe||[], out='';
+  for(var i=0;i<rungs.length;i++){
+    var cls='rung';
+    if(safe.indexOf(i+1)>-1)cls+=' safe';
+    if(i<S.i)cls+=' done';
+    if(i===S.i&&!S.over)cls+=' cur';
+    out+='<div class="'+cls+'"><span class="num">'+(i+1)+'</span><span class="amt">'+money(rungs[i])+'</span></div>';
+  }
+  return out;
+}
+function renderQ(){
+  var q=S.qs[S.i], rungs=DATA.rungs, n=S.i+1, total=S.qs.length;
+  var optsHTML='';
+  var letters='ABCD';
+  for(var i=0;i<q.opts.length;i++){
+    optsHTML+='<button class="opt" data-i="'+i+'"><span class="let">'+letters[i]+'</span><span class="txt">'+esc(q.opts[i].t)+'</span></button>';
+  }
+  app.innerHTML='<div class="wrap">'
+   +'<div class="top">'
+     +'<div class="who">Player<b>'+esc(S.name)+'</b></div>'
+     +'<button class="ladderBtn" id="ladderBtn">&#9650; Money ladder</button>'
+     +'<div class="pill" id="amtPill">'+money(rungs[S.i])+' &middot; Q'+n+'/'+total+'</div>'
+   +'</div>'
+   +'<div class="stage">'
+     +'<div class="card qcard">'
+       +'<div class="qmeta"><span>Question <b>'+n+'</b> of '+total+'</span><span class="tag">'+(q.tag?esc(q.tag):'')+'</span><span id="clockTxt">60s</span></div>'
+       +'<div class="timerbar" id="tbar"><i id="tfill"></i></div>'
+       +'<div class="lifelines">'
+         +'<button class="life" data-life="fifty"><span class="ic">50:50</span><span>Half</span></button>'
+         +'<button class="life" data-life="aud"><span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><circle cx="8.5" cy="7" r="3"/><circle cx="17" cy="8" r="2.4"/><path d="M2.5 19.5c0-3.2 2.7-5.3 6-5.3s6 2.1 6 5.3z"/><path d="M15.6 19.5c0-2.6 1.7-4.3 3.9-4.3s4 1.5 4 4.3z"/></svg></span><span>Audience</span></button>'
+         +'<button class="life" data-life="friend"><span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7.2 2.6c.7 0 1.3.4 1.5 1.1l.9 2.4c.2.6 0 1.3-.5 1.7l-1.1.9c1 1.9 2.5 3.4 4.4 4.4l.9-1.1c.4-.5 1.1-.7 1.7-.5l2.4.9c.7.2 1.1.8 1.1 1.5v2.2c0 1.2-1 2.2-2.2 2.2C9.8 19.3 4.7 14.2 3.7 6.3c-.1-1.2.9-2.2 2.1-2.2h1.4z"/></svg></span><span>Friend</span></button>'
+       +'</div>'
+       +'<div class="qtext">'+esc(q.q)+'</div>'
+       +'<div class="opts" id="opts">'+optsHTML+'</div>'
+       +'<div id="extra"></div>'
+       +'<div class="actions">'
+         +'<button class="btn" id="final" disabled>Final answer</button>'
+         +(S.i>0?'<button class="btn ghost" id="walk">Take the money ('+money(rungs[S.i-1])+')</button>':'')
+       +'</div>'
+     +'</div>'
+     +'<div class="ladderbox" id="ladderbox"><div class="ladder">'+ladderHTML()+'</div></div>'
+   +'</div></div>';
+  document.getElementById('opts').addEventListener('click',function(e){
+    var b=e.target.closest('.opt'); if(!b||S.locked||b.classList.contains('gone'))return;
+    S.chosen=+b.dataset.i;
+    Array.prototype.forEach.call(document.querySelectorAll('.opt'),function(o){o.classList.remove('on')});
+    b.classList.add('on');
+    document.getElementById('final').disabled=false;
+  });
+  document.getElementById('final').addEventListener('click',function(){ if(S.chosen!=null) lockAnswer(S.chosen) });
+  var walk=document.getElementById('walk');
+  if(walk)walk.addEventListener('click',function(){ walkAway() });
+  Array.prototype.forEach.call(document.querySelectorAll('.life'),function(b){
+    if(S.used[b.dataset.life]){b.disabled=true;b.classList.add('used')}
+    b.addEventListener('click',function(){ useLife(b.dataset.life) });
+  });
+  var lb=document.getElementById('ladderBtn');
+  if(lb)lb.addEventListener('click',function(){
+    var box=document.getElementById('ladderbox');
+    box.classList.toggle('open');
+    lb.innerHTML=(box.classList.contains('open')?'&#9660; Hide ladder':'&#9650; Money ladder');
+  });
+  document.removeEventListener('keydown',keyHandler);
+  document.addEventListener('keydown',keyHandler);
+  startTimer();
+}
+function keyHandler(e){
+  if(S.locked||S.over)return;
+  var k=e.key.toUpperCase();
+  if('ABCD'.indexOf(k)>-1){
+    var i='ABCD'.indexOf(k);
+    var b=document.querySelector('.opt[data-i="'+i+'"]');
+    if(b&&!b.classList.contains('gone'))b.click();
+  }else if(e.key==='Enter'&&S.chosen!=null){lockAnswer(S.chosen)}
+}
+function startTimer(){
+  stopTimer();
+  var limit=(DATA.timer||60)*1000, t0=Date.now();
+  var fill=document.getElementById('tfill'), txt=document.getElementById('clockTxt'), bar=document.getElementById('tbar');
+  fill.style.width='100%';
+  TIMER=setInterval(function(){
+    var left=limit-(Date.now()-t0);
+    if(left<0)left=0;
+    var pct=left/limit*100;
+    fill.style.width=pct+'%';
+    txt.textContent=Math.ceil(left/1000)+'s';
+    if(left<=10000)bar.classList.add('low');
+    if(left<=0){stopTimer();timeUp()}
+  },250);
+}
+function stopTimer(){if(TIMER){clearInterval(TIMER);TIMER=null}}
+
+function useLife(k){
+  if(S.used[k]||S.locked)return;
+  S.used[k]=true;
+  var btn=document.querySelector('.life[data-life="'+k+'"]');
+  if(btn){btn.disabled=true;btn.classList.add('used')}
+  var q=S.qs[S.i];
+  if(k==='fifty'){
+    var wrong=[];for(var i=0;i<q.opts.length;i++)if(i!==q.ans)wrong.push(i);
+    shuffle(wrong);var kill=wrong.slice(0,2);
+    kill.forEach(function(i){var b=document.querySelector('.opt[data-i="'+i+'"]');if(b){b.classList.add('gone');b.disabled=true;if(S.chosen===i){S.chosen=null;document.getElementById('final').disabled=true}}});
+  }else if(k==='aud'){
+    var pcts=[0,0,0,0], hi=55+Math.floor(Math.random()*36);
+    var rest=100-hi, others=[0,1,2,3].filter(function(i){return i!==q.ans});
+    shuffle(others);
+    var a=Math.floor(rest*(0.45+Math.random()*0.2)), b2=Math.floor((rest-a)*(0.5+Math.random()*0.3));
+    pcts[q.ans]=hi;pcts[others[0]]=a;pcts[others[1]]=b2;pcts[others[2]]=rest-a-b2;
+    var html='<div class="muted" style="font-size:13px;margin-top:14px">The audience says:</div><div class="audience">';
+    var letters='ABCD';
+    for(var j=0;j<4;j++){
+      html+='<div class="abar"><span class="pct">'+pcts[j]+'%</span><div class="bar" style="height:'+Math.max(4,pcts[j])+'%"></div><span class="lbl">'+letters[j]+'</span></div>';
+    }
+    html+='</div>';
+    document.getElementById('extra').innerHTML=html;
+  }else if(k==='friend'){
+    var sure=Math.random()<0.8;
+    var pickIdx=sure?q.ans:(function(){var w=[0,1,2,3].filter(function(i){return i!==q.ans});return w[Math.floor(Math.random()*w.length)]})();
+    var letters2='ABCD';
+    document.getElementById('extra').innerHTML='<div class="friend"><b>Phone a friend:</b> '
+      +'"I am '+(sure?'pretty sure':'not sure at all, but I think')+' it is <b>'+letters2[pickIdx]+'</b> &mdash; '+esc(q.opts[pickIdx].t)+'."</div>';
+  }
+}
+
+function lockAnswer(i){
+  if(S.locked||S.over)return;
+  S.locked=true;stopTimer();
+  var q=S.qs[S.i], letters='ABCD';
+  Array.prototype.forEach.call(document.querySelectorAll('.opt'),function(o){o.disabled=true});
+  document.getElementById('final').disabled=true;
+  var pick=document.querySelector('.opt[data-i="'+i+'"]');
+  var right=document.querySelector('.opt[data-i="'+q.ans+'"]');
+  var ok=(i===q.ans);
+  if(pick)pick.classList.add(ok?'correct':'wrong');
+  if(!ok&&right)right.classList.add('correct');
+  var extra=document.getElementById('extra');
+  extra.insertAdjacentHTML('beforeend','<div class="note" style="font-size:15px;margin-top:14px">'
+    +(ok?'<b style="color:#31c46f">Correct.</b>':'<b style="color:#ff6b6b">Wrong.</b> The right answer was <b>'+letters[q.ans]+') '+esc(q.opts[q.ans].t)+'</b>.')
+    +'</div>');
+  setTimeout(function(){
+    if(ok){
+      if(S.i===S.qs.length-1){ winGame(); }
+      else{ S.score=DATA.rungs[S.i]; S.i++; S.chosen=null; S.locked=false; renderQ(); }
+    }else{ endGame(false); }
+  }, ok?1400:2400);
+}
+function timeUp(){
+  if(S.locked||S.over)return;
+  S.locked=true;
+  var q=S.qs[S.i], letters='ABCD';
+  Array.prototype.forEach.call(document.querySelectorAll('.opt'),function(o){o.disabled=true});
+  var right=document.querySelector('.opt[data-i="'+q.ans+'"]');
+  if(right)right.classList.add('correct');
+  document.getElementById('extra').insertAdjacentHTML('beforeend','<div class="note" style="font-size:15px;margin-top:14px"><b style="color:#ff6b6b">Time is up.</b> The right answer was <b>'+letters[q.ans]+') '+esc(q.opts[q.ans].t)+'</b>.</div>');
+  setTimeout(function(){ endGame(false) },2400);
+}
+function walkAway(){
+  if(S.locked||S.over)return;
+  S.locked=true;stopTimer();
+  endGame(false,true);
+}
+
+/* ---------- end ---------- */
+function prizeFor(failedRung){
+  var safe=DATA.safe||[], rungs=DATA.rungs;
+  if(failedRung<=5)return 0;
+  if(failedRung<=10)return rungs[4];
+  return rungs[9];
+}
+function endGame(won,walked){
+  S.over=true;stopTimer();
+  var amount, rungNo=S.i+1;
+  if(won){amount=DATA.rungs[DATA.rungs.length-1]}
+  else if(walked){amount=S.i>0?DATA.rungs[S.i-1]:0; rungNo=S.i;}
+  else{amount=prizeFor(S.i+1)}
+  if(won)bump('wins');
+  sendResult(won,amount,rungNo,walked);
+  showEnd(won,amount,rungNo,walked);
+}
+function winGame(){
+  S.i=S.qs.length-1; S.score=DATA.rungs[DATA.rungs.length-1];
+  endGame(true,false);
+}
+function usedList(){
+  var names={fifty:'50:50',aud:'Ask the audience',friend:'Phone a friend'}, out=[];
+  Object.keys(names).forEach(function(k){if(S.used[k])out.push(names[k])});
+  return out.length?out.join(', '):'none';
+}
+function sendResult(won,amount,rungNo,walked){
+  var st=stats();
+  var fields={
+    '_subject':(won?'MILLIONAIRE WON':'MILLIONAIRE LOST')+' - '+S.name+' - '+money(amount),
+    '_captcha':'false','_template':'table',
+    'Student name':S.name,
+    'Result':won?'WON THE MILLION':(walked?'Walked away':'Game over'),
+    'Prize':money(amount),
+    'Reached':rungNo+' of '+S.qs.length,
+    'Lifelines used':usedList(),
+    'Time played':mmss(Date.now()-S.started),
+    'Attempt on this device':String(S.attempt||1),
+    'Date':new Date().toLocaleString('en-GB',{timeZone:'Africa/Cairo'}),
+    'Game':'Millionaire - Vocabulary & Grammar, Term 1, 3rd secondary'
+  };
+  try{
+    var fr=document.createElement('iframe');fr.name='sbMill'+Date.now();fr.style.display='none';
+    var fm=document.createElement('form');fm.method='POST';fm.action=LOG;fm.target=fr.name;fm.style.display='none';
+    Object.keys(fields).forEach(function(k){var i=document.createElement('input');i.type='hidden';i.name=k;i.value=fields[k];fm.appendChild(i)});
+    document.body.appendChild(fr);document.body.appendChild(fm);
+    try{fm.submit()}catch(e){}
+    setTimeout(function(){try{fm.remove()}catch(e){};try{fr.remove()}catch(e){}},20000);
+  }catch(e){}
+}
+function waText(won,amount,rungNo,walked){
+  var lines=['Who Wants to Be a Millionaire - Vocabulary & Grammar',
+             'Name: '+S.name,
+             'Result: '+(won?'WON THE MILLION':(walked?'Walked away':'Game over')),
+             'Prize: '+money(amount),
+             'Reached: question '+rungNo+' of '+S.qs.length,
+             'Lifelines used: '+usedList()];
+  return lines.join('\n');
+}
+function showEnd(won,amount,rungNo,walked){
+  var wa=WA+encodeURIComponent(waText(won,amount,rungNo,walked));
+  var body='';
+  if(won){
+    body='<div class="center"><div class="stars">&#9733; &#9733; &#9733;</div>'
+      +'<h1 class="gold">You won the million!</h1>'
+      +'<div class="big">1,000,000</div>'
+      +'<p class="ar" style="font-size:16px">مبروك يا <b>'+esc(S.name)+'</b>! كسبت المليون. شهادتك جاهزة للطباعة باسمك.</p>'
+      +'<div class="actions" style="margin-top:6px">'
+        +'<button class="btn" id="certBtn">Print my certificate</button>'
+      +'</div>';
+  }else{
+    body='<div class="center">'
+      +'<h1 class="gold">'+(walked?'You took the money':'Game over')+'</h1>'
+      +'<div class="big">'+money(amount)+'</div>'
+      +'<p class="ar" style="font-size:16px">'+(walked
+          ? 'انسحبت بالمبلغ اللي وصلت له. جرّب تاني وكمّل لحد المليون.'
+          : 'خسرت في سؤال '+(S.i+1)+'. '+(amount>0?'بس المبلغ اللي في الخزنة الآمنة ليك: <b>'+money(amount)+'</b>.':'مفيش مبلغ المرة دي. جرّب تاني.'))+'</p>'
+      +'</div>';
+  }
+  var rungs=DATA.rungs;
+  var html='<div class="wrap">'
+    +'<div class="top"><div class="who">Player<b>'+esc(S.name)+'</b></div><div class="pill">'+money(amount)+'</div></div>'
+    +'<div class="card">'+body
+      +'<div class="result">'
+        +'<div class="rbox"><b>'+rungNo+'</b><span>question reached</span></div>'
+        +'<div class="rbox"><b>'+money(amount)+'</b><span>prize</span></div>'
+        +'<div class="rbox"><b>'+mmss(Date.now()-S.started)+'</b><span>time played</span></div>'
+      +'</div>'
+      +'<p class="note"><b>Your result has been sent to Mr. Salah Boraie.</b> If it does not reach him, tap the button below and send it on WhatsApp as well.<br><span class="ar" style="display:inline-block;margin-top:6px">لو النتيجة ما وصلتش لمستر صلاح، دوس الزرار اللي تحت وابعت نتيجتك على واتساب كمان.</span></p>'
+      +'<div class="actions" style="margin-top:8px">'
+        +'<a class="btn ghost" style="text-decoration:none" href="'+wa+'" target="_blank" rel="noopener">Send on WhatsApp</a>'
+        +'<button class="btn" id="again">Play again</button>'
+      +'</div>'
+    +'</div>'
+    +'<div class="note center" style="margin-top:12px">Mr. Salah Boraie &middot; English Language Teacher</div>'
+  +'</div>';
+  app.innerHTML=html;
+  var again=document.getElementById('again');
+  if(again)again.addEventListener('click',function(){startScreen()});
+  var cb=document.getElementById('certBtn');
+  if(cb)cb.addEventListener('click',function(){openCert()});
+  if(won)openCert(true);
+}
+
+/* ---------- certificate ---------- */
+function openCert(preview){
+  var d=new Date();
+  var dateStr=d.toLocaleDateString('en-GB',{timeZone:'Africa/Cairo',day:'numeric',month:'long',year:'numeric'});
+  document.getElementById('certName').textContent=S.name||'';
+  document.getElementById('certDate').textContent=dateStr;
+  var w=document.getElementById('certwrap');
+  w.classList.add('show');
+  window.scrollTo(0,0);
+}
+document.getElementById('printBtn').addEventListener('click',function(){window.print()});
+document.getElementById('closeCert').addEventListener('click',function(){document.getElementById('certwrap').classList.remove('show')});
+
+boot();
+</script>
+</body>
+</html>
