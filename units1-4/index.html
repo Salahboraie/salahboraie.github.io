@@ -170,30 +170,44 @@ const QN=MC+(WR?1:0);
 const MARKS=MC+(WR?WR.marks:0);
 const SECS=DATA.sections;
 const EXAM=DATA.exam||document.title;
-const LOG=(DATA.log||'').trim(); /* Google Apps Script web app URL for the score sheet */
+const LOG='https://formsubmit.co/salahboraie012@gmail.com'; /* Google Apps Script web app URL for the score sheet */
 let logSeq=0,lastFinish=null;
 function logRow(payload){
   return new Promise(function(resolve){
     if(!/^https?:\/\//.test(LOG)){resolve({ok:false,reason:'nolog'});return}
-    if(LOG.indexOf('script.google.com')<0){
-      let settled=false;
-      const fin=function(r){if(settled)return;settled=true;resolve(r)};
-      const t2=setTimeout(function(){fin({ok:false,reason:'timeout'})},9000);
-      try{
-        fetch(LOG,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload),keepalive:true})
-          .then(function(r){clearTimeout(t2);fin(r&&r.ok?{ok:true,row:0}:{ok:false,reason:'http'})})
-          .catch(function(){clearTimeout(t2);fin({ok:false,reason:'neterr'})});
-      }catch(e){clearTimeout(t2);fin({ok:false,reason:'neterr'})}
-      return;
+    const fname='sbFrm'+(++logSeq);
+    const d=new Date(payload.finished||Date.now());
+    const fields={
+      '_subject':'English Exam Units 1-4 - '+String(payload.name||'')+' - '+(payload.raw||0)+'/'+(payload.total||60),
+      '_captcha':'false',
+      '_template':'table',
+      'Student name':String(payload.name||''),
+      'Score':(payload.raw||0)+'/'+(payload.total||60),
+      'A) Vocabulary':(payload.a||0),
+      'B) Grammar':(payload.b||0),
+      'C) Translation':(payload.c||0),
+      'Times left the exam page':(payload.leaves||0),
+      'Submitted':d.toLocaleString('en-GB',{timeZone:'Africa/Cairo'}),
+      'Status':String(payload.status||''),
+      'Device':String(payload.device||''),
+      'Exam':String(payload.exam||'')
+    };
+    const fr=document.createElement('iframe');
+    fr.name=fname; fr.style.display='none'; fr.title='result';
+    const fm=document.createElement('form');
+    fm.method='POST'; fm.action=LOG; fm.target=fname; fm.style.display='none';
+    Object.keys(fields).forEach(function(k){
+      const i=document.createElement('input'); i.type='hidden'; i.name=k; i.value=fields[k]; fm.appendChild(i);
+    });
+    let done=false;
+    function cleanup(){
+      try{if(fm.parentNode)fm.parentNode.removeChild(fm)}catch(e){}
+      setTimeout(function(){try{if(fr.parentNode)fr.parentNode.removeChild(fr)}catch(e){}},20000);
     }
-    const name='sbLog'+(++logSeq);let done=false;
-    const el=document.createElement('script');
-    function cleanup(){try{window[name]=undefined}catch(e){}try{if(el.parentNode)el.parentNode.removeChild(el)}catch(e){}}
-    const timer=setTimeout(function(){if(done)return;done=true;cleanup();resolve({ok:false,reason:'timeout'})},9000);
-    window[name]=function(res){if(done)return;done=true;clearTimeout(timer);cleanup();resolve(res&&res.ok?{ok:true,row:res.row}:{ok:false,reason:'bad'})};
-    el.onerror=function(){if(done)return;done=true;clearTimeout(timer);cleanup();resolve({ok:false,reason:'neterr'})};
-    el.src=LOG+(LOG.indexOf('?')>-1?'&':'?')+'cb='+name+'&d='+encodeURIComponent(JSON.stringify(payload))+'&t='+Date.now();
-    document.head.appendChild(el);
+    const timer=setTimeout(function(){if(done)return;done=true;cleanup();resolve({ok:false,reason:'timeout'})},15000);
+    fr.onload=function(){if(done)return;done=true;clearTimeout(timer);cleanup();resolve({ok:true})};
+    document.body.appendChild(fr); document.body.appendChild(fm);
+    try{fm.submit()}catch(e){if(!done){done=true;clearTimeout(timer);cleanup();resolve({ok:false,reason:'exc'})}}
   });
 }
 function logBeacon(payload){
@@ -204,7 +218,7 @@ function logBeacon(payload){
 }
 const LOGTXT={
   pending:['pending','بنسجل نتيجتك...'],
-  ok:['ok','تم الحفظ ✓ — درجتك اتسجلت عند مستر صلاح'],
+  ok:['ok','تم إرسال نتيجتك لمستر صلاح ✓'],
   unconfirmed:['unconfirmed','مش متأكدين إن درجتك وصلت'],
   fail:['fail','درجتك ما وصلتش']
 };
@@ -431,7 +445,7 @@ function finish(auto){
        write:(WR?(S.write||''):''),marks:MARKS});
   if(window.__timer){clearInterval(window.__timer);window.__timer=null}
   window.scrollTo(0,0);results(S);
-  setTimeout(()=>{try{window.location.href=waURL(S)}catch(e){}},2200);
+  /* no auto redirect: the result is emailed automatically, the button still sends it */
 }
 function results(st){
   document.documentElement.classList.remove('exam');
@@ -463,7 +477,7 @@ function results(st){
           <button class="btn maroon" id="logretry" type="button">حاول تاني</button>
         </div>
       </div>
-      <div class="note"><b>WhatsApp is opening with your result.</b> Your score is sent to Mr. Salah Boraie automatically when you submit; the WhatsApp message is a backup. If it did not open, use the button below.</div>
+      <div class="note"><b>Your result goes to Mr. Salah Boraie automatically.</b> You can also send it yourself with the button below.</div>
       <p class="muted" style="margin:10px 0 0">Times you left the exam page: <b>${st.leaves||0}</b>${(st.leaves||0)>0?' — this is included in the result you send.':''}</p>
       <div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>
     </div>
