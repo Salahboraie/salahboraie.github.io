@@ -227,6 +227,31 @@ function loadFail(){
    +'</div></div>';
 }
 
+/* ---------- opening window (48-hour rule) ---------- */
+var WIN=null;
+function fmtWin(iso){try{return new Date(iso).toLocaleString('en-GB',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true})}catch(e){return String(iso||'')}}
+async function loadWin(){
+  try{
+    var r=await fetch('window.json?x='+Date.now(),{cache:'no-store'});
+    if(r.ok){var j=await r.json();if(j&&j.open&&j.close){WIN={open:j.open,close:j.close}}}
+  }catch(e){}
+}
+function winOpenMs(){return WIN?Date.parse(WIN.open):0}
+function winCloseMs(){return WIN?Date.parse(WIN.close):Infinity}
+function outsideWindow(){var n=Date.now();return n<winOpenMs()||n>=winCloseMs()}
+function blockedScreen(){
+  var n=Date.now(),notYet=n<winOpenMs();
+  app.innerHTML='<div class="wrap">'
+   +'<div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>'
+   +'<div class="card">'
+     +'<div class="title">Who Wants to Be a Millionaire?</div>'
+     +'<div class="ar" style="font-size:16px;color:#f6c945;font-weight:700;margin-bottom:2px">من سيربح المليون؟</div>'
+     +'<h2 style="margin:16px 0 6px">'+(notYet?'The game is not open yet':'This game is closed now')+'</h2>'
+     +'<p>The game opens on <b>'+fmtWin((WIN||{}).open)+'</b> and closes at <b>'+fmtWin((WIN||{}).close)+'</b> (Cairo time).</p>'
+     +'<p class="ar muted">اللعبة '+(notYet?'هتفتح يوم':'كانت مفتوحة لحد')+' <b>'+fmtWin((WIN||{}).open)+'</b> وتقفل <b>'+fmtWin((WIN||{}).close)+'</b> بتوقيت القاهرة.</p>'
+   +'</div></div>';
+}
+
 async function boot(){
   try{
     var rk=await fetch(KEY_URL+'?x='+Date.now(),{cache:'no-store'});
@@ -236,6 +261,8 @@ async function boot(){
     var k=await crypto.subtle.importKey('raw',b64(key.k),{name:'AES-GCM'},false,['decrypt']);
     var pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(enc.iv)},k,b64(enc.ct));
     DATA=JSON.parse(new TextDecoder().decode(pt));
+    await loadWin();
+    if(outsideWindow()){ blockedScreen(); return }
     startScreen();
   }catch(e){ loadFail(); }
 }
@@ -272,6 +299,7 @@ function startScreen(){
   var inp=document.getElementById('nm');
   var go=document.getElementById('go');
   function launch(){
+    if(outsideWindow()){ blockedScreen(); return }
     var n=inp.value.replace(/\s+/g,' ').trim();
     if(n.length<2){document.getElementById('err').textContent='Please write your name first.';inp.focus();return}
     beginGame(n.slice(0,40));
