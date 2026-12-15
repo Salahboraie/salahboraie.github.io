@@ -1,0 +1,783 @@
+{
+ "minutes": 60,
+ "exam": "Unit 5 · Part 1 — Homework",
+ "log": "https://formsubmit.co/salahboraie012@gmail.com",
+ "storage": {
+  "wkey": "sb-u5p1hw-attempt-v1",
+  "ck": "sb_u5p1hw",
+  "db": "sb_u5p1hw",
+  "path": "/unit5p1-hw/"
+ },
+ "sections": [
+  {
+   "k": "A",
+   "t": "Vocabulary · Definitions",
+   "from": 1,
+   "to": 9
+  },
+  {
+   "k": "B",
+   "t": "Vocabulary · Key Words",
+   "from": 10,
+   "to": 16
+  },
+  {
+   "k": "C",
+   "t": "Vocabulary · Main Words",
+   "from": 17,
+   "to": 23
+  },
+  {
+   "k": "D",
+   "t": "Vocabulary · Expressions",
+   "from": 24,
+   "to": 30
+  },
+  {
+   "k": "E",
+   "t": "Grammar · Causative 1",
+   "from": 31,
+   "to": 42
+  },
+  {
+   "k": "F",
+   "t": "Grammar · Causative 2",
+   "from": 43,
+   "to": 51
+  },
+  {
+   "k": "G",
+   "t": "Grammar · Causative 3",
+   "from": 52,
+   "to": 57
+  },
+  {
+   "k": "H",
+   "t": "Grammar · Beast Level",
+   "from": 58,
+   "to": 60
+  }
+ ],
+ "items": [
+  {
+   "n": 1,
+   "sec": "A",
+   "stem": "The bridge was finished ahead of time thanks to ......... between the city council and local engineers.",
+   "c": [
+    "Competition",
+    "Confusion",
+    "Construction",
+    "Collaboration"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 2,
+   "sec": "A",
+   "stem": "Her book gives readers a rare ......... into the way surgeons make decisions under pressure.",
+   "c": [
+    "insight",
+    "sight",
+    "eyesight",
+    "scene"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 3,
+   "sec": "A",
+   "stem": "Over ten years, the old port saw a complete ......... and is now a business district.",
+   "c": [
+    "translation",
+    "transformation",
+    "tradition",
+    "transportation"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 4,
+   "sec": "A",
+   "stem": "After three weeks on the production line, the work felt ......... and he lost all interest in it.",
+   "c": [
+    "competitive",
+    "repetitive",
+    "respective",
+    "required"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 5,
+   "sec": "A",
+   "stem": "The old radio was thought to be valuable, but the dealer said it was .........",
+   "c": [
+    "worthless",
+    "useful",
+    "precious",
+    "priceless"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 6,
+   "sec": "A",
+   "stem": "Her sound judgment saved the company last year. The synonym for judgment is .........",
+   "c": [
+    "indecision",
+    "repetition",
+    "construction",
+    "decision"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 7,
+   "sec": "A",
+   "stem": "To ........., the company invests in new technology before its competitors do.",
+   "c": [
+    "call it a day",
+    "stay ahead of the curve",
+    "spill the beans",
+    "climb the career ladder"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 8,
+   "sec": "A",
+   "stem": "We had painted three rooms by sunset, so we decided to .........",
+   "c": [
+    "climb the career ladder",
+    "call it a day",
+    "take the lead",
+    "think outside the box"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 9,
+   "sec": "A",
+   "stem": "With patience and a clear plan, she managed to ......... her goal of studying abroad.",
+   "c": [
+    "achieve",
+    "handle",
+    "reveal",
+    "require"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 10,
+   "sec": "B",
+   "stem": "A growth ......... helps students see mistakes as a chance to improve.",
+   "c": [
+    "muscle",
+    "literacy",
+    "construction",
+    "mindset"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 11,
+   "sec": "B",
+   "stem": "Schools now test ......... so that pupils can spot false information online.",
+   "c": [
+    "human insight",
+    "physical effort",
+    "emotional intelligence",
+    "digital literacy"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 12,
+   "sec": "B",
+   "stem": "The company hired 300 engineers last year, which doubled its .........",
+   "c": [
+    "career",
+    "workplace",
+    "workforce",
+    "task"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 13,
+   "sec": "B",
+   "stem": "The city's economy depends on .........: dozens of factories produce parts for cars.",
+   "c": [
+    "tourism",
+    "manufacturing",
+    "farming",
+    "banking"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 14,
+   "sec": "B",
+   "stem": "In this course, students practise ......... by comparing two reports and deciding which one is reliable.",
+   "c": [
+    "repetition",
+    "data management",
+    "physical effort",
+    "critical thinking"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 15,
+   "sec": "B",
+   "stem": "The design competition rewards ......... rather than technical skill.",
+   "c": [
+    "creativity",
+    "laziness",
+    "repetition",
+    "strength"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 16,
+   "sec": "B",
+   "stem": "Nurses with high ......... can calm frightened patients and reassure their families.",
+   "c": [
+    "emotional intelligence",
+    "physical strength",
+    "digital literacy",
+    "critical thinking"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 17,
+   "sec": "C",
+   "stem": "She stays calm and knows how to ......... angry customers on the phone.",
+   "c": [
+    "perform",
+    "handle",
+    "reveal",
+    "require"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 18,
+   "sec": "C",
+   "stem": "His positive ......... towards feedback made him easy to train.",
+   "c": [
+    "task",
+    "institution",
+    "altitude",
+    "attitude"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 19,
+   "sec": "C",
+   "stem": "Employers are ......... looking for staff who can work with data; the number of such jobs grows every year.",
+   "c": [
+    "unlikely",
+    "rarely",
+    "increasingly",
+    "hardly"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 20,
+   "sec": "C",
+   "stem": "The baby needs ......... attention; you cannot leave him alone for a minute.",
+   "c": [
+    "physical",
+    "constant",
+    "remote",
+    "unlikely"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 21,
+   "sec": "C",
+   "stem": "Workers who are ......... can move from one department to another without much training.",
+   "c": [
+    "adaptable",
+    "unlikely",
+    "constant",
+    "repetitive"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 22,
+   "sec": "C",
+   "stem": "Most positions in this field ......... at least two years of experience.",
+   "c": [
+    "persuade",
+    "enquire",
+    "require",
+    "acquire"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 23,
+   "sec": "C",
+   "stem": "A recent study ......... that most employees would accept a pay cut to work from home.",
+   "c": [
+    "renewed",
+    "required",
+    "revealed",
+    "performed"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 24,
+   "sec": "D",
+   "stem": "Some sports are very popular in Egypt; ........., football fills the stadiums every week.",
+   "c": [
+    "due to",
+    "such as",
+    "in short",
+    "for instance"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 25,
+   "sec": "D",
+   "stem": "The firm decided to invest ......... training rather than new offices.",
+   "c": [
+    "in",
+    "with",
+    "at",
+    "on"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 26,
+   "sec": "D",
+   "stem": "Every year, our students ......... an international science competition.",
+   "c": [
+    "participate",
+    "depend on",
+    "take part",
+    "participate in"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 27,
+   "sec": "D",
+   "stem": "Small shops in this area depend ......... tourists during the summer.",
+   "c": [
+    "at",
+    "in",
+    "on",
+    "of"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 28,
+   "sec": "D",
+   "stem": "When the manager retired, his daughter ......... the family business.",
+   "c": [
+    "took part",
+    "took over",
+    "took up",
+    "took place"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 29,
+   "sec": "D",
+   "stem": "We have no time, no money and no support. ........., the project cannot go ahead.",
+   "c": [
+    "Such as",
+    "For instance",
+    "Due to",
+    "In short"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 30,
+   "sec": "D",
+   "stem": "The report praises her clear ......... with clients and suppliers.",
+   "c": [
+    "communication",
+    "communicate",
+    "communicative",
+    "communicator"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 31,
+   "sec": "E",
+   "stem": "I ......... my eyes tested at the clinic on Monday.",
+   "c": [
+    "made",
+    "let",
+    "had",
+    "did"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 32,
+   "sec": "E",
+   "stem": "They are getting the roof ......... before winter.",
+   "c": [
+    "repairing",
+    "repaired",
+    "repair",
+    "to repair"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 33,
+   "sec": "E",
+   "stem": "She ......... an electrician to check the wiring in the new flat.",
+   "c": [
+    "got",
+    "had",
+    "let",
+    "made"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 34,
+   "sec": "E",
+   "stem": "The referee made the players ......... the field immediately.",
+   "c": [
+    "leave",
+    "leaving",
+    "left",
+    "to leave"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 35,
+   "sec": "E",
+   "stem": "Our neighbours don't ......... their children to play near the road.",
+   "c": [
+    "let",
+    "have",
+    "make",
+    "allow"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 36,
+   "sec": "E",
+   "stem": "Our teacher had us ......... our essays twice before handing them in.",
+   "c": [
+    "check",
+    "checking",
+    "checked",
+    "to check"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 37,
+   "sec": "E",
+   "stem": "You must have your blood pressure ......... regularly.",
+   "c": [
+    "checking",
+    "to check",
+    "checked",
+    "check"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 38,
+   "sec": "E",
+   "stem": "The company had the old building ......... last spring.",
+   "c": [
+    "demolished",
+    "to demolish",
+    "demolish",
+    "demolishing"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 39,
+   "sec": "E",
+   "stem": "The little boy was made ......... his hands before dinner.",
+   "c": [
+    "wash",
+    "washing",
+    "to wash",
+    "washed"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 40,
+   "sec": "E",
+   "stem": "The museum does not allow ......... in the galleries.",
+   "c": [
+    "photographed",
+    "to photograph",
+    "photograph",
+    "photography"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 41,
+   "sec": "E",
+   "stem": "Nothing will prevent the team ......... finishing the report tonight.",
+   "c": [
+    "for",
+    "to",
+    "from",
+    "of"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 42,
+   "sec": "E",
+   "stem": "Please get your sister ......... the window; it is very hot in here.",
+   "c": [
+    "opening",
+    "opened",
+    "to open",
+    "open"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 43,
+   "sec": "F",
+   "stem": "Choose the structurally correct sentence:",
+   "c": [
+    "She had her laptop repaired last week.",
+    "She had her laptop repairing last week.",
+    "She had her laptop repair last week.",
+    "She had her laptop to repair last week."
+   ],
+   "ans": 0
+  },
+  {
+   "n": 44,
+   "sec": "F",
+   "stem": "“The chef had the vegetables delivered early this morning.” This means .........",
+   "c": [
+    "he grew them himself",
+    "he brought them himself",
+    "nobody delivered them at all",
+    "someone else brought them to him"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 45,
+   "sec": "F",
+   "stem": "She ......... her car washed every Friday.",
+   "c": [
+    "does",
+    "lets",
+    "has",
+    "makes"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 46,
+   "sec": "F",
+   "stem": "They ......... the decorator to paint the hall before the party.",
+   "c": [
+    "made",
+    "had",
+    "got",
+    "let"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 47,
+   "sec": "F",
+   "stem": "The witness was made ......... the statement again in front of the judge.",
+   "c": [
+    "reads",
+    "to read",
+    "reading",
+    "read"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 48,
+   "sec": "F",
+   "stem": "Right now, the family ......... their kitchen redecorated.",
+   "c": [
+    "will have",
+    "is having",
+    "had",
+    "has had"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 49,
+   "sec": "F",
+   "stem": "How frequently do you ......... at that garage?",
+   "c": [
+    "have your tyres check",
+    "check your tyres have",
+    "have your tyres checked",
+    "have checked your tyres"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 50,
+   "sec": "F",
+   "stem": "He always ......... his shoes polished before an interview.",
+   "c": [
+    "has",
+    "make",
+    "have",
+    "do"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 51,
+   "sec": "F",
+   "stem": "Nobody could get him ......... his decision, however hard they tried.",
+   "c": [
+    "changed",
+    "to change",
+    "change",
+    "changing"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 52,
+   "sec": "G",
+   "stem": "I must ......... my passport ......... before the trip.",
+   "c": [
+    "have / renew",
+    "get / to renew",
+    "make / renew",
+    "have / renewed"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 53,
+   "sec": "G",
+   "stem": "The rules don't ......... students ......... their cars on campus.",
+   "c": [
+    "make / to park",
+    "have / to park",
+    "get / parking",
+    "let / park"
+   ],
+   "ans": 3
+  },
+  {
+   "n": 54,
+   "sec": "G",
+   "stem": "Sara ......... her cousin ......... her hair for the wedding.",
+   "c": [
+    "made / to do",
+    "got / do",
+    "got / to do",
+    "had / did"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 55,
+   "sec": "G",
+   "stem": "Where did you ......... your suit ......... ?",
+   "c": [
+    "get / cleaning",
+    "have / cleaned",
+    "have / clean",
+    "get / clean"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 56,
+   "sec": "G",
+   "stem": "The coach ......... the players ......... round the field twice after the defeat.",
+   "c": [
+    "had / ran",
+    "got / run",
+    "had / run",
+    "get / run"
+   ],
+   "ans": 2
+  },
+  {
+   "n": 57,
+   "sec": "G",
+   "stem": "The director ......... her ......... the script three times, although she was tired.",
+   "c": [
+    "made / read",
+    "made / to read",
+    "got / read",
+    "had / reading"
+   ],
+   "ans": 0
+  },
+  {
+   "n": 58,
+   "sec": "H",
+   "stem": "For the rest of the show, the comedian had the whole audience .........",
+   "c": [
+    "laugh",
+    "laughing",
+    "to laugh",
+    "laughed"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 59,
+   "sec": "H",
+   "stem": "The candidates had themselves ......... by an independent panel.",
+   "c": [
+    "to assess",
+    "assessed",
+    "assessing",
+    "assess"
+   ],
+   "ans": 1
+  },
+  {
+   "n": 60,
+   "sec": "H",
+   "stem": "Which sentence is a passive causative?",
+   "c": [
+    "He was renewing his passport.",
+    "He got a clerk to renew his passport.",
+    "He renewed his passport himself.",
+    "He had his passport renewed yesterday."
+   ],
+   "ans": 3
+  }
+ ]
+}
