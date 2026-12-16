@@ -216,7 +216,7 @@ const QN=MC+(WR?1:0);
 const MARKS=MC+(WR?WR.marks:0);
 const SECS=DATA.sections;
 const EXAM=DATA.exam||document.title;
-const LOG='https://formsubmit.co/salahboraie012@gmail.com'; /* result emails go to Mr Salah's inbox */
+const LOG=''; /* result emails go to Mr Salah's inbox */
 let logSeq=0,lastFinish=null;
 function logRow(payload){
   return new Promise(function(resolve){
@@ -511,7 +511,7 @@ function results(st){
           <button class="btn maroon" id="logretry" type="button">حاول تاني</button>
         </div>
       </div>
-      <div class="note"><b>Your result goes to Mr. Salah Boraie automatically by email.</b> If it does not reach him, tap the button below to send it on WhatsApp as well.<br><span class="ar" style="display:inline-block;margin-top:6px">لو النتيجة ما وصلتش لمستر صلاح على الإيميل، دوس الزرار اللي تحت وابعت درجتك على واتساب كمان.</span></div>
+      <div class="note"><b>Your result is saved on this device.</b> Tap the button below to send your result to Mr. Salah Boraie on WhatsApp, so he receives it.<br><span class="ar" style="display:inline-block;margin-top:6px">درجتك محفوظة على الجهاز ده. دوس الزرار اللي تحت عشان تبعت درجتك لمستر صلاح على واتساب وتوصله.</span></div>
       <p class="muted" style="margin:10px 0 0">Times you left the exam page: <b>${st.leaves||0}</b>${(st.leaves||0)>0?' — this is included in the result you send.':''}</p>
       <div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>
     </div>
