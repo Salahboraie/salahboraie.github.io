@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f5c6b">
+<title>English Exam, Prep 3 First Term - Mr. Salah Boraie</title>
+<style>
+:root{--teal:#0f5c6b;--teal-d:#0a4551;--maroon:#8e1f2a;--ink:#17242b;--muted:#5d7079;--bg:#eef3f4;--card:#fff;--line:#d3dee1;--ok:#1c7a4a;--no:#b3261e;--soft:#f6fafb}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",Tahoma,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 120px}
+.brand{display:flex;align-items:center;gap:10px;margin:6px 0 12px}
+.brand .bd{background:var(--maroon);color:#fff;font-weight:700;font-size:14px;padding:6px 10px;border-radius:8px}
+.brand .sub{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+h1{font-size:24px;line-height:1.25;margin:0 0 6px}
+h2{font-size:19px;margin:0 0 12px}
+.ar{direction:rtl;text-align:right}
+.muted{color:var(--muted);font-size:14px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.fact{flex:1 1 28%;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.fact b{display:block;font-size:18px;color:var(--teal);white-space:nowrap}
+.fact span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.secs{margin:10px 0 0;padding:0;list-style:none}
+.secs li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:7px 0;font-size:15px}
+.secs li:last-child{border-bottom:0}
+label.nm{display:block;font-weight:600;margin:14px 0 6px}
+input[type=text]{width:100%;padding:13px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+input[type=text]:focus{outline:none;border-color:var(--teal)}
+button{font-family:inherit}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:15px;font-size:17px;font-weight:700;background:var(--teal);color:#fff;cursor:pointer}
+.btn:active{background:var(--teal-d)}
+.btn.maroon{background:var(--maroon)}
+.topbar{position:sticky;top:0;z-index:30;background:var(--teal);color:#fff;margin:-14px -14px 10px;padding:9px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.topbar .who{font-size:12px;opacity:.9;line-height:1.25}
+.topbar .who b{display:block;font-size:14px;opacity:1}
+.clock{font-variant-numeric:tabular-nums;font-size:21px;font-weight:800;background:rgba(255,255,255,.16);padding:4px 12px;border-radius:9px}
+.clock.low{background:var(--no)}
+.jump{display:flex;gap:7px;margin:0 0 12px}
+.jb{flex:1;text-align:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 0;font-weight:800;color:var(--teal);font-size:14px}
+.jb:active{background:#e8f2f4}
+.sechead{background:var(--teal-d);color:#fff;border-radius:10px;padding:10px 14px;margin:18px 0 10px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;scroll-margin-top:64px}
+.sechead b{font-size:16px}
+.sechead span{font-size:12px;opacity:.85}
+.item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px}
+.qhead{display:flex;gap:10px;align-items:flex-start}
+.qn{flex:0 0 auto;min-width:28px;height:28px;border-radius:50%;background:var(--soft);border:1px solid var(--line);color:var(--teal);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.qtxt{flex:1;font-size:16px}
+.blank{display:inline-block;min-width:88px;border-bottom:1.5px solid var(--ink);vertical-align:baseline;margin:0 2px}
+.opts{margin-top:10px;display:flex;flex-direction:column;gap:7px}
+.opt{display:flex;gap:9px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:10px 11px;font-size:15.5px;color:var(--ink);cursor:pointer;line-height:1.45}
+.opt .let{flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:var(--soft);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--teal);display:flex;align-items:center;justify-content:center;text-transform:uppercase}
+.opt.on{border-color:var(--teal);background:#e8f2f4;box-shadow:0 0 0 1px var(--teal) inset}
+.opt.on .let{background:var(--teal);color:#fff;border-color:var(--teal)}
+.opt.rtl{flex-direction:row-reverse}
+.opt.rtl .otxt{direction:rtl;text-align:right}
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;max-width:760px;margin:0 auto}
+.bottombar .left{flex:1;font-size:13px;color:var(--muted)}
+.bottombar .btn{width:auto;padding:13px 22px;font-size:16px;flex:0 0 auto}
+.score{text-align:center;padding:6px 0 2px}
+.score .big{font-size:52px;font-weight:800;color:var(--teal);line-height:1}
+.score .big .den{font-size:26px;color:var(--muted);font-weight:700}
+.score .of{color:var(--muted);font-size:14px;margin-top:2px}
+.bars{margin:16px 0 0}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:14px}
+.bar .lb{flex:0 0 108px;color:var(--muted);white-space:nowrap;font-size:13px}
+.bar .tr{flex:1;height:9px;background:#e6edef;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;background:var(--teal);border-radius:99px}
+.bar .vl{flex:0 0 62px;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.note{background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:11px 13px;font-size:14px;margin:12px 0 0}
+.rev{display:flex;gap:9px;align-items:flex-start;border-top:1px solid var(--line);padding:10px 0;font-size:14.5px}
+.rev:first-child{border-top:0}
+.rev .st{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff}
+.rev.ok .st{background:var(--ok)}
+.rev.no .st{background:var(--no)}
+.rev .bd{flex:1}
+.rev .a{color:var(--muted);font-size:13.5px;margin-top:3px}
+.rev .a b{color:var(--ink)}
+details{margin-top:6px}
+summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:6px 0}
+.leavebar{position:fixed;left:0;right:0;top:0;z-index:50;background:#b3261e;color:#fff;padding:10px 14px;font-size:14px;font-weight:600;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.leavebar button{background:#fff;color:#b3261e;border:0;border-radius:8px;padding:7px 12px;font-weight:700;font-size:13px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:70;background:#17242b;color:#fff;padding:11px 16px;border-radius:10px;font-size:14px;max-width:88%;text-align:center}
+.fschip{background:rgba(255,255,255,.16);border:0;color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;font-weight:700}
+@media(max-width:420px){.score .big{font-size:46px}.bar .lb{flex-basis:80px}}
+.logstat{margin-top:12px;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:700;display:none}
+.logstat.pending{display:block;background:#eef2ff;color:#243b7a}
+.logstat.ok{display:block;background:#e7f6ec;color:#1a7f37}
+.logstat.unconfirmed{display:block;background:#fff4e5;color:#8a4b00}
+.logstat.fail{display:block;background:#fdecea;color:#8a1c1c}
+.logfail{margin-top:10px;border:1px solid #f0c9c9;background:#fff8f8;border-radius:10px;padding:12px;font-size:14px}
+.logfail p{margin:6px 0 0;color:#6b1f1f}
+.logfail textarea{width:100%;font:inherit;font-size:13px;border:1px solid #e3c7c7;border-radius:8px;padding:8px;margin-top:8px;background:#fff;direction:ltr;text-align:left}
+.wr{width:100%;font:inherit;font-size:15px;line-height:1.7;border:1px solid #d8d8dc;border-radius:10px;padding:10px;margin-top:8px;background:#fff;resize:vertical;direction:ltr;text-align:left}
+.wcount{margin-top:6px;font-size:12px;color:#6b6b70}
+.wbox{margin-top:14px;border:1px solid #e3e3e6;border-radius:10px;padding:12px;background:#fafafa}
+.wtxt{margin:8px 0;white-space:pre-wrap;direction:ltr;text-align:left;background:#fff;border:1px solid #eee;border-radius:8px;padding:10px;font-size:14px}
+
+html.exam,html.exam body{overflow:hidden;height:100%;overscroll-behavior:none}
+.qscreen{position:fixed;inset:0;display:flex;flex-direction:column;background:#fff;z-index:40}
+.qbar{display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:#f4efe4;border-bottom:1px solid #e2d9c6;font-size:12px;font-weight:700;color:#5a4a2f}
+.qbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:8px 12px;overflow:hidden}
+.qstem{font-size:clamp(15px,4.2vw,21px);line-height:1.45;font-weight:600;color:#22202a;max-height:40vh;overflow:hidden}
+.optlist{display:flex;flex-direction:column;gap:7px;margin-top:12px;max-height:46vh;overflow:hidden}
+.opt.big{display:flex;gap:9px;align-items:flex-start;text-align:left;width:100%;padding:9px 10px;border:1.5px solid #d9d2c2;border-radius:11px;background:#fff;font-size:clamp(13px,3.6vw,17px);line-height:1.3;font-family:inherit;color:#22202a}
+.opt.big.on{border-color:#1f6f4a;background:#eaf5ee}
+.opt.big .let{font-weight:800;color:#8a6d1f;flex:0 0 auto}
+.nav{display:flex;gap:8px;padding:0 12px 8px}
+.nav .btn{flex:1;padding:11px 6px;font-size:14px}
+.qfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #e6dfd0;font-size:12px;color:#6b6355}
+.qfoot .btn{padding:9px 14px;font-size:13px}
+.btn.ghost{background:#fff;color:#3a3428;border:1.5px solid #d9d2c2}
+.btn:disabled{opacity:.45}
+.qmap{position:fixed;inset:0;background:#fff;z-index:60;overflow:auto;padding:14px}
+.maph{font-weight:800;margin-bottom:10px}
+.mapg{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-bottom:14px}
+.mb{padding:9px 0;border:1.5px solid #d9d2c2;border-radius:9px;background:#fff;font-weight:700;font-size:13px;font-family:inherit}
+.mb.ans{background:#eaf5ee;border-color:#1f6f4a}
+.mb.cur{outline:3px solid #8a6d1f}
+
+.qscreen .topbar{margin:0 !important;border-radius:0 !important;padding-left:12px !important;padding-right:12px !important;display:flex;justify-content:space-between;align-items:center;gap:6px;padding:8px 10px;flex-wrap:nowrap}
+.qscreen .who{min-width:0;overflow:hidden;flex:1 1 auto}
+.qscreen .who b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+.qscreen #hprog{display:block;font-size:11px;opacity:.85;white-space:nowrap}
+.qscreen #lv{display:none}
+.qfoot span{white-space:nowrap;font-size:12px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const DATA = {"minutes": 180, "items": [{"n": 1, "sec": "A", "stem": "Mona is very ............ ; she makes friends easily.", "c": ["sociable", "lonely", "tired", "weak"], "ans": 0}, {"n": 2, "sec": "A", "stem": "We had a family ............ at my uncle's house last Friday.", "c": ["homework", "get-together", "project", "journey"], "ans": 1}, {"n": 3, "sec": "A", "stem": "Children are playing football in the school ............ .", "c": ["courtyard", "kitchen", "class", "bus"], "ans": 0}, {"n": 4, "sec": "A", "stem": "A cat was waiting on the ............ of our house.", "c": ["doorstep", "occasion", "census", "record"], "ans": 0}, {"n": 5, "sec": "A", "stem": "His kind ............ makes him popular with everyone.", "c": ["road", "tree", "seat", "attitude"], "ans": 3}, {"n": 6, "sec": "A", "stem": "Families usually ............ to celebrate special days.", "c": ["gather", "hide", "swim", "sleep"], "ans": 0}, {"n": 7, "sec": "A", "stem": "Eid El-Fitr and Sham el Nessim are happy ............ for Egyptian people.", "c": ["questions", "problems", "occasions", "mistakes"], "ans": 2}, {"n": 8, "sec": "A", "stem": "The police found ............ against the thief in the house.", "c": ["evidence", "flower", "music", "plan"], "ans": 0}, {"n": 9, "sec": "A", "stem": "The ............ got on the bus quickly before it left.", "c": ["nurse", "teacher", "farmer", "passenger"], "ans": 3}, {"n": 10, "sec": "A", "stem": "Good ............ helps young people succeed in life.", "c": ["weather", "education", "furniture", "colour"], "ans": 1}, {"n": 11, "sec": "A", "stem": "Her biggest ............ is to become a doctor one day.", "c": ["ambition", "problem", "teacher", "prize"], "ans": 0}, {"n": 12, "sec": "A", "stem": "We usually ............ online with our friends after school.", "c": ["drive", "chat", "paint", "cook"], "ans": 1}, {"n": 13, "sec": "A", "stem": "Everyone must respect the ............ of the country.", "c": ["color", "flower", "game", "law"], "ans": 3}, {"n": 14, "sec": "A", "stem": "Good students ............ their teacher's instructions carefully.", "c": ["ignore", "forget", "follow", "lose"], "ans": 2}, {"n": 15, "sec": "A", "stem": "Students can learn through ............ using headsets.", "c": ["virtual reality", "street market", "history book", "newspaper"], "ans": 0}, {"n": 16, "sec": "A", "stem": "The ............ sang beautifully at the concert.", "c": ["pilot", "nurse", "performer", "driver"], "ans": 2}, {"n": 17, "sec": "A", "stem": "The YouTuber has more than one million ............ .", "c": ["followers", "teachers", "cooks", "passengers"], "ans": 0}, {"n": 18, "sec": "A", "stem": "Eating healthy food has many ............ to health.", "c": ["shadows", "clouds", "tables", "benefits"], "ans": 3}, {"n": 19, "sec": "A", "stem": "She was very ............ after winning the prize.", "c": ["bored", "sad", "content", "angry"], "ans": 2}, {"n": 20, "sec": "A", "stem": "The students are ............ about their school trip. They are looking forward to it.", "c": ["enthusiastic", "tired", "lazy", "upset"], "ans": 0}, {"n": 21, "sec": "A", "stem": "The businessman is ............ ; he owns many companies.", "c": ["simple", "poor", "weak", "wealthy"], "ans": 3}, {"n": 22, "sec": "A", "stem": "She wants to be more ............ and make her own decisions.", "c": ["crowded", "hungry", "noisy", "independent"], "ans": 3}, {"n": 23, "sec": "A", "stem": "The carpenter is very ............ at making furniture.", "c": ["skilled", "weak", "careless", "ugly"], "ans": 0}, {"n": 24, "sec": "A", "stem": "My grandfather is old and ............ ; we listen to his advice.", "c": ["noisy", "wise", "lazy", "fast"], "ans": 1}, {"n": 25, "sec": "A", "stem": "The house is safe and ............ from danger.", "c": ["secure", "noisy", "dirty", "crowded"], "ans": 0}, {"n": 26, "sec": "A", "stem": "She is very ............ ; she wants to be a doctor one day.", "c": ["sleepy", "careless", "ambitious", "bored"], "ans": 2}, {"n": 27, "sec": "A", "stem": "Don't be ............ ; respect other people.", "c": ["arrogant", "kind", "polite", "friendly"], "ans": 0}, {"n": 28, "sec": "A", "stem": "I read an interesting ............ from a famous writer.", "c": ["table", "meal", "quote", "game"], "ans": 2}, {"n": 29, "sec": "A", "stem": "The fireman was very ............ and saved the child.", "c": ["brave", "lazy", "weak", "shy"], "ans": 0}, {"n": 30, "sec": "A", "stem": "The loud noise can ............ little children.", "c": ["teach", "help", "frighten", "clean"], "ans": 2}, {"n": 31, "sec": "A", "stem": "A ............ works on a ship and travels by sea.", "c": ["sailor", "teacher", "driver", "farmer"], "ans": 0}, {"n": 32, "sec": "A", "stem": "A/An ............ is a traditional story told to people.", "c": ["email", "folk tale", "orchestra", "poem"], "ans": 1}, {"n": 33, "sec": "A", "stem": "He is very ............ and keeps everything in order.", "c": ["organized", "dirty", "noisy", "late"], "ans": 0}, {"n": 34, "sec": "A", "stem": "Students sometimes ............ about too much homework.", "c": ["sleep", "play", "complain", "read"], "ans": 2}, {"n": 35, "sec": "A", "stem": "The cartoon will ............ children during the holiday.", "c": ["entertain", "frighten", "break", "clean"], "ans": 0}, {"n": 36, "sec": "A", "stem": "She felt ............ when she failed the exam.", "c": ["happy", "excited", "proud", "disappointed"], "ans": 3}, {"n": 37, "sec": "A", "stem": "The earthquake was a terrible ............ that destroyed many houses.", "c": ["journey", "festival", "disaster", "party"], "ans": 2}, {"n": 38, "sec": "A", "stem": "Driving in a ............ is very dangerous because you can't see clearly.", "c": ["snowstorm", "garden", "market", "sea"], "ans": 0}, {"n": 39, "sec": "A", "stem": "A ............ destroyed hundreds of trees in the forest.", "c": ["mountain", "lake", "bus", "wildfire"], "ans": 3}, {"n": 40, "sec": "A", "stem": "The ground shook strongly during the ............ .", "c": ["drought", "wind", "earthquake", "flood"], "ans": 2}, {"n": 41, "sec": "A", "stem": "............ is the science that studies living things.", "c": ["Biology", "History", "Art", "Geography"], "ans": 0}, {"n": 42, "sec": "A", "stem": "We pay a ............ when we buy some products.", "c": ["prize", "gift", "ticket", "tax"], "ans": 3}, {"n": 43, "sec": "A", "stem": "The students did many ............ in the school laboratories.", "c": ["games", "experiments", "songs", "photos"], "ans": 1}, {"n": 44, "sec": "A", "stem": "I live in a very ............ community. We all know each other.", "c": ["sociable", "society", "unrelated", "fighting"], "ans": 0}, {"n": 45, "sec": "A", "stem": "Palmerston Island has beautiful ............ with white sand.", "c": ["airports", "beaches", "socks", "fans"], "ans": 1}, {"n": 46, "sec": "A", "stem": "Written records are ............ online. Look them up!", "c": ["available", "played", "eaten", "unavailable"], "ans": 0}, {"n": 47, "sec": "A", "stem": "I live in a/an ............ on the second floor.", "c": ["island", "port", "apartment", "ocean"], "ans": 2}, {"n": 48, "sec": "A", "stem": "How many ............ live in your home?", "c": ["generations", "enemies", "rooms", "glasses"], "ans": 0}, {"n": 49, "sec": "A", "stem": "I hope to go to ............ and study law.", "c": ["university", "kindergarten", "theater", "art club"], "ans": 0}, {"n": 50, "sec": "A", "stem": "I will be living in a big house and ............ my own business.", "c": ["sailing", "biting", "running", "smelling"], "ans": 2}, {"n": 51, "sec": "A", "stem": "Social media might be used to make ............ or book flights.", "c": ["payments", "mistakes", "troubles", "problems"], "ans": 0}, {"n": 52, "sec": "A", "stem": "............ means happy with who you are and what you have.", "c": ["Greedy", "Late", "Silly", "Content"], "ans": 3}, {"n": 53, "sec": "A", "stem": "My ............ is to be a successful sports coach.", "c": ["ambition", "nationality", "language", "storm"], "ans": 0}, {"n": 54, "sec": "A", "stem": "We welcome every student and provide a/an ............ atmosphere.", "c": ["silly", "unkind", "friendly", "stupid"], "ans": 2}, {"n": 55, "sec": "A", "stem": "Lincoln wasn't in ............ of slavery.", "c": ["favor", "favorite", "favorable", "favored"], "ans": 0}, {"n": 56, "sec": "A", "stem": "Salma's teachers ............ her dream of becoming an architect.", "c": ["delete", "support", "ignore", "play"], "ans": 1}, {"n": 57, "sec": "A", "stem": "Folk tales usually have a / an ............ which teaches the reader about the right behavior.", "c": ["subject", "lesson", "object", "research"], "ans": 1}, {"n": 58, "sec": "A", "stem": "One day Sinbad ............ to find money of his own.", "c": ["spent", "set off", "wondered", "realized"], "ans": 1}, {"n": 59, "sec": "A", "stem": "Some stories can ............ us. They make us laugh.", "c": ["scare", "entertain", "frighten", "fail"], "ans": 1}, {"n": 60, "sec": "A", "stem": "Storytelling is a very old ............ in Morocco.", "c": ["family", "sport", "meal", "tradition"], "ans": 3}, {"n": 61, "sec": "A", "stem": "Visitors to the island enjoy doing ............ activities.", "c": ["outdoor", "outdoors", "boring", "silly"], "ans": 0}, {"n": 62, "sec": "A", "stem": "Very heavy rain has made rivers ............ their banks.", "c": ["burst", "burn", "feel", "read"], "ans": 0}, {"n": 63, "sec": "A", "stem": "The greatest ............ of our time is climate change.", "c": ["solution", "benefit", "issue", "advantage"], "ans": 2}, {"n": 64, "sec": "A", "stem": "Printing began in Asia during the first ............ .", "c": ["season", "century", "week", "month"], "ans": 1}, {"n": 65, "sec": "A", "stem": "My little sister is very ............ . She often talks and helps other people.", "c": ["shy", "sociable", "selfish", "funny"], "ans": 1}, {"n": 66, "sec": "A", "stem": "The invention of the internet was a turning ............ in the field of communication.", "c": ["point", "dot", "reality", "subject"], "ans": 0}, {"n": 67, "sec": "A", "stem": "Sam's ............ is to be a famous footballer.", "c": ["sport", "coach", "ambition", "fitness"], "ans": 2}, {"n": 68, "sec": "A", "stem": "Team sports help you ............ many new friends.", "c": ["do", "prepare", "make", "fight"], "ans": 2}, {"n": 69, "sec": "A", "stem": "Having good ............ helps young people get good jobs.", "c": ["teaching", "qualifications", "searching", "devices"], "ans": 1}, {"n": 70, "sec": "A", "stem": "Although jobs will be lost, these changes will also bring interesting ............ .", "c": ["experiences", "opportunities", "articles", "hobbies"], "ans": 1}, {"n": 71, "sec": "A", "stem": "I don't care about being ............ , but I want to earn enough money.", "c": ["energetic", "skilled", "wise", "wealthy"], "ans": 3}, {"n": 72, "sec": "A", "stem": "Salma's father helped his daughter ............ a school event.", "c": ["join", "make", "have", "pass"], "ans": 0}, {"n": 73, "sec": "A", "stem": "Yesterday, my father ............ early for work to avoid traffic.", "c": ["set up", "set in", "set off", "see off"], "ans": 2}, {"n": 74, "sec": "A", "stem": "High-top Road in the mountain is too dangerous because of a ............ that makes the road icy.", "c": ["snowstorm", "flood", "wildfire", "earthquake"], "ans": 0}, {"n": 75, "sec": "A", "stem": "The engineer was ............ about the new project.", "c": ["enthusiastic", "wise", "ambitious", "proud"], "ans": 0}, {"n": 76, "sec": "A", "stem": "We invited our ............ to the dinner.", "c": ["relatives", "attitudes", "apartments", "doorsteps"], "ans": 0}, {"n": 77, "sec": "A", "stem": "Many ............ write for newspapers and magazines.", "c": ["officers", "chatbots", "journalists", "receptionists"], "ans": 2}, {"n": 78, "sec": "A", "stem": "Children are playing in the ............ .", "c": ["courtyard", "doorstep", "advantage", "disadvantage"], "ans": 0}, {"n": 79, "sec": "A", "stem": "She is very ............ and never gives up easily.", "c": ["arrogant", "wealthy", "determined", "powerful"], "ans": 2}, {"n": 80, "sec": "A", "stem": "Omnia always gives us a positive ............ towards learning.", "c": ["attitude", "wonder", "disadvantage", "tradition"], "ans": 0}, {"n": 81, "sec": "B", "stem": "She has already ............ her homework.", "c": ["finished", "finish", "finishes", "finishing"], "ans": 0}, {"n": 82, "sec": "B", "stem": "They ............ in this city since 2015.", "c": ["live", "has lived", "have lived", "lived"], "ans": 2}, {"n": 83, "sec": "B", "stem": "I ............ waiting for you for two hours.", "c": ["was", "has been", "am", "have been"], "ans": 3}, {"n": 84, "sec": "B", "stem": "He has ............ visited the Pyramids before.", "c": ["recently", "ever", "never", "lately"], "ans": 2}, {"n": 85, "sec": "B", "stem": "We ............ studying English since the morning.", "c": ["has been", "have been", "are", "were"], "ans": 1}, {"n": 86, "sec": "B", "stem": "They ............ playing football all afternoon.", "c": ["have been", "has been", "are", "is"], "ans": 0}, {"n": 87, "sec": "B", "stem": "She hasn't ............ anything since breakfast.", "c": ["eat", "ate", "eaten", "eating"], "ans": 2}, {"n": 88, "sec": "B", "stem": "The students ............ been reading for an hour.", "c": ["has", "have", "was", "is"], "ans": 1}, {"n": 89, "sec": "B", "stem": "He has ............ writing emails since 9 o'clock.", "c": ["was", "be", "being", "been"], "ans": 3}, {"n": 90, "sec": "B", "stem": "They ............ working hard since last week.", "c": ["have been", "has been", "are", "was"], "ans": 0}, {"n": 91, "sec": "B", "stem": "This time tomorrow, I ............ for my exam.", "c": ["will be studying", "study", "studied", "studies"], "ans": 0}, {"n": 92, "sec": "B", "stem": "At 8 p.m. tonight, she ............ TV.", "c": ["watched", "will be watching", "watches", "is watch"], "ans": 1}, {"n": 93, "sec": "B", "stem": "Next week, they ............ in Hurghada for 3 days.", "c": ["will be staying", "stayed", "stays", "are stay"], "ans": 0}, {"n": 94, "sec": "B", "stem": "At 9 o'clock tomorrow, we ............ football.", "c": ["will be playing", "play", "played", "plays"], "ans": 0}, {"n": 95, "sec": "B", "stem": "Don't call me at 10. I ............ dinner with my family.", "c": ["has", "had", "will be having", "having"], "ans": 2}, {"n": 96, "sec": "B", "stem": "He ............ to travel, but he changed his mind.", "c": ["was going", "were going", "will go", "is going"], "ans": 0}, {"n": 97, "sec": "B", "stem": "They ............ to buy a new car, but it was too expensive.", "c": ["go", "was going", "will go", "were going"], "ans": 3}, {"n": 98, "sec": "B", "stem": "She thought she ............ to visit her friend, but she was busy.", "c": ["was going", "were going", "will be", "goes"], "ans": 0}, {"n": 99, "sec": "B", "stem": "At this time next year, I ............ in secondary school.", "c": ["studied", "will be studying", "study", "studies"], "ans": 1}, {"n": 100, "sec": "B", "stem": "We ............ to see a film, but the cinema was closed.", "c": ["will go", "was going", "were going", "go"], "ans": 2}, {"n": 101, "sec": "B", "stem": "Sarah said that she ............ determined to become an engineer.", "c": ["is", "has", "was", "have"], "ans": 2}, {"n": 102, "sec": "B", "stem": "Nadia said that she ............ to bring her textbook with her.", "c": ["forget", "forgets", "has forgotten", "had forgotten"], "ans": 3}, {"n": 103, "sec": "B", "stem": "Omar said that he ............ the documents the day before.", "c": ["losing", "loses", "has lost", "had lost"], "ans": 3}, {"n": 104, "sec": "B", "stem": "They ............ they had gone to the museum the previous weekend.", "c": ["said", "say", "tell", "told"], "ans": 0}, {"n": 105, "sec": "B", "stem": "The teacher said that the students ............ well in the exam.", "c": ["perform", "performs", "had performed", "have performed"], "ans": 2}, {"n": 106, "sec": "B", "stem": "He said that he ............ his keys somewhere in the house.", "c": ["loses", "lose", "has lost", "lost"], "ans": 3}, {"n": 107, "sec": "B", "stem": "He ............ if my dad worked in Nasr City.", "c": ["wondered", "said", "told", "suggested"], "ans": 0}, {"n": 108, "sec": "B", "stem": "Sameh asked Heba how ............ go to school.", "c": ["she could", "she can", "could she", "can she"], "ans": 0}, {"n": 109, "sec": "B", "stem": "Yesterday, I ............ to the park with my friends.", "c": ["went", "go", "goes", "going"], "ans": 0}, {"n": 110, "sec": "B", "stem": "While she ............ TV, the phone rang.", "c": ["watch", "watched", "was watching", "is watching"], "ans": 2}, {"n": 111, "sec": "B", "stem": "He ............ when his teacher entered the class.", "c": ["reads", "was reading", "read", "is reading"], "ans": 1}, {"n": 112, "sec": "B", "stem": "My parents ............ dinner at 7 o'clock yesterday.", "c": ["were cooked", "cooks", "are cooking", "were cooking"], "ans": 3}, {"n": 113, "sec": "B", "stem": "While we ............ in the garden, it started to rain.", "c": ["were sitting", "sit", "sits", "sitting"], "ans": 0}, {"n": 114, "sec": "B", "stem": "I ............ a letter to my friend last week.", "c": ["writes", "write", "wrote", "writing"], "ans": 2}, {"n": 115, "sec": "B", "stem": "She ............ to school when she met her best friend.", "c": ["walk", "walking", "walks", "was walking"], "ans": 3}, {"n": 116, "sec": "B", "stem": "They ............ the match on TV yesterday evening.", "c": ["watching", "watch", "were watching", "watches"], "ans": 2}, {"n": 117, "sec": "B", "stem": "While the teacher ............ the lesson, the students were listening.", "c": ["explains", "explain", "was explaining", "explained"], "ans": 2}, {"n": 118, "sec": "B", "stem": "I ............ my keys while I was cleaning my room.", "c": ["finding", "find", "finds", "found"], "ans": 3}, {"n": 119, "sec": "B", "stem": "If I ............ rich, I would travel around the world.", "c": ["were", "am", "is", "be"], "ans": 0}, {"n": 120, "sec": "B", "stem": "She would help you if she ............ more time.", "c": ["have", "has", "had", "having"], "ans": 2}, {"n": 121, "sec": "B", "stem": "If they studied harder, they ............ pass the exam.", "c": ["will", "would", "are", "can"], "ans": 1}, {"n": 122, "sec": "B", "stem": "If he ............ taller, he would play basketball.", "c": ["be", "is", "been", "were"], "ans": 3}, {"n": 123, "sec": "B", "stem": "We ............ buy a bigger house if we had more money.", "c": ["will", "would", "are", "have"], "ans": 1}, {"n": 124, "sec": "B", "stem": "If I knew the answer, I ............ tell you.", "c": ["would", "will", "am", "was"], "ans": 0}, {"n": 125, "sec": "B", "stem": "She ............ happier if she made more friends.", "c": ["will be", "would be", "is", "was"], "ans": 1}, {"n": 126, "sec": "B", "stem": "If you ............ in my place, what would you do?", "c": ["is", "are", "were", "was"], "ans": 2}, {"n": 127, "sec": "B", "stem": "If I ............ you, I would study harder.", "c": ["was", "were", "am", "be"], "ans": 1}, {"n": 128, "sec": "B", "stem": "Have you ............ good books lately?", "c": ["read", "reads", "reading", "to read"], "ans": 0}, {"n": 129, "sec": "B", "stem": "I used ............ in a small town about ten kilometers away.", "c": ["live", "lived", "living", "to live"], "ans": 3}, {"n": 130, "sec": "B", "stem": "............ you ever moved house?", "c": ["Has", "Do", "Have", "Did"], "ans": 2}, {"n": 131, "sec": "B", "stem": "Have you studied English ............ a long time?", "c": ["for", "since", "ago", "last"], "ans": 0}, {"n": 132, "sec": "B", "stem": "We have ............ in this neighborhood for ten years.", "c": ["live", "been living", "living", "lives"], "ans": 1}, {"n": 133, "sec": "B", "stem": "In 25 years' time, people ............ on Mars.", "c": ["were living", "will be living", "lives", "lived"], "ans": 1}, {"n": 134, "sec": "B", "stem": "Robots will be ............ more jobs.", "c": ["do", "did", "does", "doing"], "ans": 3}, {"n": 135, "sec": "B", "stem": "Where will they ............ lunch?", "c": ["having", "be have", "been having", "be having"], "ans": 3}, {"n": 136, "sec": "B", "stem": "I was going ............ Wael, but I had a headache and couldn't go.", "c": ["meet", "meets", "met", "to meet"], "ans": 3}, {"n": 137, "sec": "B", "stem": "What will she ............ ?", "c": ["wears", "worn", "be wearing", "wearing"], "ans": 2}, {"n": 138, "sec": "B", "stem": "Karim ............ that he was going to study sports science the following year.", "c": ["said", "says", "tells", "told"], "ans": 0}, {"n": 139, "sec": "B", "stem": "Samer asked Fares where he ............ while he was at university.", "c": ["live", "lives", "living", "was living"], "ans": 3}, {"n": 140, "sec": "B", "stem": "My friend asked me if ............ an energetic person.", "c": ["I was", "was I", "did I", "am I"], "ans": 0}, {"n": 141, "sec": "B", "stem": "Dalia ............ me that she hadn't thought about a career in medicine.", "c": ["said", "tells", "says", "told"], "ans": 3}, {"n": 142, "sec": "B", "stem": "While they ............ , one of the robbers came back.", "c": ["sleep", "were sleeping", "sleeps", "slept"], "ans": 1}, {"n": 143, "sec": "B", "stem": "What were you ............ at 6 p.m on Friday last week?", "c": ["do", "does", "did", "doing"], "ans": 3}, {"n": 144, "sec": "B", "stem": "The animals went inside and ............ all the food.", "c": ["eat", "eats", "eating", "ate"], "ans": 3}, {"n": 145, "sec": "B", "stem": "The lion was dreaming about his next meal when a small mouse ............ across him.", "c": ["come", "coming", "came", "comes"], "ans": 2}, {"n": 146, "sec": "B", "stem": "The young boy was sitting outside and ............ at the night sky.", "c": ["look", "looks", "looking", "were looking"], "ans": 2}, {"n": 147, "sec": "B", "stem": "If we all ............ together, we would stop climate change.", "c": ["work", "working", "worked", "had worked"], "ans": 2}, {"n": 148, "sec": "B", "stem": "If I missed my bus, I ............ phone a taxi to pick me up.", "c": ["will", "can", "shall", "would"], "ans": 3}, {"n": 149, "sec": "B", "stem": "He would pass his exams easily if he ............ a little harder.", "c": ["study", "studying", "studied", "studies"], "ans": 2}, {"n": 150, "sec": "B", "stem": "What would you do if you ............ to a concert?", "c": ["go", "going", "went", "gone"], "ans": 2}, {"n": 151, "sec": "B", "stem": "My family has lived in London ............ I was ten.", "c": ["for", "since", "already", "then"], "ans": 1}, {"n": 152, "sec": "B", "stem": "What will they be ............ at 12 o'clock tomorrow?", "c": ["do", "done", "doing", "did"], "ans": 2}, {"n": 153, "sec": "B", "stem": "Tom ............ Mary when she would travel to Aswan.", "c": ["asked", "warned", "promised", "said"], "ans": 0}, {"n": 154, "sec": "B", "stem": "I ............ a book when Mom called for dinner.", "c": ["am reading", "was reading", "will read", "will have read"], "ans": 1}, {"n": 155, "sec": "B", "stem": "What ............ you do if you lived on a deserted island?", "c": ["will", "do", "are", "would"], "ans": 3}, {"n": 156, "sec": "B", "stem": "I ............ to meet Wael at the movie theatre last night, but I had a headache and couldn't go.", "c": ["went", "was going", "wasn't going", "didn't go"], "ans": 1}, {"n": 157, "sec": "B", "stem": "Injy ............ to her grandpa on the phone for over an hour now.", "c": ["was talking", "has talked", "is talking", "has been talking"], "ans": 3}, {"n": 158, "sec": "B", "stem": "My friend ............ me if I was an energetic person.", "c": ["told", "said", "asked", "suggested"], "ans": 2}, {"n": 159, "sec": "B", "stem": "............ the night, one of the robbers came back to the cottage.", "c": ["During", "When", "If", "While"], "ans": 0}, {"n": 160, "sec": "B", "stem": "Will you ............ working this evening?", "c": ["be", "been", "being", "are"], "ans": 0}, {"n": 161, "sec": "C", "stem": "Sir Jacob Borrodaile offered Rudolf ............ at the beginning of the story.", "c": ["a job", "a castle", "some money", "a horse"], "ans": 0}, {"n": 162, "sec": "C", "stem": "The coffee that the King drank came from ............ .", "c": ["Duke Michael", "Colonel Sapt", "Fritz", "Rudolf"], "ans": 0}, {"n": 163, "sec": "C", "stem": "The King could not attend his coronation because he ............ .", "c": ["had left Ruritania", "was sleeping heavily", "had been arrested", "was at the castle"], "ans": 1}, {"n": 164, "sec": "C", "stem": "Princess Flavia warned Rudolf that Duke Michael was ............ .", "c": ["generous", "dangerous", "honest", "friendly"], "ans": 1}, {"n": 165, "sec": "C", "stem": "Antoinette de Mauban sent Rudolf ............ .", "c": ["a letter", "a sword", "a horse", "some money"], "ans": 0}, {"n": 166, "sec": "C", "stem": "According to Antoinette, three men were coming to ............ Rudolf.", "c": ["rescue", "kill", "arrest", "crown"], "ans": 1}, {"n": 167, "sec": "C", "stem": "After killing the real King, Duke Michael planned to ............ .", "c": ["leave Ruritania", "free Rudolf", "become King", "return to Zenda"], "ans": 2}, {"n": 168, "sec": "C", "stem": "At the ball, Rudolf danced with ............ .", "c": ["Princess Flavia", "Antoinette", "Rose", "the Queen"], "ans": 0}, {"n": 169, "sec": "C", "stem": "Rudolf went to Tarlenheim Castle with Sapt, Fritz, and ............ loyal gentlemen.", "c": ["six", "ten", "twelve", "twenty"], "ans": 0}, {"n": 170, "sec": "C", "stem": "The guards would kill the King and throw him into ............ if they were attacked.", "c": ["the forest", "the river", "the moat", "the road"], "ans": 2}, {"n": 171, "sec": "C", "stem": "Sapt and his men were going to rescue ............ .", "c": ["Princess Flavia", "Antoinette", "Rose", "the King"], "ans": 3}, {"n": 172, "sec": "C", "stem": "Rudolf fought De Gautet and took his ............ .", "c": ["sword", "horse", "keys", "money"], "ans": 2}, {"n": 173, "sec": "C", "stem": "After the King was rescued, he ............ Rudolf.", "c": ["thanked", "blamed", "arrested", "ignored"], "ans": 0}, {"n": 174, "sec": "C", "stem": "Sapt said that the story of Rudolf taking the King's place must remain ............ .", "c": ["famous", "a secret", "unfinished", "public"], "ans": 1}, {"n": 175, "sec": "C", "stem": "Before leaving Ruritania, Rudolf said goodbye to ............ .", "c": ["Rose", "Antoinette", "Princess Flavia", "Duke Michael"], "ans": 2}, {"n": 176, "sec": "C", "stem": "Rose was annoyed with Rassendyll because she thought he was ............ .", "c": ["brave", "lazy", "skillful", "handsome"], "ans": 1}, {"n": 177, "sec": "C", "stem": "Sapt asks Rassendyll to continue acting as King to ............ the real King.", "c": ["protect", "kill", "fight", "kidnap"], "ans": 0}, {"n": 178, "sec": "C", "stem": "If the King wasn't crowned, ............ would be crowned instead.", "c": ["Sapt", "Fritz", "Flavia", "Duke Michael"], "ans": 3}, {"n": 179, "sec": "C", "stem": "Rudolf Rassendyll was ............ .", "c": ["selfish", "brave", "weak", "nervous"], "ans": 1}, {"n": 180, "sec": "C", "stem": "A ............ is a special chair for the king.", "c": ["Meal", "Ceremony", "Throne", "Coronation"], "ans": 2}, {"n": 181, "sec": "C", "stem": "To rescue the real King, Rudolf fought against ............ .", "c": ["Duke Michael", "the army", "Sapt", "the prisoner"], "ans": 0}, {"n": 182, "sec": "C", "stem": "Rudolf Rassendyll decided to visit ............ where King Rudolf V was soon to be crowned.", "c": ["England", "Germany", "Ruritania", "France"], "ans": 2}, {"n": 183, "sec": "C", "stem": "The King ............ after he had drunk the coffee from Duke Michael.", "c": ["fell into a deep sleep", "became very angry", "left the country", "died"], "ans": 0}, {"n": 184, "sec": "C", "stem": "When Rudolf Rassendyll was at the ............ , three men arrived to kill him.", "c": ["palace", "coronation", "summerhouse", "lodge"], "ans": 2}, {"n": 185, "sec": "C", "stem": "Rose was annoyed with Rudolf Rassendyll because she thought he was ............ .", "c": ["selfish", "honest", "lazy", "boring"], "ans": 2}, {"n": 186, "sec": "C", "stem": "............ tells Rudolf to be careful because Duke Michael is dangerous.", "c": ["Lord Burlesdon", "Sir Jacob Borrodaile", "Rose", "Princess Flavia"], "ans": 3}, {"n": 187, "sec": "C", "stem": "After the ball, Rudolf travels to ............ with Sapt, Fritz, and ten loyal gentlemen.", "c": ["England", "Tarlenheim Castle", "Strelsau", "New Town"], "ans": 1}, {"n": 188, "sec": "C", "stem": "Princess Flavia warned Rassendyll about Duke Michael because Michael was ............ .", "c": ["lazy", "a spy", "dangerous", "popular"], "ans": 2}, {"n": 189, "sec": "C", "stem": "To block the three shots that were fired by Michael's men, Rassendyll used a ............ .", "c": ["sword", "metal table", "wooden table", "metal mirror"], "ans": 1}, {"n": 190, "sec": "C", "stem": "Antoinette de Mauban was a close friend of ............ .", "c": ["the King", "Colonel Sapt", "Duke Michael", "Fritz"], "ans": 2}, {"n": 191, "sec": "C", "stem": "In Ruritania, Rudolf learned that the coronation day had ............ . The Story The Story", "c": ["been canceled", "changed", "been delayed a week", "already happened"], "ans": 1}, {"n": 192, "sec": "C", "stem": "Rudolf stopped at ............ to see the castle.", "c": ["Paris", "Strelsau", "Zenda", "Hentzau"], "ans": 2}, {"n": 193, "sec": "C", "stem": "At Strelsau, the New Town was loyal to ............ .", "c": ["Sapt", "Fritz", "the king", "Duke Michael"], "ans": 2}, {"n": 194, "sec": "C", "stem": "Rupert Hentzau tells Rudolf Rassendyll that Duke Michael cannot come because he is ............ .", "c": ["busy", "ill", "angry", "away"], "ans": 1}, {"n": 195, "sec": "C", "stem": "Princess Flavia warned Rudolf Rassendyll about Duke Michael because he ............ .", "c": ["was a spy", "was the real king", "was dangerous", "hated the King"], "ans": 2}, {"n": 196, "sec": "C", "stem": "Sapt and Fritz asked Rudolf to take the King's place to prevent ............ from being the king.", "c": ["Sir Jacob", "Duke Michael", "Lord Burlesdon", "Flavia"], "ans": 1}, {"n": 197, "sec": "C", "stem": "The ............ brings Rudolf official papers to sign, as part of his duties as a king.", "c": ["colonel", "ambassador", "chancellor", "servant"], "ans": 2}, {"n": 198, "sec": "C", "stem": "Rudolf protects himself from the attack in the summerhouse with ............ .", "c": ["a sword", "a heavy coat", "a metal table", "a wooden chair"], "ans": 2}, {"n": 199, "sec": "C", "stem": "The king ............ after he drank coffee from Duke Michael.", "c": ["fell asleep", "felt happy", "felt sad", "became angry"], "ans": 0}, {"n": 200, "sec": "C", "stem": "Antoinette de Mauban told Rassendyll that the duke planned to ............ the King.", "c": ["disturb", "help", "kill", "hate"], "ans": 2}], "sections": [{"k": "A", "t": "A) Vocabulary", "from": 1, "to": 80}, {"k": "B", "t": "B) Grammar", "from": 81, "to": 160}, {"k": "C", "t": "C) The Story", "from": 161, "to": 200}], "exam": "First Term Revision", "log": "", "close": "", "writing": null, "storage": {"wkey": "sb-hp3-attempt-v1", "ck": "sb_hp3", "db": "sb-hp3", "path": "/prep3-revision/"}, "window": {"open": "2026-12-16T12:45:00+02:00", "close": "2026-12-18T12:45:00+02:00"}};
+const ST=DATA.storage||{};
+const WKEY=ST.wkey||'sb-u14-attempt-v1';
+const CK=ST.ck||'sb_u14';
+const DBN=ST.db||'sb-u14';
+const CPATH=ST.path||'/units1-4/';
+const app=document.getElementById('app');
+let WIN=DATA.window||null;
+let CLOSE=DATA.close?Date.parse(DATA.close):Date.parse('2099-01-01T00:00:00Z');
+function winOpen(){return WIN?Date.parse(WIN.open):0}
+function winClose(){return WIN?Date.parse(WIN.close):CLOSE}
+function winTxt(){
+  if(!WIN)return '';
+  const o=new Date(WIN.open),c=new Date(WIN.close);
+  const f=d=>d.toLocaleString('en-GB',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true});
+  return {o:f(o),c:f(c)};
+}
+async function loadWin(){
+  try{
+    const ctl=(typeof AbortController!=='undefined')?new AbortController():null;
+    const to=setTimeout(function(){try{if(ctl)ctl.abort()}catch(e){}},2500);
+    const r=await fetch('window.json?x='+Date.now(),{cache:'no-store',signal:ctl?ctl.signal:undefined});
+    clearTimeout(to);
+    if(r.ok){const j=await r.json();
+      if(j&&j.open&&j.close){WIN={open:j.open,close:j.close}}}
+  }catch(e){}
+  if(WIN)CLOSE=Date.parse(WIN.close);
+  try{
+    if(BOOTED)route();
+  }catch(e){}
+}
+const ITEMS=DATA.items;
+const TOTAL=ITEMS.length;
+const WR=DATA.writing||null;
+const MC=ITEMS.length;
+const QN=MC+(WR?1:0);
+const MARKS=MC+(WR?WR.marks:0);
+const SECS=DATA.sections;
+const EXAM=DATA.exam||document.title;
+const LOG='https://formsubmit.co/salahboraie012@gmail.com'; /* Google Apps Script web app URL for the score sheet */
+let logSeq=0,lastFinish=null;
+function logRow(payload){
+  return new Promise(function(resolve){
+    if(!/^https?:\/\//.test(LOG)){resolve({ok:false,reason:'nolog'});return}
+    const fname='sbFrm'+(++logSeq);
+    const d=new Date(payload.finished||Date.now());
+    const fields={
+      '_subject':'English Exam Prep 3 First Term - '+String(payload.name||'')+' - '+(payload.raw||0)+'/'+(payload.total||60),
+      '_captcha':'false',
+      '_template':'table',
+      'Student name':String(payload.name||''),
+      'Score':(payload.raw||0)+'/'+(payload.total||60),
+      'A) Vocabulary':(payload.a||0),
+      'B) Grammar':(payload.b||0),
+      'C) Translation':(payload.c||0),
+      'Times left the exam page':(payload.leaves||0),
+      'Submitted':d.toLocaleString('en-GB',{timeZone:'Africa/Cairo'}),
+      'Status':String(payload.status||''),
+      'Device':String(payload.device||''),
+      'Exam':String(payload.exam||'')
+    };
+    const fr=document.createElement('iframe');
+    fr.name=fname; fr.style.display='none'; fr.title='result';
+    const fm=document.createElement('form');
+    fm.method='POST'; fm.action=LOG; fm.target=fname; fm.style.display='none';
+    Object.keys(fields).forEach(function(k){
+      const i=document.createElement('input'); i.type='hidden'; i.name=k; i.value=fields[k]; fm.appendChild(i);
+    });
+    let done=false;
+    function cleanup(){
+      try{if(fm.parentNode)fm.parentNode.removeChild(fm)}catch(e){}
+      setTimeout(function(){try{if(fr.parentNode)fr.parentNode.removeChild(fr)}catch(e){}},20000);
+    }
+    const timer=setTimeout(function(){if(done)return;done=true;cleanup();resolve({ok:false,reason:'timeout'})},15000);
+    fr.onload=function(){if(done)return;done=true;clearTimeout(timer);cleanup();resolve({ok:true})};
+    document.body.appendChild(fr); document.body.appendChild(fm);
+    try{fm.submit()}catch(e){if(!done){done=true;clearTimeout(timer);cleanup();resolve({ok:false,reason:'exc'})}}
+  });
+}
+function logBeacon(payload){
+  const body=JSON.stringify(payload);
+  try{if(navigator.sendBeacon&&navigator.sendBeacon(LOG,new Blob([body],{type:'text/plain;charset=utf-8'})))return true}catch(e){}
+  try{fetch(LOG,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:body}).catch(function(){});return true}catch(e){}
+  return false;
+}
+const LOGTXT={
+  pending:['pending','بنسجل نتيجتك...'],
+  ok:['ok','تم إرسال نتيجتك لمستر صلاح ✓'],
+  unconfirmed:['unconfirmed','مش متأكدين إن درجتك وصلت'],
+  fail:['fail','درجتك ما وصلتش']
+};
+function setLogStat(kind){
+  const el=document.getElementById('logstat'),box=document.getElementById('logfail');
+  if(kind==='off'){if(el){el.style.display='none';el.textContent='';el.className='logstat'}if(box)box.hidden=true;return}
+  if(el){const t=LOGTXT[kind]||LOGTXT.pending;el.className='logstat '+t[0];el.textContent=t[1];el.style.display='block'}
+  if(box)box.hidden=(kind==='ok'||kind==='pending'||kind==='off');
+}
+function sendFinish(payload){
+  lastFinish=payload;
+  if(!/^https?:\/\//.test(LOG)){setLogStat('off');return}
+  setLogStat('pending');
+  logRow(payload).then(function(r){
+    if(r.ok){setLogStat('ok');return}
+    const queued=logBeacon(payload);
+    setLogStat(queued?'unconfirmed':'fail');
+  }).catch(function(){setLogStat('fail')});
+}
+let S=null,BOOTED=false;
+const DEV=(()=>{try{const s=[navigator.userAgent,screen.width+'x'+screen.height,Intl.DateTimeFormat().resolvedOptions().timeZone,navigator.language].join('|');let h=0;for(let i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0}return (h>>>0).toString(36)}catch(e){return 'x'}})();
+function lsGet(){try{const r=JSON.parse(localStorage.getItem(WKEY));return r&&r.v===1?r:null}catch(e){return null}}
+function ckGet(){try{const m=document.cookie.match(new RegExp('(?:^|;\\s*)'+CK+'=([^;]*)'));if(!m)return null;const o=JSON.parse(decodeURIComponent(m[1]));return o&&o.s?{v:1,name:o.n,started:o.s,ends:o.e,done:!!o.d,raw:o.r,dev:o.v}:null}catch(e){return null}}
+function ckPut(){try{const o={s:S.started,e:S.ends,d:S.done?1:0,r:S.raw,n:S.name,v:S.dev};document.cookie=CK+'='+encodeURIComponent(JSON.stringify(o))+';max-age=31536000;path='+CPATH+';SameSite=Lax'}catch(e){}}
+function idb(){return new Promise((res,rej)=>{try{const r=indexedDB.open(DBN,1);r.onupgradeneeded=()=>{try{r.result.createObjectStore('rec')}catch(e){}};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
+function idbGet(){
+  const p=idb().then(db=>new Promise((res,rej)=>{try{const g=db.transaction('rec','readonly').objectStore('rec').get('attempt');g.onsuccess=()=>res(g.result||null);g.onerror=()=>rej(g.error)}catch(e){rej(e)}})).catch(()=>null);
+  return Promise.race([p,new Promise(res=>setTimeout(()=>res(null),2500))]);
+}
+function idbPut(o){idb().then(db=>{try{db.transaction('rec','readwrite').objectStore('rec').put(o,'attempt')}catch(e){}}).catch(()=>{})}
+function save(){try{localStorage.setItem(WKEY,JSON.stringify(S))}catch(e){}ckPut();idbPut(S)}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function isAr(s){return /[\u0600-\u06FF]/.test(s)}
+function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function stemHTML(t){return esc(t).split(/\.{5,}/).join('<span class="blank"></span>')}
+function secOf(n){return SECS.find(s=>n>=s.from&&n<=s.to)||SECS[SECS.length-1]}
+function secCount(k){return ITEMS.filter(q=>secOf(q.n).k===k).length}
+
+function alreadyTaken(){
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Exam · Prep 3 · First Term</span></div>
+    <div class="card"><h2>You have already taken this exam on this device</h2>
+    <p>This exam can be taken once. If you think something went wrong, contact Mr. Salah Boraie.</p></div></div>`;
+}
+function inProgress(){return !!(S&&S.started&&!S.done)}
+function route(){
+  const now=Date.now();
+  if(S&&S.done)return (typeof S.raw==='number')?results(S):alreadyTaken();
+  if(inProgress())return examScreen();
+  if(now>=winClose())return closedScreen();
+  if(now<winOpen())return waitingScreen();
+  return startScreen();
+}
+function closedScreen(refused){
+  const w=winTxt()||{};
+  app.innerHTML=`
+  <div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Exam · Prep 3 · First Term</span></div>
+    <div class="card">
+      <h2>${refused?'The exam is closed: you cannot start now':'This exam is closed now'}</h2>
+      ${refused?'<p><b>Your paper was not started.</b> A paper can only be started inside the exam day, and that time is over.</p>':''}
+      <p>The exam opened on <b>${esc(w.o||'')}</b> and closed at <b>${esc(w.c||'')}</b> (Cairo time). After the closing time no new paper can be started.</p>
+      <p class="ar muted">الامتحان مقفول دلوقتي. بيفتح يوم ${esc(w.o||'')} بتوقيت القاهرة ويقفل ${esc(w.c||'')}. مش ممكن تبدأ ورقة جديدة بعد ميعاد القفل.</p>
+      <p class="muted">If you started your paper before the closing time, open the same link again: you keep the full ${DATA.minutes/60} hour${DATA.minutes===60?'':'s'} from the moment you started, even if it runs after midnight.</p>
+    </div>
+  </div>`;
+}
+function waitingScreen(){
+  const w=winTxt();
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>
+    <div class="card">
+      <h1>English Exam</h1>
+      <div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">PREP 3 · FIRST TERM</div>
+      <div class="ar muted" style="margin-top:4px">امتحان اللغة الإنجليزية — الصف الثالث الإعدادي</div>
+      <h2 style="margin-top:18px">The exam is not open yet</h2>
+      <p>It opens on <b>${esc(w.o)}</b> and closes at <b>${esc(w.c)}</b> (Cairo time).</p>
+      <p class="ar">الامتحان هيفتح يوم <b>${esc(w.o)}</b> بتوقيت القاهرة، ويقفل <b>${esc(w.c)}</b>. افتح اللينك في الميعاد وهتلاقي زرار البدء.</p>
+      <p class="muted">When you start inside that day you get the full ${DATA.minutes/60} hour${DATA.minutes===60?'':'s'}.</p>
+    </div>
+  </div>`;
+}
+function startScreen(){
+  app.innerHTML=`
+  <div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>
+    <div class="card">
+      <h1>English Exam</h1>
+      <div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">PREP 3 · FIRST TERM</div>
+      <div class="ar muted" style="margin-top:4px">امتحان اللغة الإنجليزية — الصف الثالث الإعدادي</div>
+      <div class="facts">
+        <div class="fact"><b>${DATA.minutes/60} hour${DATA.minutes===60?'':'s'}</b><span>Time allowed</span></div>
+        <div class="fact"><b>${QN}</b><span>Questions</span></div>
+        <div class="fact"><b>${MARKS}</b><span>Marks</span></div>
+      </div>
+      <ul class="secs">${SECS.map(s=>`<li><span>${s.t}</span><b>${secCount(s.k)} questions</b></li>`).join('')}${WR?`<li><span>D) Writing</span><b>1 question · ${WR.marks} marks</b></li>`:''}</ul>
+      <label class="nm" for="nm">Your name</label>
+      <input type="text" id="nm" placeholder="Write your full name" autocomplete="off">
+      <div style="margin-top:14px"><button class="btn" id="go">Start the exam</button></div>
+      <p class="muted" style="margin:12px 0 0">The clock starts when you press Start and runs for ${DATA.minutes/60} hour${DATA.minutes===60?'':'s'}. Your score appears as soon as you submit. You can take this exam once on this device. It opens in full screen; leaving the page is recorded and shown with your result.</p>
+    </div>
+  </div>`;
+  document.getElementById('go').onclick=()=>{
+    if(Date.now()>=winClose()){closedScreen(true);return}
+    const el=document.getElementById('nm'),nm=el.value.trim();
+    if(nm.length<3){el.style.borderColor='#b3261e';el.focus();return}
+    S={v:1,name:nm,ans:{},write:'',started:Date.now(),ends:Date.now()+DATA.minutes*60000,done:false,dev:DEV,leaves:0};
+    save();fsAsk();examScreen();window.scrollTo(0,0);
+    logRow({t:'start',status:'started',exam:EXAM,sid:S.started+'|'+S.name,name:S.name,started:S.started,device:S.dev});
+  };
+}
+let FSREQ=false,away=false,lastToast=0;
+function fsAsk(){try{const el=document.documentElement;const p=el.requestFullscreen?el.requestFullscreen({navigationUI:'hide'}):(el.webkitRequestFullscreen?el.webkitRequestFullscreen():null);if(p&&p.then)p.then(()=>{FSREQ=true}).catch(()=>{});else if(p)FSREQ=true}catch(e){}}
+function toast(msg){const now=Date.now();if(now-lastToast<1500)return;lastToast=now;const d=document.createElement('div');d.className='toast';d.textContent=msg;document.body.appendChild(d);setTimeout(()=>{try{d.remove()}catch(e){}},2200)}
+function markAway(){
+  if(!S||S.done)return;
+  const bad=document.hidden||(!FSREQ?false:!document.fullscreenElement);
+  if(bad&&!away){away=true;S.leaves=(S.leaves||0)+1;save();paintLeave();}
+  if(!bad&&away){away=false;paintLeave();if(S.leaves>0)toast('You left the exam page. Recorded: '+S.leaves+'. This is shown with your result.');}
+}
+function paintLeave(){
+  const n=S?(S.leaves||0):0;
+  let bar=document.getElementById('leavebar');
+  if(away&&!S.done){
+    if(!bar){bar=document.createElement('div');bar.id='leavebar';bar.className='leavebar';document.body.appendChild(bar)}
+    bar.innerHTML='<span>You left the exam page. Recorded: '+n+'. This is shown with your result.</span><button id="backfs">Back to the exam</button>';
+    document.getElementById('backfs').onclick=()=>{fsAsk();window.scrollTo(0,0);setTimeout(markAway,300)};
+  } else if(bar){bar.remove()}
+  const chip=document.getElementById('lv');
+  if(chip)chip.innerHTML='Left page<br><b>'+n+'</b>';
+}
+document.addEventListener('visibilitychange',markAway);
+document.addEventListener('fullscreenchange',()=>{if(document.fullscreenElement)FSREQ=true;markAway()});
+window.addEventListener('focus',markAway);
+window.addEventListener('blur',()=>setTimeout(markAway,50));
+['copy','cut','paste','contextmenu','selectstart','dragstart'].forEach(ev=>document.addEventListener(ev,e=>{if(S&&!S.done){e.preventDefault();toast('Copying and pasting are not allowed in this exam.')}}));
+let CUR=1;
+function paintQ(){
+  const q=ITEMS[CUR-1], sec=secOf(q.n);
+  document.getElementById('qsec').textContent=sec.t;
+  document.getElementById('qpos').textContent='Question '+CUR+' of '+TOTAL;
+  const box=document.getElementById('qbox');
+  box.innerHTML=`<div class="qstem ${isAr(q.stem)?'ar':''}">${stemHTML(q.stem)}</div>
+    <div class="optlist">${q.c.map((c,i)=>`<button class="opt big ${S.ans[q.n]===i?'on':''} ${isAr(c)?'rtl':''}" data-i="${i}">
+      <span class="let">${'abcd'[i]}</span><span class="otxt">${esc(c)}</span></button>`).join('')}</div>`;
+  box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    S.ans[q.n]=+b.dataset.i;save();
+    box.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',+x.dataset.i===S.ans[q.n]));
+    prog();mapPaint();
+  });
+  document.getElementById('prev').disabled=CUR<=1;
+  document.getElementById('next').disabled=CUR>=TOTAL;
+  prog();
+}
+function go(n){CUR=Math.min(TOTAL,Math.max(1,n));paintQ();}
+function mapPaint(){
+  const g=document.getElementById('mapg');if(!g)return;
+  g.innerHTML=ITEMS.map((q,i)=>`<button class="mb ${S.ans[q.n]!==undefined?'ans':''} ${i+1===CUR?'cur':''}" data-n="${i+1}">${i+1}</button>`).join('');
+  g.querySelectorAll('.mb').forEach(b=>b.onclick=()=>{go(+b.dataset.n);mapClose()});
+}
+function mapOpen(){const m=document.getElementById('qmap');mapPaint();m.hidden=false}
+function mapClose(){document.getElementById('qmap').hidden=true}
+function examScreen(){
+  document.documentElement.classList.add('exam');
+  app.innerHTML=`<div class="qscreen">
+    <div class="topbar"><div class="who"><b>${esc(S.name)}</b><span id="hprog"></span></div>
+      <div style="display:flex;align-items:center;gap:8px"><span id="lv" style="font-size:11px;opacity:.9;text-align:right;line-height:1.2"></span><button class="fschip" id="fsb">Full screen</button><div class="clock" id="clock">--:--</div></div></div>
+    <div class="qbar"><span id="qsec"></span><span id="qpos"></span></div>
+    <div class="qbody"><div id="qbox"></div></div>
+    <div class="nav"><button class="btn ghost" id="prev">Back</button><button class="btn ghost" id="mapb">All questions</button><button class="btn" id="next">Next</button></div>
+    <div class="qfoot"><span id="bprog"></span><button class="btn maroon" id="sub">Submit</button></div>
+    <div class="qmap" id="qmap" hidden><div class="maph">Jump to any question</div><div class="mapg" id="mapg"></div><button class="btn" id="mapc">Close</button></div>
+  </div>`;
+  document.getElementById('prev').onclick=()=>go(CUR-1);
+  document.getElementById('next').onclick=()=>go(CUR+1);
+  document.getElementById('mapb').onclick=mapOpen;
+  document.getElementById('mapc').onclick=mapClose;
+  document.getElementById('sub').onclick=askSubmit;
+  const fsb=document.getElementById('fsb');if(fsb)fsb.onclick=()=>{fsAsk();setTimeout(markAway,400)};
+  paintQ();tick();paintLeave();
+  if(!window.__timer)window.__timer=setInterval(tick,1000);
+}
+function answeredCount(){
+  let n=Object.keys(S.ans).length;
+  if(WR&&S&&S.write&&S.write.trim().length>0)n++;
+  return n;
+}
+function prog(){
+  const a=answeredCount();
+  const p=document.getElementById('hprog'),b=document.getElementById('bprog');
+  if(p)p.textContent='Answered '+a+' of '+QN;
+  if(b)b.textContent=a<QN?(QN-a)+' question'+((QN-a)===1?'':'s')+' left':'All questions answered';
+}
+function tick(){
+  if(!S||S.done)return;
+  const left=(S.ends-Date.now())/1000,c=document.getElementById('clock');
+  if(c){c.textContent=fmt(left);c.className='clock'+(left<300?' low':'')}
+  if(left<=0)finish(true);
+}
+function askSubmit(){
+  const left=QN-answeredCount();
+  const t=left>0?'You still have '+left+' unanswered question'+(left===1?'':'s')+'. Submit anyway?':'Submit your exam now?';
+  if(confirm(t))finish(false);
+}
+function waText(st){
+  const parts=SECS.map(s=>s.k+' '+(st.by[s.k]||0)+'/'+secCount(s.k)).join(', ');
+  const lines=['English Exam — '+EXAM,'Name: '+st.name,'Score: '+st.raw+'/'+MC+' ('+parts+')'+(WR?' + writing ('+WR.marks+' marks)':'')];
+  if(WR&&st.write&&st.write.trim()){const w=st.write.trim();lines.push('Writing: '+(w.length>900?w.slice(0,900)+'…':w));}
+  lines.push('Device: '+(st.dev||DEV),'Left the exam page: '+(st.leaves||0)+' time(s)');
+  return lines.join('\n');
+}
+function waURL(st){
+  return 'https://wa.me/201142784253?text='+encodeURIComponent(waText(st));
+}
+function finish(auto){
+  if(!S||S.done)return;
+  S.done=true;S.auto=!!auto;S.finished=Date.now();
+  let raw=0;const by={};
+  SECS.forEach(s=>by[s.k]=0);
+  ITEMS.forEach(q=>{if(S.ans[q.n]===q.ans){raw++;by[secOf(q.n).k]++}});
+  S.raw=raw;S.by=by;save();
+  sendFinish({t:'finish',status:auto?'closed-auto':'finished',exam:EXAM,sid:S.started+'|'+S.name,name:S.name,raw:raw,total:MC,
+       a:by.A||0,b:by.B||0,c:by.C||0,leaves:S.leaves||0,started:S.started,finished:S.finished,device:S.dev,
+       write:(WR?(S.write||''):''),marks:MARKS});
+  if(window.__timer){clearInterval(window.__timer);window.__timer=null}
+  window.scrollTo(0,0);results(S);
+  /* no auto redirect: the result is emailed automatically, the button still sends it */
+}
+function results(st){
+  document.documentElement.classList.remove('exam');
+  const bars=SECS.map(s=>{
+    const got=st.by[s.k]||0,tot=secCount(s.k),pct=tot?Math.round(got/tot*100):0;
+    return `<div class="bar"><div class="lb">${s.t}</div><div class="tr"><div class="fl" style="width:${pct}%"></div></div><div class="vl">${got}/${tot}</div></div>`;
+  }).join('');
+  const revs=ITEMS.map(q=>{
+    const a=st.ans[q.n],ok=a===q.ans;
+    const sa=a===undefined?'No answer':('abcd'[a]+') '+q.c[a]);
+    const ca='abcd'[q.ans]+') '+q.c[q.ans];
+    return `<div class="rev ${ok?'ok':'no'}"><div class="st">${ok?'✓':'✗'}</div><div class="bd">
+      <div class="q"><b>${q.n}.</b> ${esc(q.stem.replace(/\.{5,}/,' ______ ')).slice(0,240)}</div>
+      <div class="a ${isAr(ca)?'ar':''}">Your answer: <b>${esc(sa)}</b><br>Correct answer: <b>${esc(ca)}</b></div></div></div>`;
+  }).join('');
+  app.innerHTML=`<div class="wrap">
+    <div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Exam · Prep 3 · First Term</span></div>
+    <div class="card">
+      <div class="score"><div class="big">${st.raw}<span class="den">/${MC}</span></div>
+      <div class="of">correct answers</div></div>
+      <div class="bars">${bars}</div>${WR?`<div class="wbox"><b>Writing (${WR.marks} marks)</b><p class="muted" style="margin:6px 0">This part is marked by Mr. Salah Boraie, so it is not included in the number above.</p><div class="wtxt">${st.write?esc(st.write):'<i>No answer written.</i>'}</div><button class="btn" id="wcopy" type="button">Copy my paragraph</button></div>`:''}
+      <div id="logstat" class="logstat"></div>
+      <div id="logfail" class="logfail" hidden>
+        <b>درجتك اتقالت لك هنا، بس مش متأكدين إنها وصلت لمستر صلاح.</b>
+        <p>ابعت الدرجة بنفسك بالزرار اللي تحت، أو دوس "حاول تاني".</p>
+        <textarea id="logtext" readonly rows="4"></textarea>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+          <button class="btn" id="logcopy" type="button">انسخ الدرجة</button>
+          <button class="btn maroon" id="logretry" type="button">حاول تاني</button>
+        </div>
+      </div>
+      <div class="note"><b>Your result goes to Mr. Salah Boraie automatically by email.</b> If it does not reach him, tap the button below to send it on WhatsApp as well.<br><span class="ar" style="display:inline-block;margin-top:6px">لو النتيجة ما وصلتش لمستر صلاح على الإيميل، دوس الزرار اللي تحت وابعت درجتك على واتساب كمان.</span></div>
+      <p class="muted" style="margin:10px 0 0">Times you left the exam page: <b>${st.leaves||0}</b>${(st.leaves||0)>0?' — this is included in the result you send.':''}</p>
+      <div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>
+    </div>
+    <div class="card">
+      <details><summary>Show the correct answers (${MC} questions)</summary><div style="margin-top:8px">${revs}</div></details>
+      <p class="muted" style="margin:10px 0 0">${st.auto?'Your time finished, so the exam was submitted automatically.':'Submitted'} ${new Date(st.finished).toLocaleString()}</p>
+    </div>
+  </div>`;
+  document.getElementById('wa').onclick=()=>{window.location.href=waURL(st)};
+  const tx=document.getElementById('logtext'); if(tx)tx.value=waText(st);
+  const rt=document.getElementById('logretry');
+  if(rt)rt.onclick=()=>{ if(lastFinish) sendFinish(lastFinish); };
+  const wcp=document.getElementById('wcopy');
+  if(wcp)wcp.onclick=()=>{const t=st.write||'';if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(function(){})}};
+  const cp=document.getElementById('logcopy');
+  if(cp)cp.onclick=()=>{
+    const t=waText(st);
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(function(){})}
+    else if(tx){tx.focus();tx.select();try{document.execCommand('copy')}catch(e){}}
+  };
+  if(st.done&&st.finished&&typeof st.raw==='number'&&st.name&&st.started){
+    if(!lastFinish)sendFinish({t:'finish',status:'finished',exam:EXAM,sid:st.started+'|'+st.name,name:st.name,raw:st.raw,total:MC,
+      a:(st.by&&st.by.A)||0,b:(st.by&&st.by.B)||0,c:(st.by&&st.by.C)||0,leaves:st.leaves||0,started:st.started,finished:st.finished,device:st.dev,
+      write:(WR?(st.write||''):''),marks:MARKS});
+  }
+}
+(async function boot(){
+  loadWin();
+  const recs=[lsGet(),ckGet(),await idbGet()].filter(Boolean);
+  if(!recs.length){
+    route();
+    return}
+  recs.sort((a,b)=>(a.started||0)-(b.started||0));
+  const base={v:1,name:'',ans:{},started:0,ends:0,done:false};
+  recs.forEach(r=>{
+    if(r.name&&!base.name)base.name=r.name;
+    if(r.started&&(!base.started||r.started<base.started))base.started=r.started;
+    if(r.ans&&Object.keys(r.ans).length>Object.keys(base.ans).length)base.ans=r.ans;
+    if(r.done)base.done=true;
+    if(typeof r.raw==='number')base.raw=r.raw;
+    if(r.by)base.by=r.by;
+    if(r.finished)base.finished=r.finished;
+    if(r.auto)base.auto=r.auto;
+    if(r.dev)base.dev=r.dev;
+    if(typeof r.write==='string'&&r.write.length>0)base.write=r.write;
+  });
+  if(!base.dev)base.dev=DEV;
+  if(!base.ends)base.ends=(base.started||Date.now())+DATA.minutes*60000;
+  S=base;
+  BOOTED=true;
+  route();
+})();
+</script>
+</body>
+</html>
+
+
