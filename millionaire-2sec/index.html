@@ -516,6 +516,7 @@ function usedList(){
   return out.length?out.join(', '):'none';
 }
 function sendResult(won,amount,rungNo,walked){
+  if(!LOG)return;
   var st=stats();
   var fields={
     '_subject':(won?'MILLIONAIRE WON':'MILLIONAIRE LOST')+' - '+S.name+' - '+money(amount),
