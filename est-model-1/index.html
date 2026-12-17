@@ -133,6 +133,11 @@ summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:
   .exscreen .qpos{display:none}
   .exscreen .bottombar{gap:8px}
 }
+/* the engine's bottom bar is position:fixed; inside the two-pane screen it must take part
+   in the flex column so it never covers the end of a scrolling pane */
+.exscreen .bottombar{position:static;left:auto;right:auto;bottom:auto;max-width:none;margin:0;flex:0 0 auto}
+.exscreen .pane{padding-bottom:28px}
+@media (max-width:900px){.exscreen .pane{padding-bottom:34px}}
 
 </style>
 </head>
