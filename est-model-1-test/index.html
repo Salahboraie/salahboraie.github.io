@@ -113,6 +113,27 @@ summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:
   .m2qs{columns:1}
   .mapg{grid-template-columns:repeat(5,1fr)}
 }
+.exscreen{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--bg);z-index:5}
+.exscreen .topbar{flex:0 0 auto}
+.exscreen .bottombar{flex:0 0 auto;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.exscreen .navmid{display:flex;gap:8px;align-items:center}
+.exscreen .navright{display:flex;gap:8px;align-items:center}
+.exscreen .panes{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:10px 12px;overflow:hidden}
+.exscreen .pane{overflow-y:auto;-webkit-overflow-scrolling:touch;min-height:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.exscreen .qnum{font-weight:800;font-size:13px;background:rgba(255,255,255,.16);padding:3px 9px;border-radius:9px;color:#fff;white-space:nowrap}
+.exscreen .qpos{font-weight:700;font-size:13px;color:var(--teal);white-space:nowrap}
+.exscreen .btn[disabled]{opacity:.45}
+#ptab{display:none}
+@media (max-width:900px){
+  #ptab{display:inline-block}
+  .exscreen .panes{grid-template-columns:1fr}
+  .exscreen .pane{display:none}
+  .exscreen .panes.showp .plef{display:block}
+  .exscreen .panes.showq .prig{display:block}
+  .exscreen .qpos{display:none}
+  .exscreen .bottombar{gap:8px}
+}
+
 </style>
 </head>
 <body>
@@ -377,6 +398,69 @@ document.addEventListener('fullscreenchange',()=>{if(document.fullscreenElement)
 window.addEventListener('focus',markAway);
 window.addEventListener('blur',()=>setTimeout(markAway,50));
 ['copy','cut','paste','contextmenu','selectstart','dragstart'].forEach(ev=>document.addEventListener(ev,e=>{if(S&&!S.done){e.preventDefault();toast('Copying and pasting are not allowed in this exam.')}}));
+/* ---------- two-pane reading screen (passage left, question right) ---------- */
+let PCUR=0;
+function curQ(){return ALL[Math.min(Math.max(PCUR,0),ALL.length-1)]}
+function passageOf(q){const m=MODS[q.mod];for(let i=0;i<m.passages.length;i++){const p=m.passages[i];for(let j=0;j<p.qs.length;j++){if(p.qs[j].uid===q.uid)return p}}return m.passages[0]}
+function paintPanes(resetLeft){
+  const q=curQ(),p=passageOf(q);
+  const pl=document.getElementById('pscroll'),pr=document.getElementById('qscroll');
+  if(!pl||!pr)return;
+  const plab=p.label||'';
+  const changed=(pl.dataset.p!==plab);
+  pl.innerHTML=(plab?'<div class="plab">'+esc(plab)+'</div>':'')+tag(p.text);
+  pl.dataset.p=plab;
+  pr.innerHTML=qCard(q);
+  if(resetLeft||changed)pl.scrollTop=0;
+  pr.scrollTop=0;
+  const num=document.getElementById('qnum');if(num)num.textContent=q.n+' / '+TOTAL;
+  const pos=document.getElementById('qpos');if(pos)pos.textContent='Question '+q.n+' of '+TOTAL;
+  const b=document.getElementById('prevq'),n=document.getElementById('nextq');
+  if(b)b.disabled=(PCUR<=0);
+  if(n)n.disabled=(PCUR>=TOTAL-1);
+  prog();
+}
+function goTo(i){PCUR=Math.max(0,Math.min(TOTAL-1,i));paintPanes(true)}
+function go(u){const i=ALL.findIndex(function(q){return q.uid===u});if(i>=0){PCUR=i;paintPanes(true)}}
+function examScreen(){
+  PCUR=Math.min(Math.max(PCUR||0,0),TOTAL-1);
+  app.innerHTML='<div class="exscreen">'+
+    '<div class="topbar"><div class="who"><b>'+esc(S.name)+'</b><span id="hprog"></span></div>'+
+      '<div style="display:flex;align-items:center;gap:7px"><span class="qnum" id="qnum"></span>'+
+      '<button class="tbbtn" id="ptab">Passage</button><button class="tbbtn" id="mapb">Questions</button>'+
+      '<div class="clock" id="clock">--:--</div></div></div>'+
+    '<div class="panes showq" id="panes">'+
+      '<section class="pane plef"><div id="pscroll"></div></section>'+
+      '<section class="pane prig" id="pright"><div id="qscroll"></div></section></div>'+
+    '<div class="bottombar"><div class="left" id="bprog"></div>'+
+      '<div class="navmid"><button class="btn" id="prevq">Back</button><span class="qpos" id="qpos"></span><button class="btn maroon" id="nextq">Next</button></div>'+
+      '<div class="navright"><button class="btn" id="mapb2">Questions</button><button class="btn maroon" id="sub">Submit</button></div></div>'+
+    '<div class="qmap" id="qmap" hidden><div class="maph">Jump to any question</div><div class="muted" id="mapstat"></div><div id="mapbody"></div><button class="btn" id="mapc" style="margin-top:6px">Close</button></div>'+
+  '</div>';
+  document.getElementById('mapb').onclick=mapOpen;
+  document.getElementById('mapb2').onclick=mapOpen;
+  document.getElementById('mapc').onclick=mapClose;
+  document.getElementById('sub').onclick=askSubmit;
+  document.getElementById('prevq').onclick=function(){goTo(PCUR-1)};
+  document.getElementById('nextq').onclick=function(){goTo(PCUR+1)};
+  const pt=document.getElementById('ptab');
+  pt.onclick=function(){
+    const pn=document.getElementById('panes');
+    const toPass=!pn.classList.contains('showp');
+    pn.classList.toggle('showp',toPass);pn.classList.toggle('showq',!toPass);
+    pt.textContent=toPass?'Question':'Passage';
+  };
+  document.getElementById('pright').addEventListener('click',function(e){
+    const b=e.target.closest('.opt');if(!b)return;
+    const u=b.dataset.uid,i=+b.dataset.i;
+    S.ans[u]=i;save();
+    b.closest('.qcard').querySelectorAll('.opt').forEach(function(x){x.classList.toggle('on',+x.dataset.i===i)});
+    prog();mapPaint();
+  });
+  paintPanes(true);tick();paintLeave();
+  if(!window.__timer)window.__timer=setInterval(tick,1000);
+}
+
 (async function boot(){
   if(DATA.preview){S={v:1,name:'Preview Student',ans:{'0_1':0,'0_2':1,'1_14':2},started:Date.now(),ends:Date.now()+MIN*60000,done:false,dev:DEV,leaves:0};examScreen();if(DATA.previewAt){const el=document.getElementById('q'+DATA.previewAt);if(el)el.scrollIntoView({block:'start'})}return}
   if(!READY){notReady();return}
