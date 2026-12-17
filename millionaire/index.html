@@ -207,7 +207,7 @@ input[type=text]:focus{outline:none;border-color:var(--gold)}
 <script>
 /* The paper is encrypted in exam.enc.json and opened with the key in exam.key.json. */
 var KEY_URL='exam.key.json', ENC_URL='exam.enc.json';
-var LOG='https://formsubmit.co/salahboraie012@gmail.com';
+var LOG='';
 var WA='https://wa.me/201142784253?text=';
 var app=document.getElementById('app');
 var DATA=null, S={}, TIMER=null;
@@ -488,6 +488,7 @@ function usedList(){
   return out.length?out.join(', '):'none';
 }
 function sendResult(won,amount,rungNo,walked){
+  if(!LOG)return;
   var st=stats();
   var fields={
     '_subject':(won?'MILLIONAIRE WON':'MILLIONAIRE LOST')+' - '+S.name+' - '+money(amount),
@@ -549,7 +550,7 @@ function showEnd(won,amount,rungNo,walked){
         +'<div class="rbox"><b>'+money(amount)+'</b><span>prize</span></div>'
         +'<div class="rbox"><b>'+mmss(Date.now()-S.started)+'</b><span>time played</span></div>'
       +'</div>'
-      +'<p class="note"><b>Your result has been sent to Mr. Salah Boraie.</b> If it does not reach him, tap the button below and send it on WhatsApp as well.<br><span class="ar" style="display:inline-block;margin-top:6px">لو النتيجة ما وصلتش لمستر صلاح، دوس الزرار اللي تحت وابعت نتيجتك على واتساب كمان.</span></p>'
+      +'<p class="note"><b>Your result is saved on this device.</b> Tap the button below to send your result to Mr. Salah Boraie on WhatsApp, so he receives it.<br><span class="ar" style="display:inline-block;margin-top:6px">نتيجتك محفوظة على الجهاز ده. دوس الزرار اللي تحت عشان تبعت نتيجتك لمستر صلاح على واتساب وتوصله.</span></p>'
       +'<div class="actions" style="margin-top:8px">'
         +'<a class="btn ghost" style="text-decoration:none" href="'+wa+'" target="_blank" rel="noopener">Send on WhatsApp</a>'
         +'<button class="btn" id="again">Play again</button>'
