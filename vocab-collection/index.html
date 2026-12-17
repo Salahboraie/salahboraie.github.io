@@ -501,7 +501,7 @@ function results(st){
     const sa=a===undefined?'No answer':('abcd'[a]+') '+q.c[a]);
     const ca='abcd'[q.ans]+') '+q.c[q.ans];
     return `<div class="rev ${ok?'ok':'no'}"><div class="st">${ok?'✓':'✗'}</div><div class="bd">
-      <div class="q"><b>${q.n}.</b> ${esc(q.stem.replace(/\.{5,}/,' ______ ')).slice(0,240)}</div>
+      <div class="q"><b>${q.n}.</b> ${esc(q.stem.replace(/\.{5,}/,' ______ '))}</div>
       <div class="a ${isAr(ca)?'ar':''}">Your answer: <b>${esc(sa)}</b><br>Correct answer: <b>${esc(ca)}</b></div></div></div>`;
   }).join('');
   app.innerHTML=`<div class="wrap">
