@@ -174,8 +174,8 @@ function notReady(){
 function waitingScreen(){
   app.innerHTML='<div class="wrap">'+head('EST — Reading & Writing')+
   '<div class="card"><h1>EST — Reading &amp; Writing</h1>'+
-  '<div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">FULL EXAM · 3 MODULES</div>'+
-  '<div class="ar muted" style="margin-top:4px">امتحان EST كامل — ريدينج ورايتينج</div>'+
+  '<div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">MODEL 1 · 35 QUESTIONS</div>'+
+  '<div class="ar muted" style="margin-top:4px">امتحان EST — موديل ١ — ريدينج ورايتينج</div>'+
   '<h2 style="margin-top:18px">The exam is not open yet</h2>'+
   '<p>It opens on <b>'+esc(fmtD(winOpen()))+'</b> and closes at <b>'+esc(fmtD(winClose()))+'</b> (Cairo time).</p>'+
   '<p class="ar">الامتحان هيفتح <b>'+esc(fmtD(winOpen()))+'</b> بتوقيت القاهرة، ويقفل <b>'+esc(fmtD(winClose()))+'</b>. افتح اللينك في الميعاد وهتلاقي زرار البدء.</p>'+
@@ -198,11 +198,11 @@ function startScreen(){
   const rows=MODS.map((m,i)=>{const q=modQs(i);return '<li><span>'+esc(m.t)+(m.note?' — '+esc(m.note):'')+'</span><b>'+q.length+' questions</b></li>'}).join('');
   app.innerHTML='<div class="wrap">'+head('EST — Reading & Writing')+
   '<div class="card"><h1>EST — Reading &amp; Writing</h1>'+
-  '<div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">FULL EXAM · 3 MODULES</div>'+
-  '<div class="ar muted" style="margin-top:4px">امتحان EST كامل — ريدينج ورايتينج</div>'+
+  '<div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">MODEL 1 · 35 QUESTIONS</div>'+
+  '<div class="ar muted" style="margin-top:4px">امتحان EST — موديل ١ — ريدينج ورايتينج</div>'+
   '<div class="facts"><div class="fact"><b>'+MIN+' minutes</b><span>Time allowed</span></div>'+
   '<div class="fact"><b>'+TOTAL+'</b><span>Questions</span></div>'+
-  '<div class="fact"><b>3</b><span>Modules</span></div></div>'+
+  '<div class="fact"><b>'+MODS.reduce(function(a,m){return a+((m.passages||[]).length)},0)+'</b><span>Passages</span></div></div>'+
   '<ul class="secs">'+rows+'</ul>'+
   '<label class="nm" for="nm">Your name</label>'+
   '<input type="text" id="nm" placeholder="Write your full name" autocomplete="off">'+
