@@ -363,7 +363,7 @@ function finish(auto){
   window.scrollTo(0,0);results(S);
   setTimeout(()=>{try{window.location.href=waURL(S)}catch(e){}},900);
 }
-function results(st){
+function results(st){st=st||{};st.ans=st.ans||{};st.by=st.by||{};if(typeof st.raw!=='number')st.raw=0;
   const bars=MODS.map((m,mi)=>{
     const got=st.by[mi]||0,tot=modQs(mi).length,pct=tot?Math.round(got/tot*100):0;
     return '<div class="bar"><div class="lb">'+esc(m.t)+'</div><div class="tr"><div class="fl" style="width:'+pct+'%"></div></div><div class="vl">'+got+'/'+tot+'</div></div>';
