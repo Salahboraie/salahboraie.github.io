@@ -503,6 +503,7 @@ function examScreen(){
     if(r.finished)base.finished=r.finished;
     if(r.auto)base.auto=r.auto;
     if(r.dev)base.dev=r.dev;
+    if(typeof r.pc==='number')base.pc=r.pc;
   });
   if(!base.dev)base.dev=DEV;
   if(!base.ends)base.ends=(base.started||Date.now())+MIN*60000;
