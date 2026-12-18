@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Reset this device</title>
+<style>
+ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#eef1f4;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#12313a}
+ .box{background:#fff;border-radius:14px;padding:26px 24px;max-width:420px;box-shadow:0 2px 14px rgba(16,60,72,.12);text-align:center}
+ .bd{display:inline-block;background:#0f3d4a;color:#fff;font-weight:700;padding:6px 12px;border-radius:8px;font-size:14px;letter-spacing:.04em}
+ p{font-size:15px;line-height:1.5;margin:14px 0 0;color:#3c5560}
+ a{color:#8b1f1f}
+</style>
+</head>
+<body>
+<div class="box">
+  <span class="bd">Mr. Salah Boraie</span>
+  <p id="m">Clearing the saved attempt on this device…</p>
+</div>
+<script>
+(function(){
+  var WKEY='sb-est-m1-v1', CK='sb_est_m1', DBN='sb-est-m1', done=false;
+  function go(){if(done)return;done=true;location.replace('../?n='+Date.now())}
+  function idbClear(){
+    return new Promise(function(res){
+      var settled=false,fin=function(){if(!settled){settled=true;res()}};
+      try{
+        var r=indexedDB.open(DBN,1);
+        r.onupgradeneeded=function(){try{r.result.createObjectStore('rec')}catch(e){}};
+        r.onerror=function(){fin()};
+        r.onsuccess=function(){
+          try{
+            var db=r.result;
+            var tx=db.transaction('rec','readwrite');
+            tx.objectStore('rec').put({v:1,name:'',ans:{},started:0,ends:0,done:false},'attempt');
+            tx.oncomplete=function(){try{db.close()}catch(e){}fin()};
+            tx.onerror=function(){fin()};
+          }catch(e){fin()}
+        };
+      }catch(e){fin()}
+      setTimeout(fin,2500);
+    });
+  }
+  function lsClear(){try{localStorage.removeItem(WKEY)}catch(e){}}
+  function ckClear(){try{document.cookie=CK+'=;path=/;max-age=0'}catch(e){}}
+  lsClear();ckClear();
+  idbClear().then(function(){lsClear();ckClear();go()});
+  setTimeout(go,4000);
+})();
+</script>
+</body>
+</html>
