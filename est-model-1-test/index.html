@@ -150,6 +150,8 @@ summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:
 #ptab.go{background:#fff;color:#0d3b40;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
 .exscreen .pfoot{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
 .exscreen .pfoot .btn{width:100%;font-weight:700}
+/* 360-wide phones: the jump button already sits in the bottom bar, so drop the top copy to keep the clock whole */
+@media (max-width:430px){#mapb{display:none}}
 
 </style>
 </head>
