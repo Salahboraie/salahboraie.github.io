@@ -42,8 +42,14 @@
       setTimeout(fin,2500);
     });
   }
-  function lsClear(){try{localStorage.removeItem(WKEY)}catch(e){}}
-  function ckClear(){try{document.cookie=CK+'=;path=/;max-age=0'}catch(e){}}
+  function lsClear(){try{localStorage.setItem(WKEY,JSON.stringify({v:1,name:'',ans:{},started:0,ends:0,done:false}))}catch(e){}}
+  function ckClear(){
+    var ps=['/est-model-1/','/est-model-1','/'];
+    for(var i=0;i<ps.length;i++){
+      try{document.cookie=CK+'=;path='+ps[i]+';max-age=0'}catch(e){}
+      try{document.cookie=CK+'=;path='+ps[i]+';max-age=0;expires=Thu, 01 Jan 1970 00:00:00 GMT'}catch(e){}
+    }
+  }
   lsClear();ckClear();
   idbClear().then(function(){lsClear();ckClear();go()});
   setTimeout(go,4000);
