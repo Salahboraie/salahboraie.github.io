@@ -501,29 +501,6 @@ function examScreen(){
   if(!window.__timer)window.__timer=setInterval(tick,1000);
 }
 
-/* ---------- result screen: start a fresh attempt on this device ---------- */
-(function(){
-  const origResults=results;
-  results=function(st){
-    origResults(st);
-    const card=app.querySelector('.card');
-    if(!card)return;
-    const box=document.createElement('div');
-    box.style.marginTop='12px';
-    box.innerHTML='<button class="btn" id="newa" style="width:100%">ابدأ محاولة جديدة</button>'+
-      '<p class="muted" style="margin:8px 0 0">Start a new '+MIN+'-minute paper on this device from question 1. This clears the attempt saved here, including this result.</p>'+
-      '<p class="ar muted" style="margin:4px 0 0" dir="rtl">لو الامتحان اتسلّم قبل ما تحل، اضغط هنا لبدء محاولة جديدة من السؤال الأول. ده بيمسح المحاولة المحفوظة على الجهاز.</p>';
-    card.appendChild(box);
-    document.getElementById('newa').onclick=function(){
-      if(Date.now()>=winClose()){closedScreen();return}
-      S={v:1,name:(st&&st.name)||S.name,ans:{},started:Date.now(),ends:Math.min(Date.now()+MIN*60000,winClose()),done:false,dev:DEV,leaves:0};
-      save();
-      if(window.__timer){clearInterval(window.__timer);window.__timer=null}
-      PCUR=0;examScreen();window.scrollTo(0,0);
-    };
-  };
-})();
-
 (async function boot(){
   if(DATA.preview){S={v:1,name:'Preview Student',ans:{'0_1':0,'0_2':1,'1_14':2},started:Date.now(),ends:Date.now()+MIN*60000,done:false,dev:DEV,leaves:0};examScreen();if(DATA.previewAt){const el=document.getElementById('q'+DATA.previewAt);if(el)el.scrollIntoView({block:'start'})}return}
   if(!READY){notReady();return}
