@@ -467,6 +467,7 @@ function examScreen(){
     const toPass=!pn.classList.contains('showp');
     pn.classList.toggle('showp',toPass);pn.classList.toggle('showq',!toPass);
     pt.textContent=toPass?'Question':'Passage';
+    if(toPass)paintPanes(true);
   };
   document.getElementById('pright').addEventListener('click',function(e){
     const b=e.target.closest('.opt');if(!b)return;
