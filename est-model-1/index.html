@@ -119,39 +119,25 @@ summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:
 .exscreen .navmid{display:flex;gap:8px;align-items:center}
 .exscreen .navright{display:flex;gap:8px;align-items:center}
 .exscreen .panes{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:10px 12px;overflow:hidden}
-.exscreen .pane{overflow-y:auto;-webkit-overflow-scrolling:touch;min-height:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.exscreen .pane{overflow-y:auto;-webkit-overflow-scrolling:touch;min-height:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px 28px}
 .exscreen .qnum{font-weight:800;font-size:13px;background:rgba(255,255,255,.16);padding:3px 9px;border-radius:9px;color:#fff;white-space:nowrap}
 .exscreen .qpos{font-weight:700;font-size:13px;color:var(--teal);white-space:nowrap}
 .exscreen .btn[disabled]{opacity:.45}
 #ptab{display:none}
+/* the engine's bottom bar is position:fixed; inside the reading screen it takes part in the
+   flex column so it never covers the end of a scrolling pane */
+.exscreen .bottombar{position:static;left:auto;right:auto;bottom:auto;max-width:none;margin:0;flex:0 0 auto}
+.exscreen .passage .ntag.cur{background:#8e1f2a;color:#fff;box-shadow:0 0 0 3px rgba(142,31,42,.22)}
+
+/* ---------- phones and narrow windows: one column, passage then its question, one scroll ---------- */
 @media (max-width:900px){
-  #ptab{display:inline-block}
-  .exscreen .panes{grid-template-columns:1fr}
-  .exscreen .pane{display:none}
-  .exscreen .panes.showp .plef{display:block}
-  .exscreen .panes.showq .prig{display:block}
+  .exscreen .panes{grid-template-columns:1fr;grid-auto-rows:max-content;align-content:start;align-items:start;gap:10px;padding:10px 12px 18px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .exscreen .pane{display:block;overflow:visible;height:auto;max-height:none;min-height:0;padding:14px 16px}
   .exscreen .qpos{display:none}
   .exscreen .bottombar{gap:8px}
+  /* the jump list already sits in the bottom bar, so the top copy goes and the timer stays whole at 360px */
+  #mapb{display:none}
 }
-/* the engine's bottom bar is position:fixed; inside the two-pane screen it must take part
-   in the flex column so it never covers the end of a scrolling pane */
-.exscreen .bottombar{position:static;left:auto;right:auto;bottom:auto;max-width:none;margin:0;flex:0 0 auto}
-.exscreen .pane{padding-bottom:28px}
-@media (max-width:900px){.exscreen .pane{padding-bottom:20px;padding-top:12px}}
-.exscreen .passage .ntag.cur{background:#8e1f2a;color:#fff;box-shadow:0 0 0 3px rgba(142,31,42,.22)}
-/* narrow screens: the card fits its content instead of stretching to a tall hollow box */
-@media (max-width:900px){
-  .exscreen .panes{align-items:start}
-  .exscreen .pane{height:auto;max-height:100%;flex:0 0 auto}
-  .exscreen .panes.showq .prig,.exscreen .panes.showp .plef{height:auto;max-height:100%}
-}
-
-/* a phone student must be able to see that the passage is one tap away */
-#ptab.go{background:#fff;color:#0d3b40;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
-.exscreen .pfoot{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
-.exscreen .pfoot .btn{width:100%;font-weight:700}
-/* 360-wide phones: the jump button already sits in the bottom bar, so drop the top copy to keep the clock whole */
-@media (max-width:430px){#mapb{display:none}}
 
 </style>
 </head>
@@ -417,46 +403,41 @@ document.addEventListener('fullscreenchange',()=>{if(document.fullscreenElement)
 window.addEventListener('focus',markAway);
 window.addEventListener('blur',()=>setTimeout(markAway,50));
 ['copy','cut','paste','contextmenu','selectstart','dragstart'].forEach(ev=>document.addEventListener(ev,e=>{if(S&&!S.done){e.preventDefault();toast('Copying and pasting are not allowed in this exam.')}}));
-/* ---------- two-pane reading screen (passage left, question right) ---------- */
+/* ---------- reading screen: two panes on a laptop, one continuous column on a phone ---------- */
 let PCUR=0;
 function curQ(){return ALL[Math.min(Math.max(PCUR,0),ALL.length-1)]}
 function passageOf(q){const m=MODS[q.mod];for(let i=0;i<m.passages.length;i++){const p=m.passages[i];for(let j=0;j<p.qs.length;j++){if(p.qs[j].uid===q.uid)return p}}return m.passages[0]}
 function isNarrow(){return window.innerWidth<900}
-function paintPanes(resetLeft){
+function paintPanes(resetScroll){
   const q=curQ(),p=passageOf(q);
   const pl=document.getElementById('pscroll'),pr=document.getElementById('qscroll');
   if(!pl||!pr)return;
   const panes=document.getElementById('panes');
   const narrow=isNarrow();
-  const showP=narrow&&panes&&panes.classList.contains('showp');
   const plab=p.label||'';
-  const changed=(pl.dataset.p!==plab);
-  const passageHTML=(plab?'<div class="plab">'+esc(plab)+'</div>':'')+tag(p.text);
-  /* narrow screens keep exactly one pane in the DOM, so the passage can never appear twice */
-  pl.innerHTML=(narrow&&!showP)?'':passageHTML;
-  pr.innerHTML=(narrow&&showP)?'':qCard(q);
-  pl.dataset.p=plab;
-  const pt=document.getElementById('ptab');
-  if(pt){pt.style.display=narrow?'inline-block':'none';
-    pt.textContent=showP?'Answer the question':'Read the passage';
-    pt.classList.toggle('go',!showP);}
-  if(narrow&&showP){const f=document.createElement('div');f.className='pfoot';
-    const ab=document.createElement('button');ab.className='btn maroon';ab.textContent='Answer question '+q.n;
-    ab.onclick=function(){document.getElementById('ptab').click()};
-    f.appendChild(ab);pl.appendChild(f);}
+  const changed=(pl.dataset.p!==plab||pl.dataset.q!==String(q.n));
+  /* the passage is drawn once, above the question, on every screen size */
+  pl.innerHTML=(plab?'<div class="plab">'+esc(plab)+'</div>':'')+tag(p.text);
+  pr.innerHTML=qCard(q);
+  pl.dataset.p=plab;pl.dataset.q=String(q.n);
   const lpane=document.querySelector('.exscreen .plef'),rpane=document.querySelector('.exscreen .prig');
-  if(rpane)rpane.scrollTop=0;
-  if(lpane&&changed)lpane.scrollTop=0;
+  /* on a phone the whole column scrolls; on a laptop each pane scrolls on its own */
+  const scroller=narrow?panes:lpane;
+  if(narrow){if(panes&&resetScroll)panes.scrollTop=0}
+  else{
+    if(rpane)rpane.scrollTop=0;
+    if(lpane&&changed)lpane.scrollTop=0;
+  }
   let target=null;
   const nts=pl.querySelectorAll('.ntag');
   for(let i=0;i<nts.length;i++){
     nts[i].classList.remove('cur');
     if(nts[i].textContent.trim()===String(q.n))target=nts[i];
   }
-  if(lpane&&target){
+  if(scroller&&target){
     target.classList.add('cur');
-    const box=lpane.getBoundingClientRect(),tb=target.getBoundingClientRect();
-    lpane.scrollTop+=(tb.top-box.top)-Math.max(36,lpane.clientHeight*0.28);
+    const box=scroller.getBoundingClientRect(),tb=target.getBoundingClientRect();
+    scroller.scrollTop+=(tb.top-box.top)-(narrow?12:Math.max(36,scroller.clientHeight*0.28));
   }
   const num=document.getElementById('qnum');if(num)num.textContent=q.n+' / '+TOTAL;
   const pos=document.getElementById('qpos');if(pos)pos.textContent='Question '+q.n+' of '+TOTAL;
@@ -465,16 +446,17 @@ function paintPanes(resetLeft){
   if(n)n.disabled=(PCUR>=TOTAL-1);
   prog();
 }
-function goTo(i){PCUR=Math.max(0,Math.min(TOTAL-1,i));paintPanes(true)}
-function go(u){const i=ALL.findIndex(function(q){return q.uid===u});if(i>=0){PCUR=i;paintPanes(true)}}
+function goTo(i){PCUR=Math.max(0,Math.min(TOTAL-1,i));if(S){S.pc=PCUR;save()}paintPanes(true)}
+function go(u){const i=ALL.findIndex(function(q){return q.uid===u});if(i>=0)goTo(i)}
 function examScreen(){
-  PCUR=Math.min(Math.max(PCUR||0,0),TOTAL-1);
+  /* a refresh puts the student back on the question they were on */
+  PCUR=Math.min(Math.max((typeof S.pc==='number'?S.pc:PCUR)||0,0),TOTAL-1);
   app.innerHTML='<div class="exscreen">'+
     '<div class="topbar"><div class="who"><b>'+esc(S.name)+'</b><span id="hprog"></span></div>'+
       '<div style="display:flex;align-items:center;gap:7px"><span class="qnum" id="qnum"></span>'+
-      '<button class="tbbtn go" id="ptab">Read the passage</button><button class="tbbtn" id="mapb">Questions</button>'+
+      '<button class="tbbtn" id="mapb">Questions</button>'+
       '<div class="clock" id="clock">--:--</div></div></div>'+
-    '<div class="panes showq" id="panes">'+
+    '<div class="panes" id="panes">'+
       '<section class="pane plef"><div id="pscroll"></div></section>'+
       '<section class="pane prig" id="pright"><div id="qscroll"></div></section></div>'+
     '<div class="bottombar"><div class="left" id="bprog"></div>'+
@@ -488,13 +470,6 @@ function examScreen(){
   document.getElementById('sub').onclick=askSubmit;
   document.getElementById('prevq').onclick=function(){goTo(PCUR-1)};
   document.getElementById('nextq').onclick=function(){goTo(PCUR+1)};
-  const pt=document.getElementById('ptab');
-  pt.onclick=function(){
-    const pn=document.getElementById('panes');
-    const toPass=!pn.classList.contains('showp');
-    pn.classList.toggle('showp',toPass);pn.classList.toggle('showq',!toPass);
-    paintPanes(true);
-  };
   document.getElementById('pright').addEventListener('click',function(e){
     const b=e.target.closest('.opt');if(!b)return;
     const u=b.dataset.uid,i=+b.dataset.i;
@@ -502,8 +477,6 @@ function examScreen(){
     b.closest('.qcard').querySelectorAll('.opt').forEach(function(x){x.classList.toggle('on',+x.dataset.i===i)});
     prog();mapPaint();
   });
-  const pn0=document.getElementById('panes');
-  if(pn0&&isNarrow()){pn0.classList.add('showp');pn0.classList.remove('showq')}
   paintPanes(true);tick();paintLeave();
   if(!window.__resize){window.__resize=1;window.addEventListener('resize',function(){if(S&&!S.done)paintPanes(true)})}
   if(!window.__timer)window.__timer=setInterval(tick,1000);
@@ -530,6 +503,7 @@ function examScreen(){
     if(r.finished)base.finished=r.finished;
     if(r.auto)base.auto=r.auto;
     if(r.dev)base.dev=r.dev;
+    if(typeof r.pc==='number')base.pc=r.pc;
   });
   if(!base.dev)base.dev=DEV;
   if(!base.ends)base.ends=(base.started||Date.now())+MIN*60000;
