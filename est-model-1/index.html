@@ -449,7 +449,14 @@ function paintPanes(resetScroll){
   if(scroller&&target){
     target.classList.add('cur');
     const box=scroller.getBoundingClientRect(),tb=target.getBoundingClientRect();
-    scroller.scrollTop+=(tb.top-box.top)-(narrow?12:Math.max(36,scroller.clientHeight*0.28));
+    if(narrow){
+      /* scroll only as far as needed: the item's paragraph stays in view from its start */
+      const dTop=tb.top-box.top,dBot=tb.bottom-box.bottom;
+      if(dTop<8)scroller.scrollTop+=dTop-8;
+      else if(dBot>-8)scroller.scrollTop+=Math.min(dBot+8,dTop);
+    }else{
+      scroller.scrollTop+=(tb.top-box.top)-Math.max(36,scroller.clientHeight*0.28);
+    }
   }
   const num=document.getElementById('qnum');if(num)num.textContent=q.n+' / '+TOTAL;
   const pos=document.getElementById('qpos');if(pos)pos.textContent='Question '+q.n+' of '+TOTAL;
