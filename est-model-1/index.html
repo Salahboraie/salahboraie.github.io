@@ -138,6 +138,7 @@ summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:
 .exscreen .bottombar{position:static;left:auto;right:auto;bottom:auto;max-width:none;margin:0;flex:0 0 auto}
 .exscreen .pane{padding-bottom:28px}
 @media (max-width:900px){.exscreen .pane{padding-bottom:34px}}
+.exscreen .passage .ntag.cur{background:#8e1f2a;color:#fff;box-shadow:0 0 0 3px rgba(142,31,42,.22)}
 
 </style>
 </head>
@@ -416,8 +417,20 @@ function paintPanes(resetLeft){
   pl.innerHTML=(plab?'<div class="plab">'+esc(plab)+'</div>':'')+tag(p.text);
   pl.dataset.p=plab;
   pr.innerHTML=qCard(q);
-  if(resetLeft||changed)pl.scrollTop=0;
-  pr.scrollTop=0;
+  const lpane=document.querySelector('.exscreen .plef'),rpane=document.querySelector('.exscreen .prig');
+  if(rpane)rpane.scrollTop=0;
+  if(lpane&&changed)lpane.scrollTop=0;
+  let target=null;
+  const nts=pl.querySelectorAll('.ntag');
+  for(let i=0;i<nts.length;i++){
+    nts[i].classList.remove('cur');
+    if(nts[i].textContent.trim()===String(q.n))target=nts[i];
+  }
+  if(lpane&&target){
+    target.classList.add('cur');
+    const box=lpane.getBoundingClientRect(),tb=target.getBoundingClientRect();
+    lpane.scrollTop+=(tb.top-box.top)-Math.max(36,lpane.clientHeight*0.28);
+  }
   const num=document.getElementById('qnum');if(num)num.textContent=q.n+' / '+TOTAL;
   const pos=document.getElementById('qpos');if(pos)pos.textContent='Question '+q.n+' of '+TOTAL;
   const b=document.getElementById('prevq'),n=document.getElementById('nextq');
@@ -454,6 +467,7 @@ function examScreen(){
     const toPass=!pn.classList.contains('showp');
     pn.classList.toggle('showp',toPass);pn.classList.toggle('showq',!toPass);
     pt.textContent=toPass?'Question':'Passage';
+    if(toPass)paintPanes(true);
   };
   document.getElementById('pright').addEventListener('click',function(e){
     const b=e.target.closest('.opt');if(!b)return;
