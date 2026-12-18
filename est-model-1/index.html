@@ -137,8 +137,14 @@ summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:
    in the flex column so it never covers the end of a scrolling pane */
 .exscreen .bottombar{position:static;left:auto;right:auto;bottom:auto;max-width:none;margin:0;flex:0 0 auto}
 .exscreen .pane{padding-bottom:28px}
-@media (max-width:900px){.exscreen .pane{padding-bottom:34px}}
+@media (max-width:900px){.exscreen .pane{padding-bottom:20px;padding-top:12px}}
 .exscreen .passage .ntag.cur{background:#8e1f2a;color:#fff;box-shadow:0 0 0 3px rgba(142,31,42,.22)}
+/* narrow screens: the card fits its content instead of stretching to a tall hollow box */
+@media (max-width:900px){
+  .exscreen .panes{align-items:start}
+  .exscreen .pane{height:auto;max-height:100%;flex:0 0 auto}
+  .exscreen .panes.showq .prig,.exscreen .panes.showp .plef{height:auto;max-height:100%}
+}
 
 </style>
 </head>
