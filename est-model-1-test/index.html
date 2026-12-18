@@ -131,15 +131,20 @@ summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:
 
 /* ---------- phones and narrow windows: one column, passage then its question, one scroll ---------- */
 @media (max-width:900px){
-  /* phone: passage on top, question underneath, both on screen at once, neither pushes the other */
+  /* phone held upright: the question's excerpt on top, the question card under it, both on screen */
   .exscreen .panes{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:8px 10px;overflow:hidden}
   .exscreen .pane{display:block;min-height:0;padding:12px 14px}
-  .exscreen .plef{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch}
-  .exscreen .prig{flex:0 1 auto;max-height:46%;overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .exscreen .plef{flex:0 0 auto;max-height:48%;overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .exscreen .prig{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch}
   .exscreen .qpos{display:none}
   .exscreen .bottombar{gap:8px}
   /* the jump list already sits in the bottom bar, so the top copy goes and the timer stays whole at 360px */
   #mapb{display:none}
+}
+@media (max-width:900px) and (orientation:landscape){
+  /* phone on its side: excerpt on the left, question on the right, like the laptop */
+  .exscreen .panes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:8px}
+  .exscreen .plef{max-height:none;height:auto}
 }
 
 </style>
@@ -411,6 +416,12 @@ let PCUR=0;
 function curQ(){return ALL[Math.min(Math.max(PCUR,0),ALL.length-1)]}
 function passageOf(q){const m=MODS[q.mod];for(let i=0;i<m.passages.length;i++){const p=m.passages[i];for(let j=0;j<p.qs.length;j++){if(p.qs[j].uid===q.uid)return p}}return m.passages[0]}
 function isNarrow(){return window.innerWidth<900}
+/* the paragraph that carries this question's numbered item, and nothing else */
+function excerptOf(p,n){
+  const blocks=String(p.text||'').split(/\n{2,}/);
+  const hit=blocks.filter(function(b){return b.indexOf('|'+n+'}}')>=0||b.indexOf('[['+n+']]')>=0});
+  return hit.length?hit.join('\n\n'):(p.text||'');
+}
 function paintPanes(resetScroll){
   const q=curQ(),p=passageOf(q);
   const pl=document.getElementById('pscroll'),pr=document.getElementById('qscroll');
@@ -420,7 +431,8 @@ function paintPanes(resetScroll){
   const plab=p.label||'';
   const changed=(pl.dataset.p!==plab||pl.dataset.q!==String(q.n));
   /* the passage is drawn once, above the question, on every screen size */
-  pl.innerHTML=(plab?'<div class="plab">'+esc(plab)+'</div>':'')+tag(p.text);
+  const body=narrow?excerptOf(p,q.n):p.text;
+  pl.innerHTML=(plab?'<div class="plab">'+esc(plab)+'</div>':'')+tag(body);
   pr.innerHTML=qCard(q);
   pl.dataset.p=plab;pl.dataset.q=String(q.n);
   const lpane=document.querySelector('.exscreen .plef'),rpane=document.querySelector('.exscreen .prig');
