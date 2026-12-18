@@ -131,7 +131,7 @@ summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:
 
 /* ---------- phones and narrow windows: one column, passage then its question, one scroll ---------- */
 @media (max-width:900px){
-  .exscreen .panes{grid-template-columns:1fr;align-items:start;gap:10px;padding:10px 12px 18px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .exscreen .panes{grid-template-columns:1fr;grid-auto-rows:max-content;align-content:start;align-items:start;gap:10px;padding:10px 12px 18px;overflow-y:auto;-webkit-overflow-scrolling:touch}
   .exscreen .pane{display:block;overflow:visible;height:auto;max-height:none;min-height:0;padding:14px 16px}
   .exscreen .qpos{display:none}
   .exscreen .bottombar{gap:8px}
