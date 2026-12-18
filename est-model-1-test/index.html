@@ -524,8 +524,6 @@ function examScreen(){
     if(r.dev)base.dev=r.dev;
     if(typeof r.pc==='number')base.pc=r.pc;
   });
-  const nw=recs[recs.length-1];
-  if(nw&&nw.started&&nw.started>base.started){base.started=nw.started;base.ends=nw.ends||base.ends;base.done=!!nw.done;base.ans=nw.ans||base.ans;base.leaves=nw.leaves||0;if(typeof nw.raw==='number'){base.raw=nw.raw;base.by=nw.by;base.finished=nw.finished;base.auto=nw.auto}else{delete base.raw;delete base.by;delete base.finished;delete base.auto}}
   if(!base.dev)base.dev=DEV;
   if(!base.ends)base.ends=(base.started||Date.now())+MIN*60000;
   S=base;
