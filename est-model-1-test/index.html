@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -408,15 +408,22 @@ window.addEventListener('blur',()=>setTimeout(markAway,50));
 let PCUR=0;
 function curQ(){return ALL[Math.min(Math.max(PCUR,0),ALL.length-1)]}
 function passageOf(q){const m=MODS[q.mod];for(let i=0;i<m.passages.length;i++){const p=m.passages[i];for(let j=0;j<p.qs.length;j++){if(p.qs[j].uid===q.uid)return p}}return m.passages[0]}
+function isNarrow(){return window.innerWidth<900}
 function paintPanes(resetLeft){
   const q=curQ(),p=passageOf(q);
   const pl=document.getElementById('pscroll'),pr=document.getElementById('qscroll');
   if(!pl||!pr)return;
+  const panes=document.getElementById('panes');
+  const narrow=isNarrow();
+  const showP=narrow&&panes&&panes.classList.contains('showp');
   const plab=p.label||'';
   const changed=(pl.dataset.p!==plab);
-  pl.innerHTML=(plab?'<div class="plab">'+esc(plab)+'</div>':'')+tag(p.text);
+  const passageHTML=(plab?'<div class="plab">'+esc(plab)+'</div>':'')+tag(p.text);
+  /* narrow screens keep exactly one pane in the DOM, so the passage can never appear twice */
+  pl.innerHTML=(narrow&&!showP)?'':passageHTML;
+  pr.innerHTML=(narrow&&showP)?'':qCard(q);
   pl.dataset.p=plab;
-  pr.innerHTML=qCard(q);
+  const pt=document.getElementById('ptab');if(pt)pt.style.display=narrow?'inline-block':'none';
   const lpane=document.querySelector('.exscreen .plef'),rpane=document.querySelector('.exscreen .prig');
   if(rpane)rpane.scrollTop=0;
   if(lpane&&changed)lpane.scrollTop=0;
@@ -467,7 +474,7 @@ function examScreen(){
     const toPass=!pn.classList.contains('showp');
     pn.classList.toggle('showp',toPass);pn.classList.toggle('showq',!toPass);
     pt.textContent=toPass?'Question':'Passage';
-    if(toPass)paintPanes(true);
+    paintPanes(true);
   };
   document.getElementById('pright').addEventListener('click',function(e){
     const b=e.target.closest('.opt');if(!b)return;
@@ -477,6 +484,7 @@ function examScreen(){
     prog();mapPaint();
   });
   paintPanes(true);tick();paintLeave();
+  if(!window.__resize){window.__resize=1;window.addEventListener('resize',function(){if(S&&!S.done)paintPanes(true)})}
   if(!window.__timer)window.__timer=setInterval(tick,1000);
 }
 
