@@ -225,16 +225,6 @@ function setLogStat(kind){
   if(el){const t=LOGTXT[kind]||LOGTXT.pending;el.className='logstat '+t[0];el.textContent=t[1];el.style.display='block'}
   if(box)box.hidden=(kind==='ok'||kind==='pending'||kind==='off');
 }
-function sendFinish(payload){
-  lastFinish=payload;
-  if(!/^https?:\/\//.test(LOG)){setLogStat('off');return}
-  setLogStat('pending');
-  logRow(payload).then(function(r){
-    if(r.ok){setLogStat('ok');return}
-    const queued=logBeacon(payload);
-    setLogStat(queued?'unconfirmed':'fail');
-  }).catch(function(){setLogStat('fail')});
-}
 let S=null,BOOTED=false;
 const DEV=(()=>{try{const s=[navigator.userAgent,screen.width+'x'+screen.height,Intl.DateTimeFormat().resolvedOptions().timeZone,navigator.language].join('|');let h=0;for(let i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0}return (h>>>0).toString(36)}catch(e){return 'x'}})();
 function lsGet(){try{const r=JSON.parse(localStorage.getItem(WKEY));return r&&r.v===1?r:null}catch(e){return null}}
