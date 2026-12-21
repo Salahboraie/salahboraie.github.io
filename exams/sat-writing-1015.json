@@ -1,0 +1,660 @@
+{
+ "slug": "sat-writing-1015",
+ "title": "SAT Reading and Writing",
+ "subtitle": "Writing Practice Exam",
+ "modules": [
+  {
+   "minutes": 38
+  }
+ ],
+ "singleAttempt": true,
+ "whatsapp": "201142784253",
+ "reportEmail": "salahboraie012@gmail.com",
+ "questions": [
+  {
+   "id": "Q1",
+   "mod": 1,
+   "pos": 1,
+   "skill": "Punctuation",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The commission allowed one summer for the work, and the team finished the ridge before the first snow. The survey team mapped the whole northern ridge in a single season ____ few of its measurements survived the fire that destroyed the field office that winter."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "season, few",
+    "season; few",
+    "season few",
+    "season: few"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "Q2",
+   "mod": 1,
+   "pos": 2,
+   "skill": "Punctuation",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The kiln was rebuilt twice in the same decade ____ the potters kept the same clay body and the same glazes throughout. Buyers in the capital could not tell the early pots from the late ones, which was the point."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "decade, but",
+    "decade but",
+    "decade,",
+    "decade; but"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "Q3",
+   "mod": 1,
+   "pos": 3,
+   "skill": "Punctuation",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "For forty years the damage was blamed on the varnish alone. The conservator's report names three causes of the fading ____ sunlight, humidity, and a varnish applied in the 1950s, and the last of the three is the smallest."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "fading;",
+    "fading,",
+    "fading",
+    "fading:"
+   ],
+   "ans": 3
+  },
+  {
+   "id": "Q4",
+   "mod": 1,
+   "pos": 4,
+   "skill": "Punctuation",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The herbarium began in a single cabinet in a village school and grew to eight thousand sheets. The herbarium's founding curator ____ collected most of the specimens himself, pressing them in the field and labeling each one in pencil."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "a schoolteacher with no training in botany,",
+    ", a schoolteacher with no training in botany",
+    ", a schoolteacher with no training in botany,",
+    "; a schoolteacher with no training in botany;"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "Q5",
+   "mod": 1,
+   "pos": 5,
+   "skill": "Punctuation",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Places in the autumn cohort are limited, and the department will not read a form that arrives after the last day of term. Students ____ submit the form before the end of term will be given a place in the autumn cohort, and the rest will be offered a place in the spring."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "who",
+    ", who",
+    "; who",
+    ": who"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "Q6",
+   "mod": 1,
+   "pos": 6,
+   "skill": "Transitions",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The first keepers on the island kept a log of every ship that passed the light: the hour, the rig, the wind, and the name of the master where they could read it. The volumes ran from 1838 to 1912 without a gap. ______ no historian read those logs until 1998, when a maritime archive bought the set at auction."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "Therefore,",
+    "For example,",
+    "Likewise,",
+    "However,"
+   ],
+   "ans": 3
+  },
+  {
+   "id": "Q7",
+   "mod": 1,
+   "pos": 7,
+   "skill": "Transitions",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Steel expands by several centimeters on a hot afternoon, and a deck laid in one continuous piece would buckle against its abutments by the end of June. Engineers of the 1890s knew the figure and wrote it into their specifications. ______ the deck of the bridge was built with joints at both ends, and the plates were laid with a gap that closes in summer."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "As a result,",
+    "Nevertheless,",
+    "For instance,",
+    "Meanwhile,"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "Q8",
+   "mod": 1,
+   "pos": 8,
+   "skill": "Transitions",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The survey found plastic fibers in every water sample taken from the lake, at every depth and at all eleven stations, which no earlier study of the lake had even looked for. ______ it found the same fibers in the rain that fell that week, so the lake was not the only place they were arriving from."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "In contrast,",
+    "Therefore,",
+    "In addition,",
+    "In other words,"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "Q9",
+   "mod": 1,
+   "pos": 9,
+   "skill": "Transitions",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Some novelists of the period published under names that hid their gender, and the practice was common enough that reviewers came to expect it. A woman who sent a manuscript to a London house could count on it being read differently if her name was known. ______ Charlotte Brontë appeared in print as Currer Bell, and the reviewers who praised the book for its force assumed they were reading a man."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "Nevertheless,",
+    "For example,",
+    "Consequently,",
+    "Instead,"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "Q10",
+   "mod": 1,
+   "pos": 10,
+   "skill": "Transitions",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The weavers soak the reeds in river water for three days, until the fibers soften enough to be worked without splitting. The water is changed each morning and the bundles are weighted under the surface so that no part of them dries in the sun. ______ they split each reed by hand into strips no wider than a fingernail."
+    }
+   ],
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "Then,",
+    "Nevertheless,",
+    "In contrast,",
+    "Moreover,"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "Q11",
+   "mod": 1,
+   "pos": 11,
+   "skill": "Subject-Verb Agreement",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The naturalist wrote to his sister almost every week for eighteen years, and the family kept every letter in a single trunk. The collection of letters that the naturalist sent from the coast ______ unread in the archive until 1998, when a graduate student opened the trunk by accident."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "remain",
+    "remained",
+    "remaining",
+    "to remain"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "Q12",
+   "mod": 1,
+   "pos": 12,
+   "skill": "Subject-Verb Agreement",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The gallery has been closed since the roof was found to be unsafe, and the trustees have set aside the money for the repair. The director, together with the two curators, ______ to reopen the gallery in the spring, once the cases have been moved upstairs."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "plan",
+    "planning",
+    "plans",
+    "to plan"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "Q13",
+   "mod": 1,
+   "pos": 13,
+   "skill": "Subject-Verb Agreement",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The society's rules require two signatures for every withdrawal, and the accounts are audited in January. Either the treasurer or the two auditors ______ the original receipts in the safe, and neither has ever been able to produce them at short notice."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "keeps",
+    "keep",
+    "keeping",
+    "to keep"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "Q14",
+   "mod": 1,
+   "pos": 14,
+   "skill": "Subject-Verb Agreement",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The path was repaired in 2019, after two seasons in which it was impassable for weeks at a time. The number of visitors to the site ______ sharply since the path was repaired, and the car park now fills by ten in the morning."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "have risen",
+    "are rising",
+    "has risen",
+    "rise"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "Q15",
+   "mod": 1,
+   "pos": 15,
+   "skill": "Subject-Verb Agreement",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The city grew on both banks of the river, and for two centuries the only crossing was a ferry. The bridge and the tunnel ______ the two halves of the city, and neither is wide enough for the traffic that now uses them."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "link",
+    "links",
+    "linking",
+    "to link"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "Q16",
+   "mod": 1,
+   "pos": 16,
+   "skill": "Verb Tenses",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The parish repaired the ridge path in 2019, and the crossing became safe for the first time in years. Since the path was repaired, the number of walkers on the ridge ______ every season, and the two guesthouses in the village now take bookings a year ahead."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "rose",
+    "has risen",
+    "had risen",
+    "will rise"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "Q17",
+   "mod": 1,
+   "pos": 17,
+   "skill": "Verb Tenses",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The line between the two mill towns was an immediate success, and the company soon added a third train each day. By the time the first trains ran in 1830, engineers ______ more than a decade perfecting the rail, the sleepers and the gradient through the valley."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "have spent",
+    "spend",
+    "had spent",
+    "will spend"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "Q18",
+   "mod": 1,
+   "pos": 18,
+   "skill": "Verb Tenses",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The lower road is closed for a week most years, and the farmers beside it plan their planting around the flood. The river ______ its banks every spring when the snow melts in the upper valley, and the water reaches the bridge within a day."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "overflowed",
+    "had overflowed",
+    "will overflow",
+    "overflows"
+   ],
+   "ans": 3
+  },
+  {
+   "id": "Q19",
+   "mod": 1,
+   "pos": 19,
+   "skill": "Verb Tenses",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The survey began in the autumn and has already covered the northern half of the coast. By next June the team ______ the whole coastline between the two headlands, and the charts will go to the harbor office for printing."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "has mapped",
+    "mapped",
+    "will have mapped",
+    "will map"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "Q20",
+   "mod": 1,
+   "pos": 20,
+   "skill": "Verb Tenses",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The trust has a shortlist of five sites for the new reading room, and the board wants a decision before the winter meeting. So far the team ______ three of the five sites on the shortlist, and the remaining two will be visited next month."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "surveyed",
+    "has surveyed",
+    "had surveyed",
+    "surveys"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "Q21",
+   "mod": 1,
+   "pos": 21,
+   "skill": "Pronouns",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The northern shore has eleven villages, and no two of them keep their records the same way. Each of the villages on the northern shore keeps ______ own record of the harvest, and the oldest books go back to 1802."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "its",
+    "their",
+    "it's",
+    "they're"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "Q22",
+   "mod": 1,
+   "pos": 22,
+   "skill": "Pronouns",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The curator had catalogued the maps alone for six years, and the archivist joined her in 1996 to write the commentary. The curator and the archivist published ______ findings in a single volume in 1998, and the press printed only four hundred copies."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "its",
+    "his",
+    "their",
+    "it's"
+   ],
+   "ans": 2
+  },
+  {
+   "id": "Q23",
+   "mod": 1,
+   "pos": 23,
+   "skill": "Pronouns",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The committee met four times in the spring and argued over the two sites for the new library. The committee will announce ______ decision on Friday, and the losing side has already asked for a second vote."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "their",
+    "it's",
+    "they're",
+    "its"
+   ],
+   "ans": 3
+  },
+  {
+   "id": "Q24",
+   "mod": 1,
+   "pos": 24,
+   "skill": "Pronouns",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The second proposal costs less and asks for half the land, though it leaves the reading room smaller. Between you and ______, the second proposal is the stronger one, and I would say so at the meeting if the chair asks."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "I",
+    "me",
+    "myself",
+    "mine"
+   ],
+   "ans": 1
+  },
+  {
+   "id": "Q25",
+   "mod": 1,
+   "pos": 25,
+   "skill": "Pronouns",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "The museum bought most of its maps from a dealer in the old market, and the sale took two years to settle. The dealer from ______ the museum bought the collection has retired, and his stock has gone to his daughter."
+    }
+   ],
+   "prompt": "Which choice completes the text so that it conforms to the conventions of standard English?",
+   "choices": [
+    "whom",
+    "who",
+    "which",
+    "whose"
+   ],
+   "ans": 0
+  },
+  {
+   "id": "Q26",
+   "mod": 1,
+   "pos": 26,
+   "skill": "Student's Notes",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "A team led by Dr. Ines Okafor surveyed the Corven wetlands between 1998 and 2014.",
+      "The team mapped 212 ponds.",
+      "Fieldwork took place only in the four dry months of each year.",
+      "The final map was published in 2016."
+     ]
+    }
+   ],
+   "prompt": "The student wants to emphasize how long the survey took. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "Working only in the four dry months of each year, Okafor's team spent sixteen years surveying the Corven wetlands.",
+    "Okafor's team mapped 212 ponds in the Corven wetlands.",
+    "The final map of the Corven wetlands was published in 2016.",
+    "Okafor's team surveyed the Corven wetlands, which lie in the north of the country."
+   ],
+   "ans": 0
+  },
+  {
+   "id": "Q27",
+   "mod": 1,
+   "pos": 27,
+   "skill": "Student's Notes",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The Halden bridge opened in 1901.",
+      "Its iron spans were replaced in 1968 and again in 2003.",
+      "Heavy salt spread on the road each winter corroded the iron.",
+      "The stone piers have never been replaced."
+     ]
+    }
+   ],
+   "prompt": "The student wants to explain why the bridge had to be rebuilt. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "The Halden bridge opened in 1901 and stands on stone piers that have never been replaced.",
+    "The bridge's iron spans were replaced in 1968 and again in 2003.",
+    "The stone piers have never been replaced, though the iron spans were.",
+    "Salt spread on the road each winter corroded the iron spans, which is why they were replaced twice."
+   ],
+   "ans": 3
+  },
+  {
+   "id": "Q28",
+   "mod": 1,
+   "pos": 28,
+   "skill": "Student's Notes",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The Marlow collection holds 340 letters, all written in the 1890s.",
+      "The Ridley collection holds 96 letters, written between 1880 and 1912.",
+      "Both were given to the same library in 1974.",
+      "The Ridley letters have been digitized; the Marlow letters have not."
+     ]
+    }
+   ],
+   "prompt": "The student wants to compare the two collections. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "The Marlow collection holds 340 letters.",
+    "The Marlow collection holds 340 letters, more than three times the Ridley collection's 96, though over a much shorter period.",
+    "Both collections were given to the same library in 1974.",
+    "The Ridley letters, written between 1880 and 1912, have been digitized."
+   ],
+   "ans": 1
+  },
+  {
+   "id": "Q29",
+   "mod": 1,
+   "pos": 29,
+   "skill": "Student's Notes",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The blue dye was made from the roots of the kalen plant.",
+      "Each plant yields about two grams of root.",
+      "Producing one kilogram of dye required 400 kilograms of root.",
+      "In 1740 the dye sold for more than silver by weight."
+     ]
+    }
+   ],
+   "prompt": "The student wants to support the claim that the dye was costly to produce. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "The blue dye was made from the roots of the kalen plant.",
+    "In 1740 the dye sold for more than silver by weight.",
+    "Because each kalen plant yields only two grams of root, a single kilogram of dye took 400 kilograms of root.",
+    "Kalen plants were grown for their roots, which were used to make dye."
+   ],
+   "ans": 2
+  },
+  {
+   "id": "Q30",
+   "mod": 1,
+   "pos": 30,
+   "skill": "Student's Notes",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Visitors often assume that the tower began to lean because of the 1908 earthquake.",
+      "Surveys in 1920 and 2005 measured the same tilt.",
+      "The foundations were laid on soft clay in 1874.",
+      "The tilt was first recorded in 1881, before the earthquake."
+     ]
+    }
+   ],
+   "prompt": "The student wants to present a finding that challenges the common belief. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "The tilt was first recorded in 1881, twenty-seven years before the earthquake that visitors blame for it.",
+    "Visitors often assume that the 1908 earthquake caused the tower to lean.",
+    "Surveys in 1920 and 2005 measured the same tilt.",
+    "The tower's foundations were laid on soft clay in 1874, five years before the tilt was recorded."
+   ],
+   "ans": 0
+  }
+ ]
+}
