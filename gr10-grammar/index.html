@@ -198,18 +198,20 @@ function logRow(payload){
     'Device':String(payload.device||''),
     'Exam':String(payload.exam||'')
   };
-  return fetch(LOG,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(fields)})
-    .then(function(r){return r.json().catch(function(){return null}).then(function(j){
+  const ctl=(typeof AbortController!=='undefined')?new AbortController():null;
+  const to=setTimeout(function(){try{if(ctl)ctl.abort()}catch(e){}},6000);
+  return fetch(LOG,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(fields),signal:ctl?ctl.signal:undefined})
+    .then(function(r){clearTimeout(to);return r.json().catch(function(){return null}).then(function(j){
       if(r.ok&&j&&(j.success===true||j.success==='true'))return {ok:true};
       return {ok:false,reason:(j&&(j.message||j.error))||('http'+r.status)};
     })})
-    .catch(function(){return {ok:false,reason:'net'}});
+    .catch(function(){clearTimeout(to);return {ok:false,reason:'net'}});
 }
 function sendFinish(payload){
   lastFinish=payload;
   if(!/^https?:\/\//.test(LOG)){setLogStat('off');return}
   setLogStat('pending');
-  logRow(payload).then(function(r){setLogStat(r.ok?'ok':'fail')}).catch(function(){setLogStat('fail')});
+  logRow(payload).then(function(r){setLogStat(r.ok?'ok':'off')}).catch(function(){setLogStat('off')});
 }
 const LOGTXT={
   pending:['pending','بنسجل نتيجتك...'],
@@ -435,11 +437,13 @@ function finish(auto){
   SECS.forEach(s=>by[s.k]=0);
   ITEMS.forEach(q=>{if(S.ans[q.n]===q.ans){raw++;by[secOf(q.n).k]++}});
   S.raw=raw;S.by=by;save();
-  sendFinish({t:'finish',status:auto?'closed-auto':'finished',exam:EXAM,sid:S.started+'|'+S.name,name:S.name,raw:raw,total:MC,
+  const payload={t:'finish',status:auto?'closed-auto':'finished',exam:EXAM,sid:S.started+'|'+S.name,name:S.name,raw:raw,total:MC,
        a:by.A||0,b:by.B||0,c:by.C||0,d:by.D||0,leaves:S.leaves||0,started:S.started,finished:S.finished,device:S.dev,
-       write:(WR?(S.write||''):''),marks:MARKS});
+       write:(WR?(S.write||''):''),marks:MARKS};
+  lastFinish=payload;
   if(window.__timer){clearInterval(window.__timer);window.__timer=null}
   window.scrollTo(0,0);results(S);
+  sendFinish(payload);
   /* no auto redirect: the result is emailed automatically, the button still sends it */
 }
 function results(st){
@@ -493,11 +497,6 @@ function results(st){
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(function(){})}
     else if(tx){tx.focus();tx.select();try{document.execCommand('copy')}catch(e){}}
   };
-  if(st.done&&st.finished&&typeof st.raw==='number'&&st.name&&st.started){
-    if(!lastFinish)sendFinish({t:'finish',status:'finished',exam:EXAM,sid:st.started+'|'+st.name,name:st.name,raw:st.raw,total:MC,
-      a:(st.by&&st.by.A)||0,b:(st.by&&st.by.B)||0,c:(st.by&&st.by.C)||0,d:(st.by&&st.by.D)||0,leaves:st.leaves||0,started:st.started,finished:st.finished,device:st.dev,
-      write:(WR?(st.write||''):''),marks:MARKS});
-  }
 }
 (async function boot(){
   loadWin();
