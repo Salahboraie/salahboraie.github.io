@@ -346,7 +346,7 @@ window.__r = mountRunner(document.getElementById("app"), window.CFG);</script>
     try{
       var r=window.__r,cfg=window.CFG,qs=[];
       cfg.exams[0].modules.forEach(function(m){m.questions.forEach(function(q){qs.push(q)})});
-      qs.forEach(function(q,i){if(i%7!==3&&i%11!==5)r.S.ans[q.id]=q.ans});
+      qs.forEach(function(q,i){if(i%7!==3&&i%11!==5)r.S.ans[q.id]=q.ans;r.S.spent[q.id]=38+((i*13)%47)});
       r.S.name='Preview Student'; r.S.spent={}; r.S.screen='results'; r.render(); window.scrollTo(0,0);
     }catch(e){document.title='DEMO ERROR: '+e.message}
   },200);
