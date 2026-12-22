@@ -310,7 +310,7 @@ function startScreen(){
       <div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">2ND SECONDARY · FIRST TERM</div>
       <div class="ar muted" style="margin-top:4px">امتحان اللغة الإنجليزية — الصف الثاني الثانوي</div>
       <div class="facts">
-        <div class="fact"><b>${DATA.minutes/60} hour${DATA.minutes===60?'':'s'}</b><span>Time allowed</span></div>
+        <div class="fact"><b>${DATA.minutes%60===0?(DATA.minutes/60)+' hour'+(DATA.minutes===60?'':'s'):Math.floor(DATA.minutes/60)+' h '+(DATA.minutes%60)+' min'}</b><span>Time allowed</span></div>
         <div class="fact"><b>${QN}</b><span>Questions</span></div>
         <div class="fact"><b>${MARKS}</b><span>Marks</span></div>
       </div>
