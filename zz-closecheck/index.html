@@ -489,7 +489,7 @@ function results(st){
   };
 }
 (async function boot(){
-  loadWin();
+  await loadWin();
   const recs=[lsGet(),ckGet(),await idbGet()].filter(Boolean);
   if(!recs.length){
     route();
