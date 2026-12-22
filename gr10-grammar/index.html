@@ -438,8 +438,10 @@ function finish(auto){
 }
 function results(st){
   document.documentElement.classList.remove('exam');
+  let by=st.by;
+  if(!by&&st.ans&&typeof st.ans==='object'){by={};SECS.forEach(s=>by[s.k]=0);ITEMS.forEach(q=>{if(st.ans[q.n]===q.ans)by[secOf(q.n).k]++})}
   const bars=SECS.map(s=>{
-    const got=st.by[s.k]||0,tot=secCount(s.k),pct=tot?Math.round(got/tot*100):0;
+    const got=(by&&by[s.k])||0,tot=secCount(s.k),pct=tot?Math.round(got/tot*100):0;
     return `<div class="bar"><div class="lb">${s.t}</div><div class="tr"><div class="fl" style="width:${pct}%"></div></div><div class="vl">${got}/${tot}</div></div>`;
   }).join('');
   const revs=ITEMS.map(q=>{
