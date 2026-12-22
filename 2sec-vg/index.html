@@ -315,6 +315,7 @@ function startScreen(){
         <div class="fact"><b>${MARKS}</b><span>Marks</span></div>
       </div>
       <ul class="secs">${SECS.map(s=>`<li><span>${s.t}</span><b>${secCount(s.k)} questions</b></li>`).join('')}${WR?`<li><span>D) Writing</span><b>1 question · ${WR.marks} marks</b></li>`:''}</ul>
+      ${WIN?`<p class="muted" style="margin:10px 0 0"><b>Closes:</b> ${esc((winTxt()||{}).c||'')} (Cairo time).</p>`:''}
       <label class="nm" for="nm">Your name</label>
       <input type="text" id="nm" placeholder="Write your full name" autocomplete="off">
       <div style="margin-top:14px"><button class="btn" id="go">Start the exam</button></div>
