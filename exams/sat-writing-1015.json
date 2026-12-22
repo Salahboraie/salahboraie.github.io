@@ -660,5 +660,9 @@
    "ans": 0
   }
  ],
- "rawScore": true
+ "rawScore": true,
+ "openAt": "2026-12-21T18:00:00+02:00",
+ "closeAt": "2026-12-24T23:59:00+02:00",
+ "openLabel": "Monday 21 December, 6:00 PM",
+ "closeLabel": "Thursday 24 December, 11:59 PM"
 }
