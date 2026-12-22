@@ -448,6 +448,7 @@ function finish(auto){
   /* no auto redirect: the result is emailed automatically, the button still sends it */
 }
 function results(st){
+  st.by=st.by||{};st.ans=st.ans||{};
   document.documentElement.classList.remove('exam');
   const bars=SECS.map(s=>{
     const got=st.by[s.k]||0,tot=secCount(s.k),pct=tot?Math.round(got/tot*100):0;
