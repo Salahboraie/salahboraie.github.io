@@ -411,7 +411,7 @@ function askSubmit(){
   if(confirm(t))finish(false);
 }
 function waText(st){
-  const parts=SECS.map(s=>s.k+' '+(st.by[s.k]||0)+'/'+secCount(s.k)).join(', ');
+  const parts=SECS.map(s=>s.k+' '+((st.by&&st.by[s.k])||0)+'/'+secCount(s.k)).join(', ');
   const lines=['English Exam — '+EXAM,'Name: '+st.name,'Score: '+st.raw+'/'+MC+' ('+parts+')'+(WR?' + writing ('+WR.marks+' marks)':'')];
   if(WR&&st.write&&st.write.trim()){const w=st.write.trim();lines.push('Writing: '+(w.length>900?w.slice(0,900)+'…':w));}
   lines.push('Device: '+(st.dev||DEV),'Left the exam page: '+(st.leaves||0)+' time(s)');
