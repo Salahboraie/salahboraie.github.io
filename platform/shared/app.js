@@ -141,7 +141,7 @@
           ? '<button class="btn ghost sm" disabled>Not available yet</button>'
           : open
             ? `<a class="btn sm" href="${SB.site.root}${SB.site.key}/exam.html?id=${encodeURIComponent(exam.id)}">${attempted ? 'View result' : 'Start exam'}</a>`
-            : `<a class="btn gold sm" href="${SB.site.root}${SB.site.key}/subscribe.html">Subscribe to open</a>`}
+            : `<a class="btn gold sm" href="${SB.site.root}${SB.site.key}/subscribe.html">Subscriptions are not open yet</a>`}
       </div>`;
     return card;
   };
