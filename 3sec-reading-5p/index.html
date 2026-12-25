@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f5c6b">
+<title>Reading Comprehension Exam — 3rd Secondary — Mr. Salah Boraie</title>
+<style>
+:root{--teal:#0f5c6b;--teal-d:#0a4551;--maroon:#8e1f2a;--ink:#17242b;--muted:#5d7079;--bg:#eef3f4;--card:#fff;--line:#d3dee1;--ok:#1c7a4a;--no:#b3261e;--soft:#f6fafb;--paper:#fffdf8;--paperline:#e2d9c6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",Tahoma,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 60px}
+.brand{display:flex;align-items:center;gap:10px;margin:6px 0 12px;flex-wrap:wrap}
+.brand .bd{background:var(--maroon);color:#fff;font-weight:700;font-size:14px;padding:6px 10px;border-radius:8px}
+.brand .sub{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+h1{font-size:24px;line-height:1.25;margin:0 0 6px}
+h2{font-size:19px;margin:0 0 12px}
+.ar{direction:rtl;text-align:right}
+.muted{color:var(--muted);font-size:14px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.fact{flex:1 1 28%;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.fact b{display:block;font-size:18px;color:var(--teal);white-space:nowrap}
+.fact span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.secs{margin:10px 0 0;padding:0;list-style:none}
+.secs li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding:7px 0;font-size:15px}
+.secs li:last-child{border-bottom:0}
+label.nm{display:block;font-weight:600;margin:14px 0 6px}
+input[type=text]{width:100%;padding:13px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+input[type=text]:focus{outline:none;border-color:var(--teal)}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:15px;font-size:17px;font-weight:700;background:var(--teal);color:#fff;cursor:pointer;font-family:inherit}
+.btn:active{background:var(--teal-d)}
+.btn.maroon{background:var(--maroon)}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn:disabled{opacity:.45}
+.topbar{background:var(--teal);color:#fff;padding:8px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.topbar .who{font-size:11px;opacity:.9;line-height:1.25;min-width:0;overflow:hidden}
+.topbar .who b{display:block;font-size:14px;opacity:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar .mid{font-size:12px;font-weight:700;opacity:.95;white-space:nowrap}
+.clock{font-variant-numeric:tabular-nums;font-size:19px;font-weight:800;background:rgba(255,255,255,.16);padding:3px 11px;border-radius:9px;white-space:nowrap}
+.clock.low{background:var(--no)}
+.score{text-align:center;padding:6px 0 2px}
+.score .big{font-size:56px;font-weight:800;color:var(--teal);line-height:1}
+.score .big .den{font-size:26px;color:var(--muted);font-weight:700}
+.score .of{color:var(--muted);font-size:14px;margin-top:2px}
+.bars{margin:16px 0 0}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:14px}
+.bar .lb{flex:0 0 128px;color:var(--muted);white-space:nowrap;font-size:13px;overflow:hidden;text-overflow:ellipsis}
+.bar .tr{flex:1;height:9px;background:#e6edef;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;background:var(--teal);border-radius:99px}
+.bar .vl{flex:0 0 56px;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.note{background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:11px 13px;font-size:14px;margin:12px 0 0}
+.rev{display:flex;gap:9px;align-items:flex-start;border-top:1px solid var(--line);padding:10px 0;font-size:14.5px}
+.rev:first-child{border-top:0}
+.rev .st{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff}
+.rev.ok .st{background:var(--ok)}
+.rev.no .st{background:var(--no)}
+.rev .bd{flex:1}
+.rev .a{color:var(--muted);font-size:13.5px;margin-top:3px}
+.rev .a b{color:var(--ink)}
+details{margin-top:6px}
+summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:15px;padding:6px 0}
+html.exam,html.exam body{overflow:hidden;height:100%;overscroll-behavior:none}
+.qscreen{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--bg);z-index:40}
+.split{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;padding:8px}
+.pane{min-height:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.passpane{flex:0 1 auto;max-height:34vh;overflow:auto;background:var(--paper);border-color:var(--paperline)}
+.qpane{flex:1 1 auto;overflow:auto;display:flex;flex-direction:column}
+.phead{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a6d1f;margin-bottom:7px;display:flex;justify-content:space-between;gap:8px}
+.phead .qn{color:var(--teal);white-space:nowrap}
+.ptitle{font-weight:700;font-size:15px;margin:0 0 7px;color:#2b2a30}
+.ptext{font-size:15.5px;line-height:1.62;color:#2b2a30;white-space:pre-wrap}
+.qhead{display:flex;align-items:center;gap:9px;margin-bottom:6px}
+.qbadge{background:var(--teal);color:#fff;font-weight:800;font-size:15px;min-width:34px;text-align:center;padding:4px 8px;border-radius:9px}
+.qof{font-size:12px;color:var(--muted)}
+.stem{font-size:clamp(14px,3.7vw,19px);line-height:1.4;font-weight:600;color:#22202a;margin-bottom:8px}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opt{display:flex;gap:9px;align-items:flex-start;text-align:left;width:100%;padding:8px 10px;border:1.5px solid var(--line);border-radius:11px;background:#fff;font-size:clamp(14px,3.5vw,16.5px);line-height:1.35;font-family:inherit;color:#22202a;cursor:pointer}
+.opt .let{font-weight:800;color:#8a6d1f;flex:0 0 auto}
+.opt.on{border-color:var(--ok);background:#eaf5ee}
+.foot{display:flex;gap:8px;align-items:center;padding:8px 10px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fff}
+.foot .btn{width:auto;flex:1;padding:11px 8px;font-size:14px}
+.foot .mapbtn{flex:0 0 auto;padding:11px 14px;font-size:13px;background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.qmap{position:fixed;inset:0;background:#fff;z-index:60;overflow:auto;padding:14px}
+.maph{font-weight:800;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.mapg{display:grid;grid-template-columns:repeat(8,1fr);gap:7px;margin-bottom:12px}
+.mapg .plab{grid-column:1/-1;font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}
+.mb{padding:9px 0;border:1.5px solid var(--line);border-radius:9px;background:#fff;font-weight:700;font-size:13px;font-family:inherit;cursor:pointer}
+.mb.ans{background:#eaf5ee;border-color:var(--ok)}
+.mb.cur{outline:3px solid #8a6d1f}
+@media (max-height:790px) and (max-aspect-ratio:1/1){
+  .passpane{max-height:26vh}
+  .stem{font-size:15px;line-height:1.38}
+  .opt{font-size:14px;padding:7px 9px}
+  .opt .let{font-size:14px}
+}
+@media (min-aspect-ratio:1/1) and (min-width:760px){
+  .split{flex-direction:row;align-items:stretch}
+  .passpane{flex:1 1 50%;max-height:none}
+  .qpane{flex:1 1 50%}
+  .mapg{grid-template-columns:repeat(10,1fr)}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const DATA = {"minutes": 60, "passages": [{"id": "p1", "title": "Technology and the future of education and employment", "text": "When we look to the future and consider technology and its effects on education and employment round the world, there are definitely reasons for optimism. It may be easiest to see some of these in parts of the world such as the Middle East, Asia and Africa where the creation of global markets for services, such as IT, which previously didn't exist is allowing talented individuals to have successful careers. We see people in these regions who may not have had access to traditional forms of face-to-face education, such as university studies, taking advantage of online courses to learn computer science. They can then go on to develop codes and create and sell applications, none of which would have been possible without the internet and the associated technology that goes along with it.\nThis phenomenon, however, isn't only happening in the Middle East, Asia and Africa. We're also seeing new possibilities for employment opening up in other parts of the world where a larger proportion of the population can access conventional university education. We see companies which allow people to make crafts at home, such as handmade jewellery, and sell those items to people all over the world online. These people can become entrepreneurs and they're opening up markets that wouldn't have existed forty years ago.\nAll of this suggests that young people today need to develop different types of skills than those who came before them. They need to be able to work independently and manage their time effectively so they can potentially do things like developing a new skill online on their own. They also need to learn how to present and market their work online as well as other skills that we associate with entrepreneurship, like how to keep financial records for your business."}, {"id": "p2", "title": "Basel Rashid and the mystery of the Spanish train", "text": "Basel Rashid, who was a famous detective, working for businessmen to protect them and solve mysteries related to their work, had finished working on a crime in Aswan and was out to go home on the Spanish Train. When Basel got on the train, he noticed that it was unusually full for the time of year. Soon after the train had left Aswan, a wealthy businessman, Mr. Mourad asked Basel to protect him because he believed his life was in danger. Although Mourad offered Basel a lot of money to do this, the detective did not believe the man's story and refused to help him.\nDuring the night the train had to stop because of heavy rain. The next morning, Mourad was found dead: he had been murdered. Had someone got on the train and killed him?\nNow Basel believed Mourad's story and, together with a doctor, who was also on the train, he started work to solve the crime. The two men soon discovered that Mourad had a secret identity. But he was not a businessman, but a criminal who was hated by many people. After examining the train and Mourad's body, Basel realised that the man had almost certainly been murdered by one of the 13 people from the same part of the train as Mourad. That meant there were 13 suspects. One by one, Basel discovered that these 13 people all had a good reason to hate Mourad. Together, they had carefully planned what they were going to do and had all taken part in the murder. This was why the Spanish train had been so full on that journey."}, {"id": "p3", "title": "Taha Hussein, the Dean of Arabic Literature", "text": "Taha Hussein was one of Egypt's most prominent writers and thinkers of the 20th century, as well as a key participant in the Arab Renaissance and modernist movement. His sobriquet was \"The Dean of Arabic Literature.\" He was nominated for the Nobel Prize in Literature 21 times. Taha Hussein was born in Izbet el Kilo, a village in the Minya Governorate in Central Upper Egypt. He was the seventh of thirteen children of lower-middle-class parents. He had ophthalmia at the age of two, and as a result of incorrect treatment by an untrained person, he went blind. He attended a kuttab and went on to study religion and Arabic literature at Al-Azhar University, although he was disenchanted with the traditional education system from a young age.\nTaha Hussein travelled to Montpellier, where he enrolled in the university and studied literature, history, French and Latin. He had learned formal writing, but he was unable to fully benefit from it since he \"may be used to taking knowledge with his ears, not with his fingers\". Taha Hussein was ordered to return to Egypt owing to bad conditions at the University of Cairo, but three months later, the conditions improved, and he returned to France.\nHussein went on to study at Sorbonne University after receiving his MA from the University of Montpellier. He employed Suzanne Bresseau to read to him and later married her. In 1917, the Sorbonne granted Hussein a second PhD. Hussein and Suzanne returned to Egypt in 1919, when he was appointed history professor at Cairo University. He eventually became a professor of Arabic literature and Semitic languages."}, {"id": "p4", "title": "Winners and losers", "text": "People may be divided into two types: winners and losers. Because our families and friends have a great influence on us as we grow, we are born helpless and dependent on our environment. Winners are able to change their situation and become independent by being responsible for their own lives. They don't blame others for their mistakes. They do their own thinking, they listen to others, evaluate what they say, and then they make up their minds. Although they may fail at times, yet they keep their self-confidence. Winners overcome their bad experiences. They have enthusiasm for life. They enjoy work, play, food and the world nature. They freely enjoy themselves but they can postpone it if duty calls.\nLosers, on the other hand, never learn to take responsibility for their own lives. There are many causes why people can become losers: disease, poor nutrition, cruelty, unhappy relationships and bad experiences. These can interfere with the normal progress towards becoming a winner but whereas winners fight these situations, losers hang on to them, and use them as excuses. Losers usually feel anxious, unhappy and bored.\nThey are afraid to try new things and often repeat their own mistakes again and again. When a student fails a mathematics test and then says \"Oh, well, I've never been good at maths,\" it becomes his excuse for not trying to change his ideas, and remains a loser.\nLosers spend their lives waiting for something wonderful to happen to save them from their problems with their lives. They never try to change."}, {"id": "p5", "title": "Overpopulation", "text": "Overpopulation refers to an undesirable condition in which the number of existing human beings exceeds the actual carrying capacity of the earth. It has many causes which range from a decline in the death rate to early marriages and more. The ill-effects of overpopulation are quite severe. Our planet can produce only a limited amount of water and food. Thus, overpopulation causes environmental damage including deforestation, pollution, etc. Moreover, it rises due to overpopulation. There are more people than job opportunities. As a result, unemployment gives rise to crimes like theft and more. We also have pandemics and epidemics which happen due to overpopulation.\nAnother ill-effect is malnutrition and starvation. When there are scarce resources, these diseases will likely be on the rise. Most importantly, we have a shortage of water which makes it tougher for people to get access to clean water. There are many solutions which we may take up to prevent overpopulation. The best measure is family planning to ensure proper spacing between the births of the children and limiting the number of children as per income. The government must make the horrors of overpopulation reach the public through the use of media. Moreover, better education can help implement social changes which can curb overpopulation. Many governments of countries waive a certain part of income tax for married couples with one or two children. All in all, overpopulation is no less than a curse that poses a permanent threat to the development of any country, it is essential to stop the flood of population. To do that, one must value life and create balance in society for a better world."}], "items": [{"n": 1, "p": "p1", "stem": "Students are taking advantage of online courses to learn computer science ............... .", "c": ["thanks to technology", "despite having no access to the internet", "although they have access to traditional forms of face-to-face education", "because they are against change"], "ans": 0, "ex": "The passage says these students take advantage of online courses thanks to the internet and the technology that goes with it.", "src": "mine"}, {"n": 2, "p": "p1", "stem": "According to the passage, we have reasons for optimism because ............... .", "c": ["we have education and employment round the world", "of the impacts of technology on education and employment round the world", "the creation of global markets for services didn't exist", "we have access to traditional forms of face-to-face education"], "ans": 1, "ex": "The first sentence links the reasons for optimism directly to technology's effects on education and employment round the world.", "src": "mine"}, {"n": 3, "p": "p1", "stem": "According to the passage, creating and selling an app requires ............... .", "c": ["only the internet", "having a lot of money", "the integration of different types of technology", "being optimistic"], "ans": 2, "ex": "Developing codes and selling applications needs the internet and the associated technology that goes with it, i.e. several technologies working together.", "src": "mine"}, {"n": 4, "p": "p1", "stem": "Young people need to ............... to cope with modern life with high technology.", "c": ["work dependently", "develop different types of skills", "look for traditional jobs", "avoid being pessimistic"], "ans": 1, "ex": "The last paragraph says young people today need to develop different types of skills than those who came before them.", "src": "mine"}, {"n": 5, "p": "p1", "stem": "According to the passage, the markets for online crafts ............... .", "c": ["require no technology to be sold", "started to flourish forty years ago", "help no people to become entrepreneurs", "didn't exist forty years ago"], "ans": 3, "ex": "The passage says these people are opening up markets that wouldn't have existed forty years ago.", "src": "mine"}, {"n": 6, "p": "p1", "stem": "What is the main idea of the passage?", "c": ["The demerits of some types of technology", "The importance of technology", "Online markets", "Face-to-face education"], "ans": 1, "ex": "The whole passage shows how technology opens education, work and markets, so its importance is the main idea.", "src": "mine"}, {"n": 7, "p": "p1", "stem": "The underlined word \"phenomenon\" refers to ............... .", "c": ["the lack of online courses", "encouraging face-to-face education", "avoiding the harms of technology", "the use of technology to have employment or earn money"], "ans": 3, "ex": "\"This phenomenon\" points back to the previous paragraph: people using technology to learn, work and earn money.", "src": "mine"}, {"n": 8, "p": "p1", "stem": "We see people in these regions who may not have had access to traditional forms of face-to-face education. In this sentence, \"these\" refers to ............... .", "c": ["regions in the Middle East", "regions all over the world", "regions in Africa", "regions in Africa, Asia and the Middle East"], "ans": 3, "ex": "The regions named just before are the Middle East, Asia and Africa.", "src": "mine"}, {"n": 9, "p": "p2", "stem": "Basel found out there were 13 suspects because ............... .", "c": ["Mourad told him while dying", "he checked their identities", "he knew they hated Mourad", "the doctor told him so"], "ans": 1, "ex": "Basel reached the number by examining the train and Mourad's body, i.e. by checking the passengers travelling in Mourad's part of the train.", "src": "mine"}, {"n": 10, "p": "p2", "stem": "The central idea of the story is \"...............\".", "c": ["Criminals would help to protect each other", "Crime would be committed by the help of the police", "Criminals always face their fears of death", "The Spanish train mysterious crime"], "ans": 3, "ex": "The story is about a murder committed on the Spanish train and how the detective solved it.", "src": "mine"}, {"n": 11, "p": "p2", "stem": "Mourad thought he was certainly in danger so ............... .", "c": ["he was suffering from heart problems", "he asked Basel for help", "the detective warned him not to take that train", "the doctor had examined him the day before"], "ans": 1, "ex": "Mourad asked Basel to protect him because he believed his life was in danger.", "src": "mine"}, {"n": 12, "p": "p2", "stem": "The sentence that can summarise the last paragraph is ............... .", "c": ["identifying who Mr Mourad really was and his real job", "protecting the other passengers from the murders", "discovering Mourad's secret passport and his work as a spy", "finding out Mourad was wrong when he asked the detective's help"], "ans": 0, "ex": "The last paragraph is about discovering that Mourad was not a businessman but a hated criminal.", "src": "mine"}, {"n": 13, "p": "p2", "stem": "Basel did not want to help Mr Mourad ............... .", "c": ["to take part in his murder", "as he was the murderer", "to kill the other criminals", "as he thought he was a liar"], "ans": 3, "ex": "The passage says the detective did not believe the man's story and refused to help him.", "src": "mine"}, {"n": 14, "p": "p2", "stem": "Basel was in Aswan ............... .", "c": ["because he worked as a policeman", "because he was on a secret mission", "to investigate Mourad's murder", "to arrest people who killed Mourad"], "ans": 0, "ex": "He was there for his work: he had just finished working on a crime in Aswan before boarding the train. (No key in the sheet; of the four choices this is the one the passage supports.)", "src": "mine"}, {"n": 15, "p": "p2", "stem": "According to the passage, one must ............... the others when they ask.", "c": ["help", "ignore", "encourage", "defeat"], "ans": 0, "ex": "The story turns on Mourad asking for protection, so the lesson drawn is that one should help others when they ask.", "src": "mine"}, {"n": 16, "p": "p2", "stem": "Although Basel refused to help Mr Mourad, he ............... .", "c": ["was right not to help Mr Mourad", "helped the doctor to reach the truth", "suspected few of the passengers", "regretted helping Mr Mourad"], "ans": 0, "ex": "Mourad turned out to be a criminal, so Basel was right to refuse him.", "src": "mine"}, {"n": 17, "p": "p3", "stem": "The underlined word \"sobriquet\" means ............... .", "c": ["nickname", "pen name", "family name", "surname"], "ans": 0, "ex": "\"The Dean of Arabic Literature\" is the name he was known by, i.e. a nickname.", "src": "sheet"}, {"n": 18, "p": "p3", "stem": "Taha Hussein was appointed history professor at Cairo University ............... .", "c": ["a year after returning to France", "before receiving his MA", "two years after he was granted his second PhD", "immediately after travelling to Montpellier"], "ans": 2, "ex": "He got his second PhD in 1917 and returned to Egypt and the professorship in 1919.", "src": "sheet"}, {"n": 19, "p": "p3", "stem": "Taha Hussein was ordered to return to Egypt ............... .", "c": ["as he had to bring important documents", "owing to bad financial matters", "because of a lot of political disputes in France at that time", "due to bad circumstances at the University of Cairo"], "ans": 3, "ex": "The passage says he was ordered back owing to bad conditions at the University of Cairo.", "src": "sheet"}, {"n": 20, "p": "p3", "stem": "This passage is mostly about ............... .", "c": ["the bad childhood of Taha Hussein", "the biography of Taha Hussein", "the role of Suzanne Bresseau in the life of Taha Hussein", "what made Taha Hussein return to Egypt for a few months"], "ans": 1, "ex": "The passage follows his life from birth to his professorship, so it is a biography.", "src": "sheet"}, {"n": 21, "p": "p3", "stem": "Taha Hussein was ............... the traditional education system from a young age.", "c": ["unable to study", "pleased with", "proud of", "dissatisfied with"], "ans": 3, "ex": "He was disenchanted with the traditional education system, i.e. dissatisfied with it.", "src": "sheet"}, {"n": 22, "p": "p3", "stem": "Taha Hussein became blind as a result of ............... .", "c": ["the poverty his family suffered from", "the wrong medication given to him", "a serious disease he was born with", "the terrible road accident he had"], "ans": 1, "ex": "He had ophthalmia and went blind because of incorrect treatment by an untrained person.", "src": "sheet"}, {"n": 23, "p": "p3", "stem": "Suzanne helped Taha Hussein by ............... .", "c": ["teaching him languages", "reading to him to help with his studies", "travelling with him to France", "writing his PhD thesis for him"], "ans": 1, "ex": "He employed Suzanne Bresseau to read to him.", "src": "sheet"}, {"n": 24, "p": "p3", "stem": "Taha Hussein travelled to France mainly to ............... .", "c": ["work as a teacher", "write novels", "learn Arabic", "continue his education"], "ans": 3, "ex": "He went to Montpellier, enrolled in the university and went on studying up to the Sorbonne.", "src": "sheet"}, {"n": 25, "p": "p4", "stem": "If winners fail at times, they ............... .", "c": ["keep their self-confidence", "ask others to help them", "lose hope and go out of the race", "don't try again as it is one chance"], "ans": 0, "ex": "The passage says: although they may fail at times, yet they keep their self-confidence.", "src": "sheet"}, {"n": 26, "p": "p4", "stem": "The underlined word \"postpone\" means ............... .", "c": ["to stop something", "to email something", "to put off until a later time", "to post something"], "ans": 2, "ex": "Postponing enjoyment means putting it off until a later time when duty calls.", "src": "sheet"}, {"n": 27, "p": "p4", "stem": "We don't choose to be winners or losers from our early life because ............... .", "c": ["teachers decide on our future", "we are born helpless and dependent on our environment", "we always fail to achieve anything", "our friends interfere with our affairs"], "ans": 1, "ex": "The passage says we are born helpless and dependent on our environment.", "src": "sheet"}, {"n": 28, "p": "p4", "stem": "Which one of the following doesn't describe winners?", "c": ["They are independent by being responsible for their own lives.", "They don't blame others for their mistakes.", "They only listen to others and follow in their footsteps.", "They overcome their bad experiences."], "ans": 2, "ex": "Winners listen to others, evaluate what they say and then make up their own minds; they do not simply follow others.", "src": "sheet"}, {"n": 29, "p": "p4", "stem": "The synonym of \"wonderful\" is ............... .", "c": ["awful", "horrible", "famous", "amazing"], "ans": 3, "ex": "\"Wonderful\" and \"amazing\" both mean extremely good.", "src": "sheet"}, {"n": 30, "p": "p4", "stem": "Which of the following doesn't describe losers?", "c": ["They are afraid to try new things.", "They are good at solving their problems.", "They repeat their own mistakes again and again.", "They spend their lives waiting for something wonderful to happen."], "ans": 1, "ex": "Losers never try to change and wait for something to save them, so being good at solving their problems does not describe them.", "src": "sheet"}, {"n": 31, "p": "p4", "stem": "When losers find excuses and don't try to change, ............... .", "c": ["other people help them to become winners", "they say that it's fate", "they find luck and become winners", "they remain losers"], "ans": 3, "ex": "The student who uses \"I've never been good at maths\" as an excuse remains a loser.", "src": "sheet"}, {"n": 32, "p": "p4", "stem": "The best title to the passage is ............... .", "c": ["The influence of families and friends", "Winners and losers in life", "People who are afraid to try new things", "Luck and wonderful things"], "ans": 1, "ex": "The passage compares the two types of people throughout, so the title is winners and losers in life.", "src": "sheet"}, {"n": 33, "p": "p5", "stem": "The main idea of the second paragraph is ............... .", "c": ["pros and cons of overpopulation", "the advantages of overpopulation", "the reasons for overpopulation", "the reasons and the results of overpopulation"], "ans": 3, "ex": "The second paragraph moves from causes (early marriages, decline in death rate, lack of female education) to results (environmental damage, unemployment, crime), so it covers reasons and results.", "src": "sheet"}, {"n": 34, "p": "p5", "stem": "According to the passage, job vacancies ............... .", "c": ["are the same rate of overpopulation", "increases because of overpopulation", "have no relation with overpopulation", "decreases because of overpopulation"], "ans": 3, "ex": "There are more people than job opportunities, so vacancies fall as population rises.", "src": "sheet"}, {"n": 35, "p": "p5", "stem": "One of the synonyms of the underlined word \"curb\" is ............... .", "c": ["express", "take out", "control", "silence"], "ans": 2, "ex": "Better education helps implement social changes which control, i.e. curb, overpopulation.", "src": "sheet"}, {"n": 36, "p": "p5", "stem": "The underlined pronoun \"it\" refers to ............... .", "c": ["overpopulation", "environmental damage", "deforestation", "pollution"], "ans": 0, "ex": "\"It has many causes\" at the start of the passage refers to overpopulation.", "src": "sheet"}, {"n": 37, "p": "p5", "stem": "The author believes that family's role in solving the problem of overpopulation is ............... .", "c": ["moving to the outskirts", "building new houses", "having a lot of birth", "limiting the number of children and planning the spacing between births"], "ans": 3, "ex": "The best measure given is family planning: proper spacing between births and limiting the number of children as per income.", "src": "sheet"}, {"n": 38, "p": "p5", "stem": "Another solution of this problem is ............... .", "c": ["providing opportunities", "decreasing the marriage age", "restricting the child marriage", "conserving the natural resources"], "ans": 2, "ex": "The passage lists early marriages as a cause, so restricting child marriage is another solution.", "src": "sheet"}, {"n": 39, "p": "p5", "stem": "Another reason for overpopulation is ............... .", "c": ["lack of female education", "the long spacing between births", "lack of natural resources", "imposing high taxes on people"], "ans": 0, "ex": "The key gives lack of female education: education and social change are what curb overpopulation, so its absence is a reason for it.", "src": "sheet"}, {"n": 40, "p": "p5", "stem": "The antonym of \"ill-effect\" in the second paragraph is ............... .", "c": ["demit", "cons", "drawback", "advantage"], "ans": 3, "ex": "An ill-effect is a harm, so its opposite is an advantage.", "src": "sheet"}]};
+const ITEMS = DATA.items, PASS = DATA.passages, MIN = DATA.minutes;
+const TOTAL = ITEMS.length;
+const BY_ID = {}; PASS.forEach(function(p){ BY_ID[p.id] = p; });
+const IDX = {}; ITEMS.forEach(function(q,i){ IDX[q.n] = i; });
+const WKEY = 'sb-3sec-reading-5p-v1', CK = 'sb_3sread';
+const app = document.getElementById('app');
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+let S = null;
+function save(){try{localStorage.setItem(WKEY,JSON.stringify(S))}catch(e){}}
+function load(){try{const r=JSON.parse(localStorage.getItem(WKEY));return r&&r.v===1?r:null}catch(e){return null}}
+function passOf(q){return BY_ID[q.p]||{id:'p',title:'Passage',text:''}}
+function passIndex(q){return PASS.findIndex(function(p){return p.id===q.p})+1}
+function passCount(pid){return ITEMS.filter(function(q){return q.p===pid}).length}
+function passScore(pid){return ITEMS.filter(function(q){return q.p===pid}).reduce(function(a,q){return a+((S.ans[q.n]===q.ans)?1:0)},0)}
+
+function startScreen(){
+  const rows = PASS.map(function(p,i){
+    return '<li><span>Passage '+(i+1)+'</span><b>'+passCount(p.id)+' questions</b></li>';
+  }).join('');
+  app.innerHTML = '<div class="wrap">'+
+    '<div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>'+
+    '<div class="card"><h1>Reading Comprehension Exam</h1>'+
+    '<div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">3RD SECONDARY</div>'+
+    '<div class="ar muted" style="margin-top:4px">امتحان القراءة — الصف الثالث الثانوي</div>'+
+    '<div class="facts">'+
+      '<div class="fact"><b>60 minutes</b><span>Time allowed</span></div>'+
+      '<div class="fact"><b>'+TOTAL+'</b><span>Questions</span></div>'+
+      '<div class="fact"><b>'+TOTAL+'</b><span>Marks</span></div>'+
+    '</div>'+
+    '<ul class="secs">'+rows+'</ul>'+
+    '<label class="nm" for="nm">Your name</label>'+
+    '<input type="text" id="nm" placeholder="Write your full name" autocomplete="off">'+
+    '<div style="margin-top:14px"><button class="btn" id="go">Start the exam</button></div>'+
+    '<p class="muted" style="margin:12px 0 0">The clock starts when you press Start and runs for 60 minutes. Every question appears with its own passage beside it. Your score appears as soon as you submit. The exam can be taken once.</p>'+
+    '<p class="muted ar" style="margin:6px 0 0">الساعة بتبدأ لما تدوس Start وبتشتغل ٦٠ دقيقة. كل سؤال بيظهر مع القطعة بتاعته. الامتحان مرة واحدة بس.</p>'+
+    '</div></div>';
+  document.getElementById('go').onclick = function(){
+    const el = document.getElementById('nm'), nm = el.value.trim();
+    if(nm.length < 3){ el.style.borderColor = '#b3261e'; el.focus(); return; }
+    S = {v:1, name:nm, ans:{}, started:Date.now(), ends:Date.now()+MIN*60000, done:false, cur:1, leaves:0};
+    save(); examScreen();
+  };
+}
+
+function examScreen(){
+  document.documentElement.classList.add('exam');
+  app.innerHTML = '<div class="qscreen">'+
+    '<div class="topbar"><div class="who"><b>'+esc(S.name)+'</b><span>Reading Comprehension · 3rd Secondary</span></div>'+
+      '<div class="mid" id="mid"></div><div class="clock" id="clock">--:--</div></div>'+
+    '<div class="split">'+
+      '<div class="pane passpane" id="pp"></div>'+
+      '<div class="pane qpane" id="qp"></div>'+
+    '</div>'+
+    '<div class="foot"><button class="btn ghost" id="prev">← Previous</button>'+
+      '<button class="btn mapbtn" id="mapbtn">Questions</button>'+
+      '<button class="btn" id="next">Next →</button></div>'+
+  '</div>';
+  document.getElementById('prev').onclick = function(){ go(S.cur-1); };
+  document.getElementById('next').onclick = function(){ go(S.cur+1); };
+  document.getElementById('mapbtn').onclick = showMap;
+  tick(); if(!window.__tmr) window.__tmr = setInterval(tick, 500);
+  render();
+}
+
+function tick(){
+  const cl = document.getElementById('clock'); if(!cl) return;
+  const left = (S.ends - Date.now())/1000;
+  cl.textContent = fmt(left);
+  cl.classList.toggle('low', left <= 300);
+  if(left <= 0){ finish(true); }
+}
+
+function render(){
+  const q = ITEMS[IDX[S.cur]]; if(!q) return;
+  const p = passOf(q), pi = passIndex(q);
+  const sel = S.ans[q.n];
+  const mid = document.getElementById('mid');
+  if(mid) mid.textContent = 'Question ' + S.cur + ' of ' + TOTAL;
+  document.getElementById('pp').innerHTML =
+    '<div class="phead"><span>Passage '+pi+'</span><span class="qn">Question '+S.cur+'</span></div>'+
+    '<div class="ptitle">'+esc(p.title||('Passage '+pi))+'</div>'+
+    '<div class="ptext">'+esc(p.text)+'</div>';
+  document.getElementById('qp').innerHTML =
+    '<div class="qhead"><span class="qbadge">'+S.cur+'</span><span class="qof">of '+TOTAL+' · Passage '+pi+'</span></div>'+
+    '<div class="stem">'+esc(q.stem)+'</div>'+
+    '<div class="opts">'+q.c.map(function(t,i){
+      return '<button class="opt'+(sel===i?' on':'')+'" data-i="'+i+'"><span class="let">'+'ABCD'[i]+'</span><span>'+esc(t)+'</span></button>';
+    }).join('')+'</div>';
+  Array.prototype.forEach.call(document.querySelectorAll('.opt'), function(b){
+    b.onclick = function(){ S.ans[q.n] = Number(b.dataset.i); save(); render(); };
+  });
+  document.getElementById('prev').disabled = (S.cur <= 1);
+  document.getElementById('next').textContent = (S.cur >= TOTAL) ? 'Finish' : 'Next →';
+  document.getElementById('next').onclick = function(){ if(S.cur >= TOTAL) askFinish(); else go(S.cur+1); };
+  document.getElementById('pp').scrollTop = 0;
+  document.getElementById('qp').scrollTop = 0;
+}
+
+function go(n){
+  if(n < 1 || n > TOTAL) return;
+  S.cur = n; save(); render();
+}
+
+function showMap(){
+  const box = document.createElement('div');
+  box.className = 'qmap';
+  let html = '<div class="maph"><span>All '+TOTAL+' questions</span><button class="btn ghost" style="width:auto;padding:8px 14px" id="closemap">Close</button></div><div class="mapg">';
+  PASS.forEach(function(p,pi){
+    html += '<div class="plab">Passage '+(pi+1)+'</div>';
+    ITEMS.filter(function(q){return q.p===p.id}).forEach(function(q){
+      const cls = 'mb' + (S.ans[q.n]!==undefined?' ans':'') + (q.n===S.cur?' cur':'');
+      html += '<button class="'+cls+'" data-n="'+q.n+'">'+q.n+'</button>';
+    });
+  });
+  html += '</div>';
+  box.innerHTML = html;
+  document.body.appendChild(box);
+  box.querySelector('#closemap').onclick = function(){ box.remove(); };
+  Array.prototype.forEach.call(box.querySelectorAll('.mb'), function(b){
+    b.onclick = function(){ box.remove(); go(Number(b.dataset.n)); };
+  });
+}
+
+function askFinish(){
+  const blank = ITEMS.filter(function(q){ return S.ans[q.n]===undefined; }).map(function(q){return q.n});
+  const msg = blank.length ? ('You left ' + blank.length + ' question' + (blank.length===1?'':'s') + ' without an answer: ' + blank.join(', ') + '. Submit now?') : 'Submit your answers now?';
+  if(window.confirm(msg)) finish(false);
+}
+
+function finish(auto){
+  if(S.done) return;
+  S.done = true; S.auto = !!auto; S.finished = Date.now();
+  S.raw = ITEMS.reduce(function(a,q){ return a + (S.ans[q.n]===q.ans?1:0); }, 0);
+  save();
+  if(window.__tmr){ clearInterval(window.__tmr); window.__tmr = null; }
+  results();
+}
+
+function results(){
+  document.documentElement.classList.remove('exam');
+  const bars = PASS.map(function(p,i){
+    const got = passScore(p.id), tot = passCount(p.id);
+    const pct = Math.round(got/tot*100);
+    return '<div class="bar"><div class="lb">Passage '+(i+1)+'</div><div class="tr"><div class="fl" style="width:'+pct+'%"></div></div><div class="vl">'+got+'/'+tot+'</div></div>';
+  }).join('');
+  const revs = ITEMS.map(function(q){
+    const a = S.ans[q.n], ok = a===q.ans;
+    const sa = a===undefined ? 'No answer' : ('ABCD'[a]+') '+q.c[a]);
+    const ca = 'ABCD'[q.ans]+') '+q.c[q.ans];
+    return '<div class="rev '+(ok?'ok':'no')+'"><div class="st">'+(ok?'✓':'✗')+'</div><div class="bd">'+
+      '<div><b>'+q.n+'.</b> '+esc(q.stem)+'</div>'+
+      '<div class="a">Your answer: <b>'+esc(sa)+'</b><br>Correct answer: <b>'+esc(ca)+'</b></div></div></div>';
+  }).join('');
+  app.innerHTML = '<div class="wrap">'+
+    '<div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">Reading Comprehension · 3rd Secondary</span></div>'+
+    '<div class="card">'+
+      '<div class="score"><div class="big">'+S.raw+'<span class="den">/'+TOTAL+'</span></div><div class="of">correct answers</div></div>'+
+      '<div class="bars">'+bars+'</div>'+
+      '<div class="note"><b>Your result is saved on this device.</b> Tap the button below to send your result to Mr. Salah Boraie on WhatsApp.<br><span class="ar" style="display:inline-block;margin-top:6px">درجتك محفوظة على الجهاز ده. دوس الزرار عشان تبعت درجتك لمستر صلاح على واتساب.</span></div>'+
+      '<div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>'+
+      '<p class="muted" style="margin:10px 0 0">'+(S.auto?'Your time finished, so the exam was submitted automatically.':'Submitted')+'</p>'+
+    '</div>'+
+    '<div class="card"><details><summary>Show the correct answers ('+TOTAL+' questions)</summary><div style="margin-top:8px">'+revs+'</div></details></div>'+
+  '</div>';
+  document.getElementById('wa').onclick = function(){
+    const txt = 'Reading Comprehension — 3rd Secondary\nName: '+S.name+'\nScore: '+S.raw+'/'+TOTAL+'\nSent from the exam page';
+    window.location.href = 'https://wa.me/201142784253?text='+encodeURIComponent(txt);
+  };
+}
+
+(function boot(){
+  S = load();
+  if(S && S.done && typeof S.raw === 'number'){ results(); return; }
+  if(S && S.started && !S.done){
+    if(S.ends > Date.now()){ examScreen(); return; }
+    S.done = true; S.auto = true; S.finished = Date.now();
+    S.raw = ITEMS.reduce(function(a,q){ return a + (S.ans && S.ans[q.n]===q.ans?1:0); }, 0);
+    save(); results(); return;
+  }
+  startScreen();
+})();
+</script>
+</body>
+</html>
