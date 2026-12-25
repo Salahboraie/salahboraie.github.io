@@ -112,6 +112,16 @@ const TOTAL = ITEMS.length;
 const BY_ID = {}; PASS.forEach(function(p){ BY_ID[p.id] = p; });
 const IDX = {}; ITEMS.forEach(function(q,i){ IDX[q.n] = i; });
 const WKEY = 'sb-3sec-reading-5p-v1', CK = 'sb_3sread';
+const WIN = { open: '2026-12-25T00:00:00+02:00', close: '2026-12-27T21:45:00+02:00' };
+function winOpen(){ return Date.parse(WIN.open); }
+function winClose(){ return Date.parse(WIN.close); }
+function winTxt(){
+  const f = function(iso){
+    return new Date(iso).toLocaleString('en-GB', { timeZone:'Africa/Cairo', weekday:'long', day:'numeric', month:'long', year:'numeric', hour:'numeric', minute:'2-digit', hour12:true })
+      .replace(' am', ' AM').replace(' pm', ' PM');
+  };
+  return { o: f(WIN.open), c: f(WIN.close) };
+}
 const app = document.getElementById('app');
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
@@ -141,10 +151,12 @@ function startScreen(){
     '<label class="nm" for="nm">Your name</label>'+
     '<input type="text" id="nm" placeholder="Write your full name" autocomplete="off">'+
     '<div style="margin-top:14px"><button class="btn" id="go">Start the exam</button></div>'+
+    '<p class="muted" style="margin:12px 0 0"><b>Closes:</b> '+esc(winTxt().c)+' (Cairo time). If you start before then you still get the full 60 minutes.</p>'+
     '<p class="muted" style="margin:12px 0 0">The clock starts when you press Start and runs for 60 minutes. Every question appears with its own passage beside it. Your score appears as soon as you submit. The exam can be taken once.</p>'+
     '<p class="muted ar" style="margin:6px 0 0">الساعة بتبدأ لما تدوس Start وبتشتغل ٦٠ دقيقة. كل سؤال بيظهر مع القطعة بتاعته. الامتحان مرة واحدة بس.</p>'+
     '</div></div>';
   document.getElementById('go').onclick = function(){
+    if(Date.now() >= winClose()){ closedScreen(true); return; }
     const el = document.getElementById('nm'), nm = el.value.trim();
     if(nm.length < 3){ el.style.borderColor = '#b3261e'; el.focus(); return; }
     S = {v:1, name:nm, ans:{}, started:Date.now(), ends:Date.now()+MIN*60000, done:false, cur:1, leaves:0};
@@ -279,6 +291,30 @@ function results(){
   };
 }
 
+function closedScreen(refused){
+  const w = winTxt();
+  app.innerHTML = '<div class="wrap">'+
+    '<div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>'+
+    '<div class="card"><h2>'+(refused?'The exam is closed: you cannot start now':'This exam is closed now')+'</h2>'+
+    (refused?'<p><b>Your paper was not started.</b> A paper can only be started before the closing time.</p>':'')+
+    '<p>The exam closed on <b>'+esc(w.c)+'</b> (Cairo time). After that time no new paper can be started.</p>'+
+    '<p class="ar">الامتحان قفل يوم <b>'+esc(w.c)+'</b> بتوقيت القاهرة. بعد الوقت ده مفيش ورقة جديدة تبدأ.</p>'+
+    '<p class="muted">If you started your paper before the closing time, open the same link again: you keep the full 60 minutes from the moment you started.</p>'+
+    '</div></div>';
+}
+
+function waitingScreen(){
+  const w = winTxt();
+  app.innerHTML = '<div class="wrap">'+
+    '<div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">English Language Teacher</span></div>'+
+    '<div class="card"><h1>Reading Comprehension Exam</h1>'+
+    '<div style="font-weight:700;color:var(--maroon);letter-spacing:.06em;font-size:14px">3RD SECONDARY</div>'+
+    '<h2 style="margin-top:16px">The exam is not open yet</h2>'+
+    '<p>It opens on <b>'+esc(w.o)+'</b> and closes at <b>'+esc(w.c)+'</b> (Cairo time).</p>'+
+    '<p class="ar">الامتحان هيفتح <b>'+esc(w.o)+'</b> ويقفل <b>'+esc(w.c)+'</b> بتوقيت القاهرة.</p>'+
+    '</div></div>';
+}
+
 (function boot(){
   S = load();
   if(S && S.done && typeof S.raw === 'number'){ results(); return; }
@@ -288,6 +324,9 @@ function results(){
     S.raw = ITEMS.reduce(function(a,q){ return a + (S.ans && S.ans[q.n]===q.ans?1:0); }, 0);
     save(); results(); return;
   }
+  const now = Date.now();
+  if(now >= winClose()){ closedScreen(false); return; }
+  if(now < winOpen()){ waitingScreen(); return; }
   startScreen();
 })();
 </script>
