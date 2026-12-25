@@ -154,11 +154,12 @@
     if (start == null || end == null) return null;
     return [start, end + 1];
   };
-  /* A passage can serve several questions, and in the real paper every sentence a
-     question asks about is underlined at once. Underlining only the current
-     question's sentence leaves the other [n] markers sitting on plain text, which
-     reads as a number pointing at nothing. This draws them all, and marks the one
-     that belongs to the question on screen. */
+  /* A passage can serve several questions. The paper underlines only the part the
+     question on screen asks about: drawing the other questions' sentences too
+     leaves the student reading an underline that belongs to a different question,
+     which is worse than no mark at all. So only the current question's span (and
+     its [n] badge) is drawn; every other question's mark is hidden until its own
+     question comes up. */
   /* Older papers carry no "underline" field: the only mark on the text is the
      question's own [n] number. The words being tested are the ones the choices
      rewrite, so the span is derived by matching the choices against the passage
@@ -217,11 +218,11 @@
     const ranges = [];
     const drawn = new Set();
     (questions || []).forEach((x) => {
-      if (!x) return;
+      if (!x || x !== current) return;
       if (!x.underline) {
         const at = phraseFromChoices(text, x.n, x.choices);
         if (!at) return;
-        ranges.push({ s: at[0], e: at[1], cur: x === current });
+        ranges.push({ s: at[0], e: at[1], cur: true });
         drawn.add(x.n);
         return;
       }
@@ -231,7 +232,7 @@
         (window.__underlineMiss = window.__underlineMiss || []).push({ exam: examId, q: x.n, sentence: String(x.underline).slice(0, 160) });
         return;
       }
-      ranges.push({ s: hit[0], e: hit[1], cur: x === current });
+      ranges.push({ s: hit[0], e: hit[1], cur: true });
     });
     ranges.sort((a, b) => a.s - b.s);
     const kept = [];
