@@ -155,7 +155,7 @@ function startScreen(){
 function examScreen(){
   document.documentElement.classList.add('exam');
   app.innerHTML = '<div class="qscreen">'+
-    '<div class="topbar"><div class="who"><b>'+esc(S.name)+'</b><span>Reading Comprehension · 3rd Secondary</span></div>'+
+    '<div class="topbar"><div class="who"><b>Mr. Salah Boraie</b><span>Reading Comprehension · 3rd Secondary</span></div>'+
       '<div class="mid" id="mid"></div><div class="clock" id="clock">--:--</div></div>'+
     '<div class="split">'+
       '<div class="pane passpane" id="pp"></div>'+
@@ -214,7 +214,7 @@ function go(n){
 function showMap(){
   const box = document.createElement('div');
   box.className = 'qmap';
-  let html = '<div class="maph"><span>All '+TOTAL+' questions</span><button class="btn ghost" style="width:auto;padding:8px 14px" id="closemap">Close</button></div><div class="mapg">';
+  let html = '<div class="maph"><span>All '+TOTAL+' questions · '+esc(S.name)+'</span><button class="btn ghost" style="width:auto;padding:8px 14px" id="closemap">Close</button></div><div class="mapg">';
   PASS.forEach(function(p,pi){
     html += '<div class="plab">Passage '+(pi+1)+'</div>';
     ITEMS.filter(function(q){return q.p===p.id}).forEach(function(q){
@@ -265,6 +265,7 @@ function results(){
     '<div class="brand"><span class="bd">Mr. Salah Boraie</span><span class="sub">Reading Comprehension · 3rd Secondary</span></div>'+
     '<div class="card">'+
       '<div class="score"><div class="big">'+S.raw+'<span class="den">/'+TOTAL+'</span></div><div class="of">correct answers</div></div>'+
+      '<div class="muted" style="text-align:center;margin-top:6px">Student: <b>'+esc(S.name)+'</b></div>'+
       '<div class="bars">'+bars+'</div>'+
       '<div class="note"><b>Your result is saved on this device.</b> Tap the button below to send your result to Mr. Salah Boraie on WhatsApp.<br><span class="ar" style="display:inline-block;margin-top:6px">درجتك محفوظة على الجهاز ده. دوس الزرار عشان تبعت درجتك لمستر صلاح على واتساب.</span></div>'+
       '<div style="margin-top:14px"><button class="btn maroon" id="wa">Send my result to Mr. Salah</button></div>'+
