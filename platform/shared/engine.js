@@ -225,6 +225,7 @@
         drawn.add(x.n);
         return;
       }
+      const hit = findSentence(text, x.underline);
       drawn.add(x.n);
       if (!hit) {
         (window.__underlineMiss = window.__underlineMiss || []).push({ exam: examId, q: x.n, sentence: String(x.underline).slice(0, 160) });
