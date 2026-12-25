@@ -37,7 +37,7 @@
      "id": "m1p2",
      "title": "A Vindication of the Rights of Woman",
      "author": "Mary Wollstonecraft",
-     "text": "A Vindication of the Rights of Woman\nMary Wollstonecraft\n\nAfter considering the historic page [13], and viewing the living world with anxious solicitude, the most melancholy emotions of sorrowful indignation has depressed my spirits [14], and I have sighed when obliged to confess, that either nature has made a great difference between man and man, or that the civilization, which has hitherto taken place in the world, have been very partial [15]. I have turned over various books written on the subject of education [16], and patiently observed the conduct of parent and the management of schools [17]; but what has been the result? a profound conviction, that the neglected education of my fellow creatures are the grand source [18] of the misery I deplore; and that women in particular, is rendered weak and wretched [19] by a variety of concurring causes, originating from one hasty conclusion. The conduct and manners of women, in fact, evidently prove, that their minds are not in a healthy state; for, like the flowers that are planted in too rich a soil, strength and usefulness are sacrificed to beauty; and the flaunting leaves, after having pleased a fastidious eye, fade, disregarded on the stalk, long before the season when they ought to have arrived at maturity.\n\nIn a treatise, therefore, on female rights and manners [20], the works which have been particularly written for their improvement must not be overlook [21]; especially when it is asserted, in direct terms, that the minds of women are enfeebled with false refinement [22]; that the books of instruction, written by men of genius, have had the same tendency as more frivolous productions; and that they are only considered as females, and not like a part of the human species [23], when improvable reason is allowed to be the dignified distinction, which raises men above the brute creation, and puts a natural sceptre in a feeble hand."
+     "text": "A Vindication of the Rights of Woman\nMary Wollstonecraft\n\nAfter considering the historic page [13], and viewing the living world with anxious solicitude, the most melancholy emotions of sorrowful indignation has depressed my spirits [14], and I have sighed when obliged to confess, that either nature has made a great difference between man and man, or that the civilization, which has hitherto taken place in the world, have been very partial [15]. I have turned over various books written on the subject of education [16], and patiently observed the conduct of parent and the management of schools [17]; but what has been the result? a profound conviction, that the neglected education of my fellow creatures are the grand source [18] of the misery I deplore; and that women in particular, is rendered weak and wretched [19] by a variety of concurring causes, originating from one hasty conclusion. The conduct and manners of women, in fact, evidently prove, that their minds are not in a healthy state; for, like the flowers that are planted in too rich a soil, strength and usefulness are sacrificed to beauty; and the flaunting leaves, after having pleased a fastidious eye, fade, disregarded on the stalk, long before the season when they ought to have arrived at maturity.\n\nIn a treatise, therefore, on female rights and manners, the works which have been particularly written for their improvement must not be overlook [21]; especially when it is asserted, in direct terms, that the minds of women are enfeebled with false refinement [22]; that the books of instruction, written by men of genius, have had the same tendency as more frivolous productions; and that they are only considered as females, and not like a part of the human species [23], when improvable reason is allowed to be the dignified distinction, which raises men above the brute creation, and puts a natural sceptre in a feeble hand."
     },
     {
      "id": "m1p3",
@@ -59,7 +59,8 @@
      ],
      "answer": 3,
      "explain": "The subject is singular, so the verb is is.\nالفاعل مفرد، فالفعل is.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "The subject of this Essay are not"
     },
     {
      "n": 2,
@@ -73,7 +74,8 @@
      ],
      "answer": 0,
      "explain": "The original keeps a measured, formal register; the others are loose and colloquial.\nالأصل محافظ على أسلوب رسمي رصين، والبدائل ركيكة وعامية.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "the so-called Liberty of the Will, so unfortunately opposed to the misnamed doctrine of Philosophical Necessity"
     },
     {
      "n": 3,
@@ -87,7 +89,8 @@
      ],
      "answer": 3,
      "explain": "The adverb legitimately modifies the participle exercised.\nالظرف legitimately بيوصف الاسم المفعول exercised.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "which can be legitimate exercised"
     },
     {
      "n": 4,
@@ -101,7 +104,8 @@
      ],
      "answer": 3,
      "explain": "The fixed phrase is in general terms.\nالتعبير الثابت in general terms.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "in general term"
     },
     {
      "n": 5,
@@ -115,7 +119,8 @@
      ],
      "answer": 3,
      "explain": "The relative pronoun refers to the singular question, so the verb is influences.\nالضمير راجع على question المفرد، فالفعل influences.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "which profoundly influence the practical controversies"
     },
     {
      "n": 6,
@@ -129,7 +134,8 @@
      ],
      "answer": 1,
      "explain": "The rewrite drops the doubled preposition and the inflated phrase while keeping the meaning.\nالصياغة الجديدة شالت حرف الجر المكرر والعبارة المنفوخة وحافظت على المعنى.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "in the stage of progress into which the more civilised portions of the species have now entered"
     },
     {
      "n": 7,
@@ -143,7 +149,8 @@
      ],
      "answer": 1,
      "explain": "The subject it is singular, so requires agrees with it.\nالفاعل it مفرد، فالفعل requires.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "and require a different and more fundamental treatment"
     },
     {
      "n": 8,
@@ -157,7 +164,8 @@
      ],
      "answer": 0,
      "explain": "The second paragraph takes up the historical contest named in the first, so no contrast is signalled.\nالفقرة التانية بتكمل الموضوع التاريخي اللي اتذكر في الأولى، فمفيش تعارض.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "The struggle between Liberty and Authority is the most conspicuous feature"
     },
     {
      "n": 9,
@@ -171,7 +179,8 @@
      ],
      "answer": 3,
      "explain": "A definite group of rulers takes the article the.\nمجموعة محددة من الحكام بتاخد the.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "protection against the tyranny of political rulers"
     },
     {
      "n": 10,
@@ -185,7 +194,8 @@
      ],
      "answer": 1,
      "explain": "Or is the correct conjunction in a positive series.\nor هي الرابط الصح في السياق المثبت.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "from inheritance nor conquest"
     },
     {
      "n": 11,
@@ -199,7 +209,8 @@
      ],
      "answer": 1,
      "explain": "The adverb highly modifies the adjective dangerous.\nالظرف highly بيوصف الصفة dangerous.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "as high dangerous"
     },
     {
      "n": 12,
@@ -213,7 +224,8 @@
      ],
      "answer": 2,
      "explain": "The image carries the argument that a protective power is also a predator.\nالصورة بتخدم الفكرة إن السلطة الحامية هي نفسها مفترسة.",
-     "passage": "m1p1"
+     "passage": "m1p1",
+     "underline": "To prevent the weaker members of the community from being preyed upon"
     },
     {
      "n": 13,
@@ -227,7 +239,8 @@
      ],
      "answer": 0,
      "explain": "The opening states the anxious survey from which the argument about women's education follows.\nالبداية بتذكر النظرة القلقة اللي منها بتطلع الحجة عن تعليم النساء.",
-     "passage": "m1p2"
+     "passage": "m1p2",
+     "underline": "After considering the historic page"
     },
     {
      "n": 14,
@@ -241,7 +254,8 @@
      ],
      "answer": 1,
      "explain": "The plural subject emotions takes have.\nالفاعل الجمع emotions بياخد have.",
-     "passage": "m1p2"
+     "passage": "m1p2",
+     "underline": "the most melancholy emotions of sorrowful indignation has depressed my spirits"
     },
     {
      "n": 15,
@@ -255,7 +269,8 @@
      ],
      "answer": 2,
      "explain": "The singular subject civilization takes has.\nالفاعل المفرد civilization بياخد has.",
-     "passage": "m1p2"
+     "passage": "m1p2",
+     "underline": "which has hitherto taken place in the world, have been very partial"
     },
     {
      "n": 16,
@@ -269,7 +284,8 @@
      ],
      "answer": 0,
      "explain": "The original is already the most economical of the four.\nالأصل هو أكثر الصياغات إيجازًا.",
-     "passage": "m1p2"
+     "passage": "m1p2",
+     "underline": "I have turned over various books written on the subject of education"
     },
     {
      "n": 17,
@@ -283,7 +299,8 @@
      ],
      "answer": 1,
      "explain": "The plural parents is required, and management is uncountable.\nالجمع parents هو الصح، وmanagement اسم غير معدود.",
-     "passage": "m1p2"
+     "passage": "m1p2",
+     "underline": "the conduct of parent and the management of schools"
     },
     {
      "n": 18,
@@ -297,7 +314,8 @@
      ],
      "answer": 1,
      "explain": "The subject is education, singular, so the verb is is.\nالفاعل هو education المفرد، فالفعل is.",
-     "passage": "m1p2"
+     "passage": "m1p2",
+     "underline": "the neglected education of my fellow creatures are the grand source"
     },
     {
      "n": 19,
@@ -311,7 +329,8 @@
      ],
      "answer": 3,
      "explain": "The subject women is plural, so the verb is are.\nالفاعل women جمع، فالفعل are.",
-     "passage": "m1p2"
+     "passage": "m1p2",
+     "underline": "women in particular, is rendered weak and wretched"
     },
     {
      "n": 20,
@@ -339,7 +358,8 @@
      ],
      "answer": 2,
      "explain": "The passive requires the past participle overlooked.\nالمبني للمجهول بيحتاج التصريف التالت overlooked.",
-     "passage": "m1p2"
+     "passage": "m1p2",
+     "underline": "must not be overlook"
     },
     {
      "n": 22,
@@ -353,7 +373,8 @@
      ],
      "answer": 2,
      "explain": "A passive verb names its agent with by.\nالمبني للمجهول بيحدد الفاعل بـ by.",
-     "passage": "m1p2"
+     "passage": "m1p2",
+     "underline": "are enfeebled with false refinement"
     },
     {
      "n": 23,
@@ -367,7 +388,8 @@
      ],
      "answer": 3,
      "explain": "The parallel with considered as requires as.\nالتوازي مع considered as بيتطلب as.",
-     "passage": "m1p2"
+     "passage": "m1p2",
+     "underline": "not like a part of the human species"
     },
     {
      "n": 24,
@@ -395,7 +417,8 @@
      ],
      "answer": 3,
      "explain": "Separate between two things is the required idiom.\nالتعبير الصح separate between لحاجتين.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "will separate among him and what he touches"
     },
     {
      "n": 26,
@@ -409,7 +432,8 @@
      ],
      "answer": 0,
      "explain": "The hypothetical of a rare appearance is what carries the claim.\nالافتراض بظهور نادر هو اللي بيحمل الفكرة.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "If the stars should appear one night in a thousand years"
     },
     {
      "n": 27,
@@ -423,7 +447,8 @@
      ],
      "answer": 3,
      "explain": "After the modal would, the base form of the verb is used.\nبعد would بنستخدم المصدر بدون تصريف.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "how would men believed and adored"
     },
     {
      "n": 28,
@@ -437,7 +462,8 @@
      ],
      "answer": 0,
      "explain": "Envoys of beauty keeps the figurative, elevated register.\nتعبير envoys of beauty بيحافظ على الأسلوب التصويري الراقي.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "But every night come out these envoys of beauty"
     },
     {
      "n": 29,
@@ -451,7 +477,8 @@
      ],
      "answer": 2,
      "explain": "A predicate adjective, not an adverb, is required after are.\nالمطلوب صفة مش ظرف بعد are.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "they are inaccessibly"
     },
     {
      "n": 30,
@@ -465,7 +492,8 @@
      ],
      "answer": 2,
      "explain": "The plural subject objects takes make.\nالفاعل الجمع objects بياخد make.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "all natural objects makes a kindred impression"
     },
     {
      "n": 31,
@@ -479,7 +507,8 @@
      ],
      "answer": 2,
      "explain": "The singular subject Nature takes wears.\nالفاعل المفرد Nature بياخد wears.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "Nature never wear a mean appearance"
     },
     {
      "n": 32,
@@ -493,7 +522,8 @@
      ],
      "answer": 3,
      "explain": "The inverted auxiliary agrees with the singular subject man, and extort stays in the base form.\nالفعل المساعد يطابق المفرد man، وextort تفضل مصدر.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "Neither do the wisest man extort her secret"
     },
     {
      "n": 33,
@@ -507,7 +537,8 @@
      ],
      "answer": 1,
      "explain": "The surrounding sentences are in the past tense, so became is consistent.\nالجمل المحيطة في الماضي، فـ became متسقة.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "Nature never becomes a toy to a wise spirit"
     },
     {
      "n": 34,
@@ -521,7 +552,8 @@
      ],
      "answer": 3,
      "explain": "The list turns the general claim about nature into particular examples.\nالقائمة بتحول الفكرة العامة عن الطبيعة لأمثلة محددة.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "The flowers, the animals, the mountains, reflected the wisdom of his best hour"
     },
     {
      "n": 35,
@@ -535,7 +567,8 @@
      ],
      "answer": 2,
      "explain": "Delight takes a direct object here, so the added preposition in is wrong.\nالفعل delight بياخد مفعول مباشر، فإضافة in غلط.",
-     "passage": "m1p3"
+     "passage": "m1p3",
+     "underline": "as much as they had delighted in the simplicity of his childhood"
     }
    ]
   },
@@ -926,7 +959,8 @@
      ],
      "answer": 1,
      "explain": "The subject we takes were.\nالضمير we بياخد were.",
-     "text": "A Tale of Two Cities\nCharles Dickens\n\nIt was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we was all going direct to Heaven [61], we were all going direct the other way--in short, the period was so far like the present period, that some of its noisiest authorities insisted on it being received [62], for good or for evil, in the superlative degree of comparison only."
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nIt was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we was all going direct to Heaven [61], we were all going direct the other way--in short, the period was so far like the present period, that some of its noisiest authorities insisted on it being received [62], for good or for evil, in the superlative degree of comparison only.",
+     "underline": "we was all going direct to Heaven"
     },
     {
      "n": 62,
@@ -940,7 +974,8 @@
      ],
      "answer": 2,
      "explain": "The possessive its modifies the gerund being received.\nالملكية its بتوصف المصدر being received.",
-     "text": "A Tale of Two Cities\nCharles Dickens\n\nIt was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we was all going direct to Heaven [61], we were all going direct the other way--in short, the period was so far like the present period, that some of its noisiest authorities insisted on it being received [62], for good or for evil, in the superlative degree of comparison only."
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nIt was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we was all going direct to Heaven [61], we were all going direct the other way--in short, the period was so far like the present period, that some of its noisiest authorities insisted on it being received [62], for good or for evil, in the superlative degree of comparison only.",
+     "underline": "insisted on it being received"
     },
     {
      "n": 63,
@@ -954,7 +989,8 @@
      ],
      "answer": 2,
      "explain": "The finite past verb rolled is needed for the sentence to have a main clause.\nالمطلوب فعل ماضي رئيسي rolled عشان الجملة يكون لها فعل أساسي.",
-     "text": "A Tale of Two Cities\nCharles Dickens\n\nFrance, less favoured on the whole as to matters spiritual than her sister of the shield and trident, rolling with exceeding smoothness down hill [63], making paper money and spending it. Under the guidance of her Christian pastors, she entertained herself, besides, with such humane achievements as sentencing a youth to having his hands cut off [64], his tongue torn out with pincers, and his body burned alive, because he had not kneeled down in the rain to do honour to a dirty procession of monks which passed within his view, at a distance of some fifty or sixty yards."
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nFrance, less favoured on the whole as to matters spiritual than her sister of the shield and trident, rolling with exceeding smoothness down hill [63], making paper money and spending it. Under the guidance of her Christian pastors, she entertained herself, besides, with such humane achievements as sentencing a youth to having his hands cut off [64], his tongue torn out with pincers, and his body burned alive, because he had not kneeled down in the rain to do honour to a dirty procession of monks which passed within his view, at a distance of some fifty or sixty yards.",
+     "underline": "rolling with exceeding smoothness down hill"
     },
     {
      "n": 64,
@@ -968,7 +1004,8 @@
      ],
      "answer": 2,
      "explain": "The infinitive after sentencing is to have.\nالمصدر بعد sentencing هو to have.",
-     "text": "A Tale of Two Cities\nCharles Dickens\n\nFrance, less favoured on the whole as to matters spiritual than her sister of the shield and trident, rolling with exceeding smoothness down hill [63], making paper money and spending it. Under the guidance of her Christian pastors, she entertained herself, besides, with such humane achievements as sentencing a youth to having his hands cut off [64], his tongue torn out with pincers, and his body burned alive, because he had not kneeled down in the rain to do honour to a dirty procession of monks which passed within his view, at a distance of some fifty or sixty yards."
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nFrance, less favoured on the whole as to matters spiritual than her sister of the shield and trident, rolling with exceeding smoothness down hill [63], making paper money and spending it. Under the guidance of her Christian pastors, she entertained herself, besides, with such humane achievements as sentencing a youth to having his hands cut off [64], his tongue torn out with pincers, and his body burned alive, because he had not kneeled down in the rain to do honour to a dirty procession of monks which passed within his view, at a distance of some fifty or sixty yards.",
+     "underline": "sentencing a youth to having his hands cut off"
     },
     {
      "n": 65,
@@ -982,7 +1019,8 @@
      ],
      "answer": 2,
      "explain": "After the modal would, the base form fall is required.\nبعد would بنستخدم المصدر fall.",
-     "text": "A Tale of Two Cities\nCharles Dickens\n\nYet even when his eyes were opened on the mist and rain, on the moving patch of light from the lamps, and the hedge at the roadside retreating by jerks, the night shadows outside the coach would fell into the train of the night shadows within [65]. The real Banking-house by Temple Bar, the real business of the past day, the real strong rooms, the real express sent after him, and the real message returned, would all be there. Out of the midst of them, the ghostly face would rise, and he would accost it again."
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nYet even when his eyes were opened on the mist and rain, on the moving patch of light from the lamps, and the hedge at the roadside retreating by jerks, the night shadows outside the coach would fell into the train of the night shadows within [65]. The real Banking-house by Temple Bar, the real business of the past day, the real strong rooms, the real express sent after him, and the real message returned, would all be there. Out of the midst of them, the ghostly face would rise, and he would accost it again.",
+     "underline": "would fell into the train of the night shadows within"
     },
     {
      "n": 66,
@@ -1052,7 +1090,8 @@
      ],
      "answer": 3,
      "explain": "The past participle removed serves as the adjective describing the situation.\nالتصريف التالت removed بيشتغل صفة للوصف.",
-     "text": "Wuthering Heights\nEmily Brontë\n\n1801--I have just returned from a visit to my landlord--the solitary neighbour that I shall be troubled with. This is certainly a beautiful country! In all England, I do not believe that I could have fixed on a situation so completely removing from the stir of society [70]. A perfect misanthropist's Heaven--and Mr. Heathcliff and I are such a suitable pair to divide the desolation between us. A capital fellow! He little imagined how my heart warmed towards him when I beheld his black eyes withdraw so suspiciously under their brows, as I rode up, and when his fingers sheltered themselves, with a jealous resolution, still further in his waistcoat, as I announced my name."
+     "text": "Wuthering Heights\nEmily Brontë\n\n1801--I have just returned from a visit to my landlord--the solitary neighbour that I shall be troubled with. This is certainly a beautiful country! In all England, I do not believe that I could have fixed on a situation so completely removing from the stir of society [70]. A perfect misanthropist's Heaven--and Mr. Heathcliff and I are such a suitable pair to divide the desolation between us. A capital fellow! He little imagined how my heart warmed towards him when I beheld his black eyes withdraw so suspiciously under their brows, as I rode up, and when his fingers sheltered themselves, with a jealous resolution, still further in his waistcoat, as I announced my name.",
+     "underline": "so completely removing from the stir of society"
     },
     {
      "n": 71,
@@ -1080,7 +1119,8 @@
      ],
      "answer": 2,
      "explain": "The fixed phrase is at all times.\nالتعبير الثابت at all times.",
-     "text": "Wuthering Heights\nEmily Brontë\n\nWuthering Heights is the name of Mr. Heathcliff's dwelling. Wuthering being a significant provincial adjective, descriptive of the atmospheric tumult to which its station is exposed in stormy weather. Pure, bracing ventilation they must have up there at all time [72], indeed: one may guess the power of the north wind, blowing over the edge, by the excessive slant of a few stunted firs at the end of the house; and by a range of gaunt thorns all stretching their limbs one way, as if craving alms of the sun."
+     "text": "Wuthering Heights\nEmily Brontë\n\nWuthering Heights is the name of Mr. Heathcliff's dwelling. Wuthering being a significant provincial adjective, descriptive of the atmospheric tumult to which its station is exposed in stormy weather. Pure, bracing ventilation they must have up there at all time [72], indeed: one may guess the power of the north wind, blowing over the edge, by the excessive slant of a few stunted firs at the end of the house; and by a range of gaunt thorns all stretching their limbs one way, as if craving alms of the sun.",
+     "underline": "they must have up there at all time"
     },
     {
      "n": 73,
@@ -1178,7 +1218,8 @@
      ],
      "answer": 0,
      "explain": "The sentence continues the same description, so no contrast or cause is signalled.\nالجملة بتكمل نفس الوصف، فمفيش تعارض ولا سبب.",
-     "text": "Heart of Darkness\nJoseph Conrad\n\nThe sea-reach of the Thames stretched before us like the beginning of an interminable waterway. In the offing the sea and the sky were welded together [79] without a joint, and in the luminous space the tanned sails of the barges drifting up with the tide seemed to stand still in red clusters of canvas sharply peaked, with gleams of varnished sprits. A haze rested on the low shores that ran out to sea in vanishing flatness. The air was dark above Gravesend, and farther back still seemed condensed into a mournful gloom, brooding motionless over the biggest, and the greatest, town on earth."
+     "text": "Heart of Darkness\nJoseph Conrad\n\nThe sea-reach of the Thames stretched before us like the beginning of an interminable waterway. In the offing the sea and the sky were welded together [79] without a joint, and in the luminous space the tanned sails of the barges drifting up with the tide seemed to stand still in red clusters of canvas sharply peaked, with gleams of varnished sprits. A haze rested on the low shores that ran out to sea in vanishing flatness. The air was dark above Gravesend, and farther back still seemed condensed into a mournful gloom, brooding motionless over the biggest, and the greatest, town on earth.",
+     "underline": "the sea and the sky were welded together"
     },
     {
      "n": 80,
