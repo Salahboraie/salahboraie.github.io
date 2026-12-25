@@ -1,0 +1,1270 @@
+{
+ "id": "est-03",
+ "title": "EST I · Practice Test 3",
+ "subtitle": "Practice Test 3 · 85 Multiple Choice Questions · 90 Minutes",
+ "totalMinutes": 90,
+ "scoring": {
+  "type": "est",
+  "min": 200,
+  "max": 800
+ },
+ "cover": {
+  "fields": [
+   "Date",
+   "Test Center",
+   "Room Number",
+   "Student's Name",
+   "National ID",
+   "EST ID"
+  ]
+ },
+ "instructions": [
+  "Place your answers on the answer sheet. Mark only one answer for each of the multiple-choice questions."
+ ],
+ "directions": "This test consists of three modules. Each module contains several reading passages followed by questions. After reading a passage, or part of a passage, choose the best answer to each question. There are three types of questions: In the first type, a part of the passage is underlined. The second type is based on a certain part of the passage. The third type is based on the entire passage. One of the answer choices for some questions is “NO CHANGE.” Choosing this answer means that you believe the best answer is to make no change in the passage.",
+ "modules": [
+  {
+   "number": 1,
+   "minutes": 35,
+   "passages": [
+    {
+     "id": "m1p1",
+     "title": "The Decline and Fall of the Roman Empire",
+     "author": "Edward Gibbon",
+     "text": "The Decline and Fall of the Roman Empire\nEdward Gibbon\n\nDiligence and accuracy are the only merits which an historical writer may ascribe to themselves [1]; if any merit, indeed, can be assumed from the performance of an indispensable duty [2]. I may therefore be allowed to say, that I have carefully examined all the original material that could illustrate [3] the subject which I had undertaken to treat. Should I ever complete the extensive design which have been sketched [4] out in the Preface, I might perhaps conclude it with a critical account of the authors consulted during the progress of the whole work; and however such an attempt might incur the censure of ostentation [5], I am persuaded that it would be susceptible to entertainment [6], as well as information.\n\nIt was my first intention [7] to have collected, under one view, the numerous authors, of every age and language, from who I have derived [8] the materials of this history; and I am still convinced that the apparent ostentation would be more than compensated with real use [9]. If I have renounced this idea, my excuse may be founded in [10] the extreme difficulty of assigning a proper measure to such a catalogue. A naked list of names and editions [11] would not be satisfactory neither to myself or my readers [12]; the characters of the principal authors of the Roman and Byzantine history have been occasionally connected with the events which they describe; a more copious and critical inquiry might indeed deserve, but it would demand, an elaborate volume.\n\nThe biographers who, under the reigns of Diocletian and Constantine, composed, or rather compiled, the lives of the emperors from Hadrian to the sons of Carus, is usually mentioned under the names of [13] Aelius Spartianus, Julius Capitolinus, Aelius Lampridius, Vulcatius Gallicanus, Trebellius Pollio, and Flavius Vopiscus. But there are so much perplexity [14] in the titles of the manuscripts, and so many disputes has arisen [15] among the critics concerning their number, their names, and their respective property, that for the most part I have quoted them without distinction, under the general and well-known title of the Augustan History."
+    },
+    {
+     "id": "m1p2",
+     "title": "Women and Economics",
+     "author": "Charlotte Perkins Gilman",
+     "text": "Women and Economics\nCharlotte Perkins Gilman\n\nWithout touching yet upon the influence of the social factors, treating the human being merely as an individual animal, we see that he is modified most by their economic conditions [16], as is every other animal. Differ as they may in color and size, in strength and speed, in minor adaptation to minor conditions, all animals that live on grass has distinctive traits in common [17], and all animals that eat flesh have distinctive traits in common, so distinctive and so common that they are by teeth [18], by nutritive apparatus in general, that they are classified, rather than by means of defence or locomotion. The food supply of the animal are the largest passive factor [19] in his development; the processes by which he obtains his food supply, the largest active factor in his development.\n\nThe human animal are no exception to this rule [20]. Climate affects him, weather affects him, enemies affect him; but most of all he is affected, like every other living creature, by what he does for his living. Under all the influence of his later and wider life, all the reactive effect of social institutions, the individual is still inexorably modified with his means of livelihood [21].\n\nIn view of these facts, attention is now called [22] to a certain marked and peculiar economic condition affecting the human race, and unparalleled in the organic world. We are the only animal species in which the female depends on the male for food, the only animal species in which the sex-relation is also an economic relation. With us an entire sex lives in a relation of economic dependence upon the other sex, and the economic relation is combined with the sex-relation. The economic status of the human female is relative to the sex-relation. [23]\n\nIn the human species the condition is permanent and general, though there are exceptions, and though the present century is witnessing the beginnings of a great change in this respect. We have not been accustomed to face this fact beyond our loose generalization [24] that it was natural, and that other animals did so, too."
+    },
+    {
+     "id": "m1p3",
+     "title": "Curiosities of the Sky",
+     "author": "Garrett P. Serviss",
+     "text": "Curiosities of the Sky\nGarrett P. Serviss\n\nTo most minds mystery is more fascinating than science. [26] But when science itself leads straight up to the borders of mystery and there comes to a dead stop, saying, At present I can no longer see my way, the force of the charm is redoubled. On the other hand, the illimitable is no less potent in mystery than the invisible, whence the dramatic effect of Keats's stout Cortez [27] staring at the boundless Pacific while all his men look at each other with a wild surmise, silent upon a peak in Darien. It is with similar feelings that the astronomer regard certain places [28] where from the peaks of the universe his vision seems to range out into endless empty space. He sees there the shore of his little isthmus, and, beyond, unexplored immensity.\n\nThe name coal-sacks, given to these strange voids, is hardly descriptive. Rather they produces upon the mind the effect [29] of blank windows in a lonely house on a pitch-dark night, which, when looked at from the brilliant interior, become appalling in their rayless murk. Infinity seems to acquire a new meaning in the presence of these black openings in the sky, for as one continues to gaze it looses its purely metaphysical quality [30] and becomes a kind of entity, like the ocean. The observer is conscious that he can actually see the beginning of its ebon depths [31], in which the visible universe appears to float like an enchanted island, resplendent within with lights and life and gorgeous spectacles, and encircled with screens of crowded stars, but with its dazzling vistas ending at the fathomless sea of pure darkness.\n\nAll around, up to the very edge of the yawning gap, the sheen of the Milky Way are surpassingly glorious [32]; but there, as if in obedience to a mighty big order, everything vanishes [33]. A single faint star are visible within the opening [34], producing a curious effect upon the sensitive spectator, like the sight of a tiny islet in the midst of a black, motionless, waveless tarn. The dimensions of the lagoon of darkness, which is oval or pear-shaped, is eight degrees by five [35], so that it occupies a space in the sky about one hundred and thirty times greater than the area of the full moon."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "may ascribe to himself",
+      "may ascribe to his self",
+      "may ascribe to themself"
+     ],
+     "answer": 1,
+     "explain": "The subject is an historical writer, singular, so the reflexive pronoun must be himself.\nالفاعل مفرد (an historical writer)، فلازم الضمير الانعكاسي يبقى himself.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 2,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice best expresses the idea with the most economical wording that keeps the meaning?",
+     "choices": [
+      "NO CHANGE",
+      "if any merit can be assumed from performing an indispensable duty",
+      "if any merit, in fact, can be assumed from the performance of a duty that is indispensable",
+      "if any merit can be assumed from the performance of a duty which is indispensable"
+     ],
+     "answer": 1,
+     "explain": "Performing replaces the wordier from the performance of, and the doubled indispensable is dropped.\nاستخدام performing بيختصر العبارة الطويلة، وشال التكرار في indispensable.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 3,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "all the original materials that could illustrate",
+      "all of the original materials that could illustrate it",
+      "all the original materials that could be illustrating"
+     ],
+     "answer": 1,
+     "explain": "The writer examined many sources, so the plural materials is required; all ... material is wrongly singular.\nالمؤلف راجع مصادر كتير، فالجمع materials هو الصح، والمفرد material غلط هنا.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 4,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "the extensive design which has sketched",
+      "the extensive design which has been sketched",
+      "the extensive design which had sketched"
+     ],
+     "answer": 2,
+     "explain": "The relative pronoun refers to the singular design, so the singular has been is correct.\nالضمير راجع على design المفرد، فالصح has been.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 5,
+     "skill": "Expression of Ideas",
+     "stem": "The writer wants the underlined phrase to keep the measured, formal tone of the passage. Which choice best accomplishes that goal?",
+     "choices": [
+      "NO CHANGE",
+      "might get him called a show-off",
+      "might make people think he is bragging",
+      "might earn him a bad name"
+     ],
+     "answer": 0,
+     "explain": "Censure of ostentation is formal and restrained; the other choices are colloquial and blunt.\nالتعبير censure of ostentation رسمي ومحترس، والبدائل عامية وفجّة.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 6,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "susceptible of entertainment",
+      "susceptible for entertainment",
+      "susceptible with entertainment"
+     ],
+     "answer": 1,
+     "explain": "The idiomatic pairing in formal prose is susceptible of, meaning capable of receiving.\nالتعبير الاصطلاحي الصحيح susceptible of بمعنى قابل لـ.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 7,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice is the most logical transition at the start of the second paragraph?",
+     "choices": [
+      "NO CHANGE",
+      "In contrast,",
+      "As a result,",
+      "Indeed,"
+     ],
+     "answer": 3,
+     "explain": "The second paragraph develops the same point about the catalogue of sources, so an additive transition fits.\nالفقرة التانية بتكمل نفس الفكرة عن فهرس المصادر، فالمطلوب رابط إضافة.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 8,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "from whom I have derived",
+      "from which I have derived",
+      "from whom I have derived from"
+     ],
+     "answer": 1,
+     "explain": "The pronoun is the object of the preposition from, so the objective form whom is required.\nالضمير مفعول بعد حرف الجر from، فلازم whom.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 9,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "compensated in real use",
+      "compensated for real use",
+      "compensated by real use"
+     ],
+     "answer": 3,
+     "explain": "The passive construction takes by to name what does the compensating.\nالتركيب المبني للمجهول بياخد by لتحديد اللي بيعوّض.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 10,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "my excuse may found in",
+      "my excuse may be finding in",
+      "my excuse may be found in"
+     ],
+     "answer": 3,
+     "explain": "Found here would mean established or set up; the writer means located, so found is the past participle of find.\nfound هنا معناها اتأسس، لكن المقصود موجود/ملاقى، فالصح found من الفعل find.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 11,
+     "skill": "Expression of Ideas",
+     "stem": "Should the writer keep or delete the sentence that begins with A naked list of names and editions?",
+     "choices": [
+      "Delete it, because it repeats the claim of the first paragraph word for word.",
+      "Delete it, because it introduces a new argument about Roman emperors.",
+      "Keep it, because it lists the editions the writer consulted.",
+      "Keep it, because it explains why the writer abandoned the separate catalogue of sources."
+     ],
+     "answer": 3,
+     "explain": "The sentence states the reason the catalogue was dropped, which the next clause builds on.\nالجملة بتوضح سبب التخلي عن الفهرس، واللي بعدها مبني عليها.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 12,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "either to myself nor my readers",
+      "neither to myself nor to my readers",
+      "either to myself or my readers"
+     ],
+     "answer": 3,
+     "explain": "The sentence already contains not, so the correct correlative pair is either ... or.\nالجملة فيها not، فالصح either ... or مش neither.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 13,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "is usually mentioning under the names of",
+      "are usually mentioned under the names of",
+      "are usually mention under the names of"
+     ],
+     "answer": 2,
+     "explain": "The subject biographers is plural, so the plural verb are is required in the passive.\nالفاعل جمع biographers، فلازم are في المبني للمجهول.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 14,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "But there were so much perplexity",
+      "But there being so much perplexity",
+      "But there is so much perplexity"
+     ],
+     "answer": 3,
+     "explain": "Perplexity is an uncountable singular noun, so the singular verb is takes the place of there.\nperplexity اسم غير معدود ومفرد، فالفعل يبقى is.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 15,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "so many disputes have arisen",
+      "so many disputes has arose",
+      "so many disputes have arose"
+     ],
+     "answer": 1,
+     "explain": "The plural subject disputes takes have, and the participle of arise is arisen.\nالفاعل جمع disputes فبياخد have، والتصريف التالت لـ arise هو arisen.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 16,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "we see that he is modified most for his economic conditions",
+      "we see that he is modified most by his economic conditions",
+      "we see that they are modified most by his economic conditions"
+     ],
+     "answer": 2,
+     "explain": "The pronoun must agree with the singular human being, so the possessive is his.\nالضمير لازم يطابق human being المفرد، فالصح his.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 17,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "all animals that lives on grass have distinctive traits in common",
+      "all animals that live on grass have distinctive traits in common",
+      "all animals that live on grass has distinctive traits in common"
+     ],
+     "answer": 2,
+     "explain": "The subject animals is plural, so both the verb in the relative clause and the main verb must be plural.\nالفاعل جمع animals، فلازم الفعلين يبقوا جمع.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 18,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "so distinctive and so common that it were by teeth",
+      "so distinctive and so common that it is by teeth",
+      "so distinctive and so common, that it is by teeth"
+     ],
+     "answer": 2,
+     "explain": "The singular it refers to the classification of the animals, and the clause needs no comma before that.\nالضمير it راجع على التصنيف، ومفيش فاصلة قبل that.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 19,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "The food supply of the animal were the largest passive factor",
+      "The food supply of the animals are the largest passive factor",
+      "The food supply of the animal is the largest passive factor"
+     ],
+     "answer": 3,
+     "explain": "The subject is supply, singular, so the verb is is.\nالفاعل هو supply مفرد، فالفعل is.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 20,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "The human animal is no exception of this rule",
+      "The human animal is no exception to this rule",
+      "The human animal is no exception for this rule"
+     ],
+     "answer": 2,
+     "explain": "The subject is singular and the idiomatic phrase is an exception to a rule.\nالفاعل مفرد، والتعبير الصح exception to.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 21,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "the individual is still inexorably modified from his means of livelihood",
+      "the individual is still inexorably modified by his means of livelihood",
+      "the individual still is inexorably modified by his means of livelihood it"
+     ],
+     "answer": 2,
+     "explain": "A passive verb names the agent with by.\nالمبني للمجهول بيحدد الفاعل بـ by.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 22,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice most effectively introduces the paragraph's central claim?",
+     "choices": [
+      "NO CHANGE",
+      "In view of these facts, attention is now called",
+      "In spite of these facts, attention is now called",
+      "By the same token, no attention is called"
+     ],
+     "answer": 0,
+     "explain": "The paragraph turns from the general principle to the specific condition, which the original transition signals.\nالفقرة بتنتقل من المبدأ العام للحالة الخاصة، والرابط الأصلي بيوضح ده.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 23,
+     "skill": "Expression of Ideas",
+     "stem": "The writer wants to add the sentence The economic dependence of women is therefore unlike anything found elsewhere in nature. Where would it best be placed?",
+     "choices": [
+      "After the sentence that ends the paragraph, because it draws the conclusion of the argument.",
+      "After the first sentence of the paragraph, because it introduces the topic.",
+      "Before the passage, because it states the author's purpose.",
+      "After the sentence about teeth and nutritive apparatus, because it explains classification."
+     ],
+     "answer": 0,
+     "explain": "The sentence is a conclusion drawn from the paragraph's account of dependence, so it belongs at the end.\nالجملة نتيجة مستخلصة من كلام الفقرة عن التبعية، فمكانها في الآخر.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 24,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice best expresses the idea with the most economical wording that keeps the meaning?",
+     "choices": [
+      "NO CHANGE",
+      "We have not been accustomed to face this fact beyond our loose generalization",
+      "We have not been in the habit of being accustomed to face this fact beyond our loose generalization",
+      "We have not been accustomed to be facing this fact beyond our loose generalization"
+     ],
+     "answer": 0,
+     "explain": "The original is already economical; the other choices repeat or inflate the verb phrase.\nالأصل موجز بالفعل، والبدائل بتكرر الفعل أو بتنفخه.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 25,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice best concludes the passage?",
+     "choices": [
+      "Other animals, by contrast, show no such arrangement at all.",
+      "The dependence of women on men for food is thus a fact of economics, not of nature.",
+      "The present century, however, has changed nothing in this respect.",
+      "Economists have long studied the food supply of grazing animals."
+     ],
+     "answer": 1,
+     "explain": "The passage argues that the dependence is an economic arrangement, so the conclusion should name that idea.\nالفقرة بتقول إن التبعية ترتيب اقتصادي مش طبيعي، فالخاتمة لازم تلخص الفكرة دي.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 26,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice best supports the claim that mystery holds a stronger grip on the mind than plain knowledge?",
+     "choices": [
+      "NO CHANGE",
+      "To most minds mystery is more fascinating than science.",
+      "To most minds science is a settled body of measurements and laws.",
+      "Astronomy is the oldest of the sciences and the most exact."
+     ],
+     "answer": 0,
+     "explain": "The claim is comparative, and only the original states that mystery fascinates more than science.\nالفكرة مقارنة، والاختيار الأصلي وحده بيقول إن الغموض أكثر جذبًا من العلم.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 27,
+     "skill": "Expression of Ideas",
+     "stem": "Should the writer keep or delete the allusion to Keats's stout Cortez staring at the Pacific?",
+     "choices": [
+      "Delete it, because it introduces a poet who is never mentioned again.",
+      "Keep it, because it gives the reader a familiar image of the feeling the astronomer has.",
+      "Delete it, because it contradicts the claim that mystery is more fascinating than science.",
+      "Keep it, because it proves that astronomers read poetry."
+     ],
+     "answer": 1,
+     "explain": "The allusion illustrates the sensation described in the next sentence, so it earns its place.\nالإشارة الأدبية بتوضح الإحساس اللي وصفته الجملة اللي بعدها، فمكانها مستحق.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 28,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "that the astronomer regard certain places",
+      "that the astronomer regarding certain places",
+      "that the astronomer regards certain places"
+     ],
+     "answer": 3,
+     "explain": "The singular subject astronomer takes the singular verb regards.\nالفاعل المفرد astronomer بياخد regards.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 29,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "Rather they producing upon the mind the effect",
+      "Rather they produce upon the mind the effect",
+      "Rather it produce upon the mind the effect"
+     ],
+     "answer": 2,
+     "explain": "The pronoun they is plural, so the verb takes the plural form produce.\nالضمير they جمع، فالفعل يبقى produce.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 30,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "as one continues to gaze it lose its purely metaphysical quality",
+      "as one continues to gaze it loses its purely metaphysical quality",
+      "as one continues to gazing it loses its purely metaphysical quality"
+     ],
+     "answer": 2,
+     "explain": "Lose means to be deprived of; loose means to release, so the required verb is loses.\nlose معناها يفقد، وloose معناها يحرر، فالمطلوب loses.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 31,
+     "skill": "Expression of Ideas",
+     "stem": "The writer wants to keep the elevated, literary tone of the description. Which choice best accomplishes that goal?",
+     "choices": [
+      "NO CHANGE",
+      "The observer knows he can really look right into the dark part.",
+      "The observer is aware that he can see where the darkness starts.",
+      "The observer notices that the dark area has a beginning."
+     ],
+     "answer": 0,
+     "explain": "Ebon depths keeps the literary register; the other choices flatten it into plain speech.\nتعبير ebon depths بيحافظ على المستوى الأدبي، والبدائل بتسطّح الأسلوب.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 32,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "the sheen of the Milky Way were surpassingly glorious",
+      "the sheen of the Milky Way is surpassingly glorious",
+      "the sheen of the Milky Way is surpassing glorious"
+     ],
+     "answer": 2,
+     "explain": "The subject is sheen, singular, so the verb is is.\nالفاعل هو sheen مفرد، فالفعل is.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 33,
+     "skill": "Standard English Conventions",
+     "stem": "The writer wants the underlined phrase to keep the solemn, elevated tone of the passage. Which choice best accomplishes that goal?",
+     "choices": [
+      "NO CHANGE",
+      "as if in obedience to an almighty edict",
+      "as if following some big order",
+      "as if told to do so by someone in charge"
+     ],
+     "answer": 0,
+     "explain": "An almighty edict is solemn and formal; the other choices are casual.\nتعبير almighty edict وقور ورسمي، والبدائل عامية.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 34,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "A single faint star are visibly within the opening",
+      "A single faint star is visible within the opening",
+      "A single faint star is visibility within the opening"
+     ],
+     "answer": 2,
+     "explain": "The singular subject star requires the singular verb is, and visible is the adjective the sentence needs.\nالفاعل مفرد star فبياخد is، وvisible هي الصفة المطلوبة.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 35,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "which are oval or pear-shaped, is eight degrees by five",
+      "which is oval or pear-shaped, are eight degrees by five",
+      "which is oval or pear-shaped, being eight degrees by five"
+     ],
+     "answer": 2,
+     "explain": "The main verb belongs to the plural subject dimensions, so it must be are; the relative clause keeps is for the singular lagoon.\nالفعل الرئيسي راجع لـ dimensions الجمع فبيبقى are، وجملة which تفضل is للمفرد lagoon.",
+     "passage": "m1p3"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "minutes": 30,
+   "passages": [
+    {
+     "id": "m2p1",
+     "title": "The Autobiography of Benjamin Franklin",
+     "author": "Benjamin Franklin",
+     "text": "The Autobiography of Benjamin Franklin\nBenjamin Franklin\n\nDear son: I have ever had pleasure in obtaining any little anecdotes of my ancestors. You may remember the inquiries I made among the remains of my relations when you were with me in England, and the journey I undertook for that purpose. Imagining it may be equally agreeable to you to know the circumstances of my life, many of which you are yet unacquainted with, and expecting the enjoyment of a week's uninterrupted leisure in my present country retirement, I sit down to write them for you. To which I have besides some other inducements. Having emerged from the poverty and obscurity in which I was born and bred, to a state of affluence and some degree of reputation in the world, and having gone so far through life with a considerable share of felicity, the conducing means I made use of, which with the blessing of God so well succeeded, my posterity may like to know, as they may find some of them suitable to their own situations, and therefore fit to be imitated.\n\nThat felicity, when I reflected on it, has induced me sometimes to say, that were it offered to my choice, I should have no objection to a repetition of the same life from its beginning, only asking the advantages authors have in a second edition to correct some faults of the first. So I might, besides correcting the faults, change some sinister accidents and events of it for others more favourable. But though this were denied, I should still accept the offer. Since such a repetition is not to be expected, the next thing most like living one's life over again seems to be a recollection of that life, and to make that recollection as durable as possible by putting it down in writing.\n\nHereby, too, I shall indulge the inclination so natural in old men, to be talking of themselves and their own past actions; and I shall indulge it without being tiresome to others, who, through respect to age, might conceive themselves obliged to give me a hearing, since this may be read or not as anyone pleases. And, lastly, perhaps I shall a good deal gratify my own vanity. Indeed, I scarce ever heard or saw the introductory words, Without vanity I may say, but some vain thing immediately followed."
+    },
+    {
+     "id": "m2p2",
+     "title": "The Theory of the Leisure Class",
+     "author": "Thorstein Veblen",
+     "text": "The Theory of the Leisure Class\nThorstein Veblen\n\nThe evidence afforded by the usages and cultural traits of communities at a low stage of development indicates that the institution of a leisure class has emerged gradually during the transition from primitive savagery to barbarism; or more precisely, during the transition from a peaceable to a consistently warlike habit of life. The conditions apparently necessary to its emergence in a consistent form are: first, the community must be of a predatory habit of life, war or the hunting of large game or both; that is to say, the men, who constitute the inchoate leisure class in these cases, must be habituated to the infliction of injury by force and stratagem; second, subsistence must be obtainable on sufficiently easy terms to admit of the exemption of a considerable portion of the community from steady application to a routine of labour.\n\nThis distinction has but little obvious significance in a modern industrial community, and it has, therefore, received but slight attention at the hands of economic writers. When viewed in the light of that modern common sense which has guided economic discussion, it seems formal and insubstantial. But it persists with great tenacity as a commonplace preconception even in modern life, as is shown, for instance, by our habitual aversion to menial employments. It is a distinction of a personal kind, of superiority and inferiority. In the earlier stages of culture, when the personal force of the individual counted more immediately and obviously in shaping the course of events, the element of exploit counted for more in the everyday scheme of life.\n\nBut the change of standards and points of view is gradual only, and it seldom results in the subversion or entire suppression of a standpoint once accepted. A distinction is still habitually made between industrial and non-industrial occupations; and this modern distinction is a transmuted form of the barbarian distinction between exploit and drudgery. Such employments as warfare, politics, public worship, and public merrymaking, are felt, in the popular apprehension, to differ intrinsically from the labour that has to do with elaborating the material means of life. The precise line of demarcation is not the same as it was in the early barbarian scheme, but the broad distinction has not fallen into disuse."
+    }
+   ],
+   "questions": [
+    {
+     "n": 36,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, conducing most nearly means",
+     "choices": [
+      "conducting",
+      "accompanying",
+      "commanding",
+      "contributing"
+     ],
+     "answer": 3,
+     "explain": "Conducing means leading or contributing to a result, which is the sense needed for the means he used.\nconducing معناها مؤدية أو مساهمة في نتيجة، وده المعنى المطلوب هنا.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 37,
+     "skill": "Analysis in Biography",
+     "stem": "Which choice best states the main purpose of the passage?",
+     "choices": [
+      "To persuade his son to imitate the family's most successful ancestor",
+      "To describe the poverty of his childhood in detail",
+      "To explain to his son why he has decided to set down the story of his own life",
+      "To argue that autobiographies are more useful than histories"
+     ],
+     "answer": 2,
+     "explain": "Franklin opens by naming his reasons for writing the account for his son.\nفرانكلين بيبدأ بذكر أسبابه لكتابة سيرته لابنه.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 38,
+     "skill": "Analysis in Biography",
+     "stem": "Which choice best states the main idea of the second paragraph?",
+     "choices": [
+      "Recalling his life in writing is the closest thing to living it a second time.",
+      "A second edition of a book is always better than the first.",
+      "He regrets most of the accidents of his life.",
+      "He would refuse to live his life again under any conditions."
+     ],
+     "answer": 0,
+     "explain": "The paragraph builds the second-edition comparison to reach the idea that writing is the nearest thing to reliving.\nالفقرة بتبني تشبيه الطبعة التانية للوصول لفكرة إن الكتابة أقرب حاجة لإعادة العيش.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 39,
+     "skill": "Analysis in Biography",
+     "stem": "According to the passage, what would Franklin change if he could live his life again?",
+     "choices": [
+      "The place of his birth",
+      "The relatives he wrote about",
+      "Some unfortunate accidents and events",
+      "The week of leisure he was enjoying"
+     ],
+     "answer": 2,
+     "explain": "He says he would change some sinister accidents and events for others more favourable.\nبيقول إنه كان هيغيّر بعض الحوادث السيئة بأخرى أفضل.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 40,
+     "skill": "Analysis in Biography",
+     "stem": "The passage states that Franklin began writing during",
+     "choices": [
+      "a week of uninterrupted leisure in the country",
+      "a journey through England with his son",
+      "his years of poverty and obscurity",
+      "a visit to the printing house he once owned"
+     ],
+     "answer": 0,
+     "explain": "He mentions expecting the enjoyment of a week's uninterrupted leisure in his present country retirement.\nبيذكر إنه كان متوقع أسبوع راحة متواصل في ريفه.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 41,
+     "skill": "Analysis in Biography",
+     "stem": "It can reasonably be inferred from the passage that Franklin expects his son to",
+     "choices": [
+      "disapprove of the account as boastful",
+      "find some of the means he describes worth copying",
+      "publish the manuscript after his death",
+      "be uninterested in the family's history"
+     ],
+     "answer": 1,
+     "explain": "He hopes his posterity may find some of the means suitable to their own situations and fit to be imitated.\nبيتمنى أن نسله يلاقي بعض الوسائل مناسبة لوضعهم وقابلة للتقليد.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 42,
+     "skill": "Analysis in Biography",
+     "stem": "The remark that the account may be read or not as anyone pleases suggests that Franklin",
+     "choices": [
+      "does not expect every reader to be absorbed by it",
+      "believes only his son will understand it",
+      "fears his readers will be hostile",
+      "writes only for people of his own age"
+     ],
+     "answer": 0,
+     "explain": "The clause concedes that readers may skip it, which shows a relaxed expectation of his audience.\nالجملة بتقر إن القارئ ممكن يسيبها، وده بيوضح إنه مش متوقع انتباه الكل.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 43,
+     "skill": "Analysis in Biography",
+     "stem": "Why does Franklin mention the inquiries he made among the remains of his relations?",
+     "choices": [
+      "To prove that his ancestors were wealthy",
+      "To explain why he left England",
+      "To show that his interest in family history is long-standing and that his son shared it",
+      "To criticize his son for forgetting the family"
+     ],
+     "answer": 2,
+     "explain": "He recalls the search and reminds his son of having been with him in England, tying the son to the project.\nبيسترجع البحث وبيذكّر ابنه إنه كان معاه في إنجلترا، فبيربطه بالمشروع.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 44,
+     "skill": "Analysis in Biography",
+     "stem": "Franklin includes the observation about the words Without vanity I may say mainly to",
+     "choices": [
+      "show that he is aware of the charge of vanity and meets it with humour",
+      "prove that vanity is a virtue",
+      "apologize for his son's faults",
+      "criticize other writers of autobiographies"
+     ],
+     "answer": 0,
+     "explain": "He anticipates the charge and answers it wittily, admitting he will gratify his vanity.\nبيتوقع التهمة ويرد عليها بخفة دم، وبيعترف إنه هيرضي غروره.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 45,
+     "skill": "Analysis in Biography",
+     "stem": "Which quotation best supports the idea that Franklin wants his story to be useful to his descendants?",
+     "choices": [
+      "I have ever had pleasure in obtaining any little anecdotes of my ancestors",
+      "the conducing means I made use of . . . my posterity may like to know",
+      "I sit down to write them for you",
+      "this may be read or not as anyone pleases"
+     ],
+     "answer": 1,
+     "explain": "That sentence states the practical value of the account for those who come after him.\nالجملة دي بتحدد القيمة العملية للسيرة لمن يجي بعده.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 46,
+     "skill": "Analysis in Biography",
+     "stem": "Which quotation best supports the claim that Franklin sees his success as not entirely his own doing?",
+     "choices": [
+      "I sit down to write them for you",
+      "only asking the advantages authors have in a second edition",
+      "which with the blessing of God so well succeeded",
+      "I scarce ever heard or saw the introductory words"
+     ],
+     "answer": 2,
+     "explain": "He credits the blessing of God for the success of the means he used.\nبينسب نجاح الوسائل اللي استخدمها لبركة الله.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 47,
+     "skill": "Analysis in Biography",
+     "stem": "The relationship between the first and second paragraphs is best described as",
+     "choices": [
+      "a narrative of events followed by a list of corrections",
+      "a definition of terms followed by a counterexample",
+      "a complaint followed by an apology",
+      "a statement of the writer's motives followed by a reflection on why the record is worth making"
+     ],
+     "answer": 3,
+     "explain": "The first paragraph gives reasons for writing; the second reflects on what writing can recover.\nالفقرة الأولى أسباب الكتابة، والتانية تأمل في قيمة التسجيل.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 48,
+     "skill": "Analysis in Biography",
+     "stem": "The third paragraph relates to the first mainly by",
+     "choices": [
+      "contradicting the claim that his son asked for the account",
+      "summarizing the events of his life",
+      "adding further motives to those already given",
+      "turning from his son to the general public"
+     ],
+     "answer": 2,
+     "explain": "It opens with Hereby, too, and continues the list of reasons begun in the first paragraph.\nبتبدأ بـ Hereby, too وبتكمل قائمة الأسباب اللي بدأت في الفقرة الأولى.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 49,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, exploit most nearly means",
+     "choices": [
+      "misuse of another person for gain",
+      "a raw material taken from the earth",
+      "bold and notable achievement",
+      "a fair exchange of goods"
+     ],
+     "answer": 2,
+     "explain": "Exploit here names the daring deeds that a warlike community admired, not the modern sense of misusing someone.\nexploit هنا معناها الأعمال الجسورة اللي كان المجتمع الحربي بيقدّرها، مش معنى الاستغلال الحديث.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 50,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, transmuted most nearly means",
+     "choices": [
+      "changed in form",
+      "copied exactly",
+      "abolished",
+      "misunderstood"
+     ],
+     "answer": 0,
+     "explain": "Transmuted means altered in form, which fits a distinction that persists in a new shape.\ntransmuted معناها تغيّر في الشكل، وده يناسب تمييز مستمر بشكل جديد.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 51,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which choice best states the main idea of the first paragraph?",
+     "choices": [
+      "Leisure classes exist only in modern industrial nations.",
+      "A leisure class appears once a community becomes warlike and can be fed without everyone working.",
+      "Hunting and war are the only forms of labour worth studying.",
+      "All early communities divided work equally between men and women."
+     ],
+     "answer": 1,
+     "explain": "The paragraph names the predatory habit and easy subsistence as the conditions for a leisure class.\nالفقرة بتحدد العادة الحربية وسهولة المعيشة كشرطين لنشوء طبقة الرفاهية.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 52,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which choice best states the main idea of the third paragraph?",
+     "choices": [
+      "Industrial occupations have replaced all non-industrial ones.",
+      "The old distinction between exploit and drudgery survives in a changed form.",
+      "Standards of value change overnight.",
+      "Warfare is no longer felt to differ from ordinary labour."
+     ],
+     "answer": 1,
+     "explain": "The paragraph argues the modern industrial distinction is a transmuted form of the barbarian one.\nالفقرة بتقول إن التمييز الصناعي الحديث صورة متحولة للتمييز القديم.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 53,
+     "skill": "Analysis in Social Studies",
+     "stem": "According to the passage, which of these is one of the conditions necessary for a leisure class to emerge?",
+     "choices": [
+      "The community must have money to pay wages.",
+      "Women must own the means of production.",
+      "Subsistence must be easy enough to free part of the community from steady labour.",
+      "The community must live entirely by agriculture."
+     ],
+     "answer": 2,
+     "explain": "The second condition in the first paragraph is subsistence on easy terms.\nالشرط التاني في الفقرة الأولى هو سهولة الحصول على المعيشة.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 54,
+     "skill": "Analysis in Social Studies",
+     "stem": "The passage suggests that our aversion to menial employments is evidence that",
+     "choices": [
+      "menial work has disappeared from modern economies",
+      "industrial work is now admired more than warfare",
+      "economic writers have always studied the distinction",
+      "an old ranking of occupations still shapes modern feeling"
+     ],
+     "answer": 3,
+     "explain": "Veblen cites that aversion as proof the preconception persists.\nفبلن بيستشهد بالنفور ده كدليل إن الفكرة القديمة لسه موجودة.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 55,
+     "skill": "Analysis in Social Studies",
+     "stem": "The author mentions economic writers mainly to",
+     "choices": [
+      "show that economists agree with his argument",
+      "credit them with the discovery of the leisure class",
+      "note that they have paid little attention to a distinction he thinks important",
+      "criticize their use of statistics"
+     ],
+     "answer": 2,
+     "explain": "He says the distinction has received but slight attention at the hands of economic writers.\nبيقول إن التمييز ده أخد انتباه قليل من الاقتصاديين.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 56,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which quotation best supports the claim that the leisure class arose during a shift in how communities lived?",
+     "choices": [
+      "during the transition from a peaceable to a consistently warlike habit of life",
+      "the institution of a leisure class is found in its best development at the higher stages",
+      "our habitual aversion to menial employments",
+      "the broad distinction has not fallen into disuse"
+     ],
+     "answer": 0,
+     "explain": "That phrase names the change of habit the argument ties the institution to.\nالعبارة دي بتحدد التحول في نمط الحياة اللي اترتبط بيه نشوء الطبقة.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 57,
+     "skill": "Analysis in Social Studies",
+     "stem": "The relationship between the second and third paragraphs is best described as",
+     "choices": [
+      "a list of objections followed by their refutation",
+      "a claim that a distinction persists followed by an account of the form it now takes",
+      "a definition followed by an example from another culture",
+      "a narrative of events followed by a conclusion"
+     ],
+     "answer": 1,
+     "explain": "The second paragraph says the distinction persists; the third describes its modern shape.\nالفقرة التانية بتقول إن التمييز مستمر، والتالتة بتوصف شكله الحديث.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 58,
+     "skill": "Analysis in Social Studies",
+     "stem": "The first paragraph relates to the rest of the passage mainly by",
+     "choices": [
+      "summarizing conclusions the passage will qualify",
+      "setting out the conditions whose later form the passage then traces",
+      "introducing a rival theory the passage defends",
+      "describing a community the author visited"
+     ],
+     "answer": 1,
+     "explain": "It establishes the origins that the later paragraphs trace into modern life.\nبتحط الأصول اللي الفقرات اللي بعدها بتتبعها لحد الحياة الحديثة.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 59,
+     "skill": "Analysis in Social Studies",
+     "stem": "The author's attitude toward the distinction between industrial and non-industrial work is best described as",
+     "choices": [
+      "dismissive, treating it as an error of economists",
+      "nostalgic, wishing to restore barbarian customs",
+      "analytical, treating it as a social product worth explaining",
+      "alarmed, warning of immediate social collapse"
+     ],
+     "answer": 2,
+     "explain": "He explains the distinction as a transmuted historical product without urging its abolition.\nبيشرح التمييز كمنتج تاريخي متحول من غير ما يطالب بإلغائه.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 60,
+     "skill": "Analysis in Social Studies",
+     "stem": "The passage's account of the two necessary conditions would be most clearly presented in a graphic as",
+     "choices": [
+      "a timeline of European and Japanese feudalism",
+      "a pie chart of the occupations of a barbarian community",
+      "a map showing where hunting peoples lived",
+      "two labelled boxes joined to a single box reading a leisure class emerges"
+     ],
+     "answer": 3,
+     "explain": "The text lists two conditions that together produce the outcome, which is a two-into-one relation.\nالنص بيسرد شرطين مع بعض بينتجوا النتيجة، وده علاقة اتنين لواحد.",
+     "passage": "m2p2"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "minutes": 25,
+   "passages": [],
+   "questions": [
+    {
+     "n": 61,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "That is just the way with some peoples",
+      "Those is just the way with some people",
+      "That is just the way with some people"
+     ],
+     "answer": 3,
+     "explain": "The demonstrative subject That is singular, so the verb must be is.\nالفاعل That مفرد، فالفعل يبقى is.",
+     "text": "The Adventures of Huckleberry Finn\nMark Twain\n\nPretty soon I wanted to smoke, and asked the widow to let me. But she wouldn't. She said it was a mean practice and wasn't clean, and I must try to not do it any more. That are just the way with some people [61]. They get down on a thing when they don't know nothing about them [62]. Here she was a-bothering about Moses, which was no kin to her, and no use to anybody, being gone, you see, yet finding a power of fault with me for doing a thing that had some good in it. And she took snuff, too; of course that was all right, because she done it herself."
+    },
+    {
+     "n": 62,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "when they don't know nothing about them",
+      "when they don't know anything about them",
+      "when they don't know nothing about it"
+     ],
+     "answer": 3,
+     "explain": "The pronoun must refer to the singular thing the narrator is discussing, so it is required; the dialectal double negative is the narrator's voice and stays.\nالضمير لازم يرجع على الشيء المفرد، فالصح it، والنفي المزدوج جزء من لغة الراوي.",
+     "text": "The Adventures of Huckleberry Finn\nMark Twain\n\nPretty soon I wanted to smoke, and asked the widow to let me. But she wouldn't. She said it was a mean practice and wasn't clean, and I must try to not do it any more. That are just the way with some people [61]. They get down on a thing when they don't know nothing about them [62]. Here she was a-bothering about Moses, which was no kin to her, and no use to anybody, being gone, you see, yet finding a power of fault with me for doing a thing that had some good in it. And she took snuff, too; of course that was all right, because she done it herself."
+    },
+    {
+     "n": 63,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "underneath; I didn't know",
+      "underneath, I didn't know",
+      "underneath I didn't know"
+     ],
+     "answer": 1,
+     "explain": "Two independent clauses need a semicolon or a period, not a comma.\nجملتان مستقلتان محتاجين فاصلة منقوطة أو نقطة، مش فاصلة عادية.",
+     "text": "The Adventures of Huckleberry Finn\nMark Twain\n\nSo he set down on the ground betwixt me and Tom. He leaned his back up against a tree, and stretched his legs out till one of them most touched one of mine. My nose begun to itch. It itched till the tears come into my eyes. But I dasn't scratch. Then it begun to itch on the inside. Next I got to itching underneath, I didn't know [63] how I was going to set still. This miserableness went on as much as six or seven minutes; but it seemed a sight longer then that [64]. I was itching in eleven different places now."
+    },
+    {
+     "n": 64,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "seemed a sight longer than this",
+      "seemed a sight longer than that",
+      "seemed a sight longer as that"
+     ],
+     "answer": 2,
+     "explain": "A comparison takes than, not then.\nالمقارنة بتاخد than مش then.",
+     "text": "The Adventures of Huckleberry Finn\nMark Twain\n\nSo he set down on the ground betwixt me and Tom. He leaned his back up against a tree, and stretched his legs out till one of them most touched one of mine. My nose begun to itch. It itched till the tears come into my eyes. But I dasn't scratch. Then it begun to itch on the inside. Next I got to itching underneath, I didn't know [63] how I was going to set still. This miserableness went on as much as six or seven minutes; but it seemed a sight longer then that [64]. I was itching in eleven different places now."
+    },
+    {
+     "n": 65,
+     "skill": "Analysis in Literature",
+     "stem": "The narrator's tone in the final sentence is best described as",
+     "choices": [
+      "reverent",
+      "dryly ironic",
+      "alarmed",
+      "tender"
+     ],
+     "answer": 1,
+     "explain": "He points out the widow's own habit while she corrects his, which is wry rather than respectful.\nبيشاور على عادة الست نفسها وهي بتصحح له، وده سخرية هادئة مش احترام.",
+     "text": "The Adventures of Huckleberry Finn\nMark Twain\n\nPretty soon I wanted to smoke, and asked the widow to let me. But she wouldn't. She said it was a mean practice and wasn't clean, and I must try to not do it any more. That are just the way with some people [61]. They get down on a thing when they don't know nothing about them [62]. Here she was a-bothering about Moses, which was no kin to her, and no use to anybody, being gone, you see, yet finding a power of fault with me for doing a thing that had some good in it. And she took snuff, too; of course that was all right, because she done it herself."
+    },
+    {
+     "n": 66,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "than on the field of battle",
+      "than on the field of battle,",
+      "than in the field of battle"
+     ],
+     "answer": 1,
+     "explain": "The comparison balances on the farm with on the field, so the preposition must be repeated.\nالمقارنة لازم توازن بين on the farm و on the field، فحرف الجر يتكرر.",
+     "text": "The Red Badge of Courage\nStephen Crane\n\nBut his mother had discouraged him. She had affected to look with some contempt upon the quality of his war ardor and patriotism. She could calmly seat herself and with no apparent difficulty give him many hundreds of reasons why he was of vastly more importance on the farm than the field of battle [66]. She had had certain ways of expression that told him that her statements on the subject came from a deep conviction. Moreover, on her side, was his belief that her ethical motive in the argument was impregnable."
+    },
+    {
+     "n": 67,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "although he had known many of his comrades",
+      "although he had knew many of his comrades",
+      "although he has knew many of his comrades"
+     ],
+     "answer": 1,
+     "explain": "The past perfect takes the participle known, not the past form knew.\nالماضي التام بياخد التصريف التالت known مش knew.",
+     "text": "The Red Badge of Courage\nStephen Crane\n\nIn regard to his companions his mind wavered between two opinions, according to his mood. Sometimes he inclined to believing them all heroes. In fact, he usually admired in secret the superior development of the higher qualities in others. He could conceive of men going very insignificantly about the world bearing a load of courage unseen, and although he had knew many of his comrades [67] through boyhood, he began to fear that his judgment of them had been blind. Then, in other moments, he flouted these theories, and assured him that his fellows were all privately wondering and quaking."
+    },
+    {
+     "n": 68,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, flouted most nearly means",
+     "choices": [
+      "obeyed",
+      "repeated",
+      "scorned",
+      "revised"
+     ],
+     "answer": 2,
+     "explain": "To flout a theory is to treat it with contempt.\nflout معناها يستخف بـ، فالاختيار scorned.",
+     "text": "The Red Badge of Courage\nStephen Crane\n\nIn regard to his companions his mind wavered between two opinions, according to his mood. Sometimes he inclined to believing them all heroes. In fact, he usually admired in secret the superior development of the higher qualities in others. He could conceive of men going very insignificantly about the world bearing a load of courage unseen, and although he had knew many of his comrades [67] through boyhood, he began to fear that his judgment of them had been blind. Then, in other moments, he flouted these theories, and assured him that his fellows were all privately wondering and quaking."
+    },
+    {
+     "n": 69,
+     "skill": "Analysis in Literature",
+     "stem": "Which choice best describes the mother's opposition to her son's enlistment?",
+     "choices": [
+      "It is casual and easily abandoned.",
+      "It is deliberate and rests on her sense of his usefulness at home.",
+      "It grows out of her admiration for soldiers.",
+      "It is based on her wish to enlist herself."
+     ],
+     "answer": 1,
+     "explain": "She gives hundreds of reasons and speaks from deep conviction, which makes the opposition deliberate.\nبتدي مئات الأسباب وبتتكلم من قناعة عميقة، فاعتراضها مدروس.",
+     "text": "The Red Badge of Courage\nStephen Crane\n\nBut his mother had discouraged him. She had affected to look with some contempt upon the quality of his war ardor and patriotism. She could calmly seat herself and with no apparent difficulty give him many hundreds of reasons why he was of vastly more importance on the farm than the field of battle [66]. She had had certain ways of expression that told him that her statements on the subject came from a deep conviction. Moreover, on her side, was his belief that her ethical motive in the argument was impregnable."
+    },
+    {
+     "n": 70,
+     "skill": "Analysis in Literature",
+     "stem": "Which quotation best supports the claim that her objection rests on practical grounds?",
+     "choices": [
+      "She had affected to look with some contempt",
+      "her statements on the subject came from a deep conviction",
+      "his mother had discouraged him",
+      "he was of vastly more importance on the farm than on the field of battle"
+     ],
+     "answer": 3,
+     "explain": "That clause weighs his usefulness at home against his usefulness in battle.\nالعبارة دي بتوازن بين فايدته في المزرعة وفايدته في الحرب.",
+     "text": "The Red Badge of Courage\nStephen Crane\n\nBut his mother had discouraged him. She had affected to look with some contempt upon the quality of his war ardor and patriotism. She could calmly seat herself and with no apparent difficulty give him many hundreds of reasons why he was of vastly more importance on the farm than the field of battle [66]. She had had certain ways of expression that told him that her statements on the subject came from a deep conviction. Moreover, on her side, was his belief that her ethical motive in the argument was impregnable."
+    },
+    {
+     "n": 71,
+     "skill": "Analysis in Literature",
+     "stem": "The passage suggests that the youth's judgment of his comrades depends mainly on",
+     "choices": [
+      "the reports of veterans",
+      "his mother's opinion",
+      "the number of battles he has seen",
+      "his own changing mood"
+     ],
+     "answer": 3,
+     "explain": "His mind wavered between two opinions according to his mood.\nرأيه كان بيتقلب بين رأيين حسب مزاجه.",
+     "text": "The Red Badge of Courage\nStephen Crane\n\nIn regard to his companions his mind wavered between two opinions, according to his mood. Sometimes he inclined to believing them all heroes. In fact, he usually admired in secret the superior development of the higher qualities in others. He could conceive of men going very insignificantly about the world bearing a load of courage unseen, and although he had knew many of his comrades [67] through boyhood, he began to fear that his judgment of them had been blind. Then, in other moments, he flouted these theories, and assured him that his fellows were all privately wondering and quaking."
+    },
+    {
+     "n": 72,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "would they deem otherwise then worthless",
+      "would they deem otherwise than worthless",
+      "would they deem otherwise to worthless"
+     ],
+     "answer": 2,
+     "explain": "The idiom is otherwise than, meaning anything other than.\nالتعبير الصح otherwise than بمعنى أي حاجة غير.",
+     "text": "The Scarlet Letter\nNathaniel Hawthorne\n\nDoubtless, however, either of these stern and black-browed Puritans would have thought it quite a sufficient retribution for his sins that, after so long a lapse of years, the old trunk of the family tree, with so much venerable moss upon it, should have borne, as its topmost bough, an idler like myself. No aim that I have ever cherished would they recognise as laudable; no success of mine, if my life, beyond its domestic scope, had ever been brightened by success, would they deem otherwise as worthless [72], if not positively disgraceful."
+    },
+    {
+     "n": 73,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, retribution most nearly means",
+     "choices": [
+      "punishment",
+      "reward",
+      "payment",
+      "excuse"
+     ],
+     "answer": 0,
+     "explain": "Retribution is a penalty visited on someone for wrongdoing.\nretribution معناها عقاب على الذنب.",
+     "text": "The Scarlet Letter\nNathaniel Hawthorne\n\nDoubtless, however, either of these stern and black-browed Puritans would have thought it quite a sufficient retribution for his sins that, after so long a lapse of years, the old trunk of the family tree, with so much venerable moss upon it, should have borne, as its topmost bough, an idler like myself. No aim that I have ever cherished would they recognise as laudable; no success of mine, if my life, beyond its domestic scope, had ever been brightened by success, would they deem otherwise as worthless [72], if not positively disgraceful."
+    },
+    {
+     "n": 74,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, impalpable most nearly means",
+     "choices": [
+      "too heavy to lift",
+      "too bright to look at",
+      "too loud to ignore",
+      "too slight to be grasped"
+     ],
+     "answer": 3,
+     "explain": "Impalpable describes something that cannot be grasped or felt, matching the sense of nonentity.\nimpalpable معناها حاجة مش محسوسة، وده يناسب معنى الفراغ.",
+     "text": "The Scarlet Letter\nNathaniel Hawthorne\n\nI used to watch and study this patriarchal personage with, I think, livelier curiosity than any other form of humanity there presented to my notice. He was, in truth, a rare phenomenon; so perfect, in one point of view; so shallow, so delusive, so impalpable, such an absolute nonentity, in every other. My conclusion was that he had no soul, no heart, no mind; nothing, as I have already said, but instincts; and yet, withal, so cunningly had the few materials of his character been put together that there was no painful perception of deficiency, but, on my part, an entire contentment with what I found in him."
+    },
+    {
+     "n": 75,
+     "skill": "Analysis in Literature",
+     "stem": "The second sentence relates to the first mainly by",
+     "choices": [
+      "contradicting the first sentence",
+      "showing that the Puritans would have admired his work",
+      "turning to a different branch of the family",
+      "extending the imagined judgment from the writer's occupation to every aim of his life"
+     ],
+     "answer": 3,
+     "explain": "The first imagines their verdict on his writing; the second widens it to all his aims.\nالأولى بتتخيل حكمهم على كتابته، والتانية بتوسّعه لكل أهدافه.",
+     "text": "The Scarlet Letter\nNathaniel Hawthorne\n\nDoubtless, however, either of these stern and black-browed Puritans would have thought it quite a sufficient retribution for his sins that, after so long a lapse of years, the old trunk of the family tree, with so much venerable moss upon it, should have borne, as its topmost bough, an idler like myself. No aim that I have ever cherished would they recognise as laudable; no success of mine, if my life, beyond its domestic scope, had ever been brightened by success, would they deem otherwise as worthless [72], if not positively disgraceful."
+    },
+    {
+     "n": 76,
+     "skill": "Analysis in Literature",
+     "stem": "Which choice best states the main idea of the passage?",
+     "choices": [
+      "The writer fears the old man and avoids him.",
+      "The writer finds the old man flawless in one respect yet hollow in every other.",
+      "The old man is a warm and generous patriarch.",
+      "The writer believes the old man has hidden depths of feeling."
+     ],
+     "answer": 1,
+     "explain": "The passage calls him perfect in one point of view and an absolute nonentity in every other.\nالفقرة بتقول إنه كامل من ناحية وفارغ تمامًا من كل ناحية تانية.",
+     "text": "The Scarlet Letter\nNathaniel Hawthorne\n\nI used to watch and study this patriarchal personage with, I think, livelier curiosity than any other form of humanity there presented to my notice. He was, in truth, a rare phenomenon; so perfect, in one point of view; so shallow, so delusive, so impalpable, such an absolute nonentity, in every other. My conclusion was that he had no soul, no heart, no mind; nothing, as I have already said, but instincts; and yet, withal, so cunningly had the few materials of his character been put together that there was no painful perception of deficiency, but, on my part, an entire contentment with what I found in him."
+    },
+    {
+     "n": 77,
+     "skill": "Analysis in Literature",
+     "stem": "Which quotation best supports the claim that the old man's manner concealed his emptiness?",
+     "choices": [
+      "He was, in truth, a rare phenomenon",
+      "I used to watch and study this patriarchal personage",
+      "My conclusion was that he had no soul, no heart, no mind",
+      "so cunningly had the few materials of his character been put together that there was no painful perception of deficiency"
+     ],
+     "answer": 3,
+     "explain": "The clause says the few materials were so well arranged that no deficiency was felt.\nالجملة بتقول إن عناصره القليلة كانت مرتبة بمهارة فمحدش حس بالنقص.",
+     "text": "The Scarlet Letter\nNathaniel Hawthorne\n\nI used to watch and study this patriarchal personage with, I think, livelier curiosity than any other form of humanity there presented to my notice. He was, in truth, a rare phenomenon; so perfect, in one point of view; so shallow, so delusive, so impalpable, such an absolute nonentity, in every other. My conclusion was that he had no soul, no heart, no mind; nothing, as I have already said, but instincts; and yet, withal, so cunningly had the few materials of his character been put together that there was no painful perception of deficiency, but, on my part, an entire contentment with what I found in him."
+    },
+    {
+     "n": 78,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "here comes more crowds",
+      "here is coming more crowds",
+      "here come more crowds"
+     ],
+     "answer": 3,
+     "explain": "The subject crowds is plural, so the verb must be come.\nالفاعل crowds جمع، فالفعل يبقى come.",
+     "text": "Moby-Dick\nHerman Melville\n\nBut look! here comes more crowds [78], pacing straight for the water, and seemingly bound for a dive. Strange! Nothing will content them but the extremest limit of the land; loitering under the shady lee of yonder warehouses will not suffice. No. They must get just as nigh the water as they possibly can without falling in. And there they stand, miles of them, leagues. Inlanders all, they come from lanes and alleys, streets and avenues, north, east, south, and west. Yet here they all unite. Tell me, does the magnetic virtue of the needles of the compasses of all those ships attract them thither?"
+    },
+    {
+     "n": 79,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, magnetic most nearly means",
+     "choices": [
+      "drawing or attracting",
+      "made of magnetised iron",
+      "cold and distant",
+      "loudly mechanical"
+     ],
+     "answer": 0,
+     "explain": "The question asks whether the compasses' needles attract the crowd, so magnetic means drawing.\nالسؤال عن قوة جذب الإبر، فـ magnetic معناها جاذبة.",
+     "text": "Moby-Dick\nHerman Melville\n\nBut look! here comes more crowds [78], pacing straight for the water, and seemingly bound for a dive. Strange! Nothing will content them but the extremest limit of the land; loitering under the shady lee of yonder warehouses will not suffice. No. They must get just as nigh the water as they possibly can without falling in. And there they stand, miles of them, leagues. Inlanders all, they come from lanes and alleys, streets and avenues, north, east, south, and west. Yet here they all unite. Tell me, does the magnetic virtue of the needles of the compasses of all those ships attract them thither?"
+    },
+    {
+     "n": 80,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, shabby most nearly means",
+     "choices": [
+      "lowly and undistinguished",
+      "torn and dirty",
+      "unkind and unfair",
+      "small in number"
+     ],
+     "answer": 0,
+     "explain": "The contrast is with magnificent and genteel parts, so shabby means lowly in rank.\nالمقابلة مع magnificent و genteel، فـ shabby معناها وضيعة الشأن.",
+     "text": "Moby-Dick\nHerman Melville\n\nThough I cannot tell why it was exactly that those stage managers, the Fates, put me down for this shabby part of a whaling voyage, when others were set down for magnificent parts in high tragedies, and short and easy parts in genteel comedies, and jolly parts in farces, though I cannot tell why this was exactly; yet, now that I recall all the circumstances, I think I can see a little into the springs and motives which being cunningly presented to me under various disguises, induced me to set about performing the part I did."
+    },
+    {
+     "n": 81,
+     "skill": "Analysis in Literature",
+     "stem": "According to the passage, where do the people insist on standing?",
+     "choices": [
+      "Under the shady lee of the warehouses",
+      "At the very edge of the water",
+      "In the lanes and alleys they came from",
+      "On the decks of the ships"
+     ],
+     "answer": 1,
+     "explain": "The passage says they must get as nigh the water as they can without falling in.\nالنص بيقول إنهم لازم يقربوا من الماية لأقصى حد من غير ما يقعوا.",
+     "text": "Moby-Dick\nHerman Melville\n\nBut look! here comes more crowds [78], pacing straight for the water, and seemingly bound for a dive. Strange! Nothing will content them but the extremest limit of the land; loitering under the shady lee of yonder warehouses will not suffice. No. They must get just as nigh the water as they possibly can without falling in. And there they stand, miles of them, leagues. Inlanders all, they come from lanes and alleys, streets and avenues, north, east, south, and west. Yet here they all unite. Tell me, does the magnetic virtue of the needles of the compasses of all those ships attract them thither?"
+    },
+    {
+     "n": 82,
+     "skill": "Analysis in Literature",
+     "stem": "The writer develops his point mainly by",
+     "choices": [
+      "listing the events of the voyage in order",
+      "quoting the ship's officers",
+      "comparing his own part with the grander parts assigned to others",
+      "describing the weather at sea"
+     ],
+     "answer": 2,
+     "explain": "He sets his shabby part against high tragedies and genteel comedies.\nبيحط دوره الوضيع جنب المآسي الكبيرة والكوميديا الراقية.",
+     "text": "Moby-Dick\nHerman Melville\n\nThough I cannot tell why it was exactly that those stage managers, the Fates, put me down for this shabby part of a whaling voyage, when others were set down for magnificent parts in high tragedies, and short and easy parts in genteel comedies, and jolly parts in farces, though I cannot tell why this was exactly; yet, now that I recall all the circumstances, I think I can see a little into the springs and motives which being cunningly presented to me under various disguises, induced me to set about performing the part I did."
+    },
+    {
+     "n": 83,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice most effectively introduces Mrs. March's purpose in speaking?",
+     "choices": [
+      "She recalls an old game in order to turn it into a lesson for the girls.",
+      "She scolds the girls for quarrelling about their chores.",
+      "She announces that their father is coming home.",
+      "She describes the house they are about to leave."
+     ],
+     "answer": 0,
+     "explain": "She revives the game as a frame for the errand she is about to give them.\nبتسترجع اللعبة عشان تبقى إطار للمهمة اللي هتديهم إياها.",
+     "text": "Little Women\nLouisa May Alcott\n\nMrs. March broke the silence that followed Jo's words, by saying in her cheery voice, Do you remember how you used to play Pilgrims Progress when you were little things? Nothing delighted you more than to have me tie my piece bags on your backs for burdens, give you hats and sticks and rolls of paper, and let you travel through the house from the cellar, which was the City of Destruction, up, up, to the housetop, where you had all the lovely things you could collect to make a Celestial City."
+    },
+    {
+     "n": 84,
+     "skill": "Words in Context",
+     "stem": "In the passage, burdens most nearly refers to",
+     "choices": [
+      "the sorrows the family had suffered",
+      "the household chores Hannah performed",
+      "the books the girls had to read",
+      "the packs the girls carried in the game"
+     ],
+     "answer": 3,
+     "explain": "The burdens are the piece bags tied on their backs in the game.\nburdens هنا هي الأكياس اللي كانوا بيربطوها على ضهرهم في اللعبة.",
+     "text": "Little Women\nLouisa May Alcott\n\nMrs. March broke the silence that followed Jo's words, by saying in her cheery voice, Do you remember how you used to play Pilgrims Progress when you were little things? Nothing delighted you more than to have me tie my piece bags on your backs for burdens, give you hats and sticks and rolls of paper, and let you travel through the house from the cellar, which was the City of Destruction, up, up, to the housetop, where you had all the lovely things you could collect to make a Celestial City."
+    },
+    {
+     "n": 85,
+     "skill": "Analysis in Literature",
+     "stem": "According to the passage, how did the family make the room fit for the poor family?",
+     "choices": [
+      "They lit a fire, covered the broken panes, and shared their food.",
+      "They carried the family to a neighbour's house.",
+      "They repaired the roof and the door.",
+      "They gave the mother money and left."
+     ],
+     "answer": 0,
+     "explain": "The passage lists the fire, the stopped panes, tea and gruel, and the table spread for the children.\nالنص بيذكر النار وسد الشبابيك والشاي والعصيدة والسفرة للأطفال.",
+     "text": "Little Women\nLouisa May Alcott\n\nIn a few minutes it really did seem as if kind spirits had been at work there. Hannah, who had carried wood, made a fire, and stopped up the broken panes with old hats and her own cloak. Mrs. March gave the mother tea and gruel, and comforted her with promises of help, while she dressed the little baby as tenderly as if it had been her own. The girls meantime spread the table, set the children round the fire, and fed them like so many hungry birds, laughing, talking, and trying to understand the funny broken English."
+    }
+   ]
+  }
+ ]
+}

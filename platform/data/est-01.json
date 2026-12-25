@@ -1,0 +1,1270 @@
+{
+ "id": "est-01",
+ "title": "EST I · Practice Test 1",
+ "subtitle": "Practice Test 1 · 85 Multiple Choice Questions · 90 Minutes",
+ "totalMinutes": 90,
+ "scoring": {
+  "type": "est",
+  "min": 200,
+  "max": 800
+ },
+ "cover": {
+  "fields": [
+   "Date",
+   "Test Center",
+   "Room Number",
+   "Student's Name",
+   "National ID",
+   "EST ID"
+  ]
+ },
+ "instructions": [
+  "Place your answers on the answer sheet. Mark only one answer for each of the multiple-choice questions."
+ ],
+ "directions": "This test consists of three modules. Each module contains several reading passages followed by questions. After reading a passage, or part of a passage, choose the best answer to each question. There are three types of questions: In the first type, a part of the passage is underlined. The second type is based on a certain part of the passage. The third type is based on the entire passage. One of the answer choices for some questions is “NO CHANGE.” Choosing this answer means that you believe the best answer is to make no change in the passage.",
+ "modules": [
+  {
+   "number": 1,
+   "minutes": 35,
+   "passages": [
+    {
+     "id": "m1p1",
+     "title": "The Setting of the Stage",
+     "author": "Hendrik Willem van Loon",
+     "text": "The Setting of the Stage\nHendrik Willem van Loon\n\nQuestions are interesting. [1] Who are we? Where do we come from? Whither are we bound? Slowly, but with persistent courage, we has been pushing this question mark [2] further and further towards that distant line, beyond the horizon, where we hope that we shall be able to find our answer [3]. We have not gone very far. We still know very little, but we have reached the point where we can guess at many things.\n\nIn this chapter I shall tell you how the stage was set for the first appearance of man. Man was the last to come but the first to using his brain [4] for the purpose of conquering the forces of nature. That is the reason why we study him, rather than cats or dogs or horses, who, all in their own way, has a very interesting [5] historical development behind them.\n\nIn the beginning, the planet which we live on it was a large ball [6] of flaming matter, a tiny cloud of smoke in the endless ocean of space. Gradually, in the course of millions of years, the surface burned itself out and was covered with a thin layer of rocks. Upon these lifeless rocks the rain descended in endless torrents, wearing out the hard granite and carried the dust [7] to the valleys that lay hidden between the high cliffs of the steaming earth. Finally the hour came when the sun broke through the clouds and saw how this little planet was covered with a few small puddles which was to develop into the mighty oceans [8] of the eastern and western hemispheres.\n\nTherefore one day the great wonder happened [9]. What had been dead gave birth to life. The first living cell floated upon the waters of the sea. [10] For millions of years it drifted aimlessly with the currents, but during all that time it was developing certain habits that it might survive more easily upon the inhospitable earth. Some of these cells were happiest in the dark depths of the lakes and the pools. They took root in the slimy sediments which had been carried down from the tops of the hills, they became plants [11]. Others preferred to move about, and they developed the clumsy little joints and muscles which we call legs and arms, and they crawled and swam and crept, and they became the ancestors of the great family of animals."
+    },
+    {
+     "id": "m1p2",
+     "title": "The District",
+     "author": "Maud Pember Reeves",
+     "text": "The District\nMaud Pember Reeves\n\nTake a tram from Victoria to Vauxhall Station. Get out under the railway arch who faces Vauxhall Bridge [12], and there you will find Kennington Lane. The railway arch roofs in a din which reduce the roar [13] of trains continually passing overhead to a vibrating, muffled rumble. From either end of the arch comes a close procession of trams, motor-buses, brewers drays [14], coal-lorries, carts filled with unspeakable material [15] for glue factory and tannery, motor-cars, coster-barrows, and people. It is a stopping-place for tramcars and motor-buses; therefore little knots of agitated persons continually collect on both pathways, and dives between the vehicles [16] and descending passengers in order to board the particular bus or tram they desire.\n\nAt rhythmic intervals all traffic through the arch is suspended to allow a flood of trams, buses, drays, and vans to surging and rattle and bang [17] across the opening of the archway which faces the river. At the opposite end there is no cross-current. [18] The trams slide away to the right towards the Oval. In front is Kennington Lane, and to the left, at right angles, a narrow street connects with Vauxhall Walk, leading farther on into Lambeth Walk, both locally better known as The Walk. Such is the western gateway to the district where lives the people [19] whose lives form the subject of this book.\n\nThe houses are outwardly decent -- two stories of grimy brick. The roadway is narrow, but on the whole well kept, and on the pavement outside many doors there is to be noticed, in a greater or less condition of freshness [20], a semicircle of hearthstone, which have for its radius [21] the length of the housewife's arm as she kneels on the step. In some streets little paved alley-ways lead behind the front row of houses, and twist and turn among still smaller dwellings at the back -- dwellings where the front door leads downwards into a room instead of upwards into a passage.\n\nDistricts of this kind cover dreary acres -- the same little two-story house, with or without an inconceivably drearier basement, with the same kind of baker's shop at the corner faced by the same kind of greengrocer's shop opposite. The ugly, constantly-recurring school buildings are a relief to the spirit oppressed by the awful monotony. In these superior streets a kind of dull aloofness seems to be the order of the day. The inhabitants keep themselves to themselves [22], and watch the doings of the other people from behind window curtains, knowing perfectly that every incoming and outgoing of their own are also jealously recorded [23] by critical eyes up and down the street."
+    },
+    {
+     "id": "m1p3",
+     "title": "The Desert Pampas",
+     "author": "W. H. Hudson",
+     "text": "The Desert Pampas\nW. H. Hudson\n\nDuring recent years we have heard much about the great and rapid changes now going on in the plants and animals of all the temperate regions of the globe colonized by European's [24]. These changes, if taken merely as evidence of material progress, must be a matter of rejoicing to those whom are satisfied [25] with our method of outwitting Nature [26] by the removal of all checks on the undue increase of our own species. To one who finds a charm in things as they exist in the unconquered provinces of Nature's dominions [27], it is permissible to lamenting the altered aspect [28] of the earth's surface, together with the disappearance of numberless noble and beautiful forms, both of the animal and vegetable kingdoms.\n\nFor he cannot find it in his heart to love the forms which they are replaced [29]; these are cultivated and domesticated, and have only become useful to man at the cost of that grace and spirit which freedom and wildness give. In numbers they are many [30] -- twenty-five millions of sheep in this district, fifty millions in that, a hundred millions in a third -- but how few is the species [31] in place of those destroyed? And when the owner of many sheep and much wheat desires variety, what is there left to him, beyond his very own, except the weeds that springs up in his fields [32] uninvited?\n\nThe results so long and ardently wished for [33] have swiftly followed on General Roca's military expedition, and the changes witnessed during the last decade on the pampas exceeds in magnitude those which had been [34] previously effected by three centuries of occupation. In view of this wave of change now rapidly sweeping away the old order, with whatever beauty and grace it possessed, it might not seem inopportune at the present moment to give a rapid sketch, from the field naturalist's point of view, of the great plain as it existed before the agencies introduced by European colonists had done their work, and as it still exists in its remoter parts.\n\nThe humid, grassy, pampean country extends, roughly speaking, half-way from the Atlantic Ocean and the Plata and Parana rivers to the Andes, and passes gradually into the sterile pampa -- a sandy, more or less barren district, producing a dry, harsh vegetation, principally thorny bushes and low trees, of which the chanar are the most common [35]; hence the name of Chañar-steppe used by some writers, and this formation extends southwards down into Patagonia."
+    }
+   ],
+   "questions": [
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which of the following best introduces the paragraph?",
+     "choices": [
+      "NO CHANGE",
+      "Nobody knows anything about the past.",
+      "We live under the shadow of a gigantic question mark.",
+      "This chapter is about the ocean."
+     ],
+     "answer": 2,
+     "explain": "The opening should name the question the whole chapter works on, which the flat statement does not.\nالبداية لازم تعلن السؤال اللي الفصل كله بيدور حوله، والجملة العامة مش بتعمل ده.",
+     "n": 1,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "we has been pushed",
+      "we having been pushing",
+      "we have been pushing"
+     ],
+     "answer": 3,
+     "explain": "The subject “we” takes “have”, not “has”.\nالفاعل we بياخد have مش has.",
+     "n": 2,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which choice is the most concise?",
+     "choices": [
+      "NO CHANGE",
+      "where we hope to find our answer",
+      "where we hope that we will be able to find the answer we are looking for",
+      "where our answer is hoped to be found"
+     ],
+     "answer": 1,
+     "explain": "“We hope to find our answer” says the same thing in five words instead of ten.\nhope to find our answer بتقول نفس المعنى في كلمات أقل.",
+     "n": 3,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "Man was the last to come but the first to use his brain",
+      "Man was the last to come but the first to using his brain",
+      "Man was the last to come but the first to used his brain"
+     ],
+     "answer": 1,
+     "explain": "The two infinitives after “the first” and “the last” must match: to come, to use.\nالصيغتان بعد the first و the last لازم يتطابقوا: to come و to use.",
+     "n": 4,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "who, all in their own way, having a very interesting",
+      "who, all in their own way, have a very interesting",
+      "who, all in their own way, has had a very interesting"
+     ],
+     "answer": 2,
+     "explain": "The relative clause describes the plural “cats or dogs or horses”, so the verb is “have”.\nالجملة بتوصف جمع، فالفعل الصحيح have.",
+     "n": 5,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "the planet which we live was a large ball",
+      "the planet upon which we live was a large ball",
+      "the planet upon which we live on it was a large ball"
+     ],
+     "answer": 2,
+     "explain": "The preposition moves with the relative pronoun: “upon which we live”, with no extra “it”.\nحرف الجر بيروح مع الضمير الموصول: upon which we live، من غير it زائدة.",
+     "n": 6,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "wearing out the hard granite and carrying the dust",
+      "worn out the hard granite and carrying the dust",
+      "wearing out the hard granite and it carried the dust"
+     ],
+     "answer": 1,
+     "explain": "The two participles describe the rain together, so both take –ing: wearing and carrying.\nالوصفان بيرجعوا للمطر، فالاتنين بصيغة ing.",
+     "n": 7,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "which were to develop into the mighty oceans",
+      "which is to develop into the mighty oceans",
+      "which were developing into the mighty oceans"
+     ],
+     "answer": 1,
+     "explain": "“A few small puddles” is plural, so the verb is “were”.\nكلمة puddles جمع، فالفعل الصحيح were.",
+     "n": 8,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which of the following is the most logical transition?",
+     "choices": [
+      "NO CHANGE",
+      "For example",
+      "In contrast",
+      "Then"
+     ],
+     "answer": 3,
+     "explain": "The sentence marks the next step in time, not a result, so “Then” is correct.\nالجملة بتقدم خطوة زمنية مش نتيجة، فـ Then هي الصح.",
+     "n": 9,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which of the following best supports the claim in the sentence?",
+     "choices": [
+      "Some cells were happiest in the dark depths of the lakes.",
+      "They developed joints and muscles which we call legs and arms.",
+      "They took root in the sediments and became plants.",
+      "It drifted with the currents of the sea for millions of years."
+     ],
+     "answer": 3,
+     "explain": "Life beginning in water is supported by the cell living in the sea before anything else happens to it.\nفكرة إن الحياة بدأت في الماء بتتأيد بإن الخلية عاشت في البحر الأول.",
+     "n": 10,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "from the tops of the hills; they became plants",
+      "from the tops of the hills, they became plants, and",
+      "from the tops of the hills, and they became plants"
+     ],
+     "answer": 3,
+     "explain": "Two independent clauses need a conjunction or a semicolon; a comma alone is a splice.\nجملتان مستقلتان محتاجين رابط أو فاصلة منقوطة، والفاصلة وحدها خطأ.",
+     "n": 11,
+     "passage": "m1p1"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "the railway arch who face Vauxhall Bridge",
+      "the railway arch which faces Vauxhall Bridge",
+      "the railway arch, which faces Vauxhall Bridge,"
+     ],
+     "answer": 2,
+     "explain": "An arch is a thing, so the relative pronoun is “which”.\nالكوبري شيء مش شخص، فالضمير الموصول which.",
+     "n": 12,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "a din which reducing the roar",
+      "a din which reduces the roar",
+      "a din which have reduced the roar"
+     ],
+     "answer": 2,
+     "explain": "“A din” is singular, so the verb is “reduces”.\nكلمة din مفرد، فالفعل reduces.",
+     "n": 13,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "brewers' drays",
+      "brewer's drays",
+      "brewers's drays"
+     ],
+     "answer": 1,
+     "explain": "The drays belong to several brewers, so the plural possessive apostrophe follows the s.\nالعربات بتاعة أكتر من تاجر، فالأبوستروف بعد الـ s.",
+     "n": 14,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which word best fits the style and tone of the passage?",
+     "choices": [
+      "NO CHANGE",
+      "disgusting",
+      "revolting",
+      "gross"
+     ],
+     "answer": 0,
+     "explain": "The passage keeps a dry, ironic tone; “unspeakable” carries the irony, while the others are blunt or colloquial.\nالفقرة نبرتها هادية وساخرة، وكلمة unspeakable بتنقل السخرية، والباقي مباشر أو عامي.",
+     "n": 15,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "and diving between the vehicles",
+      "and they dives between the vehicles",
+      "and dive between the vehicles"
+     ],
+     "answer": 3,
+     "explain": "“Little knots of persons” is plural, so the second verb is “dive”.\nالفاعل جمع، فالفعل الثاني dive.",
+     "n": 16,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "to surge and rattle and bang",
+      "to surged and rattle and bang",
+      "to surge and rattling and bang"
+     ],
+     "answer": 1,
+     "explain": "The three verbs follow “to” and must stay in the same form: surge, rattle, bang.\nالأفعال الثلاثة بعد to لازم يكونوا بنفس الصيغة.",
+     "n": 17,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "The author is considering deleting the underlined sentence. Should it be kept or deleted?",
+     "choices": [
+      "Kept, because it names the direction the trams take.",
+      "Deleted, because the next sentence describes the trams.",
+      "Kept, because it explains why the traffic behaves differently at the two ends of the arch.",
+      "Deleted, because it repeats the first paragraph."
+     ],
+     "answer": 2,
+     "explain": "The sentence accounts for the difference between the two ends, which the following sentences depend on.\nالجملة بتفسر الفرق بين طرفي الكوبري، والجمل اللي بعدها مبنية على ده.",
+     "n": 18,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "the district where live the people",
+      "the district where the people lives",
+      "the district where living the people"
+     ],
+     "answer": 1,
+     "explain": "“The people” is plural, so the verb is “live” even when it comes before the subject.\nكلمة people جمع، فالفعل live حتى لو جاء قبل الفاعل.",
+     "n": 19,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which choice is the most concise?",
+     "choices": [
+      "NO CHANGE",
+      "in a condition of freshness greater or less",
+      "in varying degrees of freshness",
+      "fresh in a greater or a less degree"
+     ],
+     "answer": 2,
+     "explain": "“In varying degrees of freshness” says the same thing in four words instead of eight.\nin varying degrees of freshness بتقول نفس المعنى بكلمات أقل.",
+     "n": 20,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "which having for its radius",
+      "which has for its radius",
+      "which have for their radius"
+     ],
+     "answer": 2,
+     "explain": "“A semicircle” is singular, so the verb is “has”.\nكلمة semicircle مفرد، فالفعل has.",
+     "n": 21,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which of the following best concludes the paragraph?",
+     "choices": [
+      "NO CHANGE",
+      "The inhabitants keep themselves to themselves, and watch the doings of the other people from behind window curtains, knowing perfectly that every incoming and outgoing of their own is also jealously recorded by critical eyes up and down the street.",
+      "The people who live in these streets are poor.",
+      "Streets of this kind are found all over London."
+     ],
+     "answer": 0,
+     "explain": "The paragraph builds to the mutual watching of neighbours, which this sentence states exactly.\nالفقرة بتوصل لفكرة المراقبة المتبادلة بين الجيران، والجملة دي بتقولها بالظبط.",
+     "n": 22,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "of their own were also jealously recorded",
+      "of their own is also jealously recorded",
+      "of their own are also jealously recording"
+     ],
+     "answer": 2,
+     "explain": "“Every incoming and outgoing” takes a singular verb: “is recorded”.\nكل حركة داخلة أو خارجة بتاخد فعل مفرد: is recorded.",
+     "n": 23,
+     "passage": "m1p2"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "colonized by European",
+      "colonized by Europeans",
+      "colonized by Europeans'"
+     ],
+     "answer": 2,
+     "explain": "The plural noun needs no apostrophe; it is not possessive.\nالجمع مش محتاج أبوستروف لأنه مش مضاف.",
+     "n": 24,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "to those who are satisfied",
+      "to those whose are satisfied",
+      "to those which are satisfied"
+     ],
+     "answer": 1,
+     "explain": "The pronoun is the subject of “are”, so “who” is required.\nالضمير فاعل للفعل are، فالمطلوب who.",
+     "n": 25,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which word best fits the style and tone of the passage?",
+     "choices": [
+      "NO CHANGE",
+      "defeating",
+      "beating",
+      "tricking"
+     ],
+     "answer": 0,
+     "explain": "The essay is formal and reflective; “outwitting” carries that register, while the others are plainer or informal.\nالمقال رسمي وتأملي، وكلمة outwitting بتناسب المستوى ده، والباقي أبسط أو عامي.",
+     "n": 26,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "To make the paragraph most logical, sentence 3 should be placed",
+     "choices": [
+      "before sentence 1",
+      "after sentence 1, before sentence 2",
+      "where it is now",
+      "at the end of the passage"
+     ],
+     "answer": 2,
+     "explain": "The sentence answers the rejoicing mentioned just before it, so it belongs where it stands.\nالجملة بترد على فكرة الابتهاج اللي قبلها، فمكانها الحالي صح.",
+     "n": 27,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "it is permissible to lament the altered aspect",
+      "it is permissible to lamented the altered aspect",
+      "it is permissible lament the altered aspect"
+     ],
+     "answer": 1,
+     "explain": "“To” takes the base form of the verb: to lament.\nبعد to بيجي الفعل في صورته الأساسية: to lament.",
+     "n": 28,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "the forms by which they are replacing",
+      "the forms by which they are replaced",
+      "the forms which they are replaced by them"
+     ],
+     "answer": 2,
+     "explain": "The preposition must stay with the relative pronoun: by which they are replaced.\nحرف الجر لازم يفضل مع الضمير الموصول: by which.",
+     "n": 29,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "The author is considering deleting the underlined sentence. Should it be kept or deleted?",
+     "choices": [
+      "Kept, because it gives the exact number of sheep in the district.",
+      "Kept, because it makes the point that numbers of animals and number of species are different things.",
+      "Deleted, because the next sentence repeats the same figures.",
+      "Deleted, because the paragraph is about wheat."
+     ],
+     "answer": 1,
+     "explain": "The sentence sets quantity of animals against number of species, which is the argument of the paragraph.\nالجملة بتقابل بين عدد الحيوانات وعدد الأنواع، وده جوهر حجة الفقرة.",
+     "n": 30,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "how few was the species",
+      "how few are the species",
+      "how few the species is"
+     ],
+     "answer": 2,
+     "explain": "“Species” here is plural, so the verb is “are”.\nكلمة species هنا جمع، فالفعل are.",
+     "n": 31,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "the weeds that spring up in his fields",
+      "the weeds that is springing up in his fields",
+      "the weeds that springing up in his fields"
+     ],
+     "answer": 1,
+     "explain": "The relative clause describes the plural “weeds”, so the verb is “spring”.\nالجملة بتوصف weeds جمع، فالفعل spring.",
+     "n": 32,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which word best fits the style and tone of the passage?",
+     "choices": [
+      "NO CHANGE",
+      "really wanted",
+      "badly wanted",
+      "hoped for a lot"
+     ],
+     "answer": 0,
+     "explain": "The passage is written in a formal nineteenth-century register, which “ardently wished for” matches.\nالفقرة بأسلوب رسمي من القرن التاسع عشر، و ardently wished for بتناسبه.",
+     "n": 33,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "exceeding in magnitude those which had been",
+      "exceed in magnitude those which has been",
+      "exceed in magnitude those which had been"
+     ],
+     "answer": 3,
+     "explain": "The subject is “the changes”, plural, so the verb is “exceed”.\nالفاعل the changes جمع، فالفعل exceed.",
+     "n": 34,
+     "passage": "m1p3"
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "of which the chanar being the most common",
+      "of which the chanar is the most common",
+      "of which the chanar were the most common"
+     ],
+     "answer": 2,
+     "explain": "“The chanar” is one kind of tree, so the verb is “is”.\nالـ chanar نوع واحد من الشجر، فالفعل is.",
+     "n": 35,
+     "passage": "m1p3"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "minutes": 30,
+   "passages": [
+    {
+     "id": "m2p1",
+     "title": "The Sierra Nevada",
+     "author": "John Muir",
+     "text": "The Sierra Nevada\nJohn Muir\n\nGo where you may within the bounds of California, mountains are ever in sight, charming and glorifying every landscape. Yet so simple and massive is the topography [36] of the State in general views, that the main central portion displays only one valley, and two chains of mountains which seem almost perfectly regular in trend and height: the Coast Range on the west side, the Sierra Nevada on the east. These two ranges coming together in curves on the north and south inclose a magnificent basin, with a level floor more than 400 miles long, and from 35 to 60 miles wide. This is the grand Central Valley of California, the waters of which have only one outlet to the sea through the Golden Gate.\n\nBut with this general simplicity of features there is great complexity of hidden detail. The Coast Range, rising as a grand green barrier against the ocean, from 2000 to 8000 feet high, is composed of innumerable forest-crowned spurs, ridges, and rolling hill-waves which inclose a multitude of smaller valleys; some looking out through long, forest-lined vistas to the sea; others, with but few trees, to the Central Valley; while a thousand others yet smaller are embosomed and concealed in mild, round-browed hills, each, with its own climate, soil, and productions.\n\nMaking your way through the mazes of the Coast Range to the summit of any of the inner peaks or passes opposite San Francisco, in the clear springtime, the grandest and most telling of all California landscapes is revealed. At your feet lies the great Central Valley glowing golden in the sunshine, extending north and south farther than the eye can reach, one smooth, flowery, lake-like bed of fertile soil. Along its eastern margin rises the mighty Sierra, miles in height, reposing like a smooth, cumulous cloud in the sunny sky, and so gloriously colored, and so luminous, it seems to be not clothed with light, but wholly composed of it, like the wall of some celestial city.\n\nAlong the top, and extending a good way down, you see a pale, pearl-gray belt of snow; and below it a belt of blue and dark purple, marking the extension of the forests; and along the base of the range a broad belt of rose-purple and yellow, where lie the miner's gold-fields and the foot-hill gardens. All these colored belts blending smoothly make a wall of light ineffably fine, and as beautiful as a rainbow, yet firm as adamant. When I first enjoyed this superb view, one glowing April day, from the summit of the Pacheco Pass, the Central Valley, but little trampled or plowed as yet, was one furred, rich sheet of golden compositae, and the luminous wall of the mountains shone in all its glory. Then it seemed to me the Sierra should be called not the Nevada, or Snowy Range, but the Range of Light."
+    },
+    {
+     "id": "m2p2",
+     "title": "The Land of Little Rain",
+     "author": "Mary Austin",
+     "text": "The Land of Little Rain\nMary Austin\n\nEast away from the Sierras, south from Panamint and Amargosa, east and south many an uncounted mile, is the Country of Lost Borders. Ute, Paiute, Mojave, and Shoshone inhabit its frontiers, and as far into the heart of it as a man dare go. Not the law, but the land sets the limit. Desert is the name it wears upon the maps, but the Indian's is the better word. Desert is a loose term to indicate land that supports no man; whether the land can be bitted and broken [49] to that purpose is not proven. Void of life it never is, however dry the air and villainous the soil.\n\nThere are hills, rounded, blunt, burned, squeezed up out of chaos, chrome and vermilion painted, aspiring to the snowline. Between the hills lie high level-looking plains full of intolerable sun glare, or narrow valleys drowned in a blue haze. The hill surface is streaked with ash drift and black, unweathered lava flows. After rains water accumulates in the hollows of small closed valleys, and, evaporating, leaves hard dry levels of pure desertness that get the local name of dry lakes.\n\nThe land sets its seasons by the rain. The desert floras shame us with their cheerful adaptations to the seasonal limitations. Their whole duty is to flower and fruit, and they do it hardly, or with tropical luxuriance, as the rain admits. It is recorded in the report of the Death Valley expedition that after a year of abundant rains, on the Colorado desert was found a specimen of Amaranthus ten feet high. A year later the same species in the same place matured in the drought at four inches. Very fertile are the desert plants in expedients to prevent evaporation, turning their foliage edge-wise toward the sun, growing silky hairs, exuding viscid gum. The wind, which has a long sweep, harries and helps them. It rolls up dunes about the stocky stems, encompassing and protective, and above the dunes, which may be, as with the mesquite, three times as high as a man, the blossoming twigs flourish and bear fruit.\n\nThere are many areas in the desert where drinkable water lies within a few feet of the surface, indicated by the mesquite and the bunch grass. It is this nearness of unimagined help that makes the tragedy of desert deaths. It is related that the final breakdown of that hapless party that gave Death Valley its forbidding name occurred in a locality where shallow wells would have saved them. But how were they to know that? To underestimate one's thirst, to pass a given landmark to the right or left, to find a dry spring where one looked for running water -- there is no help for any of these things.\n\nFigure: height reached by Amaranthus on the Colorado desert\nAfter a year of abundant rain: 10 feet\nThe following year of drought: 4 inches"
+    }
+   ],
+   "questions": [
+    {
+     "skill": "Words in Context",
+     "stem": "As used in the passage, “topography” most nearly means",
+     "choices": [
+      "the drawing of maps",
+      "the physical shape of the land",
+      "the height of the tallest peak",
+      "the study of mountain plants"
+     ],
+     "answer": 1,
+     "explain": "The sentence describes how the State looks in general views, which is its physical shape.\nالجملة بتوصف شكل الولاية في المنظر العام، وده معناه تضاريسها.",
+     "n": 36,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "What is the central idea of the passage?",
+     "choices": [
+      "The Coast Range is higher than the Sierra Nevada.",
+      "The Central Valley should be irrigated.",
+      "Mountain scenery is best seen in April.",
+      "California's mountains are simple in outline and rich in hidden detail."
+     ],
+     "answer": 3,
+     "explain": "The passage sets the simple outline against the complexity inside it and returns to that contrast throughout.\nالفقرة بتقابل بين بساطة الشكل الخارجي وتفصيل الداخل، وده محورها.",
+     "n": 37,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "What is the primary aim of the passage?",
+     "choices": [
+      "To describe the shape of California's mountains and the view they make together.",
+      "To argue that the Sierra should be renamed.",
+      "To explain how the Central Valley was formed.",
+      "To list the plants that grow on the Coast Range."
+     ],
+     "answer": 0,
+     "explain": "The passage describes the two ranges, the valley between them, and the view from the pass.\nالفقرة بتوصف السلسلتين والوادي بينهما والمنظر من الممر.",
+     "n": 38,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "Which detail supports the idea that the Coast Range holds many small valleys?",
+     "choices": [
+      "The Coast Range rises from 2000 to 8000 feet high.",
+      "The Central Valley has one outlet to the sea.",
+      "A thousand smaller valleys are embosomed and concealed in mild, round-browed hills.",
+      "The ranges come together in curves on the north and south."
+     ],
+     "answer": 2,
+     "explain": "The hidden valleys are the detail that shows the range is full of them.\nالوديان المخفية هي التفصيلة اللي بتوضح إن السلسلة مليانة وديان.",
+     "n": 39,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "Which detail shows that the Central Valley is fertile?",
+     "choices": [
+      "It is more than 400 miles long.",
+      "Its waters leave through the Golden Gate.",
+      "It is one smooth, flowery, lake-like bed of fertile soil.",
+      "It lies between two ranges."
+     ],
+     "answer": 2,
+     "explain": "The description of flowers and fertile soil is what shows fertility; the other details are about size or position.\nوصف الزهور والتربة الخصبة هو اللي بيوضح الخصوبة، والباقي عن الحجم أو الموقع.",
+     "n": 40,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "What can be inferred about the view from Pacheco Pass?",
+     "choices": [
+      "It was the first time he had seen snow.",
+      "It made him decide to leave California.",
+      "It changed the author's sense of what the range should be called.",
+      "It showed him the Golden Gate."
+     ],
+     "answer": 2,
+     "explain": "After describing the view he says the range should be called the Range of Light.\nبعد وصف المنظر قال إن السلسلة لازم تتسمى Range of Light.",
+     "n": 41,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "What can be inferred about the Central Valley when the author first saw it?",
+     "choices": [
+      "It was covered with factories.",
+      "It was still largely uncultivated.",
+      "It had no flowers.",
+      "It was already irrigated."
+     ],
+     "answer": 1,
+     "explain": "“But little trampled or plowed as yet” shows it had barely been worked.\nعبارة little trampled or plowed as yet بتوضح إنه كان لسه بكر.",
+     "n": 42,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "Why does the author describe the belts of colour on the range?",
+     "choices": [
+      "To explain how snow forms.",
+      "To show why the range looks like a wall of light.",
+      "To identify the miner's gold-fields.",
+      "To compare the Sierra with the Coast Range."
+     ],
+     "answer": 1,
+     "explain": "The belts are listed so that the whole range reads as a single luminous wall.\nالشرائط اتذكرت عشان السلسلة كلها تبان حيطة من نور.",
+     "n": 43,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "Why does the author mention the Golden Gate?",
+     "choices": [
+      "To identify the single outlet of the Central Valley's water.",
+      "To describe the view from San Francisco.",
+      "To explain where the Sierra begins.",
+      "To show that the valley floods."
+     ],
+     "answer": 0,
+     "explain": "The Golden Gate is named as the valley's only way to the sea.\nالبوابة الذهبية اتذكرت كمخرج وحيد لمية الوادي.",
+     "n": 44,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "Which statement best evaluates the author's reasoning about the name “Range of Light”?",
+     "choices": [
+      "He supports it with measurements of height and breadth.",
+      "He supports it by quoting another writer.",
+      "He offers no evidence for it.",
+      "He supports it with the colours and luminosity he saw from the pass."
+     ],
+     "answer": 3,
+     "explain": "The name is argued from the coloured belts and the light he describes.\nالاسم مبني على الشرائط الملونة والنور اللي وصفه.",
+     "n": 45,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "How is the claim that the Coast Range is complex supported by the evidence in the passage?",
+     "choices": [
+      "By listing the kinds of valleys it contains and the different climates they have.",
+      "By giving its height in feet.",
+      "By naming the pass opposite San Francisco.",
+      "By describing the Sierra's snow."
+     ],
+     "answer": 0,
+     "explain": "The complexity is shown through the many valleys, each with its own climate and soil.\nالتعقيد اتبيّن من كتر الوديان واختلاف مناخها وتربتها.",
+     "n": 46,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "What is the relationship between the Central Valley and the Sierra in the passage?",
+     "choices": [
+      "The valley is higher than the Sierra.",
+      "The Sierra lies inside the valley.",
+      "The valley was formed by the Coast Range alone.",
+      "The valley lies at the Sierra's western base and both are seen in one view."
+     ],
+     "answer": 3,
+     "explain": "The passage places the valley at the eastern margin of which the Sierra rises.\nالفقرة بتحط الوادي عند الحد الشرقي اللي بتقوم عليه السلسلة.",
+     "n": 47,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "Which statement best describes the relationship between the first two paragraphs?",
+     "choices": [
+      "The second contradicts the first.",
+      "The second repeats the first in different words.",
+      "The first describes the Sierra; the second describes the Coast Range only.",
+      "The first states the simple outline; the second opens the detail hidden inside it."
+     ],
+     "answer": 3,
+     "explain": "The first paragraph gives the general shape and the second turns to the complexity of detail.\nالأولى بترسم الشكل العام والتانية بتفتح التفاصيل.",
+     "n": 48,
+     "passage": "m2p1"
+    },
+    {
+     "skill": "Words in Context",
+     "stem": "As used in the passage, “bitted and broken” most nearly means",
+     "choices": [
+      "controlled and made to produce",
+      "cut into pieces",
+      "measured and mapped",
+      "bought and sold"
+     ],
+     "answer": 0,
+     "explain": "The sentence asks whether the land can be made to support people, which is what the phrase describes.\nالجملة بتسأل إذا كانت الأرض تقدر تعيل ناس، وده معنى العبارة.",
+     "n": 49,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "What is the central idea of the passage?",
+     "choices": [
+      "The desert is full of life, and the land sets the terms on which it survives.",
+      "The desert is empty and should be avoided.",
+      "Rain in the desert falls every month.",
+      "The desert is hotter than the Sierra."
+     ],
+     "answer": 0,
+     "explain": "The passage insists the country is never void of life and shows how plants and people adapt.\nالفقرة بتؤكد إن البلد مش خالي من الحياة وبتوضح كيف تتأقلم النباتات والناس.",
+     "n": 50,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "What is the author's primary purpose in this passage?",
+     "choices": [
+      "To give directions to Death Valley.",
+      "To describe the desert country and correct the idea that it is lifeless.",
+      "To argue that the desert should be irrigated.",
+      "To record the names of the tribes."
+     ],
+     "answer": 1,
+     "explain": "The correction is made in the first paragraph and the rest shows what the land holds.\nالتصحيح في الفقرة الأولى والباقي بيوضح اللي الأرض فيه.",
+     "n": 51,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "Which detail supports the idea that desert plants survive on very little water?",
+     "choices": [
+      "They turn their foliage edge-wise toward the sun and grow silky hairs.",
+      "They grow ten feet high after rain.",
+      "The wind rolls dunes about their stems.",
+      "They grow near springs."
+     ],
+     "answer": 0,
+     "explain": "Edge-wise leaves and hairs are devices to reduce evaporation.\nالأوراق المائلة والشعيرات وسائل لتقليل التبخر.",
+     "n": 52,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "What can be inferred about the party that gave Death Valley its name?",
+     "choices": [
+      "They died because they had no maps.",
+      "They were the first to find the shallow wells.",
+      "They knew the desert was full of life.",
+      "They may have died near water they could not see."
+     ],
+     "answer": 3,
+     "explain": "The passage says shallow wells would have saved them, but they could not know it.\nالفقرة بتقول إن آبار قريبة كانت هتنجيهم بس ما كانوش يعرفوا.",
+     "n": 53,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "Why does the author mention the Death Valley expedition report?",
+     "choices": [
+      "To show how far a single plant's size can vary with the rain.",
+      "To prove that the expedition failed.",
+      "To explain the name of the desert.",
+      "To describe the Colorado river."
+     ],
+     "answer": 0,
+     "explain": "The report supplies the ten-foot and four-inch measurements that make the point.\nالتقرير جاب القياسين اللي بيوضحوا الفكرة.",
+     "n": 54,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "Which statement best evaluates the author's reasoning about the desert being full of life?",
+     "choices": [
+      "The claim is asserted without evidence.",
+      "The claim is contradicted by the dry lakes.",
+      "The claim is supported by examples of plants and by the animals that live on them.",
+      "The claim rests only on the author's feelings."
+     ],
+     "answer": 2,
+     "explain": "The passage names specific adaptations and effects rather than only asserting life.\nالفقرة ذكرت تكيفات وأمثلة محددة مش مجرد كلام.",
+     "n": 55,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "What was the relationship between the rain and the seasons in the passage?",
+     "choices": [
+      "The seasons are fixed and the rain is unpredictable.",
+      "The rain falls only in winter.",
+      "The rain, not the calendar, decides when the desert's seasons begin.",
+      "The seasons and the rain have no connection."
+     ],
+     "answer": 2,
+     "explain": "The passage says the land sets its seasons by the rain.\nالفقرة بتقول إن الأرض بتحدد مواسمها بالمطر.",
+     "n": 56,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "Which statement best describes the relationship between the size of a desert plant and the rain it receives?",
+     "choices": [
+      "Size depends on the soil rather than on rain.",
+      "Size is fixed for each species.",
+      "Abundant rain can make the same species many times larger.",
+      "Drought makes the plants taller."
+     ],
+     "answer": 2,
+     "explain": "The Amaranthus reached ten feet after rain and four inches in drought.\nالنبات وصل ١٠ أقدام بعد المطر و٤ بوصات في الجفاف.",
+     "n": 57,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "What is the tone of the passage?",
+     "choices": [
+      "Angry and accusing",
+      "Playful and joking",
+      "Admiring and precise",
+      "Anxious and uncertain"
+     ],
+     "answer": 2,
+     "explain": "The author admires the country and states its facts exactly.\nالمؤلفة بتحب البلد وبتقول حقائقها بدقة.",
+     "n": 58,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "The author's use of “the Indian's is the better word” primarily reflects",
+     "choices": [
+      "her wish to rename the desert on maps.",
+      "her respect for the knowledge of the people who live in the country.",
+      "her doubt that the desert has a name.",
+      "her disagreement with the tribes."
+     ],
+     "answer": 1,
+     "explain": "The line prefers the inhabitants' word to the map's, which is a mark of respect.\nالسطر بيفضل كلمة أهل البلد على كلمة الخريطة، وده احترام لهم.",
+     "n": 59,
+     "passage": "m2p2"
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "How does the figure support the passage's explanation of desert plants?",
+     "choices": [
+      "It shows that the desert receives no rain.",
+      "It shows the same species reaching ten feet after rain and four inches in drought.",
+      "It compares two different species.",
+      "It gives the temperature of the Colorado desert."
+     ],
+     "answer": 1,
+     "explain": "The two figures are the measurement of the adaptation the passage describes.\nالرقمين هما قياس التكيف اللي الفقرة بتوصفه.",
+     "n": 60,
+     "passage": "m2p2"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "minutes": 25,
+   "passages": [],
+   "questions": [
+    {
+     "skill": "Words in Context",
+     "stem": "Which word works best in this context?",
+     "choices": [
+      "NO CHANGE",
+      "searching",
+      "feeling",
+      "fumbling"
+     ],
+     "answer": 0,
+     "explain": "The men move blindly through darkness, which groping states exactly.\nالرجالة بيتحركوا في الضلمة، وكلمة groping بتنقل ده بالظبط.",
+     "n": 61,
+     "text": "Into the Primitive\nJack London\n\nBuck did not read the newspapers, or he would have known that trouble was brewing, not alone for himself, but for every tide-water dog, strong of muscle and with warm, long hair, from Puget Sound to San Diego. Because men, groping in the Arctic darkness [61], had found a yellow metal, and because steamship and transportation companies were booming the find, thousands of men were rushing into the Northland. These men wanted dogs, and the dogs they wanted were heavy dogs, with strong muscles by which to toil, and furry coats to protect them from the frosts [62].\n\nBuck lived at a big house in the sun-kissed Santa Clara Valley. Judge Miller's place, it was called. It stood back from the road, half hidden among the trees. And Buck was neither house-dog nor kennel-dog. The whole realm was his. He plunged into the swimming tank or went hunting with the Judge's sons; he escorted Mollie and Alice, the Judge's daughters, on long twilight or early morning rambles."
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "furry coats to protect them from a frost",
+      "furry coats for protecting them from the frosts",
+      "furry coats to protect them from the frost"
+     ],
+     "answer": 0,
+     "explain": "The frost here is uncountable, so it has no plural form.\nكلمة frost هنا غير معدودة فمفيش جمع ليها.",
+     "n": 62,
+     "text": "Into the Primitive\nJack London\n\nBuck did not read the newspapers, or he would have known that trouble was brewing, not alone for himself, but for every tide-water dog, strong of muscle and with warm, long hair, from Puget Sound to San Diego. Because men, groping in the Arctic darkness [61], had found a yellow metal, and because steamship and transportation companies were booming the find, thousands of men were rushing into the Northland. These men wanted dogs, and the dogs they wanted were heavy dogs, with strong muscles by which to toil, and furry coats to protect them from the frosts [62].\n\nBuck lived at a big house in the sun-kissed Santa Clara Valley. Judge Miller's place, it was called. It stood back from the road, half hidden among the trees. And Buck was neither house-dog nor kennel-dog. The whole realm was his. He plunged into the swimming tank or went hunting with the Judge's sons; he escorted Mollie and Alice, the Judge's daughters, on long twilight or early morning rambles."
+    },
+    {
+     "skill": "Analysis in Literature",
+     "stem": "What is the central idea of the passage?",
+     "choices": [
+      "Men rushed north for gold, and the dogs were wanted for the work that followed.",
+      "Buck was a lazy dog who disliked the North.",
+      "Dogs in California were badly treated.",
+      "Steamship companies lost money in the North."
+     ],
+     "answer": 0,
+     "explain": "The passage connects the gold rush with the demand for strong dogs.\nالفقرة بتربط الاندفاع للذهب بالطلب على الكلاب القوية.",
+     "n": 63,
+     "text": "Into the Primitive\nJack London\n\nBuck did not read the newspapers, or he would have known that trouble was brewing, not alone for himself, but for every tide-water dog, strong of muscle and with warm, long hair, from Puget Sound to San Diego. Because men, groping in the Arctic darkness [61], had found a yellow metal, and because steamship and transportation companies were booming the find, thousands of men were rushing into the Northland. These men wanted dogs, and the dogs they wanted were heavy dogs, with strong muscles by which to toil, and furry coats to protect them from the frosts [62].\n\nBuck lived at a big house in the sun-kissed Santa Clara Valley. Judge Miller's place, it was called. It stood back from the road, half hidden among the trees. And Buck was neither house-dog nor kennel-dog. The whole realm was his. He plunged into the swimming tank or went hunting with the Judge's sons; he escorted Mollie and Alice, the Judge's daughters, on long twilight or early morning rambles."
+    },
+    {
+     "skill": "Words in Context",
+     "stem": "As used in the passage, abuts most nearly means",
+     "choices": [
+      "crosses",
+      "surrounds",
+      "borders",
+      "divides"
+     ],
+     "answer": 2,
+     "explain": "A parish that abuts on twelve others touches them along its boundary.\nالأبرشية اللي abuts على ١٢ غيرها معناها إنها بتحدهم.",
+     "n": 64,
+     "text": "The Parish of Selborne\nGilbert White\n\nThe parish of Selborne lies in the extreme eastern corner of the county of Hampshire, bordering on the county of Sussex, and not far from the county of Surrey; is about fifty miles south-west of London, and near midway between the towns of Alton and Petersfield. Being very large and extensive, it abuts on twelve parishes [64]. If you begin from the south and proceed westward, the adjacent parishes is Emshot [65], Newton Valence, Faringdon, Harteley Mauduit, Kingsley, Hedleigh, Bramshot, Trotton, Rogate, and Greatham.\n\nThe soils of this district are almost as various and diversified as the views and aspects. The high part to the south-west consists of a vast hill of chalk, rising three hundred feet above the village, and is divided into a sheep down, the high wood, and a long hanging wood called the Hanger."
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "the adjacent parishes was Emshot",
+      "the adjacent parishes are Emshot",
+      "the adjacent parishes been Emshot"
+     ],
+     "answer": 2,
+     "explain": "“Parishes” is plural, so the verb is “are”.\nكلمة parishes جمع، فالفعل are.",
+     "n": 65,
+     "text": "The Parish of Selborne\nGilbert White\n\nThe parish of Selborne lies in the extreme eastern corner of the county of Hampshire, bordering on the county of Sussex, and not far from the county of Surrey; is about fifty miles south-west of London, and near midway between the towns of Alton and Petersfield. Being very large and extensive, it abuts on twelve parishes [64]. If you begin from the south and proceed westward, the adjacent parishes is Emshot [65], Newton Valence, Faringdon, Harteley Mauduit, Kingsley, Hedleigh, Bramshot, Trotton, Rogate, and Greatham.\n\nThe soils of this district are almost as various and diversified as the views and aspects. The high part to the south-west consists of a vast hill of chalk, rising three hundred feet above the village, and is divided into a sheep down, the high wood, and a long hanging wood called the Hanger."
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "Which statement best evaluates the author's reasoning about the parish's size?",
+     "choices": [
+      "He supports it by giving the number of people who live there.",
+      "He supports it with a measurement of the church.",
+      "He supports it by naming the parishes that border it.",
+      "He offers no evidence at all."
+     ],
+     "answer": 2,
+     "explain": "The list of neighbouring parishes is the evidence offered for its extent.\nقائمة الأبرشيات المجاورة هي الدليل على اتساعها.",
+     "n": 66,
+     "text": "The Parish of Selborne\nGilbert White\n\nThe parish of Selborne lies in the extreme eastern corner of the county of Hampshire, bordering on the county of Sussex, and not far from the county of Surrey; is about fifty miles south-west of London, and near midway between the towns of Alton and Petersfield. Being very large and extensive, it abuts on twelve parishes [64]. If you begin from the south and proceed westward, the adjacent parishes is Emshot [65], Newton Valence, Faringdon, Harteley Mauduit, Kingsley, Hedleigh, Bramshot, Trotton, Rogate, and Greatham.\n\nThe soils of this district are almost as various and diversified as the views and aspects. The high part to the south-west consists of a vast hill of chalk, rising three hundred feet above the village, and is divided into a sheep down, the high wood, and a long hanging wood called the Hanger."
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "returned for finding",
+      "returned to find",
+      "returned to finding"
+     ],
+     "answer": 2,
+     "explain": "The infinitive of purpose is to find; for to is not English.\nصيغة الغرض هي to find، و for to مش صحيحة.",
+     "n": 67,
+     "text": "The Return\nSarah Orne Jewett\n\nAfter a first brief visit made two or three summers before in the course of a yachting cruise, a lover of Dunnet Landing returned for to find [67] the unchanged shores of the pointed firs, the same quaintness of the village with its elaborate conventionalities; all that mixture of remoteness, and childish certainty of being the centre of civilization of which her affectionate dreams had told.\n\nOne evening in June, a single passenger landed upon the steamboat wharf. The tide was high, there was a fine crowd of spectators, and the younger portion of the company followed her with subdued excitement up the narrow street of the salt-aired, white-clapboarded little town. Later, there was only one fault to find with this choice of a summer lodging-place, and that was its complete lack of seclusion."
+    },
+    {
+     "skill": "Analysis in Literature",
+     "stem": "Which detail supports the idea that the village had not changed?",
+     "choices": [
+      "A single passenger landed at the wharf.",
+      "It had the same shores of pointed firs and the same quaintness.",
+      "The tide was high that evening.",
+      "The younger people followed her up the street."
+     ],
+     "answer": 1,
+     "explain": "The unchanged shores and the same quaintness are the evidence of sameness.\nنفس الشواطئ ونفس الطابع هما الدليل على إن القرية ما اتغيرتش.",
+     "n": 68,
+     "text": "The Return\nSarah Orne Jewett\n\nAfter a first brief visit made two or three summers before in the course of a yachting cruise, a lover of Dunnet Landing returned for to find [67] the unchanged shores of the pointed firs, the same quaintness of the village with its elaborate conventionalities; all that mixture of remoteness, and childish certainty of being the centre of civilization of which her affectionate dreams had told.\n\nOne evening in June, a single passenger landed upon the steamboat wharf. The tide was high, there was a fine crowd of spectators, and the younger portion of the company followed her with subdued excitement up the narrow street of the salt-aired, white-clapboarded little town. Later, there was only one fault to find with this choice of a summer lodging-place, and that was its complete lack of seclusion."
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "opening a mysterious door",
+      "opened a mysterious door",
+      "was opened a mysterious door"
+     ],
+     "answer": 2,
+     "explain": "The narrative is in the past tense, so opened matches.\nالسرد في الماضي فالمطلوب opened.",
+     "n": 69,
+     "text": "The Tower\nHendrik Willem van Loon\n\nWhen I was twelve or thirteen years old, an uncle of mine who gave me my love for books and pictures promised to take me upon a memorable expedition. I was to go with him to the top of the tower of Old Saint Lawrence in Rotterdam. And so, one fine day, a sexton with a key as large as that of Saint Peter open a mysterious door [69].\n\nFor the first time in my life I was confronted by the phenomenon of audible silence. [70] When we had climbed the first flight of stairs, I added another discovery to my limited knowledge of natural phenomena -- that of tangible darkness. A match showed us where the upward road continued. We went to the next floor and then to the next and the next until I had lost count, and then there came still another floor, and suddenly we had plenty of light."
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which of the following is the most logical transition?",
+     "choices": [
+      "NO CHANGE",
+      "In the same way,",
+      "For example,",
+      "Nevertheless,"
+     ],
+     "answer": 0,
+     "explain": "The sentence records a new experience in the climb, so no contrast or example marker is needed.\nالجملة بتسجل تجربة جديدة في الصعود فمش محتاجة رابط تعارض أو مثال.",
+     "n": 70,
+     "text": "The Tower\nHendrik Willem van Loon\n\nWhen I was twelve or thirteen years old, an uncle of mine who gave me my love for books and pictures promised to take me upon a memorable expedition. I was to go with him to the top of the tower of Old Saint Lawrence in Rotterdam. And so, one fine day, a sexton with a key as large as that of Saint Peter open a mysterious door [69].\n\nFor the first time in my life I was confronted by the phenomenon of audible silence. [70] When we had climbed the first flight of stairs, I added another discovery to my limited knowledge of natural phenomena -- that of tangible darkness. A match showed us where the upward road continued. We went to the next floor and then to the next and the next until I had lost count, and then there came still another floor, and suddenly we had plenty of light."
+    },
+    {
+     "skill": "Analysis in Biography",
+     "stem": "What was the relationship between the climb and the light in the passage?",
+     "choices": [
+      "The tower was lit from the entrance.",
+      "Light came only after several floors of darkness.",
+      "The light came from the match.",
+      "There was no light anywhere in the tower."
+     ],
+     "answer": 1,
+     "explain": "The passage describes darkness on the lower floors and light arriving suddenly higher up.\nالفقرة بتوصف ضلمة تحت ونور بييجي فجأة فوق.",
+     "n": 71,
+     "text": "The Tower\nHendrik Willem van Loon\n\nWhen I was twelve or thirteen years old, an uncle of mine who gave me my love for books and pictures promised to take me upon a memorable expedition. I was to go with him to the top of the tower of Old Saint Lawrence in Rotterdam. And so, one fine day, a sexton with a key as large as that of Saint Peter open a mysterious door [69].\n\nFor the first time in my life I was confronted by the phenomenon of audible silence. [70] When we had climbed the first flight of stairs, I added another discovery to my limited knowledge of natural phenomena -- that of tangible darkness. A match showed us where the upward road continued. We went to the next floor and then to the next and the next until I had lost count, and then there came still another floor, and suddenly we had plenty of light."
+    },
+    {
+     "skill": "Words in Context",
+     "stem": "Which word works best in this context?",
+     "choices": [
+      "NO CHANGE",
+      "as much attention than the purchase",
+      "as much attention as the purchase",
+      "as much attention to the purchase"
+     ],
+     "answer": 2,
+     "explain": "The comparison takes as much ... as, not as much ... like.\nالمقارنة بتاخد as much ... as مش like.",
+     "n": 72,
+     "text": "Family Records\nBooker T. Washington\n\nIn the days of slavery not very much attention was given to family history and family records -- that is, black family records. My mother, I suppose, attracted the attention of a purchaser who was afterward my owner and hers. Her addition to the slave family attracted about as much attention like the purchase [72] of a new horse or cow.\n\nOf my father I know even less than of my mother. I do not even know his name. I have heard reports to the effect that he was a white man who lived on one of the near-by plantations. Whoever he was, I never heard of his taking the least interest in me or providing in any way for my rearing. But I do not find especial fault with him. He was simply another unfortunate victim of the institution which the nation unhappily had engrafted upon it at that time."
+    },
+    {
+     "skill": "Analysis in Biography",
+     "stem": "What can be inferred about the author's knowledge of his own family?",
+     "choices": [
+      "He chose not to write about his family.",
+      "He knew his father well.",
+      "His family kept careful written records.",
+      "Records were not kept, so much of it is unknown to him."
+     ],
+     "answer": 3,
+     "explain": "He says not much attention was given to family records, which is why dates and names are missing.\nبيقول إن مفيش اهتمام بالسجلات، وعلشان كده التواريخ والأسماء ناقصة.",
+     "n": 73,
+     "text": "Family Records\nBooker T. Washington\n\nIn the days of slavery not very much attention was given to family history and family records -- that is, black family records. My mother, I suppose, attracted the attention of a purchaser who was afterward my owner and hers. Her addition to the slave family attracted about as much attention like the purchase [72] of a new horse or cow.\n\nOf my father I know even less than of my mother. I do not even know his name. I have heard reports to the effect that he was a white man who lived on one of the near-by plantations. Whoever he was, I never heard of his taking the least interest in me or providing in any way for my rearing. But I do not find especial fault with him. He was simply another unfortunate victim of the institution which the nation unhappily had engrafted upon it at that time."
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "principally thorny bushes and low trees'",
+      "principally thorny bushes and low trees",
+      "principally thorny bushes and a low trees"
+     ],
+     "answer": 2,
+     "explain": "The plural trees takes no apostrophe.\nالجمع trees مش بياخد أبوستروف.",
+     "n": 74,
+     "text": "The Sterile Pampa\nW. H. Hudson\n\nThe humid, grassy, pampean country extends, roughly speaking, half-way from the Atlantic Ocean and the Plata and Parana rivers to the Andes, and passes gradually into the sterile pampa -- a sandy, more or less barren district, producing a dry, harsh vegetation, principally thorny bushes and low tree's [74], of which the chanar is the most common; hence the name of Chanar-steppe used by some writers, and this formation extends southwards down into Patagonia."
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "What is the central idea of the passage?",
+     "choices": [
+      "The pampa is entirely barren.",
+      "The Andes are covered with thorn bushes.",
+      "The Plata river has no vegetation.",
+      "The grassy plain passes gradually into a dry thorny country."
+     ],
+     "answer": 3,
+     "explain": "The passage traces the change from grassy country to sterile pampa.\nالفقرة بتتابع التحول من أرض عشبية إلى بامبا جرداء.",
+     "n": 75,
+     "text": "The Sterile Pampa\nW. H. Hudson\n\nThe humid, grassy, pampean country extends, roughly speaking, half-way from the Atlantic Ocean and the Plata and Parana rivers to the Andes, and passes gradually into the sterile pampa -- a sandy, more or less barren district, producing a dry, harsh vegetation, principally thorny bushes and low tree's [74], of which the chanar is the most common; hence the name of Chanar-steppe used by some writers, and this formation extends southwards down into Patagonia."
+    },
+    {
+     "skill": "Expression of Ideas",
+     "stem": "Which option best introduces the paragraph?",
+     "choices": [
+      "NO CHANGE",
+      "Rain is important for plants.",
+      "The Death Valley expedition was in 1891.",
+      "The land sets its seasons by the rain."
+     ],
+     "answer": 3,
+     "explain": "The opening should state the rule the paragraph then illustrates, which the flat statement does not.\nالبداية لازم تعلن القاعدة اللي الفقرة بتوضحها، والجملة العامة مش بتعمل ده.",
+     "n": 76,
+     "text": "The Desert Flora\nMary Austin\n\nThe desert is interesting. [76] The desert floras shame us with their cheerful adaptations to the seasonal limitations. Their whole duty is to flower and fruit, and they do it hardly, or with tropical luxuriance, as the rain admits.\n\nIt is recorded in the report of the Death Valley expedition that after a year of abundant rains, on the Colorado desert was found a specimen of Amaranthus ten feet high. A year later the same species in the same place matured in the drought at four inches. Very fertile is the desert plants [77] in expedients to prevent evaporation, turning their foliage edge-wise toward the sun, growing silky hairs, exuding viscid gum. The wind, which has a long sweep, harries and helps them."
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "Very fertile was the desert plants",
+      "Very fertile the desert plants are being",
+      "Very fertile are the desert plants"
+     ],
+     "answer": 3,
+     "explain": "The subject is plants, plural, so the verb is are.\nالفاعل plants جمع فالفعل are.",
+     "n": 77,
+     "text": "The Desert Flora\nMary Austin\n\nThe desert is interesting. [76] The desert floras shame us with their cheerful adaptations to the seasonal limitations. Their whole duty is to flower and fruit, and they do it hardly, or with tropical luxuriance, as the rain admits.\n\nIt is recorded in the report of the Death Valley expedition that after a year of abundant rains, on the Colorado desert was found a specimen of Amaranthus ten feet high. A year later the same species in the same place matured in the drought at four inches. Very fertile is the desert plants [77] in expedients to prevent evaporation, turning their foliage edge-wise toward the sun, growing silky hairs, exuding viscid gum. The wind, which has a long sweep, harries and helps them."
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "How does the author most effectively develop the understanding of how desert plants survive?",
+     "choices": [
+      "By giving the temperature of the desert.",
+      "By naming the devices they use to prevent evaporation.",
+      "By describing the expedition's route.",
+      "By comparing the desert with the coast."
+     ],
+     "answer": 1,
+     "explain": "The passage lists the devices: edge-wise leaves, silky hairs, viscid gum.\nالفقرة بتعدّد الوسائل: أوراق مائلة وشعيرات وصمغ.",
+     "n": 78,
+     "text": "The Desert Flora\nMary Austin\n\nThe desert is interesting. [76] The desert floras shame us with their cheerful adaptations to the seasonal limitations. Their whole duty is to flower and fruit, and they do it hardly, or with tropical luxuriance, as the rain admits.\n\nIt is recorded in the report of the Death Valley expedition that after a year of abundant rains, on the Colorado desert was found a specimen of Amaranthus ten feet high. A year later the same species in the same place matured in the drought at four inches. Very fertile is the desert plants [77] in expedients to prevent evaporation, turning their foliage edge-wise toward the sun, growing silky hairs, exuding viscid gum. The wind, which has a long sweep, harries and helps them."
+    },
+    {
+     "skill": "Words in Context",
+     "stem": "Which word works best in this context?",
+     "choices": [
+      "NO CHANGE",
+      "a close procession of trams",
+      "a close procession of tram",
+      "a close procession of trams'"
+     ],
+     "answer": 1,
+     "explain": "The plural noun needs no apostrophe.\nالجمع مش محتاج أبوستروف.",
+     "n": 79,
+     "text": "The Arch\nMaud Pember Reeves\n\nThe railway arch roofs in a din which reduces the roar of trains continually passing overhead to a vibrating, muffled rumble. From either end of the arch comes a close procession of tram's [79], motor-buses, brewers' drays, coal-lorries, carts filled with unspeakable material for glue factory and tannery, motor-cars, coster-barrows, and people.\n\nIt is a stopping-place for tramcars and motor-buses; therefore little knots of agitated persons continually collect on both pathways, and dive between the vehicles and descending passengers in order to board the particular bus or tram they desire. At rhythmic intervals all traffic through the arch is suspended to allow a flood of trams, buses, drays, and vans to surge and rattle and bang across the opening of the archway which faces the river."
+    },
+    {
+     "skill": "Analysis in Social Studies",
+     "stem": "What is the tone of the passage?",
+     "choices": [
+      "Angry and accusing",
+      "Nostalgic and tender",
+      "Joking and playful",
+      "Observant and matter-of-fact"
+     ],
+     "answer": 3,
+     "explain": "The writer records what passes under the arch without judging it.\nالكاتبة بتسجل اللي بيعدي تحت الكوبري من غير حكم.",
+     "n": 80,
+     "text": "The Arch\nMaud Pember Reeves\n\nThe railway arch roofs in a din which reduces the roar of trains continually passing overhead to a vibrating, muffled rumble. From either end of the arch comes a close procession of tram's [79], motor-buses, brewers' drays, coal-lorries, carts filled with unspeakable material for glue factory and tannery, motor-cars, coster-barrows, and people.\n\nIt is a stopping-place for tramcars and motor-buses; therefore little knots of agitated persons continually collect on both pathways, and dive between the vehicles and descending passengers in order to board the particular bus or tram they desire. At rhythmic intervals all traffic through the arch is suspended to allow a flood of trams, buses, drays, and vans to surge and rattle and bang across the opening of the archway which faces the river."
+    },
+    {
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "exact date to my birth",
+      "exact date at my birth",
+      "exact date of my birth"
+     ],
+     "answer": 3,
+     "explain": "The idiom is the date of an event.\nالتعبير الصحيح هو date of.",
+     "n": 81,
+     "text": "A Slave Among Slaves\nBooker T. Washington\n\nI was born a slave on a plantation in Franklin County, Virginia. I am not quite sure of the exact place or exact date for my birth [81], but at any rate I suspect I must have been born somewhere and at some time. As nearly as I have been able to learn, I was born near a cross-roads post-office called Hale's Ford, and the year was 1858 or 1859. I do not know the month or the day.\n\nThe earliest impressions I can now recall are of the plantation and the slave quarters -- the latter being the part of the plantation where the slaves had their cabins. My life had its beginning in the midst of the most miserable, desolate [82], and discouraging surroundings. This was so, however, not because my owners were especially cruel, for they were not, as compared with many others. I was born in a typical log cabin, about fourteen by sixteen feet square."
+    },
+    {
+     "skill": "Words in Context",
+     "stem": "Which word works best in this context?",
+     "choices": [
+      "NO CHANGE",
+      "empty",
+      "bleak",
+      "grim"
+     ],
+     "answer": 0,
+     "explain": "The author is describing a condition of life, and desolate keeps his measured tone.\nالمؤلف بيوصف حالة حياة، وكلمة desolate بتحافظ على نبرته الهادية.",
+     "n": 82,
+     "text": "A Slave Among Slaves\nBooker T. Washington\n\nI was born a slave on a plantation in Franklin County, Virginia. I am not quite sure of the exact place or exact date for my birth [81], but at any rate I suspect I must have been born somewhere and at some time. As nearly as I have been able to learn, I was born near a cross-roads post-office called Hale's Ford, and the year was 1858 or 1859. I do not know the month or the day.\n\nThe earliest impressions I can now recall are of the plantation and the slave quarters -- the latter being the part of the plantation where the slaves had their cabins. My life had its beginning in the midst of the most miserable, desolate [82], and discouraging surroundings. This was so, however, not because my owners were especially cruel, for they were not, as compared with many others. I was born in a typical log cabin, about fourteen by sixteen feet square."
+    },
+    {
+     "skill": "Analysis in Biography",
+     "stem": "Which statement best evaluates the author's reasoning about his owners?",
+     "choices": [
+      "He proves they were kind by giving examples of their care.",
+      "He refuses to say anything about them.",
+      "He argues that all owners were the same.",
+      "He supports the claim that they were not especially cruel by comparing them with others."
+     ],
+     "answer": 3,
+     "explain": "The comparison with many others is the evidence he offers.\nالمقارنة بغيره هو الدليل اللي قدمه.",
+     "n": 83,
+     "text": "A Slave Among Slaves\nBooker T. Washington\n\nI was born a slave on a plantation in Franklin County, Virginia. I am not quite sure of the exact place or exact date for my birth [81], but at any rate I suspect I must have been born somewhere and at some time. As nearly as I have been able to learn, I was born near a cross-roads post-office called Hale's Ford, and the year was 1858 or 1859. I do not know the month or the day.\n\nThe earliest impressions I can now recall are of the plantation and the slave quarters -- the latter being the part of the plantation where the slaves had their cabins. My life had its beginning in the midst of the most miserable, desolate [82], and discouraging surroundings. This was so, however, not because my owners were especially cruel, for they were not, as compared with many others. I was born in a typical log cabin, about fourteen by sixteen feet square."
+    },
+    {
+     "skill": "Words in Context",
+     "stem": "As used in the passage, felled most nearly means",
+     "choices": [
+      "measured",
+      "carried",
+      "planted",
+      "cut down"
+     ],
+     "answer": 3,
+     "explain": "A tree that is felled has been cut down, which is why it was sawn afterwards.\nالشجرة felled يعني اتقطعت، وعلشان كده اتنشرت بعدها.",
+     "n": 84,
+     "text": "The Great Elm\nGilbert White\n\nIn the court of Norton-farmhouse, a manor farm to the north-west of the village, stood within these twenty years a broad-leaved elm, which, though it had lost a considerable leading bough in the great storm in the year 1703, equal to a moderate tree, yet, when felled [84], contained eight loads of timber; and, being too bulky for a carriage, was sawn off at seven feet above the butt, where it measured near eight feet in the diameter.\n\nThis elm I mention to show to what a bulk planted elms may attain; as this tree must certainly have been such from its situation. In the centre of the village there is a large green, and around it the houses stand, most of them with their gable ends to the street."
+    },
+    {
+     "skill": "Analysis in Science",
+     "stem": "Which detail supports the idea that the elm was unusually large?",
+     "choices": [
+      "It lost a leading bough in the storm of 1703.",
+      "It stood in the court of a manor farm.",
+      "It was too bulky for a carriage.",
+      "It measured near eight feet in the diameter."
+     ],
+     "answer": 3,
+     "explain": "Eight feet across the trunk is the measurement that shows its size.\nثمانية أقدام قطر الجذع هي القياس اللي بيوضح حجمها.",
+     "n": 85,
+     "text": "The Great Elm\nGilbert White\n\nIn the court of Norton-farmhouse, a manor farm to the north-west of the village, stood within these twenty years a broad-leaved elm, which, though it had lost a considerable leading bough in the great storm in the year 1703, equal to a moderate tree, yet, when felled [84], contained eight loads of timber; and, being too bulky for a carriage, was sawn off at seven feet above the butt, where it measured near eight feet in the diameter.\n\nThis elm I mention to show to what a bulk planted elms may attain; as this tree must certainly have been such from its situation. In the centre of the village there is a large green, and around it the houses stand, most of them with their gable ends to the street."
+    }
+   ]
+  }
+ ]
+}

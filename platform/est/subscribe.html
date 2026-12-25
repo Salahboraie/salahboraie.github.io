@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subscribe — EST · Mr Salah Boraie</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b>Mr Salah Boraie</b><span>EST — full exams</span></a>
+    <nav>
+      <a href="index.html">Exams</a>
+      <a class="on" href="subscribe.html">Subscribe</a>
+      <a href="account.html">My results</a>
+      <a href="../sat/index.html">SAT</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap section">
+  <h2 style="margin-bottom:4px">Platform subscription</h2>
+  <p class="sub" id="subLine">The free exams need no account. A subscription opens every exam available now on the device you activate.</p>
+
+  <div class="note ok hide" id="accessNote"></div>
+
+  <div class="grid two" id="plans" style="margin-top:18px"></div>
+
+  <div class="card" style="margin-top:22px">
+    <h2 style="margin-top:0;font-size:18px">How to pay from Egypt (InstaPay)</h2>
+    <div class="pay" style="margin:14px 0">
+      <div><div class="lbl">InstaPay number</div><div class="num" id="ipaNum">01142784253</div></div>
+      <div style="margin-inline-start:auto;text-align:end"><div class="lbl">Account name</div><div style="font-weight:800" id="ipaName">Salah Boraie</div></div>
+    </div>
+    <ol class="steps">
+      <li>Send the price of your plan to the InstaPay number above.</li>
+      <li>Take a screenshot of the transfer.</li>
+      <li>Send the screenshot to Mr Salah on WhatsApp with your name and your plan.</li>
+      <li>He checks the transfer and sends you an <b>activation code</b> on WhatsApp.</li>
+      <li>Enter the code under “Activate your code” below — the exams open straight away.</li>
+    </ol>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+      <a class="btn gold" id="waPay" target="_blank" rel="noopener">Send the transfer screenshot on WhatsApp</a>
+      <span class="small muted" style="align-self:center">Same number on WhatsApp: 01142784253</span>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:18px">
+    <h2 style="margin-top:0;font-size:18px">Activate your code</h2>
+    <p class="sub">The code you receive on WhatsApp after Mr Salah confirms your transfer.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+      <div style="flex:1;min-width:240px">
+        <label for="code">Activation code</label>
+        <input id="code" class="code-input" type="text" placeholder="EST-XXXX-XXXX" autocomplete="off">
+      </div>
+      <button class="btn" id="activateBtn">Activate</button>
+    </div>
+    <div id="actMsg" class="note hide" style="margin-top:12px"></div>
+  </div>
+
+  <div class="card" style="margin-top:18px">
+    <h2 style="margin-top:0;font-size:18px">Outside Egypt — by card</h2>
+    <p class="sub">If you are outside Egypt, pay by card in USD. Message Mr Salah on WhatsApp and he will send you a payment link; after you pay, you receive an activation code.</p>
+    <a class="btn ghost" id="waCard" target="_blank" rel="noopener">Request a card payment link</a>
+  </div>
+
+  <p class="small muted" style="margin-top:18px">The subscription is tied to the device you activate it on. If you change phones or clear your browser data, message Mr Salah and he will re-activate you with the same code.</p>
+</main>
+
+<footer class="site"><div class="wrap">
+  <span>Mr Salah Boraie — EST</span>
+  <span><a href="index.html">Exams</a> · <a href="account.html">My results</a></span>
+</div></footer>
+
+<script>window.SITE = { key: 'est', label: 'EST', root: '../' };</script>
+<script src="../shared/app.js"></script>
+<script>
+(async () => {
+  const [plans, cat] = await Promise.all([
+    (await fetch('../data/plans.json', { cache: 'no-store' })).json(),
+    (await fetch('../data/exams-' + SB.site.key + '.json', { cache: 'no-store' })).json()
+  ]);
+  const liveExams = (cat.exams || []).filter(e => e.status === 'live' && !e.hidden);
+  const liveCount = liveExams.length;
+  const freeCount = liveExams.filter(e => e.free && !e.paidOnly).length;
+  const fill = (t) => String(t).replace(/\{live\}/g, liveCount).replace(/\{label\}/g, SB.site.label || '');
+  const subLine = document.getElementById('subLine');
+  if (subLine) subLine.textContent = (freeCount ? `The first ${freeCount} exam${freeCount > 1 ? 's are' : ' is'} free. ` : '') + `A subscription opens all ${liveCount} exams available now, on the device you activate.`;
+  const box = document.getElementById('plans');
+  document.getElementById('ipaNum').textContent = plans.instapay.number;
+  document.getElementById('ipaName').textContent = plans.instapay.name;
+
+  const p = SB.profile();
+  const planWord = (id) => (plans.plans.find(x => x.id === id) || {}).name || id;
+  const waText = (planId) => `Hello Mr Salah,\nI would like to subscribe to the EST platform.\nName: ${p.name || '...'}\nPlan: ${planWord(planId)}\nI am sending the InstaPay transfer screenshot.`;
+  document.getElementById('waPay').href = SB.whatsapp(waText('Monthly'));
+  document.getElementById('waCard').href = SB.whatsapp('Hello Mr Salah,\nI would like to subscribe to the EST platform by card from outside Egypt.\nName: ' + (p.name || '...'));
+
+  box.innerHTML = plans.plans.map(pl => `
+    <div class="card" data-plan="${pl.id}">
+      ${pl.badge ? `<span class="pill free">${pl.badge}</span>` : ''}
+      <h3 style="margin:10px 0 2px;font-size:18px">${pl.name}</h3>
+      <div style="font-size:30px;font-weight:800;line-height:1.1">${pl.priceEGP} <span style="font-size:14px;font-weight:700;color:#5b6675">EGP / ${pl.period}</span></div>
+      <div class="small muted" style="margin-bottom:10px">or $${pl.priceUSD} if you are outside Egypt</div>
+      <ul style="margin:0 0 14px;padding-inline-start:18px;font-size:14px">${pl.points.map(x => `<li>${fill(x)}</li>`).join('')}</ul>
+      <a class="btn gold sm plan-btn" data-plan="${pl.id}" href="${SB.whatsapp(waText(pl.id))}" target="_blank" rel="noopener">Subscribe — send the transfer</a>
+    </div>`).join('');
+
+  box.querySelectorAll('.plan-btn').forEach(b => {
+    b.addEventListener('click', () => {
+      const pl = plans.plans.find(x => x.id === b.dataset.plan);
+      b.href = SB.whatsapp(`Hello Mr Salah,\nI would like to subscribe to the EST platform.\nName: ${p.name || '...'}\nPlan: ${pl.name} — ${pl.priceEGP} EGP\nI am sending the InstaPay transfer screenshot.`);
+    });
+  });
+
+  if (plans.launch && plans.launch.enabled) {
+    const n = document.createElement('div');
+    n.className = 'note warn';
+    n.style.margin = '0 0 6px';
+    n.textContent = plans.launch.text;
+    document.getElementById('plans').before(n);
+  }
+
+  const acc = SB.access();
+  if (acc.active) {
+    const an = document.getElementById('accessNote');
+    an.classList.remove('hide');
+    an.textContent = 'Your subscription is open on this device' + (acc.until ? ' until ' + SB.fmtDate(acc.until) : '') + '.';
+  }
+
+  document.getElementById('activateBtn').onclick = async () => {
+    const btn = document.getElementById('activateBtn');
+    const msg = document.getElementById('actMsg');
+    btn.disabled = true; btn.textContent = 'Checking...';
+    const r = await SB.activate(document.getElementById('code').value);
+    btn.disabled = false; btn.textContent = 'Activate';
+    msg.classList.remove('hide');
+    msg.className = 'note ' + (r.ok ? 'ok' : 'warn');
+    msg.innerHTML = r.ok
+      ? `Done — your subscription is open${r.access.until ? ' until ' + SB.fmtDate(r.access.until) : ''}. <a href="index.html">Go to the exams</a>`
+      : r.error;
+  };
+})();
+</script>
+</body>
+</html>

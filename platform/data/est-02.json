@@ -1,0 +1,1270 @@
+{
+ "id": "est-02",
+ "title": "EST I · Practice Test 2",
+ "subtitle": "Practice Test 2 · 85 Multiple Choice Questions · 90 Minutes",
+ "totalMinutes": 90,
+ "scoring": {
+  "type": "est",
+  "min": 200,
+  "max": 800
+ },
+ "cover": {
+  "fields": [
+   "Date",
+   "Test Center",
+   "Room Number",
+   "Student's Name",
+   "National ID",
+   "EST ID"
+  ]
+ },
+ "instructions": [
+  "Place your answers on the answer sheet. Mark only one answer for each of the multiple-choice questions."
+ ],
+ "directions": "This test consists of three modules. Each module contains several reading passages followed by questions. After reading a passage, or part of a passage, choose the best answer to each question. There are three types of questions: In the first type, a part of the passage is underlined. The second type is based on a certain part of the passage. The third type is based on the entire passage. One of the answer choices for some questions is “NO CHANGE.” Choosing this answer means that you believe the best answer is to make no change in the passage.",
+ "modules": [
+  {
+   "number": 1,
+   "minutes": 35,
+   "passages": [
+    {
+     "id": "m1p1",
+     "title": "The World in Space",
+     "author": "H. G. Wells",
+     "text": "The World in Space\nH. G. Wells\n\nThe story of our world is a story that is still very imperfectly known. A couple of hundred years ago men possessed the history of little more than the last three thousand years. What happened before that time was a matter of legend and speculation. Over a large part of the civilized world it was believed and taught that the world had been created suddenly in 4004 B.C., though authorities differed as to if this had occurred [1] in the spring or autumn of that year. This fantastically precise misconception were based upon [2] a too literal interpretation of the Hebrew Bible, and upon rather arbitrary theological assumptions connected therewith.\n\nReligious teachers disagree. [3] It is universally recognized that the universe in which we live have to all appearances existed [4] for an enormous period of time and possibly for a period of time that is endless [5]. Therefore there may be deception in these appearances [6], as a room may be made to seem endless by putting mirrors facing each other at either ends [7]. But that the universe in which we live has existed only for six or seven thousand years may be regarded as an altogether exploded idea.\n\nThe earth, as everybody knows nowadays, is a spheroid, a sphere slightly compressed, orange fashion, with a diameter of nearly 8,000 miles. [8] Its spherical shape have been known [9] at least to a limited number of intelligent people for nearly 2,500 years, but before that time it was supposed to be flat, and various ideas which now seem fantastic were entertained about its relations to the sky and the stars and planets.\n\nWe know now that it rotates upon its axis every twenty-four hours, this is the cause [10] of the alternations of day and night, and that it circles about the sun in a slightly distorted and slowly variable oval path in a year. Its distance from the sun varies between ninety-one and a half millions at its nearest and ninety-four and a half million miles. About the earth circles a smaller sphere, the moon, at an average distance of 239,000 miles. Earth and moon is not the only bodies [11] to travel round the sun. There are also the planets, Mercury and Venus, at distances of thirty-six and sixty-seven millions of miles."
+    },
+    {
+     "id": "m1p2",
+     "title": "Of Our Spiritual Strivings",
+     "author": "W. E. B. Du Bois",
+     "text": "Of Our Spiritual Strivings\nW. E. B. Du Bois\n\nBetween me and the other world there are ever an unasked question [12]: unasked by some through feelings of delicacy, by others [13] through the difficulty of rightly framing it. All, nevertheless, flutter round it. [14] They approach me in a half-hesitant sort of way [15], eyes me curiously or compassionately [16], and then, instead of saying directly, How does it feel to be a problem? they say, I know an excellent colored man in my town; or, I fought at Mechanicsville; or, Do not these Southern outrages make your blood boil? At these I smile, or am interested, or reducing the boiling to a simmer [17] [18], as the occasion may require. To the real question, How does it feel to be a problem? I answer seldom a word.\n\nAnd yet, being a problem is a strange experience, peculiar even for one whom has never been [19] anything else, save perhaps in babyhood and in Europe. It is in the early days of rollicking boyhood that the revelation first bursts upon one, all in a day, as it were. I remember well when the shadow swept across me. I was a little thing, away up in the hills of New England, where the dark Housatonic wind between [20] Hoosac and Taghkanic to the sea. In a wee wooden schoolhouse, something put it into the boys and girls heads [21] to buy gorgeous visiting-cards, ten cents a package, and exchange. The exchange was merry, till one girl, a tall newcomer, refused my card, refused it peremptorily, with a glance.\n\nThen it dawned upon me with a certain suddenness that I was different from the others; or like, mayhap, in heart and life and longing, but shut out from their world by a vast veil. I had thereafter no desire to tear down that veil, to creep through; I held all beyond it in common contempt, and lived above it in a region of blue sky and great wandering shadows. That sky was bluest when I could beat my mates at examination-time, or beat them at a foot-race. Alas, with the years all this fine contempt began to fade [22]; for the words I longed for, and all their dazzling opportunities, was theirs, not mine [23]."
+    },
+    {
+     "id": "m1p3",
+     "title": "The Voyage of the Beagle",
+     "author": "Charles Darwin",
+     "text": "The Voyage of the Beagle\nCharles Darwin\n\nAfter having being twice driven back [24] by heavy southwestern gales, Her Majesties ship Beagle [25], a ten-gun brig, under the command of Captain Fitz Roy, R. N., sailed from Devonport on the 27th of December, 1831. The object of the expedition was to complete the survey of Patagonia and Tierra del Fuego, to survey the shores of Chile, Peru, and of some islands in the Pacific, and to carrying a chain of chronometrical [26] measurements round the World. On the 6th of January we reached Teneriffe, but was prevented landing [27], by fears of our bringing the cholera: the next morning we saw the sun rise behind the rugged outline of the Grand Canary island, and suddenly illuminate the Peak of Teneriffe, whilst the lower parts were veiled in fleecy clouds. This was the first of many delightful days never to be forgotten. [28]\n\nOn the 16th of January, 1832, we anchored at Porto Praya, in St. Jago, the chief island of the Cape de Verd archipelago. The neighbourhood of Porto Praya, viewed from the sea, wears a desolate aspect [29]. The volcanic fires of a past age, and the scorching heat of a tropical sun, has in most places rendered the soil [30] unfit for vegetation. The country rises in successive steps of table-land, interspersed with some truncate conical hills, and the horizon are bounded [31] by an irregular chain of more lofty mountains.\n\nThe scene, as beheld through the hazy atmosphere of this climate, is one of great interest; if, indeed, a person, fresh from sea, and who has just walked, for the first time, in a grove of cocoa-nut trees, can be a judge of anything but his own happiness. The island would generally be considered as very uninteresting [32], but to anyone accustomed only to an English landscape, the novel aspect of an utterly sterile land possesses a grandeur which more vegetation might spoil. A single green leaf can scarce be discovered [33] over wide tracts of the lava plains; yet flocks of goats, together with a few cows, contrive to exist [34]. It rains very seldom, but during a short portion of the year heavy torrents fall, and immediately afterwards a light vegetation spring out [35] of every crevice."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "differed as to whether this had occurred",
+      "differed as to whether this had occurred or not it had",
+      "differed as to that this had occurred"
+     ],
+     "answer": 1,
+     "explain": "After a preposition of doubt the clause is introduced by whether, not if.\nبعد حرف الجر في حالة الشك بنستخدم whether مش if.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 2,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "misconception were being based upon",
+      "misconception was based upon",
+      "misconception have been based upon"
+     ],
+     "answer": 2,
+     "explain": "The subject misconception is singular, so the verb is was.\nالفاعل مفرد فالفعل was.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 3,
+     "skill": "Expression of Ideas",
+     "stem": "Which of the following best introduces the paragraph?",
+     "choices": [
+      "NO CHANGE",
+      "The universe is very large.",
+      "Such ideas have long since been abandoned by religious teachers.",
+      "Nobody knows how old the earth is."
+     ],
+     "answer": 2,
+     "explain": "The opening should state what has happened to the ideas just described, which the flat statement does not.\nالبداية لازم تقول إيه اللي حصل للأفكار اللي اتوصفت، والجملة العامة مش بتعمل ده.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 4,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "the universe in which we live having to all appearances existed",
+      "the universe in which we live has to all appearances existed",
+      "the universe in which we live are to all appearances existed"
+     ],
+     "answer": 2,
+     "explain": "The subject universe is singular, so the verb is has.\nالفاعل universe مفرد فالفعل has.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 5,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice is the most concise?",
+     "choices": [
+      "NO CHANGE",
+      "possibly for a period of time which is endless",
+      "possibly for endless time",
+      "possibly for time that has no end to it"
+     ],
+     "answer": 2,
+     "explain": "Possibly for endless time says the same thing in three words instead of nine.\npossibly for endless time بتقول نفس المعنى بكلمات أقل.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 6,
+     "skill": "Expression of Ideas",
+     "stem": "Which of the following is the most logical transition?",
+     "choices": [
+      "NO CHANGE",
+      "As a result",
+      "For example",
+      "Of course"
+     ],
+     "answer": 3,
+     "explain": "The sentence concedes a possibility rather than drawing a conclusion, so Of course fits.\nالجملة بتسلم باحتمال مش بتستنتج، فـ Of course هي المناسبة.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 7,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "facing each other at neither ends",
+      "facing each other at either end",
+      "facing each other at both end"
+     ],
+     "answer": 2,
+     "explain": "Either takes a singular noun: either end.\nكلمة either بتاخد اسم مفرد: either end.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 8,
+     "skill": "Expression of Ideas",
+     "stem": "Which of the following best supports the claim in the sentence?",
+     "choices": [
+      "It circles about the sun in an oval path.",
+      "The moon circles the earth at 239,000 miles.",
+      "Mercury and Venus are thirty-six and sixty-seven millions of miles away.",
+      "It rotates upon its axis every twenty-four hours."
+     ],
+     "answer": 3,
+     "explain": "The sentence describes the shape and size of the earth itself, and its rotation is the next fact about the earth.\nالجملة بتوصف شكل الأرض وحجمها، ودورانها هو التفصيلة اللي بعدها عن الأرض نفسها.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 9,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "Its spherical shape has been known",
+      "Its spherical shape have been knowing",
+      "Its spherical shapes has been known"
+     ],
+     "answer": 1,
+     "explain": "The subject shape is singular, so the verb is has.\nالفاعل shape مفرد فالفعل has.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 10,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "every twenty-four hours; and that this is the cause",
+      "every twenty-four hours, that this is the cause",
+      "every twenty-four hours, and that this is the cause"
+     ],
+     "answer": 3,
+     "explain": "The series of that-clauses needs its conjunction: and that this is.\nسلسلة الجمل لازم يكون فيها الرابط and that.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 11,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "Earth and moon is not the only body",
+      "Earth and moon are not the only bodies",
+      "Earth and moon are not the only body's"
+     ],
+     "answer": 2,
+     "explain": "A compound subject joined by and takes a plural verb: are.\nالفاعل المركب بـ and بياخد فعل جمع: are.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 12,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "there were ever an unasked question",
+      "there is ever an unasked question",
+      "there have ever an unasked question"
+     ],
+     "answer": 2,
+     "explain": "The subject question is singular, so the verb is is.\nالفاعل مفرد فالفعل is.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 13,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "through feelings of delicacy and by others",
+      "through feelings of delicacy; by others",
+      "through feelings of delicacy, and by others,"
+     ],
+     "answer": 2,
+     "explain": "Two parallel phrases set against each other need a semicolon, not a comma.\nعبارتان متوازيتان محتاجين فاصلة منقوطة مش فاصلة عادية.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 14,
+     "skill": "Expression of Ideas",
+     "stem": "The author is considering deleting the underlined sentence. Should it be kept or deleted?",
+     "choices": [
+      "Kept, because it states how many people ask the question.",
+      "Deleted, because the next sentence gives the same information.",
+      "Deleted, because the paragraph is about childhood.",
+      "Kept, because it links the examples that follow to the unasked question."
+     ],
+     "answer": 3,
+     "explain": "The sentence connects the evasions that follow back to the question itself.\nالجملة بتربط الأمثلة اللي بعدها بالسؤال نفسه.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 15,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice is the most concise?",
+     "choices": [
+      "NO CHANGE",
+      "They approach me in a way that is half hesitant",
+      "They approach me hesitantly",
+      "They approach me in a half-hesitant sort of a way"
+     ],
+     "answer": 2,
+     "explain": "The adverb hesitantly replaces four words with one.\nكلمة hesitantly بتغني عن أربع كلمات.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 16,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "eyeing me curiously or compassionately",
+      "eye me curiously or compassionately",
+      "having eyed me curiously or compassionately"
+     ],
+     "answer": 2,
+     "explain": "The verb shares the subject they with approach, so both stay plural: approach, eye.\nالفعل بيشارك الفاعل they مع approach، فالاتنين جمع.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 17,
+     "skill": "Expression of Ideas",
+     "stem": "Which word best fits the style and tone of the passage?",
+     "choices": [
+      "NO CHANGE",
+      "calm things down",
+      "cool it",
+      "let it go"
+     ],
+     "answer": 0,
+     "explain": "The passage keeps an ironic, formal register, which the metaphor of boiling and simmering matches.\nالفقرة نبرتها رسمية وساخرة، والاستعارة دي بتناسبها.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 18,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "or reduced the boiling to a simmer",
+      "or reduce the boiling to a simmer",
+      "or reduction of the boiling to a simmer"
+     ],
+     "answer": 2,
+     "explain": "The three verbs after I must match: smile, am interested, reduce.\nالأفعال الثلاثة بعد I لازم تتطابق: smile و am interested و reduce.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 19,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "peculiar even for one which has never been",
+      "peculiar even for one whose has never been",
+      "peculiar even for one who has never been"
+     ],
+     "answer": 3,
+     "explain": "The pronoun is the subject of has, so it is who.\nالضمير فاعل للفعل has، فالمطلوب who.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 20,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "where the dark Housatonic winding between",
+      "where the dark Housatonic have wound between",
+      "where the dark Housatonic winds between"
+     ],
+     "answer": 3,
+     "explain": "The river Housatonic is singular, so the verb is winds.\nالنهر مفرد فالفعل winds.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 21,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "into the boys' and girls heads",
+      "into the boys and girls' head's",
+      "into the boys' and girls' heads"
+     ],
+     "answer": 3,
+     "explain": "Both nouns are plural possessives, so each takes an apostrophe.\nالاسمان جمع وملكية، فكل واحد بياخد أبوستروف.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 22,
+     "skill": "Expression of Ideas",
+     "stem": "Which of the following best concludes the paragraph?",
+     "choices": [
+      "NO CHANGE",
+      "Alas, with the years all this fine contempt began to fade; for the words I longed for, and all their dazzling opportunities, were theirs, not mine.",
+      "The author went on to study law.",
+      "Contempt is a dangerous feeling in a young man."
+     ],
+     "answer": 0,
+     "explain": "The sentence completes the movement from defiance to resignation that the paragraph traces.\nالجملة بتكمل الانتقال من التحدي للاستسلام اللي الفقرة بتتابعه.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 23,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "were theirs, not mine",
+      "were their's, not mine",
+      "was theirs', not mine"
+     ],
+     "answer": 1,
+     "explain": "The subject the words ... opportunities is plural, so the verb is were.\nالفاعل جمع فالفعل were.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 24,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "After have been twice driven back",
+      "After having been twice driven back",
+      "After having been twice drove back"
+     ],
+     "answer": 2,
+     "explain": "The passive perfect participle is having been driven.\nصيغة المبني للمجهول هي having been driven.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 25,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "Her Majestys' ship Beagle",
+      "Her Majesty's ship Beagle",
+      "Her Majesty ship Beagle"
+     ],
+     "answer": 2,
+     "explain": "The possessive of Majesty is Majesty's.\nالملكية من Majesty بتتكتب Majesty's.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 26,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "and to carry a chain of chronometrical",
+      "and to carried a chain of chronometrical",
+      "and carrying a chain of chronometrical"
+     ],
+     "answer": 1,
+     "explain": "The three purposes are parallel infinitives: to complete, to survey, to carry.\nالأغراض الثلاثة بصيغة المصدر المتوازية: to complete و to survey و to carry.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 27,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "but was prevented to land",
+      "but were preventing landing",
+      "but were prevented landing"
+     ],
+     "answer": 3,
+     "explain": "The subject we is plural, so the verb is were.\nالفاعل we جمع فالفعل were.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 28,
+     "skill": "Expression of Ideas",
+     "stem": "The author is considering deleting the underlined sentence. Should it be kept or deleted?",
+     "choices": [
+      "Kept, because it gives the date of the landing.",
+      "Kept, because it sets the tone of the voyage that the rest of the passage describes.",
+      "Deleted, because it repeats the previous sentence.",
+      "Deleted, because the passage is about the island's soil."
+     ],
+     "answer": 1,
+     "explain": "The sentence introduces the delight of the voyage, which the description of Porto Praya then qualifies.\nالجملة بتقدم بهجة الرحلة، ووصف بورتو برايا بعدها بيوازنها.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 29,
+     "skill": "Expression of Ideas",
+     "stem": "Which word best fits the style and tone of the passage?",
+     "choices": [
+      "NO CHANGE",
+      "empty",
+      "bleak",
+      "miserable"
+     ],
+     "answer": 0,
+     "explain": "The naturalist writes in a measured scientific register, and desolate keeps that register.\nالكاتب علمي وهادئ، وكلمة desolate بتحافظ على المستوى ده.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 30,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "have in most places rendering the soil",
+      "has in most places render the soil",
+      "have in most places rendered the soil"
+     ],
+     "answer": 3,
+     "explain": "The compound subject fires and heat takes a plural verb: have.\nالفاعل المركب بياخد فعل جمع: have.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 31,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "and the horizon is bounded",
+      "and the horizon were bounded",
+      "and the horizon been bounded"
+     ],
+     "answer": 1,
+     "explain": "The horizon is singular, so the verb is is.\nكلمة horizon مفردة فالفعل is.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 32,
+     "skill": "Expression of Ideas",
+     "stem": "To make the paragraph most logical, sentence 2 should be placed",
+     "choices": [
+      "before sentence 1",
+      "where it is now",
+      "after sentence 3",
+      "at the end of the passage"
+     ],
+     "answer": 1,
+     "explain": "The sentence answers the interest claimed in the first sentence, so it belongs where it stands.\nالجملة بترد على فكرة الاهتمام اللي في الجملة الأولى، فمكانها الحالي صح.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 33,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "can scarcely be discovered",
+      "can scarce be discovering",
+      "can scarcely been discovered"
+     ],
+     "answer": 1,
+     "explain": "The adverb is scarcely; scarce is an adjective.\nالظرف هو scarcely، أما scarce فصفة.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 34,
+     "skill": "Expression of Ideas",
+     "stem": "Which word best fits the style and tone of the passage?",
+     "choices": [
+      "NO CHANGE",
+      "manage to live",
+      "get by",
+      "survive somehow"
+     ],
+     "answer": 0,
+     "explain": "Contrive carries the sense of difficulty without the casual tone of the alternatives.\nكلمة contrive بتنقل معنى الصعوبة من غير النبرة العامية.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 35,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "a light vegetation springing out",
+      "a light vegetation springs out",
+      "a light vegetation have sprung out"
+     ],
+     "answer": 2,
+     "explain": "The subject vegetation is singular, so the verb is springs.\nالفاعل vegetation مفرد فالفعل springs.",
+     "passage": "m1p3"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "minutes": 30,
+   "passages": [
+    {
+     "id": "m2p1",
+     "title": "Narrative of the Life of Frederick Douglass",
+     "author": "Frederick Douglass",
+     "text": "Narrative of the Life of Frederick Douglass\nFrederick Douglass\n\nI was born in Tuckahoe, near Hillsborough, and about twelve miles from Easton, in Talbot county, Maryland. I have no accurate knowledge of my age, never having seen any authentic record containing it. By far the larger part of the slaves know as little of their ages as horses know of theirs, and it is the wish of most masters within my knowledge to keep their slaves thus ignorant. I do not remember to have ever met a slave who could tell of his birthday. They seldom come nearer to it than planting-time, harvest-time, cherry-time, spring-time, or fall-time. A want of information concerning my own was a source of unhappiness to me even during childhood. The white children could tell their ages. I could not tell why I ought to be deprived of the same privilege.\n\nI was not allowed to make any inquiries of my master concerning it. He deemed all such inquiries on the part of a slave improper and impertinent [36], and evidence of a restless spirit. The nearest estimate I can give makes me now between twenty-seven and twenty-eight years of age. I come to this, from hearing my master say, some time during 1835, I was about seventeen years old.\n\nMy mother was named Harriet Bailey. She was the daughter of Isaac and Betsey Bailey, both colored, and quite dark. My mother was of a darker complexion than either my grandmother or grandfather. My father was a white man. He was admitted to be such by all I ever heard speak of my parentage. The opinion was also whispered that my master was my father; but of the correctness of this opinion, I know nothing; the means of knowing was withheld from me.\n\nMy mother and I were separated when I was but an infant, before I knew her as my mother. It is a common custom, in the part of Maryland from which I ran away, to part children from their mothers at a very early age. Frequently, before the child has reached its twelfth month, its mother is taken from it, and hired out on some farm a considerable distance off, and the child is placed under the care of an old woman, too old for field labor."
+    },
+    {
+     "id": "m2p2",
+     "title": "Walden",
+     "author": "Henry David Thoreau",
+     "text": "Walden\nHenry David Thoreau\n\nWhen I wrote the following pages, or rather the bulk of them, I lived alone, in the woods, a mile from any neighbor, in a house which I had built myself, on the shore of Walden Pond, in Concord, Massachusetts, and earned my living by the labor of my hands only. I lived there two years and two months. At present I am a sojourner [49] in civilized life again.\n\nI should not obtrude my affairs so much on the notice of my readers if very particular inquiries had not been made by my townsmen concerning my mode of life, which some would call impertinent, though they do not appear to me at all impertinent, but, considering the circumstances, very natural and pertinent. Some have asked what I got to eat; if I did not feel lonesome; if I was not afraid; and the like. Others have been curious to learn what portion of my income I devoted to charitable purposes; and some, who have large families, how many poor children I maintained. I will therefore ask those of my readers who feel no particular interest in me to pardon me if I undertake to answer some of these questions in this book.\n\nIn most books, the I, or first person, is omitted; in this it will be retained; that, in respect to egotism, is the main difference. We commonly do not remember that it is, after all, always the first person that is speaking. I should not talk so much about myself if there were anybody else whom I knew as well. Unfortunately, I am confined to this theme by the narrowness of my experience. Moreover, I, on my side, require of every writer, first or last, a simple and sincere account of his own life, and not merely what he has heard of other men's lives; some such account as he would send to his kindred from a distant land.\n\nFigure: Thoreau at Walden Pond\nTime lived there: 2 years 2 months\nDistance from the nearest neighbour: 1 mile"
+    }
+   ],
+   "questions": [
+    {
+     "n": 36,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, impertinent most nearly means",
+     "choices": [
+      "unimportant",
+      "curious",
+      "rude or out of place",
+      "illegal"
+     ],
+     "answer": 2,
+     "explain": "The master treats such questions as improper coming from a slave, which is the sense of impertinent.\nالسيد بيعتبر الأسئلة دي وقحة أو في غير مكانها، وده معنى impertinent.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 37,
+     "skill": "Analysis in Biography",
+     "stem": "What is the central idea of the first two paragraphs?",
+     "choices": [
+      "The author was born in Maryland.",
+      "Slaves were kept from knowing the most ordinary facts about their own lives.",
+      "The author's master was a kind man.",
+      "Records were kept only by white families."
+     ],
+     "answer": 1,
+     "explain": "The paragraphs return again and again to the missing record of his age and to who withheld it.\nالفقرة بتلف حول غياب سجل عمره ومين اللي منعه.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 38,
+     "skill": "Analysis in Biography",
+     "stem": "What is the primary aim of the passage?",
+     "choices": [
+      "To describe the state of Maryland.",
+      "To complain about the author's master.",
+      "To explain how birthdays were celebrated.",
+      "To show what slavery took from a child by withholding ordinary knowledge."
+     ],
+     "answer": 3,
+     "explain": "Every detail about ages and records serves the larger point about what was taken.\nكل التفاصيل عن الأعمار والسجلات بتخدم الفكرة الأكبر.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 39,
+     "skill": "Analysis in Biography",
+     "stem": "Which detail supports the idea that slaves were kept ignorant on purpose?",
+     "choices": [
+      "The author was born near Hillsborough.",
+      "It is the wish of most masters to keep their slaves thus ignorant.",
+      "His mother was named Harriet Bailey.",
+      "His master said he was about seventeen in 1835."
+     ],
+     "answer": 1,
+     "explain": "The stated wish of the masters is the evidence of intention.\nالجملة اللي بتقول إن دي رغبة الأسياد هي الدليل على القصد.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 40,
+     "skill": "Analysis in Biography",
+     "stem": "Which detail from the passage directly supports the claim that families were broken up?",
+     "choices": [
+      "The author's mother was of a darker complexion.",
+      "Children were parted from their mothers before the twelfth month.",
+      "The master was the overseer of the overseers.",
+      "The white children could tell their ages."
+     ],
+     "answer": 1,
+     "explain": "The separation of infants from mothers is the detail that shows the breaking up of families.\nفصل الأطفال عن أمهاتهم هو التفصيلة اللي بتوضح تمزيق الأسر.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 41,
+     "skill": "Analysis in Biography",
+     "stem": "What can be inferred about the author's father?",
+     "choices": [
+      "He was a slave on the same plantation.",
+      "He raised the author.",
+      "He was known to be white, but his identity was not confirmed to the author.",
+      "He was the author's master beyond doubt."
+     ],
+     "answer": 2,
+     "explain": "The passage says it was admitted he was white and that the rest was only whispered.\nالفقرة بتقول إنه كان أبيض وإن الباقي كان مجرد همس.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 42,
+     "skill": "Analysis in Biography",
+     "stem": "What can be inferred about the author's knowledge of his own age?",
+     "choices": [
+      "He found it in a family record.",
+      "His mother told him.",
+      "He worked it out from something his master said years later.",
+      "He never learned it at all."
+     ],
+     "answer": 2,
+     "explain": "He says his nearest estimate comes from hearing his master say he was about seventeen in 1835.\nبيقول إن تقديره جاء من كلام سيده إنه كان حوالي ١٧ سنة في ١٨٣٥.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 43,
+     "skill": "Analysis in Biography",
+     "stem": "Why does the author mention what the white children could do?",
+     "choices": [
+      "To praise the white children.",
+      "To explain how birthdays were kept.",
+      "To show by contrast what was denied to him.",
+      "To prove that records existed."
+     ],
+     "answer": 2,
+     "explain": "The contrast with the white children makes the deprivation visible.\nالمقابلة مع الأطفال البيض بتوضح الحرمان.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 44,
+     "skill": "Analysis in Biography",
+     "stem": "Why does the author say the means of knowing was withheld from him?",
+     "choices": [
+      "To admit that nobody knew.",
+      "To blame his mother.",
+      "To explain why he left Maryland.",
+      "To show that the information existed but was kept from him."
+     ],
+     "answer": 3,
+     "explain": "Withheld means someone had the knowledge and refused it, which is the point he is making.\nكلمة withheld معناها إن المعلومة كانت موجودة واتمنعت عنه، وده مقصده.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 45,
+     "skill": "Analysis in Biography",
+     "stem": "Which statement best evaluates the author's reasoning about the purpose of separating children from mothers?",
+     "choices": [
+      "He proves the purpose beyond doubt.",
+      "He refuses to consider any purpose.",
+      "He says the purpose was to teach the children a trade.",
+      "He offers a possible purpose but admits he does not know it for certain."
+     ],
+     "answer": 3,
+     "explain": "He says he does not know, unless it be to blunt affection, which is a conjecture.\nبيقول إنه ما يعرفش، ويمكن يكون علشان يقتل المودة، وده تخمين.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 46,
+     "skill": "Analysis in Biography",
+     "stem": "How is the claim that the author had no accurate knowledge of his age supported by the evidence in the passage?",
+     "choices": [
+      "By his account of never having seen a record and of slaves who could not name a birthday.",
+      "By his description of the plantation.",
+      "By the names of his mother's parents.",
+      "By the date of his escape."
+     ],
+     "answer": 0,
+     "explain": "The absence of records and of known birthdays is the evidence offered.\nغياب السجلات وأعياد الميلاد هو الدليل المقدم.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 47,
+     "skill": "Analysis in Biography",
+     "stem": "What was the relationship between the author's age and the records kept of it?",
+     "choices": [
+      "The record was kept by his mother.",
+      "There was no record, so his age had to be estimated from what others said.",
+      "The record was kept but lost.",
+      "His age was recorded at birth."
+     ],
+     "answer": 1,
+     "explain": "The passage sets the missing record against the estimate he had to make.\nالفقرة بتقابل غياب السجل بالتقدير اللي اضطر يعمله.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 48,
+     "skill": "Analysis in Biography",
+     "stem": "Which statement best describes the relationship between the first and the third paragraph?",
+     "choices": [
+      "The third contradicts the first.",
+      "The second repeats the first.",
+      "The third describes the plantation buildings.",
+      "The first states what was missing; the third shows the family facts that were also uncertain."
+     ],
+     "answer": 3,
+     "explain": "The third paragraph returns to missing knowledge, this time about his parents.\nالفقرة الثالثة بترجع لفكرة المعرفة الناقصة، بس عن أبويه.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 49,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, sojourner most nearly means",
+     "choices": [
+      "traveller by trade",
+      "owner of a house",
+      "hermit",
+      "temporary resident"
+     ],
+     "answer": 3,
+     "explain": "He says he is a sojourner in civilized life again, meaning a temporary resident rather than a permanent one.\nبيقول إنه sojourner في الحياة المتحضرة، يعني مقيم مؤقت مش دائم.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 50,
+     "skill": "Analysis in Social Studies",
+     "stem": "What is the central idea of the passage?",
+     "choices": [
+      "The author explains why he will write about himself and his own life.",
+      "The author describes the plants around Walden Pond.",
+      "The author argues that his neighbours were rude.",
+      "The author explains how he built his house."
+     ],
+     "answer": 0,
+     "explain": "The passage is an explanation of the book's method: a first-person account of his own life.\nالفقرة بتشرح منهج الكتاب: سرد بضمير المتكلم عن حياته.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 51,
+     "skill": "Analysis in Social Studies",
+     "stem": "What is the author's primary purpose in this passage?",
+     "choices": [
+      "To answer his townsmen's questions and justify writing in the first person.",
+      "To describe the shore of the pond.",
+      "To list the food he ate.",
+      "To criticise other writers of his time."
+     ],
+     "answer": 0,
+     "explain": "He answers the questions put to him and explains why the I will be kept.\nبيرد على أسئلة أهل بلده ويوضح ليه هيستخدم ضمير المتكلم.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 52,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which detail supports the idea that the author lived simply?",
+     "choices": [
+      "He lived a mile from any neighbor.",
+      "He earned his living by the labor of his hands only.",
+      "He built the house himself.",
+      "He stayed two years and two months."
+     ],
+     "answer": 1,
+     "explain": "Earning his living by manual labour is the detail that shows simplicity of life.\nالعيش من عمل اليدين هو التفصيلة اللي بتوضح بساطة العيش.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 53,
+     "skill": "Analysis in Social Studies",
+     "stem": "What can be inferred about the author's neighbours?",
+     "choices": [
+      "They wanted him to leave the woods.",
+      "They were curious about how he lived and what it cost him.",
+      "They had read his earlier books.",
+      "They helped him build the house."
+     ],
+     "answer": 1,
+     "explain": "He lists the questions they asked about food, loneliness and money.\nذكر الأسئلة اللي سألوها عن الأكل والوحدة والمصاريف.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 54,
+     "skill": "Analysis in Social Studies",
+     "stem": "Why does the author mention the questions his townsmen asked?",
+     "choices": [
+      "To show that they disliked him.",
+      "To prove that he was poor.",
+      "To explain why he is writing about himself at all.",
+      "To describe the town of Concord."
+     ],
+     "answer": 2,
+     "explain": "The questions are his reason for obtruding his affairs on the reader.\nالأسئلة هي سببه إنه يحكي عن نفسه.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 55,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which statement best evaluates the author's reasoning about writing in the first person?",
+     "choices": [
+      "He admits it is a fault and promises to stop.",
+      "He says other writers do the same thing badly.",
+      "He justifies it by saying that every writer speaks as himself in the end.",
+      "He argues that readers prefer it to fiction."
+     ],
+     "answer": 2,
+     "explain": "He claims that it is always the first person speaking, which is his justification.\nبيقول إن اللي بيتكلم دايمًا هو الشخص الأول، وده تبريره.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 56,
+     "skill": "Analysis in Social Studies",
+     "stem": "What was the relationship between the author's life at the pond and the book he wrote?",
+     "choices": [
+      "The book was written before he went to the pond.",
+      "The book is an account of the life he lived there.",
+      "The book is about his neighbours' lives.",
+      "The book has nothing to do with the pond."
+     ],
+     "answer": 1,
+     "explain": "He says the pages were written while he lived there and answer questions about that life.\nبيقول إن الصفحات اتكتبت وهو عايش هناك وبتجاوب على أسئلة عن حياته.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 57,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which statement best describes the relationship between the author and his readers in the passage?",
+     "choices": [
+      "He demands that they accept every word.",
+      "He apologises for writing at all.",
+      "He assumes they already agree with him.",
+      "He asks them to take only the parts that apply to them."
+     ],
+     "answer": 3,
+     "explain": "He says readers will accept such portions as apply to them.\nبيقول إن القراء هياخدوا الأجزاء اللي تناسبهم.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 58,
+     "skill": "Analysis in Social Studies",
+     "stem": "What is the tone of the passage?",
+     "choices": [
+      "Angry and bitter",
+      "Frank and quietly self-assured",
+      "Playful and teasing",
+      "Apologetic and uncertain"
+     ],
+     "answer": 1,
+     "explain": "The author states his reasons plainly and without apology.\nالمؤلف بيقول أسبابه بوضوح ومن غير اعتذار.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 59,
+     "skill": "Analysis in Social Studies",
+     "stem": "The author's use of the phrase \"a sojourner in civilized life again\" primarily reflects",
+     "choices": [
+      "his plan to return to the woods at once.",
+      "his sense that civilized life is the temporary stop, not the woods.",
+      "his dislike of his readers.",
+      "his wish to move to another town."
+     ],
+     "answer": 1,
+     "explain": "Calling civilized life a sojourn reverses the usual view and shows where he feels at home.\nوصف الحياة المتحضرة بأنها إقامة مؤقتة بيقلب النظرة المعتادة.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 60,
+     "skill": "Analysis in Social Studies",
+     "stem": "How does the figure support the passage's explanation of the author's life at the pond?",
+     "choices": [
+      "It lists the cost of building the house.",
+      "It shows how many books he wrote there.",
+      "It compares Walden Pond with other ponds.",
+      "It gives the length of his stay and his distance from any neighbour."
+     ],
+     "answer": 3,
+     "explain": "The two facts in the figure are the ones the passage uses to describe his isolation and its duration.\nالرقمان في الشكل هما اللي بيوصفوا عزلته ومدتها.",
+     "passage": "m2p2"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "minutes": 25,
+   "passages": [],
+   "questions": [
+    {
+     "n": 61,
+     "skill": "Words in Context",
+     "stem": "Which word works best in this context?",
+     "choices": [
+      "NO CHANGE",
+      "fluty",
+      "flute-like",
+      "fluting"
+     ],
+     "answer": 0,
+     "explain": "Fluty describes the quality of the sound in one word, which is why the author uses it.\nكلمة fluty بتوصف طابع الصوت في كلمة واحدة.",
+     "text": "The Awakening\nKate Chopin\n\nA green and yellow parrot, which hung in a cage outside the door, kept repeating over and over: \"Allez vous-en! Allez vous-en! Sapristi! That's all right!\" He could speak a little Spanish, and also a language which nobody understood, unless it was the mocking-bird that hung on the other side of the door, whistling his fluty notes out upon the breeze [61] with maddening persistence.\n\nMr. Pontellier, unable to read his newspaper with any degree of comfort, arose with an expression and an exclamation of disgust. He walked down the gallery and across the narrow \"bridges\" which connected the Lebrun cottages one with the other. He had been seated before the door of the main house. The parrot and the mocking-bird were the property of Madame Lebrun, and they had the right to make all the noise they wishes [62]."
+    },
+    {
+     "n": 62,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "all the noise they wishing",
+      "all the noise they wished",
+      "all the noise they has wished"
+     ],
+     "answer": 2,
+     "explain": "The past-tense clause takes wished, matching had.\nالجملة في الماضي فالفعل wished.",
+     "text": "The Awakening\nKate Chopin\n\nA green and yellow parrot, which hung in a cage outside the door, kept repeating over and over: \"Allez vous-en! Allez vous-en! Sapristi! That's all right!\" He could speak a little Spanish, and also a language which nobody understood, unless it was the mocking-bird that hung on the other side of the door, whistling his fluty notes out upon the breeze [61] with maddening persistence.\n\nMr. Pontellier, unable to read his newspaper with any degree of comfort, arose with an expression and an exclamation of disgust. He walked down the gallery and across the narrow \"bridges\" which connected the Lebrun cottages one with the other. He had been seated before the door of the main house. The parrot and the mocking-bird were the property of Madame Lebrun, and they had the right to make all the noise they wishes [62]."
+    },
+    {
+     "n": 63,
+     "skill": "Analysis in Literature",
+     "stem": "What is the central idea of the passage?",
+     "choices": [
+      "Two caged birds make so much noise that a man gives up trying to read.",
+      "The parrot can speak three languages.",
+      "Madame Lebrun owns the cottages.",
+      "Mr. Pontellier is a patient man."
+     ],
+     "answer": 0,
+     "explain": "The passage turns on the noise of the birds and its effect on the man.\nالفقرة مبنية على ضجيج الطيور وأثره على الرجل.",
+     "text": "The Awakening\nKate Chopin\n\nA green and yellow parrot, which hung in a cage outside the door, kept repeating over and over: \"Allez vous-en! Allez vous-en! Sapristi! That's all right!\" He could speak a little Spanish, and also a language which nobody understood, unless it was the mocking-bird that hung on the other side of the door, whistling his fluty notes out upon the breeze [61] with maddening persistence.\n\nMr. Pontellier, unable to read his newspaper with any degree of comfort, arose with an expression and an exclamation of disgust. He walked down the gallery and across the narrow \"bridges\" which connected the Lebrun cottages one with the other. He had been seated before the door of the main house. The parrot and the mocking-bird were the property of Madame Lebrun, and they had the right to make all the noise they wishes [62]."
+    },
+    {
+     "n": 64,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "I had saw him",
+      "I have saw him",
+      "I saw him"
+     ],
+     "answer": 3,
+     "explain": "The simple past is saw; seen needs a helping verb.\nالماضي البسيط saw، أما seen فمحتاجة فعل مساعد.",
+     "text": "Ethan Frome\nEdith Wharton\n\nI had the story, bit by bit, from various people, and, as generally happens in such cases, each time it was a different story. If you know Starkfield, Massachusetts, you know the post-office. If you know the post-office you must have seen Ethan Frome drive up to it, drop the reins on his hollow-backed bay and drag himself across the brick pavement to the white colonnade; and you must have asked who he was.\n\nIt was there that, several years ago, I seen him [64] for the first time; and the sight pulled me up sharp [65]. Even then he was the most striking figure in Starkfield, though he was but the ruin of a man. It was not so much his great height that marked him, as the way he carried himself."
+    },
+    {
+     "n": 65,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, pulled me up sharp most nearly means",
+     "choices": [
+      "hurt me",
+      "pulled me aside",
+      "made me angry",
+      "made me stop and pay attention"
+     ],
+     "answer": 3,
+     "explain": "The sight of Frome stops the narrator and fixes his attention.\nمنظر فروم وقّف الراوي وجذب انتباهه.",
+     "text": "Ethan Frome\nEdith Wharton\n\nI had the story, bit by bit, from various people, and, as generally happens in such cases, each time it was a different story. If you know Starkfield, Massachusetts, you know the post-office. If you know the post-office you must have seen Ethan Frome drive up to it, drop the reins on his hollow-backed bay and drag himself across the brick pavement to the white colonnade; and you must have asked who he was.\n\nIt was there that, several years ago, I seen him [64] for the first time; and the sight pulled me up sharp [65]. Even then he was the most striking figure in Starkfield, though he was but the ruin of a man. It was not so much his great height that marked him, as the way he carried himself."
+    },
+    {
+     "n": 66,
+     "skill": "Analysis in Literature",
+     "stem": "Which statement best evaluates the narrator's reasoning about Frome?",
+     "choices": [
+      "He proves Frome's history from documents.",
+      "He judges Frome from the town's talk and his own first sight of him.",
+      "He refuses to describe Frome at all.",
+      "He relies on Frome's own account."
+     ],
+     "answer": 1,
+     "explain": "The narrator says he had the story bit by bit from various people.\nالراوي بيقول إنه جمع الحكاية من ناس مختلفين.",
+     "text": "Ethan Frome\nEdith Wharton\n\nI had the story, bit by bit, from various people, and, as generally happens in such cases, each time it was a different story. If you know Starkfield, Massachusetts, you know the post-office. If you know the post-office you must have seen Ethan Frome drive up to it, drop the reins on his hollow-backed bay and drag himself across the brick pavement to the white colonnade; and you must have asked who he was.\n\nIt was there that, several years ago, I seen him [64] for the first time; and the sight pulled me up sharp [65]. Even then he was the most striking figure in Starkfield, though he was but the ruin of a man. It was not so much his great height that marked him, as the way he carried himself."
+    },
+    {
+     "n": 67,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "for it been her task",
+      "for it were being her task",
+      "for it was her task"
+     ],
+     "answer": 3,
+     "explain": "The subject it is singular, so the verb is was.\nالفاعل it مفرد فالفعل was.",
+     "text": "The Jungle\nUpton Sinclair\n\nIt was four o'clock when the ceremony was over and the carriages began to arrive. There had been a crowd following all the way, owing to the exuberance of Marija Berczynskas. The occasion rested heavily upon Marija's broad shoulders, for it were her task [67] to see that all things went in due form, and after the best home traditions; and, flying wildly hither and thither, bowling every one out of the way, and scolding and exhorting all day with her tremendous voice, Marija was too eager to see that others conformed to the proprieties to consider them herself.\n\nShe had left the church last of all, and, desiring to arrive first at the hall, had issued orders to the coachman to drive faster. When that personage had developed a will of his own in the matter, Marija had flung up the window of the carriage, and, leaning out, proceeded to tell him her opinion of him, first in Lithuanian, which he did not understand, and then in Polish, which he did."
+    },
+    {
+     "n": 68,
+     "skill": "Analysis in Literature",
+     "stem": "Which detail shows that Marija was in charge of the wedding?",
+     "choices": [
+      "It was her task to see that all things went in due form.",
+      "She had left the church last of all.",
+      "She spoke Lithuanian and Polish.",
+      "The coachman had a will of his own."
+     ],
+     "answer": 0,
+     "explain": "The task of seeing that everything went in due form is the detail that shows her responsibility.\nمهمة إن كل حاجة تمشي بنظام هي اللي بتوضح مسؤوليتها.",
+     "text": "The Jungle\nUpton Sinclair\n\nIt was four o'clock when the ceremony was over and the carriages began to arrive. There had been a crowd following all the way, owing to the exuberance of Marija Berczynskas. The occasion rested heavily upon Marija's broad shoulders, for it were her task [67] to see that all things went in due form, and after the best home traditions; and, flying wildly hither and thither, bowling every one out of the way, and scolding and exhorting all day with her tremendous voice, Marija was too eager to see that others conformed to the proprieties to consider them herself.\n\nShe had left the church last of all, and, desiring to arrive first at the hall, had issued orders to the coachman to drive faster. When that personage had developed a will of his own in the matter, Marija had flung up the window of the carriage, and, leaning out, proceeded to tell him her opinion of him, first in Lithuanian, which he did not understand, and then in Polish, which he did."
+    },
+    {
+     "n": 69,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "There was too many health in him",
+      "There was too much health in him",
+      "There were too many health in him"
+     ],
+     "answer": 2,
+     "explain": "Health is uncountable and singular, so the verb is was.\nكلمة health غير معدودة ومفردة فالفعل was.",
+     "text": "The Breaking of Men\nUpton Sinclair\n\nJurgis talked lightly about work, because he was young. They told him stories about the breaking down of men, there in the stockyards of Chicago, and of what had happened to them afterward, stories to make your flesh creep, but Jurgis would only laugh. He had only been there four months, and he was young, and a giant besides. There were too much health in him [69]. He could not even imagine how it would feel to be beaten. [70]\n\n\"That is well enough for men like you,\" he would say, \"puny fellows, but my back is broad.\" Jurgis was like a boy, a boy from the country. He was the sort of man the bosses like to find."
+    },
+    {
+     "n": 70,
+     "skill": "Expression of Ideas",
+     "stem": "Which of the following is the most logical transition?",
+     "choices": [
+      "NO CHANGE",
+      "In the same way,",
+      "Nevertheless,",
+      "For instance,"
+     ],
+     "answer": 0,
+     "explain": "The sentence continues the explanation of his confidence, so no contrast marker is needed.\nالجملة بتكمل تفسير ثقته فمش محتاجة رابط تعارض.",
+     "text": "The Breaking of Men\nUpton Sinclair\n\nJurgis talked lightly about work, because he was young. They told him stories about the breaking down of men, there in the stockyards of Chicago, and of what had happened to them afterward, stories to make your flesh creep, but Jurgis would only laugh. He had only been there four months, and he was young, and a giant besides. There were too much health in him [69]. He could not even imagine how it would feel to be beaten. [70]\n\n\"That is well enough for men like you,\" he would say, \"puny fellows, but my back is broad.\" Jurgis was like a boy, a boy from the country. He was the sort of man the bosses like to find."
+    },
+    {
+     "n": 71,
+     "skill": "Analysis in Literature",
+     "stem": "What was the relationship between Jurgis's age and his view of work?",
+     "choices": [
+      "His age made him afraid of the stockyards.",
+      "His experience made him warn the others.",
+      "His strength made him dislike the bosses.",
+      "His youth made him unable to imagine being broken by work."
+     ],
+     "answer": 3,
+     "explain": "The passage says he was young and could not imagine how it would feel to be beaten.\nالفقرة بتقول إنه كان صغير وما كانش يتخيل الإنهيار.",
+     "text": "The Breaking of Men\nUpton Sinclair\n\nJurgis talked lightly about work, because he was young. They told him stories about the breaking down of men, there in the stockyards of Chicago, and of what had happened to them afterward, stories to make your flesh creep, but Jurgis would only laugh. He had only been there four months, and he was young, and a giant besides. There were too much health in him [69]. He could not even imagine how it would feel to be beaten. [70]\n\n\"That is well enough for men like you,\" he would say, \"puny fellows, but my back is broad.\" Jurgis was like a boy, a boy from the country. He was the sort of man the bosses like to find."
+    },
+    {
+     "n": 72,
+     "skill": "Words in Context",
+     "stem": "Which word works best in this context?",
+     "choices": [
+      "NO CHANGE",
+      "desolate",
+      "empty",
+      "bleak"
+     ],
+     "answer": 0,
+     "explain": "Desolate is the naturalist's word for a land that looks abandoned, and it matches his register.\nكلمة desolate هي كلمة العالم الطبيعي عن أرض مهجورة.",
+     "text": "Porto Praya\nCharles Darwin\n\nThe neighbourhood of Porto Praya, viewed from the sea, wears a desolate aspect [72]. The volcanic fires of a past age, and the scorching heat of a tropical sun, have in most places rendered the soil unfit for vegetation. The country rises in successive steps of table-land, interspersed with some truncate conical hills, and the horizon is bounded by an irregular chain of more lofty mountains.\n\nA single green leaf can scarcely be discovered over wide tracts of the lava plains; yet flocks of goats, together with a few cows, contrive to exist. It rains very seldom, but during a short portion of the year heavy torrents fall, and immediately afterwards a light vegetation springs out of every crevice."
+    },
+    {
+     "n": 73,
+     "skill": "Analysis in Science",
+     "stem": "What can be inferred about the vegetation of Porto Praya?",
+     "choices": [
+      "It grows all year round.",
+      "It appears quickly after rain and does not last.",
+      "It needs no rain at all.",
+      "It is limited to the mountain tops."
+     ],
+     "answer": 1,
+     "explain": "The passage says a light vegetation springs up after the torrents and soon withers.\nالفقرة بتقول إن النبات بيطلع بعد المطر وبيذبل بسرعة.",
+     "text": "Porto Praya\nCharles Darwin\n\nThe neighbourhood of Porto Praya, viewed from the sea, wears a desolate aspect [72]. The volcanic fires of a past age, and the scorching heat of a tropical sun, have in most places rendered the soil unfit for vegetation. The country rises in successive steps of table-land, interspersed with some truncate conical hills, and the horizon is bounded by an irregular chain of more lofty mountains.\n\nA single green leaf can scarcely be discovered over wide tracts of the lava plains; yet flocks of goats, together with a few cows, contrive to exist. It rains very seldom, but during a short portion of the year heavy torrents fall, and immediately afterwards a light vegetation springs out of every crevice."
+    },
+    {
+     "n": 74,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "Herein lie buried many things",
+      "Herein lying buried many things",
+      "Herein lies buried many a things"
+     ],
+     "answer": 1,
+     "explain": "The subject is many things, plural, so the verb is lie.\nالفاعل many things جمع فالفعل lie.",
+     "text": "The Forethought\nW. E. B. Du Bois\n\nHerein lies buried many things [74] which if read with patience may show the strange meaning of being black here in the dawning of the Twentieth Century. This meaning is not without interest to you, Gentle Reader; for the problem of the Twentieth Century is the problem of the color-line.\n\nI pray you, then, receive my little book in all charity, studying my words with me, forgiving mistake and foible for sake of the faith and passion that is in me, and seeking the grain of truth hidden there. I have sought to sketch, in vague, uncertain outline, the spiritual world in which ten thousand thousand Americans live and strive."
+    },
+    {
+     "n": 75,
+     "skill": "Analysis in Social Studies",
+     "stem": "What is the central idea of the forethought?",
+     "choices": [
+      "The book is a history of the color-line in Europe.",
+      "The book is offered as an account of what it means to be black in the twentieth century.",
+      "The author asks to be forgiven for writing badly.",
+      "The book is addressed to his family only."
+     ],
+     "answer": 1,
+     "explain": "The author names the problem of the color-line and offers the book as a sketch of that world.\nالمؤلف بيحدد مشكلة خط اللون ويقدم الكتاب كرسم للعالم ده.",
+     "text": "The Forethought\nW. E. B. Du Bois\n\nHerein lies buried many things [74] which if read with patience may show the strange meaning of being black here in the dawning of the Twentieth Century. This meaning is not without interest to you, Gentle Reader; for the problem of the Twentieth Century is the problem of the color-line.\n\nI pray you, then, receive my little book in all charity, studying my words with me, forgiving mistake and foible for sake of the faith and passion that is in me, and seeking the grain of truth hidden there. I have sought to sketch, in vague, uncertain outline, the spiritual world in which ten thousand thousand Americans live and strive."
+    },
+    {
+     "n": 76,
+     "skill": "Expression of Ideas",
+     "stem": "Which option best introduces the paragraph?",
+     "choices": [
+      "NO CHANGE",
+      "My master's family consisted of two sons, Andrew and Richard.",
+      "The plantation was large.",
+      "Colonel Lloyd owned many slaves."
+     ],
+     "answer": 0,
+     "explain": "The paragraph goes on to describe the household and the plantation, so naming the family first is the right opening.\nالفقرة بتوصف البيت والمزرعة، فذكر الأسرة أولًا هو البداية الصح.",
+     "text": "The Home Plantation\nFrederick Douglass\n\nMy master's family consist of two sons [76] [77], Andrew and Richard; one daughter, Lucretia, and her husband, Captain Thomas Auld. They lived in one house, upon the home plantation of Colonel Edward Lloyd. My master was Colonel Lloyd's clerk and superintendent. He was what might be called the overseer of the overseers.\n\nI spent two years of childhood on this plantation in my old master's family. It was here that I witnessed the bloody transaction recorded in the first chapter; and as I received my first impressions of slavery on this plantation, I will give some description of it, and of its inhabitants."
+    },
+    {
+     "n": 77,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "My master's family consisting of two sons",
+      "My master's family consisted of two sons",
+      "My master's family have consisted of two sons"
+     ],
+     "answer": 2,
+     "explain": "The narrative is in the past tense, so consisted is required.\nالسرد في الماضي فالمطلوب consisted.",
+     "text": "The Home Plantation\nFrederick Douglass\n\nMy master's family consist of two sons [76] [77], Andrew and Richard; one daughter, Lucretia, and her husband, Captain Thomas Auld. They lived in one house, upon the home plantation of Colonel Edward Lloyd. My master was Colonel Lloyd's clerk and superintendent. He was what might be called the overseer of the overseers.\n\nI spent two years of childhood on this plantation in my old master's family. It was here that I witnessed the bloody transaction recorded in the first chapter; and as I received my first impressions of slavery on this plantation, I will give some description of it, and of its inhabitants."
+    },
+    {
+     "n": 78,
+     "skill": "Analysis in Biography",
+     "stem": "How does the author most effectively develop the understanding of the plantation?",
+     "choices": [
+      "By giving the number of acres.",
+      "By quoting Colonel Lloyd.",
+      "By comparing it with other plantations.",
+      "By naming the members of the household and then describing the place."
+     ],
+     "answer": 3,
+     "explain": "He moves from the household to the plantation and its inhabitants.\nبيتنقل من البيت للمزرعة وسكانها.",
+     "text": "The Home Plantation\nFrederick Douglass\n\nMy master's family consist of two sons [76] [77], Andrew and Richard; one daughter, Lucretia, and her husband, Captain Thomas Auld. They lived in one house, upon the home plantation of Colonel Edward Lloyd. My master was Colonel Lloyd's clerk and superintendent. He was what might be called the overseer of the overseers.\n\nI spent two years of childhood on this plantation in my old master's family. It was here that I witnessed the bloody transaction recorded in the first chapter; and as I received my first impressions of slavery on this plantation, I will give some description of it, and of its inhabitants."
+    },
+    {
+     "n": 79,
+     "skill": "Words in Context",
+     "stem": "Which word works best in this context?",
+     "choices": [
+      "NO CHANGE",
+      "The rocks are the archive of the earth",
+      "The rocks are the archives of the earth",
+      "The rocks is the archive of the earth"
+     ],
+     "answer": 2,
+     "explain": "The plural rocks takes are, and archives agrees with it.\nالجمع rocks بياخد are، و archives بتتوافق معاه.",
+     "text": "The Beginnings of Life\nH. G. Wells\n\nAs everybody knows nowadays, the knowledge we possess of life before the beginnings of human memory and tradition is derived from the markings and fossils of living things in the stratified rocks. We find preserved in shale and slate, limestone, and sandstone, bones, shells, fibres, stems, fruits, footmarks, scratchings and the like, side by side with the ripple marks of the earliest tides and the pittings of the earliest rain-falls.\n\nIt is by the sedulous examination of this record that the story of the age of the rocks has been built up. The rocks is the archives of the earth [79], and the fossils are the documents."
+    },
+    {
+     "n": 80,
+     "skill": "Analysis in Science",
+     "stem": "What is the tone of the passage?",
+     "choices": [
+      "Doubtful and hesitant",
+      "Amused and playful",
+      "Instructive and confident",
+      "Angry and accusing"
+     ],
+     "answer": 2,
+     "explain": "The writer states how knowledge is obtained and what the rocks are, without hesitation.\nالكاتب بيشرح من غير تردد.",
+     "text": "The Beginnings of Life\nH. G. Wells\n\nAs everybody knows nowadays, the knowledge we possess of life before the beginnings of human memory and tradition is derived from the markings and fossils of living things in the stratified rocks. We find preserved in shale and slate, limestone, and sandstone, bones, shells, fibres, stems, fruits, footmarks, scratchings and the like, side by side with the ripple marks of the earliest tides and the pittings of the earliest rain-falls.\n\nIt is by the sedulous examination of this record that the story of the age of the rocks has been built up. The rocks is the archives of the earth [79], and the fossils are the documents."
+    },
+    {
+     "n": 81,
+     "skill": "Words in Context",
+     "stem": "Which word works best in this context?",
+     "choices": [
+      "NO CHANGE",
+      "labor",
+      "work",
+      "toil"
+     ],
+     "answer": 0,
+     "explain": "Labor keeps the plain, formal tone of the sentence.\nكلمة labor بتحافظ على النبرة الهادية والرسمية.",
+     "text": "Where I Lived\nHenry David Thoreau\n\nI lived alone, in the woods, a mile from any neighbor, in a house which I had built myself, on the shore of Walden Pond, in Concord, Massachusetts, and earned my living by the labor of my hands only [81]. I lived there two year and two months [82]. At present I am a sojourner in civilized life again.\n\nSome have asked what I got to eat; if I did not feel lonesome; if I was not afraid; and the like. Others have been curious to learn what portion of my income I devoted to charitable purposes. I will therefore ask those of my readers who feel no particular interest in me to pardon me if I undertake to answer some of these questions."
+    },
+    {
+     "n": 82,
+     "skill": "Standard English Conventions",
+     "stem": "Which option is the most grammatically correct?",
+     "choices": [
+      "NO CHANGE",
+      "I lived there two years and two month",
+      "I lived there two years and two months",
+      "I lived there two year and two month"
+     ],
+     "answer": 2,
+     "explain": "Both numbers of years take the plural form.\nالرقمان لازم يكونوا جمع.",
+     "text": "Where I Lived\nHenry David Thoreau\n\nI lived alone, in the woods, a mile from any neighbor, in a house which I had built myself, on the shore of Walden Pond, in Concord, Massachusetts, and earned my living by the labor of my hands only [81]. I lived there two year and two months [82]. At present I am a sojourner in civilized life again.\n\nSome have asked what I got to eat; if I did not feel lonesome; if I was not afraid; and the like. Others have been curious to learn what portion of my income I devoted to charitable purposes. I will therefore ask those of my readers who feel no particular interest in me to pardon me if I undertake to answer some of these questions."
+    },
+    {
+     "n": 83,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which statement best evaluates the author's reasoning for writing about himself?",
+     "choices": [
+      "He says his townsmen asked him, which makes the account a reply rather than a boast.",
+      "He says that readers demanded a biography.",
+      "He argues that all books should be autobiographical.",
+      "He admits that he has nothing else to write about."
+     ],
+     "answer": 0,
+     "explain": "The questions of his townsmen are the reason he gives.\nأسئلة أهل بلده هي السبب اللي ذكره.",
+     "text": "Where I Lived\nHenry David Thoreau\n\nI lived alone, in the woods, a mile from any neighbor, in a house which I had built myself, on the shore of Walden Pond, in Concord, Massachusetts, and earned my living by the labor of my hands only [81]. I lived there two year and two months [82]. At present I am a sojourner in civilized life again.\n\nSome have asked what I got to eat; if I did not feel lonesome; if I was not afraid; and the like. Others have been curious to learn what portion of my income I devoted to charitable purposes. I will therefore ask those of my readers who feel no particular interest in me to pardon me if I undertake to answer some of these questions."
+    },
+    {
+     "n": 84,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, peremptorily most nearly means",
+     "choices": [
+      "in a way that ends the matter at once",
+      "politely",
+      "quietly",
+      "with a smile"
+     ],
+     "answer": 0,
+     "explain": "The refusal is sudden and final, which is what peremptorily means.\nالرفض كان مفاجئ ونهائي، وده معنى peremptorily.",
+     "text": "A Newcomer Refuses\nW. E. B. Du Bois\n\nI was a little thing, away up in the hills of New England, where the dark Housatonic winds between Hoosac and Taghkanic to the sea. In a wee wooden schoolhouse, something put it into the boys' and girls' heads to buy gorgeous visiting-cards, ten cents a package, and exchange.\n\nThe exchange was merry, till one girl, a tall newcomer, refused my card, refused it peremptorily [84], with a glance. Then it dawned upon me with a certain suddenness that I was different from the others; or like, mayhap, in heart and life and longing, but shut out from their world by a vast veil."
+    },
+    {
+     "n": 85,
+     "skill": "Analysis in Biography",
+     "stem": "Which detail supports the idea that the author felt set apart from the other children?",
+     "choices": [
+      "The schoolhouse was made of wood.",
+      "The cards cost ten cents a package.",
+      "A newcomer refused his visiting-card with a glance.",
+      "The Housatonic runs to the sea."
+     ],
+     "answer": 2,
+     "explain": "The refused card is the moment he feels the separation.\nرفض الكارت هو اللحظة اللي حس فيها بالفراق.",
+     "text": "A Newcomer Refuses\nW. E. B. Du Bois\n\nI was a little thing, away up in the hills of New England, where the dark Housatonic winds between Hoosac and Taghkanic to the sea. In a wee wooden schoolhouse, something put it into the boys' and girls' heads to buy gorgeous visiting-cards, ten cents a package, and exchange.\n\nThe exchange was merry, till one girl, a tall newcomer, refused my card, refused it peremptorily [84], with a glance. Then it dawned upon me with a certain suddenness that I was different from the others; or like, mayhap, in heart and life and longing, but shut out from their world by a vast veil."
+    }
+   ]
+  }
+ ]
+}

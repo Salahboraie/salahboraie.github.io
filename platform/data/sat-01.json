@@ -1,0 +1,1682 @@
+{
+ "id": "sat-01",
+ "title": "SAT Reading & Writing Practice Test 1",
+ "subtitle": "Mr. Salah Boraie · adaptive · 2 modules per student · 64 minutes",
+ "totalMinutes": 64,
+ "scoring": {
+  "type": "sat-rw",
+  "min": 200,
+  "max": 800
+ },
+ "adaptive": {
+  "threshold": 18,
+  "rule": "score >= threshold goes to high",
+  "high": "m2-advanced",
+  "low": "m2-standard"
+ },
+ "modules": [
+  {
+   "title": "Module 1",
+   "minutes": 32,
+   "passages": [
+    {
+     "id": "m1p1",
+     "text": "For eleven years the observatory's staff answered questions about the instruments with a formula so polished that visitors mistook it for candour. When a new curator began publishing her working notes, including the passages where she was unsure, attendance at the observatory's talks doubled. The trustees had feared that any admission of uncertainty would read as incompetence; the public, it turned out, had been waiting for it. She has stayed ______ about one thing only: what the instruments cost."
+    },
+    {
+     "id": "m1p2",
+     "text": "The hydrologist's record of the spring is ______: four readings in March, none in April, then eleven in a single week after the borehole was cleared. Her report treats the gaps as a fault in the record rather than in the spring, and it argues that the three dry summers usually cited as proof of a falling water table rest on those eleven readings, taken in a week of unusual rain."
+    },
+    {
+     "id": "m1p3",
+     "text": "The translator's preface gives the novel's earlier English version the kind of praise that costs the praiser nothing: it is called readable, serviceable, and, once, brave. Her own version took nine years, and she names the passages where the earlier translator was right. The tribute is ______, and the reader is meant to notice how much of it is paid in adjectives that would do for a chair."
+    },
+    {
+     "id": "m1p4",
+     "text": "Between 1810 and 1814 the survey office produced a map of the coast at a scale of one inch to a mile, and the labour behind it was ______: fourteen surveyors, three ships, and a chain of signal stations that could pass a message along two hundred miles of shore in under an hour. The map is beautiful. What survives beside it, four thousand letters about tides, fog, and the cost of feeding a crew, is the record of the effort."
+    },
+    {
+     "id": "m1p5",
+     "text": "City beekeepers often describe their hives as a rescue operation for a dying countryside, and the phrase has spread faster than the evidence. Urban colonies do collect more pollen per hive than farmland colonies in several surveys. The same surveys find fewer plant species in the urban pollen, though, and a hive that gathers abundantly from three plants is not a healthy population of pollinators. The rescue is being measured by the wrong number."
+    },
+    {
+     "id": "m1p6",
+     "text": "The obituary of the typeface was written, as such things are, by a designer who had never used it. He listed its faults, the narrow aperture, the blunt terminals, the numerals that fail at small sizes, and then added that it would be missed. The list is accurate. What the obituary leaves out is that the typeface was drawn for timetables, where numerals are read at a glance, and nothing else matters, so the faults it names are the conditions of its success."
+    },
+    {
+     "id": "m1p7",
+     "text": "Advocates of the town's reading programme point to the rise in library borrowing that followed its first year. Borrowing did rise, by 19 percent, but the rise was concentrated in the three months when the programme's posters stood in the bus shelters, and it fell back to its earlier level within a fortnight of their removal. The schools that adopted the programme's reading lists recorded no change in the number of books pupils finished, though the number they started rose sharply."
+    },
+    {
+     "id": "m1p8",
+     "text": "A survey of hedgerow birds counted territories along four hedge types in three consecutive springs. Figures are mean territories per kilometre, by hedge type and year.\nHedge type | 2022 | 2023 | 2024\nLayered native | 31 | 34 | 36\nFlailed native | 22 | 21 | 23\nLayered introduced | 18 | 19 | 17\nFlailed introduced | 11 | 12 | 12\nThe survey's authors argue that the counts follow how a hedge is managed rather than how long it has been there."
+    },
+    {
+     "id": "m1p9",
+     "text": "Three mulched plots and three bare plots were read for soil moisture in July at two depths. Figures are percent by volume.\nPlot | 10 cm | 40 cm\nMulched 1 | 21 | 24\nMulched 2 | 19 | 25\nMulched 3 | 22 | 23\nBare 1 | 14 | 19\nBare 2 | 13 | 21\nBare 3 | 15 | 18\nThe difference between the two depths was smaller in the mulched plots than in the bare ones."
+    },
+    {
+     "id": "m1p10",
+     "text": "The conductor's rehearsals are short, and the orchestra spends much of the first one playing nothing: she asks the second violins to hum a passage, then the cellos, then both together, and only then does anyone play it. Visitors find this exasperating. Yet the orchestra's tuning drift across a concert has been the smallest in its recorded history since she introduced the practice, and the players now ask for the humming when a guest conductor leaves it out."
+    },
+    {
+     "id": "m1p11",
+     "text": "The botanist's notebooks record the same hillside on 4 June in nine different years, always at the same hour, and always with the note “wind from the west” or with no note at all. Nothing in the notebooks is a conclusion. When a historian plotted the nine entries against the rainfall records, the flowering dates moved by eleven days, and the wind notes, which the botanist seems to have written out of habit, marked the years when the dates moved furthest."
+    },
+    {
+     "id": "m1p12",
+     "text": "Tidal mills could grind only while the water moved, four hours in twelve, and the ponds that held the most water were not the ones whose mills lasted longest. A survey of forty mills on one estuary found that the mills still working in 1900 belonged to owners who also farmed, fished, or kept a wharf, and who could leave the stones idle without losing the year. The mill that lived by grinding alone closed first, whatever the size of its pond."
+    },
+    {
+     "id": "m1p13",
+     "text": "Johnson's dictionary is often praised for the wit of its definitions, but the wit is not what made it useful: it was the quotations. Where earlier dictionaries defined a word and left the reader to trust them, Johnson printed the sentences in which the word had been found, so that a reader who doubted him could check the usage, disagree with the definition, and still learn the word. The dictionary's authority rests on its willingness to be second-guessed."
+    },
+    {
+     "id": "m1p14",
+     "text": "Text 1 The town should switch off its street lights after midnight. The saving is certain, and after midnight the light falls on empty pavements. Text 2 The saving is certain, but the pavements are not empty. The hospital's night staff walk home between one and three, and in the council's own 2019 trial the two streets with the most reported accidents after midnight were both unlit between those hours. The trial was discontinued and no reason was recorded.",
+     "blocks": [
+      {
+       "label": "Text 1",
+       "text": "The town should switch off its street lights after midnight. The saving is certain, and after midnight the light falls on empty pavements."
+      },
+      {
+       "label": "Text 2",
+       "text": "The saving is certain, but the pavements are not empty. The hospital's night staff walk home between one and three, and in the council's own 2019 trial the two streets with the most reported accidents after midnight were both unlit between those hours. The trial was discontinued and no reason was recorded."
+      }
+     ]
+    },
+    {
+     "id": "m1p15",
+     "text": "The ringing station has ______ everything is written by hand and nothing is trusted to a machine, because a machine that fails at three in the morning fails without a witness."
+    },
+    {
+     "id": "m1p16",
+     "text": "The bakery fires its oven at four and sells whatever the batch gives. The baker could not promise bread on any particular ______ the shop across the road promised it daily, and that shop closed within a year."
+    },
+    {
+     "id": "m1p17",
+     "text": "The weather station's anemometer was replaced in the spring, and the observer expected the readings to settle. Although the new instrument had been calibrated ______ readings still disagreed with the harbour's gauge, and the observer noted the gap every week."
+    },
+    {
+     "id": "m1p18",
+     "text": "The bookshop's catalogue runs to four thousand titles, and the back room holds more than that. The number of titles in the back room ______ larger than the catalogue suggests, and the owner has never counted them properly."
+    },
+    {
+     "id": "m1p19",
+     "text": "The potter's records are thinner than the shop's, and one book is missing. Neither the kiln logs nor the glaze book, which the potter kept for thirty years, ______ any account of the blue finish."
+    },
+    {
+     "id": "m1p20",
+     "text": "The theatre's wardrobe was catalogued in 2019, and the loft above it had not been opened for years. By the time the work was finished, the costumes ______ in the loft for forty years, and the moth damage was recorded on every card."
+    },
+    {
+     "id": "m1p21",
+     "text": "The fishmonger's slab is marble and it is laid at a slight slope so that the meltwater runs off. ______ in ice on the slab, the fish kept its colour until the evening, and the shop sold out most days."
+    },
+    {
+     "id": "m1p22",
+     "text": "The ferry company was formed in 1902 and has published a timetable every year since. Nothing in that timetable has ever been withdrawn, and ______ sailings have been cancelled on paper only once, in the winter of 1947."
+    },
+    {
+     "id": "m1p23",
+     "text": "The village hall was built in 1928 and has never been wired for anything heavier than a kettle. ______ , the committee runs a film night every month, and the projector is hired with its own generator."
+    },
+    {
+     "id": "m1p24",
+     "text": "The quarry stopped blasting whenever the wind came from the east, because the dust reached the village school. ______ , the quarry could not promise a delivery date to the builders who ordered stone from it."
+    },
+    {
+     "id": "m1p25",
+     "text": "The post office's counter closes at five, and the board on the door has said so since 1961. ______ , the queue on a Friday often reaches the door by half past four, and the staff have never once shut it early."
+    },
+    {
+     "id": "m1p26",
+     "text": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "id": "m1p27",
+     "text": "While researching a topic, a student has taken the following notes:"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "passage": "m1p1",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "cautious",
+      "guarded",
+      "apologetic",
+      "boastful"
+     ],
+     "answer": 1,
+     "explain": "Guarded is the only choice that names a refusal to speak: the sentence sets everything the curator published against the one subject she has kept closed, the cost of the vitrines, so the blank must describe withholding rather than accuracy or manners. Cautious is wrong because the passage never questions whether her statements are exact, only how much she says. Apologetic is wrong because the trustees' fear of seeming incompetent is reported as their fear, not as her manner. Boastful is wrong because a boast would disclose rather than withhold, which is the opposite of the contrast the sentence draws. The three wrong choices each borrow a virtue the passage does not attribute to her: accuracy, manners and openness.",
+     "explainAr": "guarded هي اللي بتوصف الامتناع عن الكلام، مش الدقة ولا الاعتذار.",
+     "skill": "Words in Context"
+    },
+    {
+     "n": 2,
+     "passage": "m1p2",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "meticulous",
+      "abundant",
+      "falsified",
+      "patchy"
+     ],
+     "answer": 3,
+     "explain": "Patchy is the only choice that fits the pattern the colon supplies: four readings, then a month with none, then eleven in a week, which is an irregular and broken record. Meticulous is wrong because a month with no readings is the opposite of steady care. Abundant is wrong because eleven readings in one week are the exception the report singles out, not a general plenty. Falsified is wrong because the report blames the gaps on the record's coverage, not on dishonesty, and nothing in the passage suggests invention. Each wrong choice describes the record rather than its shape, and the colon is the only thing that tells you the shape.",
+     "explainAr": "patchy يعني متقطع، والدليل بعد النقطتين: أربع قراءات وبعدها شهر فاضي.",
+     "skill": "Words in Context"
+    },
+    {
+     "n": 3,
+     "passage": "m1p3",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "candid",
+      "borrowed",
+      "reluctant",
+      "belated"
+     ],
+     "answer": 2,
+     "explain": "Reluctant is the only choice that matches the passage's two hints: the praise costs the praiser nothing, and it is paid in adjectives that would do for a chair. Praise doled out in that way is unwilling, not open-handed. Generous is wrong because it is the opposite of praise that costs nothing. Borrowed is wrong because the judgement is her own, whatever its wording. Belated is wrong because nine years measures her own translation, not a delay in giving the tribute. The wrong choices take the passage's talk of cost, of the earlier version, or of delay and mistake each for the tone of the tribute.",
+     "explainAr": "reluctant يعني مدح مش راضي، عكس generous.",
+     "skill": "Words in Context"
+    },
+    {
+     "n": 4,
+     "passage": "m1p4",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "immense",
+      "meticulous",
+      "secret",
+      "admired"
+     ],
+     "answer": 0,
+     "explain": "Immense is the only choice that measures what the colon lists: fourteen surveyors, three ships, a chain of signal stations and four thousand surviving letters. Meticulous is wrong because care is a quality of the work rather than a size, and the list is given to show scale. Secret is wrong because the survey was recorded and its letters survive. Admired is wrong because the passage describes the effort itself, not the reputation it later acquired. The wrong choices measure care, secrecy or reputation, none of which the colon's list of people and ships is there to establish. The list of surveyors, ships and letters is the whole of the evidence, and every wrong choice ignores it.",
+     "explainAr": "immense يعني ضخم، والقائمة بعد النقطتين بتقيس الحجم.",
+     "skill": "Words in Context"
+    },
+    {
+     "n": 5,
+     "passage": "m1p5",
+     "stem": "Which choice best describes the overall structure of the text?",
+     "choices": [
+      "It describes a decline in farmland and explains how cities reversed it.",
+      "It compares two methods of measuring pollen and defends the older one.",
+      "It states a popular claim, sets out findings that complicate it, and identifies the error in the measure behind it.",
+      "It questions whether urban hives produce honey at all."
+     ],
+     "answer": 2,
+     "explain": "The correct choice describes the order the text actually follows: the beekeepers' rescue claim, then surveys that grant the pollen result, then the species count that complicates it, then the closing diagnosis that the wrong number is being measured. The choice about reversing a farmland decline is wrong because the text never reports a reversal, only a contested claim. The choice about defending an older method of measuring pollen is wrong because no older method appears. The choice about honey is wrong because honey is not mentioned at all. The wrong choices each name a plausible essay about cities and bees that this text does not write.",
+     "explainAr": "البنية: ادعاء شائع، ثم نتائج بتعقّده، ثم تحديد الخطأ في المقياس.",
+     "skill": "Text Structure and Purpose"
+    },
+    {
+     "n": 6,
+     "passage": "m1p6",
+     "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": [
+      "It corrects an error in the designer's list of faults.",
+      "It grants the criticism in order to show that the criticism misses what the typeface was for.",
+      "It praises the designer's knowledge of type design.",
+      "It suggests that the obituary was written too late."
+     ],
+     "answer": 1,
+     "explain": "The correct choice reads the sentence as a concession, because it grants that the faults are real so that the next sentence can show the faults were the conditions of the typeface's success. The choice about correcting an error is wrong because the text agrees with the list. The choice about praising the designer's knowledge is wrong because the designer never used the typeface, which the first sentence stresses. The choice about lateness is wrong because timing plays no part in the argument. The wrong choices mistake a concession for a correction, a compliment for a purpose, and a fact about publication for an argument.",
+     "explainAr": "الجملة بتسلّم بصحة النقد عشان تبيّن إن النقد فاته الغرض من الخط.",
+     "skill": "Text Structure and Purpose",
+     "underline": "The list is accurate."
+    },
+    {
+     "n": 7,
+     "passage": "m1p7",
+     "stem": "Which finding, if true, would most directly support the claim that the programme itself, rather than the posters, raised borrowing?",
+     "choices": [
+      "When the programme was withdrawn from four schools and kept in four comparable ones, borrowing in the kept schools stayed above its earlier level while borrowing in the withdrawn schools fell back to it.",
+      "Borrowing rose 19 percent in the months the posters were displayed.",
+      "Borrowing also rose in two neighbouring towns with no programme during the same months.",
+      "Pupils in programme schools started more books than they finished."
+     ],
+     "answer": 0,
+     "explain": "The correct choice is the one that isolates the programme: comparable schools that kept it held their gain while schools that lost it fell back, which rules out the season and the posters. The choice citing the 19 percent is wrong because that figure is the coincidence under dispute, not evidence that separates the two explanations. The choice citing neighbouring towns is wrong because it points the other way. The choice about books started and finished is wrong because it describes pupils' behaviour without bearing on library borrowing. The wrong choices offer a contradiction, a rival explanation and an irrelevant detail in place of the comparison the claim requires.",
+     "explainAr": "المقارنة بين مدارس فضلت البرنامج ومدارس شالته هي اللي بتعزل أثر البرنامج.",
+     "skill": "Command of Evidence"
+    },
+    {
+     "n": 8,
+     "passage": "m1p8",
+     "stem": "Which choice best describes data from the table that support the authors' argument?",
+     "choices": [
+      "Layered native hedges counted more territories than any other type in every year.",
+      "Counts rose in all four types between the first spring and the third.",
+      "Flailed introduced hedges counted fewer territories than layered introduced hedges only in the third spring.",
+      "In every year, layered hedges of both the native and the introduced kind counted more territories than flailed hedges of the same kind."
+     ],
+     "answer": 3,
+     "explain": "The correct choice holds planting type fixed and varies management in every year, which is what an argument about management requires: layered native above flailed native, and layered introduced above flailed introduced. The choice about layered native leading every type is wrong because it mixes planting and management and cannot separate them. The choice claiming counts rose in all four types is wrong because layered introduced fell in the third spring. The choice limiting the difference to the third spring is wrong because the difference appears in all three. The wrong choices read one row, one trend and one year instead of the pair of comparisons the argument depends on.",
+     "explainAr": "المقارنة لازم تثبّت نوع الزرع وتغيّر الإدارة، وده اللي بيحصل في كل سنة.",
+     "skill": "Command of Evidence: Quantitative"
+    },
+    {
+     "n": 9,
+     "passage": "m1p9",
+     "stem": "Which choice best describes data from the table that support the claim that mulch slowed evaporation from the surface layer?",
+     "choices": [
+      "Every mulched plot held more moisture at 40 cm than every bare plot did.",
+      "Every mulched plot held more moisture at 10 cm than every bare plot did.",
+      "The three mulched plots held similar amounts of moisture at 10 cm.",
+      "The bare plots lost moisture between the two depths."
+     ],
+     "answer": 1,
+     "explain": "The correct choice compares the plots at 10 cm, the surface layer the claim is about, and every mulched plot is above every bare plot there. The choice about 40 cm is wrong because that reading is the deeper layer and cannot show what happened at the surface. The choice about similarity among the mulched plots is wrong because a comparison within one treatment says nothing about the other. The choice about the bare plots losing moisture between depths is wrong because it describes a gradient, not a difference between mulched and bare ground. The wrong choices read the deeper layer, a single treatment and a gradient rather than the surface comparison.",
+     "explainAr": "الطبقة السطحية هي قراءة ١٠ سم، والمقارنة فيها هي اللي بتدعم الادعاء.",
+     "skill": "Command of Evidence: Quantitative"
+    },
+    {
+     "n": 10,
+     "passage": "m1p10",
+     "stem": "It can most reasonably be inferred from the text that the humming ______",
+     "choices": [
+      "gives the players a shared sense of pitch before they produce any sound",
+      "makes audible faults harder for the conductor to hear",
+      "is resented by the second violins",
+      "has shortened the orchestra's rehearsals"
+     ],
+     "answer": 0,
+     "explain": "The correct choice is the one connecting the two pieces of evidence: tuning drift fell and the players now ask for the practice, which a shared sense of pitch established before anyone plays would produce. The choice about hiding faults is wrong because the conductor's aim is the opposite of concealment and nothing in the text suggests it. The choice about resentment is wrong because the players request the humming. The choice about rehearsal length is wrong because the text says the rehearsals are short, not that the practice shortened them. The wrong choices reverse the players' attitude, invent a motive and confuse a feature of the rehearsals with their cause.",
+     "explainAr": "الاستنتاج إن الطنين بيدّي إحساس مشترك بالنغمة قبل العزف، وده اللي بيفسّر تقليل الانحراف.",
+     "skill": "Inferences"
+    },
+    {
+     "n": 11,
+     "passage": "m1p11",
+     "stem": "It can most reasonably be inferred from the text that ______",
+     "choices": [
+      "the botanist's rainfall records were unreliable",
+      "the flowering dates moved because of the wind alone",
+      "the notes the botanist treated as incidental carry information the conclusions would have missed",
+      "the hillside was visited more often than the notebooks suggest"
+     ],
+     "answer": 2,
+     "explain": "The correct choice follows from the wind notes being written out of habit rather than as findings, and then marking the years when flowering dates moved furthest. That makes them the source of the pattern the historian found. The choice about rainfall records is wrong because the historian plotted the notebooks against them successfully. The choice about wind alone is wrong because the text never attributes the shifts to a single cause. The choice about the number of visits is wrong because nine years and one date a year are consistent with what the notebooks show. The wrong choices take the notebooks for a record of causes, of a single variable, or of more visits than they describe.",
+     "explainAr": "الملاحظات اللي اعتبرها عادة طلعت هي المعلومة المهمة.",
+     "skill": "Inferences"
+    },
+    {
+     "n": 12,
+     "passage": "m1p12",
+     "stem": "Which choice best states the main idea of the text?",
+     "choices": [
+      "Tidal mills were less efficient than the windmills that replaced them.",
+      "The largest ponds gave the most reliable supply of flour.",
+      "Millers with a second trade charged more for their flour.",
+      "The mills that lasted were those whose owners had other work to do while the tide kept the wheel idle."
+     ],
+     "answer": 3,
+     "explain": "The correct choice is the correction the final sentence makes: the mills that survived were not those with the largest ponds but those whose millers had a kiln, a smithy or a ferry to fall back on. The choice about windmills is wrong because no windmill appears in the text. The choice about the largest ponds is wrong because the passage explicitly denies it. The choice about higher prices is wrong because the second trade is described as a way to wait out the tide, not as a way to charge more. The wrong choices import a technology, a claim the text denies and a motive the millers are never given.",
+     "explainAr": "الطواحين اللي عاشت هي اللي صاحبها كان عنده شغل تاني وقت المد.",
+     "skill": "Central Ideas and Details"
+    },
+    {
+     "n": 13,
+     "passage": "m1p13",
+     "stem": "Which choice best states the main idea of the text?",
+     "choices": [
+      "Johnson's definitions were more accurate than those of earlier dictionaries.",
+      "The wit of the definitions was the dictionary's main attraction.",
+      "The dictionary was useful because its quotations let readers check a definition instead of trusting it.",
+      "The quotations made the dictionary longer than it needed to be."
+     ],
+     "answer": 2,
+     "explain": "The correct choice names the mechanism the text explains: quotations let a reader check the usage, so the dictionary could be doubted and still teach. The choice about greater accuracy is wrong because the text compares methods of support, not the reliability of the definitions. The choice about wit is wrong because the first sentence says wit is not what made the book useful. The choice about length is wrong because the passage never treats the quotations as excess. The wrong choices substitute accuracy for evidence, repeat the quality the text sets aside, and treat the quotations as padding rather than as the source of the book's authority.",
+     "explainAr": "فايدة المعجم كانت في الاقتباسات اللي بتخلّي القارئ يتأكد بنفسه.",
+     "skill": "Central Ideas and Details"
+    },
+    {
+     "n": 14,
+     "passage": "m1p14",
+     "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal in Text 1?",
+     "choices": [
+      "By denying that switching off the lights would save money",
+      "By accepting the saving while disputing the claim that the streets are unused",
+      "By proposing that the lights be brighter before midnight",
+      "By arguing that the hospital should provide transport for its staff"
+     ],
+     "answer": 1,
+     "explain": "The correct choice keeps both halves of Text 2's position: it grants the saving and then disputes the premise that the streets are unused, using the night staff and the accident figures. The choice denying the saving is wrong because Text 2 calls the saving certain. The choice about brighter lights is wrong because no proposal of that kind appears. The choice about hospital transport is wrong because the author asks the council to account for the walkers, not the hospital to carry them. The wrong choices deny a concession the text makes, propose a measure no one mentions, and shift the objection from the council to the hospital.",
+     "explainAr": "النص ٢ بيقبل التوفير وبيطعن في إن الشوارع فاضية.",
+     "skill": "Cross-Text Connections"
+    },
+    {
+     "n": 15,
+     "passage": "m1p15",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "no electricity; so",
+      "no electricity so",
+      "no electricity: so",
+      "no electricity, so"
+     ],
+     "answer": 3,
+     "explain": "The absence of electricity is the cause and the hand-written records are the effect, so the two independent clauses are joined by the coordinating conjunction so, which takes a comma before it. A semicolon is used between clauses that need no conjunction, and placing one before so leaves the conjunction stranded. Dropping every mark produces a run-on in which the cause and the effect run together. A colon cannot come before a coordinating conjunction either, because a colon has to introduce the material that follows it rather than the word that links it. A reader who tries each option aloud hears the difference at once, because only one of them lets the sentence breathe where the cause ends and the effect begins.",
+     "explainAr": "انقطاع الكهرباء سبب والكتابة باليد نتيجة، والجملتان مستقلتان تصل بينهما so فتحتاج فاصلة قبلها. الفاصلة المنقوطة لا تسبق أداة ربط، وحذف العلامة يجعل الجملة متصلة، والنقطتان لا تسبقان أداة ربط.",
+     "skill": "Boundaries"
+    },
+    {
+     "n": 16,
+     "passage": "m1p16",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "morning; however,",
+      "morning, however,",
+      "morning however,",
+      "morning: however,"
+     ],
+     "answer": 0,
+     "explain": "The two statements are in contrast, and the second opens with the conjunctive adverb however, which needs a semicolon before it and a comma after it. A comma alone leaves two independent clauses joined by a mark too weak to hold them. Leaving out every mark gives a run-on. A colon cannot introduce a clause that begins with however, because a colon presents what follows as an explanation and however presents it as a contrast. Only the semicolon satisfies both the clause boundary and the adverb. The test is simple: cover the second clause and read the first, then cover the first and read the second. Both stand alone, so the mark between them must be strong enough to hold two sentences and must still leave however its comma.",
+     "explainAr": "الجملتان متقابلتان، والثانية تبدأ بـ however التي تحتاج فاصلة منقوطة قبلها وفاصلة بعدها. الفاصلة وحدها ضعيفة، وحذف العلامة يجعل الجملة متصلة، والنقطتان لا تُقدّمان جملة تبدأ بـ however.",
+     "skill": "Boundaries"
+    },
+    {
+     "n": 17,
+     "passage": "m1p17",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "twice the",
+      "twice, the",
+      "twice; the",
+      "twice. The"
+     ],
+     "answer": 1,
+     "explain": "The correct choice closes the although clause and lets the main clause begin: although the new instrument had been calibrated twice, the readings still disagreed. Spring the is wrong because the dependent clause runs into its main clause with no mark, and the reader cannot see where the concession ends. Spring; the is wrong because a semicolon needs a complete clause on both sides, and the although clause is not one. Spring. The is wrong because it leaves the concession as a fragment and starts a new sentence in the middle of a single statement. What makes the item hard is that the concession comes first.",
+     "explainAr": "جملة although تابعة، فلازم فاصلة قبل الجملة الأساسية.",
+     "skill": "Boundaries"
+    },
+    {
+     "n": 18,
+     "passage": "m1p18",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "is",
+      "are",
+      "are being",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "The correct choice is the singular is, because the subject is the number and the plural titles sits inside a phrase that does not govern the verb. The plural are is the trap the sentence is built to set. The progressive are being fails on agreement and adds an aspect the sentence does not need. The plural auxiliary have fails on agreement and on tense. Two of the distractors fail twice over, which is how the item is built, and the phrase about the catalogue is there to lengthen the distance between the subject and its verb. The catalogue and the back room are the two things being compared, and the phrase about the catalogue is there to lengthen the distance between the subject and its verb.",
+     "explainAr": "الفاعل the number مفرد، والجمع جوّه عبارة.",
+     "skill": "Subject-Verb Agreement"
+    },
+    {
+     "n": 19,
+     "passage": "m1p19",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "show",
+      "showing",
+      "have shown",
+      "shows"
+     ],
+     "answer": 3,
+     "explain": "The correct choice is the singular shows, because with neither ... nor the verb agrees with the nearer subject, the glaze book. The plural show is the trap, since the first subject is plural and the intervening clause lengthens the distance. The participle showing would leave the sentence without a finite verb. The plural have shown fails on agreement and on tense. The nearer subject is the one that decides, whatever the first subject happens to be, which is the whole of what this item tests. The intervening clause about thirty years is there to separate the verb from the subject that governs it, and the nearer subject is the one that counts. The intervening clause is what lengthens the distance, and the nearer subject is the one that counts.",
+     "explainAr": "مع neither...nor الفعل يتبع الأقرب، وهو glaze book المفرد.",
+     "skill": "Subject-Verb Agreement"
+    },
+    {
+     "n": 20,
+     "passage": "m1p20",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "hangs",
+      "has hung",
+      "had hung",
+      "was hanging"
+     ],
+     "answer": 2,
+     "explain": "The correct choice is the past perfect, which places forty years of hanging before the past moment of cataloguing. The present tense contradicts the past frame. The present perfect measures the time up to now rather than up to the cataloguing. The past progressive would describe the costumes at that moment but would lose the forty years. The forty years runs backwards from the cataloguing, which is why only the perfect form carries it. The cataloguing is the past reference point, and the other choices either tie the costumes to the present or lose the forty years altogether. The cataloguing is the past reference point, and the perfect form is the only one that measures back from it.",
+     "explainAr": "الماضي التام بيربط الأربعين سنة بنقطة في الماضي.",
+     "skill": "Verb Tense and Form"
+    },
+    {
+     "n": 21,
+     "passage": "m1p21",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "Laying",
+      "To lay",
+      "Lays",
+      "Laid"
+     ],
+     "answer": 3,
+     "explain": "The correct choice is the past participle, because the opening phrase describes the fish, which was laid in ice. The present participle would make the fish the agent of laying. The infinitive would supply a purpose the sentence does not claim. The finite verb has no subject and cannot stand in that position. The phrase at the front has to attach to the noun that receives the action, and in this sentence the fish is that noun. Read the sentence with each option in place: only the participle leaves the fish receiving the laying rather than doing it.",
+     "explainAr": "المقصود هو السمك، فهو اللي بيتحط في التلج.",
+     "skill": "Verb Tense and Form"
+    },
+    {
+     "n": 22,
+     "passage": "m1p22",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "its",
+      "their",
+      "it's",
+      "they're"
+     ],
+     "answer": 0,
+     "explain": "The correct choice is the singular possessive its, whose antecedent is the singular company. The plural their would point at the sailings, which do not own themselves. The two contractions are verbs rather than possessives, and a verb cannot stand before the noun sailings. The item turns on one question: which noun owns the sailings, and the answer is the company rather than the timetable or the winters. Every possessive choice has to be tested against the noun it points to, and here that noun is a singular company that prints the timetable. The company is the only plural-free owner in the sentence, and the sailings are what it owns.",
+     "explainAr": "الضمير بيرجع على company المفرد، فـits.",
+     "skill": "Pronouns and Modifiers"
+    },
+    {
+     "n": 23,
+     "passage": "m1p23",
+     "stem": "Which choice completes the text with the most logical transition?",
+     "choices": [
+      "Therefore",
+      "Even so",
+      "Likewise",
+      "In short"
+     ],
+     "answer": 1,
+     "explain": "The correct choice marks a contrast: the missing supply is set against a monthly film night that runs anyway. Therefore would claim the film night followed from the lack of power, which the sentence does not say. Likewise would compare two similar facts where the sentence opposes them. In short would summarise the first sentence instead of qualifying it. The two facts pull in different directions, and a concession marker is the only kind that carries that relation, which is what the item is testing. A concession marker concedes, and nothing in the sentence is conceded anywhere else. A concession marker concedes, and nothing here is conceded twice.",
+     "explainAr": "فيه تعارض بين غياب الكهربا واستمرار ليالي السينما، فـEven so.",
+     "skill": "Transitions"
+    },
+    {
+     "n": 24,
+     "passage": "m1p24",
+     "stem": "Which choice completes the text with the most logical transition?",
+     "choices": [
+      "Nevertheless",
+      "Similarly",
+      "Consequently",
+      "For instance"
+     ],
+     "answer": 2,
+     "explain": "The correct choice marks a result: blasting on some days only is what made a delivery date impossible to promise. Nevertheless would set the missing date against the practice rather than following from it. Similarly would compare two like cases where the text gives cause and effect. For instance would present the missing date as an example rather than a consequence. Nothing in the sentence opposes the two facts, so the contrast markers fail, and the item turns on telling a result apart from a comparison. The wind decides the blasting, and the missing delivery date is what that decision costs.",
+     "explainAr": "عدم الوعد بتاريخ نتيجة لاعتماد التفجير على الريح، فـConsequently.",
+     "skill": "Transitions"
+    },
+    {
+     "n": 25,
+     "passage": "m1p25",
+     "stem": "Which choice completes the text with the most logical transition?",
+     "choices": [
+      "Therefore",
+      "Instead",
+      "Indeed",
+      "For example"
+     ],
+     "answer": 2,
+     "explain": "The correct choice intensifies the first sentence by adding a fact that makes it more striking: the queue arrives before the deadline and the counter never closes early. Therefore would claim the queue followed from the closing time. Instead would replace one fact with another. For example would present the queue as an instance of a closing time, which it is not. The second sentence does not follow from the first and does not replace it, which is why only an intensifying marker fits. The queue arriving before five makes the five o'clock closing more remarkable, not more likely. The queue arriving early is what makes the five o'clock closing worth remarking on.",
+     "explainAr": "الجملة التانية بتزيد وتأكّد، فـIndeed.",
+     "skill": "Transitions"
+    },
+    {
+     "n": 26,
+     "passage": "m1p26",
+     "stem": "The student wants to explain why the depot cannot add an extra morning service. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": [
+      "Route 14 runs every twenty minutes and carries about nine hundred passengers a day.",
+      "The 06:40 is already the fullest service of the day, and the depot keeps no spare bus, so an extra run would have to take a bus from another route.",
+      "Three buses were replaced in 2022.",
+      "Route 14 has run since 1931."
+     ],
+     "answer": 1,
+     "explain": "The goal is to explain why an extra service cannot be added, so the choice must pair the demand with the thing that is missing. The choice about the timetable and the daily total is wrong because it describes the route's size without saying what limits it. The choice about the replaced buses is wrong because new buses do not supply a spare. The choice about 1931 is wrong because age explains nothing about capacity. Only the choice that joins the fullest service to the empty depot meets the goal. The fullest service and the empty depot are the two notes that answer the question.",
+     "explainAr": "مفيش وعد بزيادة الخدمة لأن مفيش أتوبيس احتياطي والـ06:40 مليان.",
+     "skill": "Rhetorical Synthesis",
+     "notes": [
+      "route 14 runs every twenty minutes",
+      "it carries about nine hundred passengers a day",
+      "the 06:40 service is the fullest of the day",
+      "three buses were replaced in 2022",
+      "the depot keeps no spare bus",
+      "the route has run since 1931"
+     ]
+    },
+    {
+     "n": 27,
+     "passage": "m1p27",
+     "stem": "The student wants to explain why the cupboard is cleared every term rather than once a year. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": [
+      "Most of the items in the cupboard are umbrellas.",
+      "Two hundred items were returned last year.",
+      "The school has nine hundred pupils.",
+      "Unclaimed items are held for six weeks and the cupboard holds about four hundred, so a term is long enough for the shelf to fill and clearing it makes room for the next intake."
+     ],
+     "answer": 3,
+     "explain": "The goal is to explain the timing of the clear-out, so the choice must connect the six-week holding rule and the cupboard's capacity to the length of a term. The choice about umbrellas is wrong because it describes what is lost rather than when the shelf fills. The choice about returns is wrong because a yearly total says nothing about a term. The choice about the school's size is wrong because it gives the population rather than the constraint. Only the choice that joins the holding period to the shelf's capacity meets the goal. The six-week holding period and the shelf's capacity are what set the timing.",
+     "explainAr": "التنظيف كل ترم لأن مدة الحفظ ست أسابيع والرف بيمتلئ في ترم.",
+     "skill": "Rhetorical Synthesis",
+     "notes": [
+      "the lost-property cupboard holds about four hundred items",
+      "unclaimed items are kept for six weeks",
+      "two hundred items were returned last year",
+      "most items are umbrellas",
+      "the cupboard is cleared at the end of every term",
+      "the school has nine hundred pupils"
+     ]
+    }
+   ],
+   "id": "m1"
+  },
+  {
+   "title": "Module 2 (Standard)",
+   "minutes": 32,
+   "passages": [
+    {
+     "id": "m2p1",
+     "text": "The claim that the town's low crime rate is owed to its street lighting rests on a comparison with a neighbouring town that has neither the same lighting, nor the same age profile, nor the same employment, nor the same number of pubs. The comparison holds one variable constant and calls it the cause. A ______ link of that kind can survive for years in a council report, because nobody is paid to break it."
+    },
+    {
+     "id": "m2p2",
+     "text": "Text 1 The museum should return the bronzes. They were taken in 1897, the record of the taking is in the museum's own archive, and no visitor learns anything from them that a photograph would not teach. Text 2 The record is not in dispute, and neither is the photograph. What the museum has that the photograph does not is eleven thousand schoolchildren a year who stand in front of the case, and a return that removes the case removes the lesson; the argument for keeping them is not ownership but use.",
+     "blocks": [
+      {
+       "label": "Text 1",
+       "text": "The museum should return the bronzes. They were taken in 1897, the record of the taking is in the museum's own archive, and no visitor learns anything from them that a photograph would not teach."
+      },
+      {
+       "label": "Text 2",
+       "text": "The record is not in dispute, and neither is the photograph. What the museum has that the photograph does not is eleven thousand schoolchildren a year who stand in front of the case, and a return that removes the case removes the lesson; the argument for keeping them is not ownership but use."
+      }
+     ]
+    },
+    {
+     "id": "m2p3",
+     "text": "Her prose is ______: a paragraph another writer would spend on the weather is three clauses and a full stop, and the effect is not haste but pressure, as though every sentence had been asked to carry more than its share. Readers who find it cold are reading the absence of ornament as an absence of feeling, when the feeling is precisely what the economy is holding in place."
+    },
+    {
+     "id": "m2p4",
+     "text": "The boatyard's book records every job the yard has ______ it has been kept since 1934 without a missing page, and the oldest entry is a repair to a ferry."
+    },
+    {
+     "id": "m2p5",
+     "text": "The idea that cities should be built around rail rather than roads has gained ______ in the last decade, and the phrase is now used by officials who would have rejected it in 2010. What changed was not the evidence, which was largely available then, but the cost of the alternative: a city that widens its roads now pays twice, once in money and once in the land it gives up."
+    },
+    {
+     "id": "m2p6",
+     "text": "The orchard is picked in two passes, and the second pass takes whatever the first left. The pickers work until the light ______ ladders are stacked in the barn at dusk, and nothing is left in the rows overnight."
+    },
+    {
+     "id": "m2p7",
+     "text": "The report's support for the scheme is ______: it endorses the principle in one paragraph and spends the next four on the cases in which the scheme would fail, including a water table that has fallen in three of the last five years. Readers who quote the endorsement without the rest have read half a sentence and called it a verdict."
+    },
+    {
+     "id": "m2p8",
+     "text": "Because the bell tower sways in a high ______ bell has been rung by hand only in calm weather, and the ringers keep a record of the days it has been silent."
+    },
+    {
+     "id": "m2p9",
+     "text": "Restored wetlands are usually judged by the birds that return, and the measure flatters the work: birds arrive within a season, while the peat that makes a wetland hold water takes decades to form. A site that counts well in its third year may be a shallow pond with good publicity, and a site that counts poorly may be rebuilding the layer that will keep it wet in fifty years. The count is not wrong; it is early."
+    },
+    {
+     "id": "m2p10",
+     "text": "The apple store's catalogue lists two hundred varieties, but the number of varieties that keep until March ______ nearer forty, and the grower has never counted them properly."
+    },
+    {
+     "id": "m2p11",
+     "text": "The judgment is remembered for one sentence: that a landlord's duty does not end at the door of the flat. That sentence is quoted in every textbook on housing law, usually without the paragraph that follows it, in which the court limited the duty to repairs the landlord had been told about. The memorable sentence opened a door; the paragraph decided how far it swung."
+    },
+    {
+     "id": "m2p12",
+     "text": "Neither of the market's two ledgers, which the clerk kept for thirty years, ______ any account of the winter rents, and the stallholders' receipts were lost in a flood."
+    },
+    {
+     "id": "m2p13",
+     "text": "The club credits its junior coaching programme with the rise in its league position. The programme began in 2019, and the first team has climbed two divisions since. But the club also began paying a coach in 2019, entered a second team in a weaker division in 2020, and moved its home matches to a venue with better lighting in 2021. The coaching sessions are attended by eleven children, none of whom has yet played for the first team."
+    },
+    {
+     "id": "m2p14",
+     "text": "The church organ was rebuilt in 1961, and the old pipes were sold to a chapel in the next county. By the time the rebuild was finished, the organ ______ the same four hymns for ninety years."
+    },
+    {
+     "id": "m2p15",
+     "text": "A walled garden ran late openings on four evenings for one season. Figures are mean visitors per evening.\nEvening | With a guided walk | Without a walk\nWednesday | 96 | 41\nThursday | 88 | 79\nFriday | 132 | 118\nSaturday | 90 | 45\nThe gardeners argue that the walks drew visitors on the quieter evenings rather than adding to evenings that were already busy."
+    },
+    {
+     "id": "m2p16",
+     "text": "The smithy stands at the end of the lane, and its forge was last lit in 1974. ______ in 1830, the building has never been altered, and the anvil is still bolted to the same block."
+    },
+    {
+     "id": "m2p17",
+     "text": "A riverside sedge is being reintroduced on two stretches of the same river, and the seed has to be started in the nursery. Seeds were sown in four treatments, fifty seeds to a tray, and the trays were counted after six weeks in a single cold frame.\nTreatment | Germinated\nDry, cold | 31\nDry, warm | 12\nWet, cold | 9\nWet, warm | 4\nThe authors conclude that the seeds do best with cold treatment and dry conditions."
+    },
+    {
+     "id": "m2p18",
+     "text": "The market company was granted its charter in 1804 and has never had it amended. The company lets ninety stalls, and ______ rents have risen only twice in two hundred years."
+    },
+    {
+     "id": "m2p19",
+     "text": "The library's shelvers are rotated between floors every two hours, and the rota is written by hand each morning by the head shelver, who has done it for nineteen years. Readers complain that the shelvers cannot answer questions about the catalogue. The head shelver's reply is that a shelver who stays on one floor learns it, and a shelver who stays learns nothing else. Since the rotation began, books reported missing have fallen by half, and the shelvers' own requests for a fixed floor have stopped."
+    },
+    {
+     "id": "m2p20",
+     "text": "The village band has fourteen players and no instruments of its own, and the players bring what they have. ______ , it has played at every fete since 1921, and the same three families still fill the brass."
+    },
+    {
+     "id": "m2p21",
+     "text": "The printer's daybook records every job, the paper, the type, and the hours, and it is the hours that surprise a modern reader: a four-page pamphlet of two thousand copies took three days, while a single broadsheet took four. Nothing in the book explains the difference. What the book does show is that the broadsheet was set in a type the printer owned only enough of for one page at a time, so each page was printed, the type broken up, and the next page set from the beginning."
+    },
+    {
+     "id": "m2p22",
+     "text": "The pier was unsafe in any easterly wind, and the survey of 1957 condemned it outright. ______ , the town could not let the landing stage to the excursion boats for three seasons."
+    },
+    {
+     "id": "m2p23",
+     "text": "The dialect dictionary was compiled by two schoolteachers who wrote to every village school in the county and asked the children to send in words their grandparents used. Eleven thousand replies arrived over six years. The entries that make the book valuable are not the rare words but the ordinary ones with three or four meanings attached, each traced to a different valley. The dictionary is a record of how far a word travelled, not of how strange it was."
+    },
+    {
+     "id": "m2p24",
+     "text": "The ferry ran a winter crossing until 2003, when the road bridge opened and the service lost two thirds of its traffic. ______ , the company kept its summer timetable unchanged for another decade, and the same two boats still sail it."
+    },
+    {
+     "id": "m2p25",
+     "text": "Before refrigeration, ice was a crop: cut from canals in February, stored under straw in houses built into north-facing banks, and sold in towns forty miles away through the summer. The trade's difficulty was not the cutting but the keeping, and the families who dominated it were those who could afford to build the store and then wait. An ice house filled in a mild winter held nothing to sell in July, and only a family with another income could survive the year."
+    },
+    {
+     "id": "m2p26",
+     "text": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "id": "m2p27",
+     "text": "While researching a topic, a student has taken the following notes:"
+    }
+   ],
+   "questions": [
+    {
+     "n": 28,
+     "passage": "m2p1",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "documented",
+      "recent",
+      "accepted",
+      "fragile"
+     ],
+     "answer": 3,
+     "explain": "Fragile is the only choice that describes a link that will not bear weight: the comparison holds one variable while four others differ, and the link survives only because nobody tests it. Documented is wrong because the fault is the absence of controls, not a lack of records. Recent is wrong because the passage gives no date and its point is weakness rather than age. Accepted is wrong because the text treats the link's survival as a failure of scrutiny, not as evidence in its favour. The wrong choices describe the record's paperwork, its age and its reception, and none of them bears on whether the comparison holds.",
+     "explainAr": "fragile يعني رابط ضعيف ما يستحملش الاختبار.",
+     "skill": "Words in Context"
+    },
+    {
+     "n": 29,
+     "passage": "m2p2",
+     "stem": "Based on the texts, how would the author of Text 2 most likely respond to Text 1's claim about photographs?",
+     "choices": [
+      "By denying that photographs of the bronzes exist.",
+      "By arguing that the bronzes were not taken in 1897.",
+      "By accepting the claim and arguing that the object's value lies in the visit rather than in the information it carries.",
+      "By proposing that the schoolchildren be shown photographs instead."
+     ],
+     "answer": 2,
+     "explain": "The correct choice follows Text 2's opening, which concedes both the record and the photograph, and then relocates the argument to use: the case itself is what the schoolchildren come to stand in front of. The choice denying the photographs is wrong because Text 2 says the photograph is not in dispute. The choice about 1897 is wrong because Text 2 accepts the record of the taking. The choice about showing photographs is wrong because it repeats Text 1's proposal, which Text 2 is answering. The wrong choices dispute a fact Text 2 concedes, deny the record Text 2 accepts, and repeat the proposal Text 2 is answering.",
+     "explainAr": "النص ٢ بيقبل الصورة وبينقل الحجة لقيمة الزيارة نفسها.",
+     "skill": "Cross-Text Connections"
+    },
+    {
+     "n": 30,
+     "passage": "m2p3",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "hasty",
+      "austere",
+      "obscure",
+      "ornate"
+     ],
+     "answer": 1,
+     "explain": "Austere is the only choice that names writing stripped of ornament, which the colon spells out as three clauses where another writer would spend a paragraph. Hasty is wrong because the sentence explicitly says the effect is not haste. Obscure is wrong because compression is not the same as difficulty, and the passage locates the misreading in the reader's expectation. Ornate is wrong because it reverses the description: the prose is being praised for what it leaves out. The wrong choices supply speed, difficulty and decoration where the passage is describing what has been left out. Compression is the subject, and the passage is explicit that it is not the same as speed or obscurity.",
+     "explainAr": "austere يعني مختصر بلا زخرفة، والنص بيقول إنه مش استعجال.",
+     "skill": "Words in Context"
+    },
+    {
+     "n": 31,
+     "passage": "m2p4",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "taken, and",
+      "taken; and",
+      "taken: and",
+      "taken and"
+     ],
+     "answer": 0,
+     "explain": "Two independent clauses joined by and need a comma before the conjunction. A semicolon and a colon both fail in front of a coordinating conjunction, because each of those marks is meant to join clauses by itself, without help from a conjunction. Dropping every mark leaves a run-on in which the reader cannot tell where the first statement ends. The comma is the only mark that keeps the conjunction and still marks the boundary, and it also matches the second comma before and in the closing detail. The same test works on any sentence of this shape: if what follows and can stand alone as a sentence, the mark in front of and has to be a comma and nothing heavier.",
+     "explainAr": "جملتان مستقلتان تصل بينهما and فتحتاج فاصلة قبلها. الفاصلة المنقوطة والنقطتان لا تسبقان أداة ربط، وحذف العلامة يجعل الجملة متصلة. الفاصلة وحدها هي الصحيحة.",
+     "skill": "Boundaries"
+    },
+    {
+     "n": 32,
+     "passage": "m2p5",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "value",
+      "approval",
+      "traction",
+      "novelty"
+     ],
+     "answer": 2,
+     "explain": "Traction is the only choice that names the spread of an idea, which the sentence illustrates with officials who rejected it in 2010 and use it now. Value is wrong because the only money in the passage is the cost of road widening, not a property of the idea. Approval is wrong because the officials use the phrase rather than enact it, so no formal consent is described. Novelty is wrong because the text says the evidence was available in 2010, which makes the idea old and its acceptance new. The wrong choices read the word in its money sense, its legal sense or its sense of newness, and the comparison with 2010 rules out the last.",
+     "explainAr": "traction يعني انتشار الفكرة وقبولها.",
+     "skill": "Words in Context"
+    },
+    {
+     "n": 33,
+     "passage": "m2p6",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "goes, the",
+      "goes; the",
+      "goes the",
+      "goes: the"
+     ],
+     "answer": 1,
+     "explain": "The correct choice joins two complete clauses with a semicolon: the pickers work until the light goes, and the ladders are stacked at dusk. Goes, the is wrong because a comma between complete clauses is a splice. Goes the is wrong because the clauses then run together with no mark. Goes: the is wrong because a colon introduces an explanation or a list, and the second clause reports a separate arrangement rather than explaining the first. Both halves are complete clauses, so the mark must join them and stay neutral about the relation, which the semicolon does and the comma does not.",
+     "explainAr": "الفاصلة المنقوطة بين جملتين كاملتين.",
+     "skill": "Boundaries"
+    },
+    {
+     "n": 34,
+     "passage": "m2p7",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "expert",
+      "withdrawn",
+      "enthusiastic",
+      "conditional"
+     ],
+     "answer": 3,
+     "explain": "Conditional is the only choice the colon explains: one paragraph of endorsement against four on the conditions for failure. Expert is wrong because it would describe the author's credentials rather than the shape of the support. Withdrawn is wrong because the report still endorses the principle. Enthusiastic is wrong because four paragraphs of conditions are the opposite of unqualified approval. The wrong choices describe the author, a reversal and a warmth, when what the four paragraphs do is attach limits to the support. The four paragraphs of cases are what attach the limits, which is why the other three readings fail.",
+     "explainAr": "conditional يعني مؤيّد بشروط.",
+     "skill": "Words in Context"
+    },
+    {
+     "n": 35,
+     "passage": "m2p8",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "wind, the",
+      "wind the",
+      "wind; the",
+      "wind. The"
+     ],
+     "answer": 0,
+     "explain": "The correct choice closes the because clause and lets the main clause begin: because the tower sways in a high wind, the bell has been rung only in calm weather. Wind the is wrong because the dependent clause runs into its main clause with no mark. Wind; the is wrong because a semicolon needs a complete clause on both sides. Wind. The is wrong because it leaves the because clause as a fragment and starts a new sentence in the middle of one statement. The item is built so that the wrong choices each fail on a single, nameable ground.",
+     "explainAr": "جملة although تابعة، فلازم فاصلة.",
+     "skill": "Boundaries"
+    },
+    {
+     "n": 36,
+     "passage": "m2p9",
+     "stem": "Which choice best describes the overall structure of the text?",
+     "choices": [
+      "It names a common measure, explains why it misleads, and closes by granting its use while limiting its reach.",
+      "It argues that restored wetlands should not be built.",
+      "It compares two wetlands and says which one is better.",
+      "It explains how peat forms."
+     ],
+     "answer": 0,
+     "explain": "The correct choice follows the three moves of the passage: the bird count as the usual measure, the gap between a season and a decade as the reason it misleads, and the final sentence that accepts the count while calling it early. The choice about not building wetlands is wrong because the text never opposes restoration. The choice comparing two sites is wrong because the sites are hypothetical examples of a problem, not a ranking. The choice about peat is wrong because the peat's timescale is used as evidence, not as the subject. The wrong choices each propose a different essay: one against restoration, one ranking two sites, one explaining peat.",
+     "explainAr": "البنية: مقياس شائع، ثم سبب تضليله، ثم قبوله بحدود.",
+     "skill": "Text Structure and Purpose"
+    },
+    {
+     "n": 37,
+     "passage": "m2p10",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "are",
+      "is",
+      "are being",
+      "have"
+     ],
+     "answer": 1,
+     "explain": "The correct choice is the singular is, because the subject is the number and the plural varieties sits inside a phrase that does not govern the verb. The plural are is the trap the sentence is built to set. The progressive are being fails on agreement and adds an aspect the sentence does not need. The plural auxiliary have fails on agreement and on tense. The plural varieties sits inside a phrase that cannot govern the verb, so the singular is is required and the plural forms fail on agreement. The clause about thirty years separates the verb from the subject that governs it, and a reader who follows the nearest plural noun will choose wrongly.",
+     "explainAr": "الفاعل the number مفرد.",
+     "skill": "Subject-Verb Agreement"
+    },
+    {
+     "n": 38,
+     "passage": "m2p11",
+     "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": [
+      "It criticises textbooks for quoting the sentence.",
+      "It argues that the court misunderstood its own judgment.",
+      "It grants the sentence's importance while showing that the paragraph after it set the limits.",
+      "It explains why a landlord's duty ends at the door."
+     ],
+     "answer": 2,
+     "explain": "The correct choice captures the double move: the metaphor of a door opening concedes that the sentence did real work, and the second half of the metaphor assigns the limits to the paragraph that textbooks leave out. The choice about criticising textbooks is wrong because the omission is reported, not condemned. The choice about the court misunderstanding itself is wrong because the court wrote both parts. The choice about the duty ending at the door is wrong because the sentence says the opposite. The wrong choices read the final sentence as an attack on textbooks, a criticism of the court, or a statement of the opposite of what the sentence says.",
+     "explainAr": "الجملة الأخيرة بتسلّم بأهمية الحكم وبتحدد حدوده في نفس الوقت.",
+     "skill": "Text Structure and Purpose",
+     "underline": "The memorable sentence opened a door; the paragraph decided how far it swung."
+    },
+    {
+     "n": 39,
+     "passage": "m2p12",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "give",
+      "giving",
+      "have given",
+      "gives"
+     ],
+     "answer": 3,
+     "explain": "The correct choice is the singular gives, because with neither ... nor the verb agrees with the nearer subject, the ledger. The plural give is the trap, since the first subject is plural and the intervening clause lengthens the distance. The participle giving would leave the sentence without a finite verb. The plural have given fails on agreement and on tense. The intervening clause separates the verb from the subject that decides it, and the nearer subject is the one that counts under neither ... nor. The rebuilding is the past reference point, and the perfect form is the only one that measures ninety years back from it rather than forward from the organ's first Sunday.",
+     "explainAr": "مع neither...nor الفعل يتبع الأقرب.",
+     "skill": "Subject-Verb Agreement"
+    },
+    {
+     "n": 40,
+     "passage": "m2p13",
+     "stem": "Which finding, if true, would most directly support the claim that the coaching programme, rather than the club's other changes, raised the first team's position?",
+     "choices": [
+      "Two other clubs that started similar programmes in 2019, with no paid coach and no second team, climbed two divisions in the same period, while comparable clubs without programmes did not.",
+      "The club's junior numbers rose from eleven to forty.",
+      "The first team's players are older than the juniors.",
+      "The new venue has better lighting than the old one."
+     ],
+     "answer": 0,
+     "explain": "The correct choice isolates the programme by finding clubs that had it without the other changes, and clubs that lacked it with everything else comparable. The choice about junior numbers is wrong because growth in the juniors does not show that the first team improved because of it. The choice about the players' ages is wrong because it has no bearing on the cause of the climb. The choice about the lighting is wrong because it names one of the rival explanations instead of testing it. The wrong choices treat a rise in junior numbers as proof of a cause, a fact about ages as relevant, and one rival explanation as if it were a test of the others.",
+     "explainAr": "الاختيار الصح بيعزل البرنامج بمقارنة أندية عندها البرنامج بدون التغييرات التانية.",
+     "skill": "Command of Evidence"
+    },
+    {
+     "n": 41,
+     "passage": "m2p14",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "plays",
+      "has played",
+      "was playing",
+      "had played"
+     ],
+     "answer": 3,
+     "explain": "The correct choice is the past perfect, which places ninety years of playing before the past moment of the rebuild. The present tense contradicts the past frame. The present perfect measures the time up to now rather than up to the rebuild. The past progressive would describe the organ at that moment but would lose the ninety years. The rebuild is the past reference point, and the ninety years must be measured back from it rather than forward from the organ's first Sunday. The phrase at the front has to attach to the building that receives the action, and the three other choices either reverse that relation or leave the phrase without a subject.",
+     "explainAr": "الماضي التام بيربط التسعين سنة بنقطة في الماضي.",
+     "skill": "Verb Tense and Form"
+    },
+    {
+     "n": 42,
+     "passage": "m2p15",
+     "stem": "Which choice best describes data from the table that support the gardeners' argument?",
+     "choices": [
+      "Saturday with a walk drew the most visitors of any evening.",
+      "Every evening with a walk drew more visitors than the same evening without one.",
+      "The two largest gains came on the two evenings with the fewest visitors without a walk, and the two smallest came on the evenings that were already busiest.",
+      "The garden opened on four evenings and ran walks on all four."
+     ],
+     "answer": 2,
+     "explain": "The claim is about where the gain came from, so the evidence has to compare the size of the gains with how busy each evening already was. Thursday, with 41 visitors and no walk, gained 55, and Sunday, with 45, gained 45, while Friday gained 9 and Saturday 14 on the two fullest evenings. The choice about Saturday's total is wrong because the highest figure says nothing about the size of a gain. The choice about every evening rising is wrong because it is a general effect that cannot tell a quiet evening from a busy one. The choice about the design of the season is wrong because it reports a schedule rather than a result.",
+     "explainAr": "الاختيار الصح بيقارن حجم المكسب في الليالي الهادية والمزدحمة.",
+     "skill": "Command of Evidence: Quantitative"
+    },
+    {
+     "n": 43,
+     "passage": "m2p16",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "Building",
+      "Built",
+      "To build",
+      "Builds"
+     ],
+     "answer": 1,
+     "explain": "The correct choice is the past participle, because the opening phrase describes the building, which was built in 1830. The present participle would make the building the agent of building. The infinitive would supply a purpose the sentence does not claim. The finite verb has no subject and cannot stand in that position. The opening phrase describes the building, which was built, so the past participle is required and the other three choices lose that relation. The antecedent is the singular company, and the plural possessive would need a plural owner that the sentence does not supply. The greenhouse is the noun the phrase modifies, and nothing else in the sentence can be built against a wall.",
+     "explainAr": "المقصود هو المبنى، فهو اللي اتبنى.",
+     "skill": "Verb Tense and Form"
+    },
+    {
+     "n": 44,
+     "passage": "m2p17",
+     "stem": "Which choice best describes data from the table that support the authors' conclusion?",
+     "choices": [
+      "Cold beat warm at both moisture levels, and dry beat wet at both temperatures.",
+      "Dry, cold germinated more seeds than any other treatment.",
+      "The four treatments germinated 56 seeds in total.",
+      "Wet, cold germinated fewer seeds than dry, warm."
+     ],
+     "answer": 0,
+     "explain": "A conclusion about two factors needs a comparison that varies one while holding the other, and this choice does that twice: 31 against 12 and 9 against 4 for temperature, and 31 against 9 and 12 against 4 for moisture. The choice about the single best treatment is wrong because one high figure cannot separate the two factors. The choice giving the total is wrong because a sum across treatments hides the pattern. The choice comparing wet cold with dry warm is wrong because it changes both factors at once and so supports nothing. The item is built so that the wrong choices each fail on a single, nameable ground.",
+     "explainAr": "الاختيار الصح بيغيّر الحرارة ويثبّت الرطوبة، وده اللي بيخدم الاستنتاج.",
+     "skill": "Command of Evidence: Quantitative"
+    },
+    {
+     "n": 45,
+     "passage": "m2p18",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "their",
+      "its",
+      "it's",
+      "they're"
+     ],
+     "answer": 1,
+     "explain": "The correct choice is the singular possessive its, whose antecedent is the singular company. The plural their would point at the charter, which lets nothing. The two contractions are verbs rather than possessives, and a verb cannot stand before the noun stalls. The antecedent is the singular company, so the possessive must be singular, and the charter in the sentence owns nothing. The band's lack of instruments and its hundred years of playing pull in different directions, which is exactly what a concession marker signals. The company owns the stalls and the charter owns nothing, which is the whole of the possessive question here.",
+     "explainAr": "الضمير بيرجع على company المفرد.",
+     "skill": "Pronouns and Modifiers"
+    },
+    {
+     "n": 46,
+     "passage": "m2p19",
+     "stem": "It can most reasonably be inferred from the text that the rotation ______",
+     "choices": [
+      "was introduced to reduce the shelvers' workload",
+      "has made the shelvers less observant",
+      "was requested by the shelvers themselves",
+      "trades detailed knowledge of a single floor for attention spread across many"
+     ],
+     "answer": 3,
+     "explain": "The correct choice reconciles the two results in the passage: questions go unanswered because no guard stays long enough to learn a room, while damage falls because the movement keeps attention spread. The choice about workload is wrong because the text never mentions hours or effort. The choice about less observant guards is wrong because reported damage fell, which points the other way. The choice about the guards' request is wrong because their requests for a fixed post stopped, which is the opposite of asking for the rotation. The wrong choices each answer a different question from the one the passage raises: what a guard learns, how hard guards work, and who asked for the rotation.",
+     "explainAr": "الاستنتاج إن الدوران بيبدّل معرفة غرفة بتركيز موزّع على كذا غرفة.",
+     "skill": "Inferences"
+    },
+    {
+     "n": 47,
+     "passage": "m2p20",
+     "stem": "Which choice completes the text with the most logical transition?",
+     "choices": [
+      "Therefore",
+      "Likewise",
+      "Nevertheless",
+      "In short"
+     ],
+     "answer": 2,
+     "explain": "The correct choice marks a contrast: owning nothing is set against a hundred years of playing. Therefore would claim the playing followed from the lack of instruments. Likewise would compare two similar facts where the sentence opposes them. In short would summarise the first sentence instead of qualifying it. The missing instruments and the unbroken record of fetes pull in different directions, which is what a concession marker signals. The pier's condition is the cause and the lost lettings are the effect, so a result marker is required and the contrast markers misrepresent the relation. The concession costs the band nothing, because the sentence's point is that it played anyway.",
+     "explainAr": "فيه تعارض بين ملكية الآلات والاستمرار، فـEven so.",
+     "skill": "Transitions"
+    },
+    {
+     "n": 48,
+     "passage": "m2p21",
+     "stem": "It can most reasonably be inferred from the text that ______",
+     "choices": [
+      "the printer preferred pamphlets to broadsheets",
+      "how long a job took depended on how much type the printer owned rather than on how many copies were printed",
+      "the hours in the daybook are unreliable",
+      "the broadsheet was printed in more copies than the pamphlet"
+     ],
+     "answer": 1,
+     "explain": "The correct choice explains the puzzle the passage sets: two thousand copies took three days while a single sheet took four, and the only difference the daybook records is the supply of type. The choice about preference is wrong because the text gives a material explanation and never a taste. The choice about unreliable hours is wrong because the daybook is presented as the evidence, not as the problem. The choice about copies is wrong because it reverses the figures. The wrong choices supply a taste, a doubt about the evidence, and a reversal of the figures, where the passage supplies a material explanation.",
+     "explainAr": "الاستنتاج إن الوقت كان بيعتمد على كمية الحروف المتاحة مش على عدد النسخ.",
+     "skill": "Inferences"
+    },
+    {
+     "n": 49,
+     "passage": "m2p22",
+     "stem": "Which choice completes the text with the most logical transition?",
+     "choices": [
+      "Nevertheless",
+      "Similarly",
+      "For instance",
+      "Therefore"
+     ],
+     "answer": 3,
+     "explain": "The correct choice marks a result: the pier's condition is what stopped the letting. Nevertheless would set the lost lettings against the condition rather than following from it. Similarly would compare two like cases where the text gives cause and effect. For instance would present the lost lettings as an example rather than a consequence. The pier's condition is what stopped the letting, and a consequence is not a contrast, a comparison or an example. The second sentence does not follow from the first and does not replace it; it adds a use that makes the first more striking, which is what intensification marks.",
+     "explainAr": "منع التأجير نتيجة لحالة الرصيف، فـConsequently.",
+     "skill": "Transitions"
+    },
+    {
+     "n": 50,
+     "passage": "m2p23",
+     "stem": "Which choice best states the main idea of the text?",
+     "choices": [
+      "The dictionary's value lies in ordinary words and the local variation they record.",
+      "The dictionary collects rare words that would otherwise be lost.",
+      "The schoolteachers relied on professional linguists.",
+      "The dictionary covers the whole country."
+     ],
+     "answer": 0,
+     "explain": "The correct choice repeats the correction the passage makes: the rare words are not what makes the book valuable, the ordinary words with several valley-specific meanings are, because the book records travel rather than strangeness. The choice about rare words is wrong because the text explicitly sets them aside. The choice about professional linguists is wrong because the compilers were schoolteachers working from children's letters. The choice about the whole country is wrong because the survey covered one county. The wrong choices repeat the claim the passage corrects, invent professional help, and widen a county survey to a country. The three wrong choices are each a plausible but different book.",
+     "explainAr": "قيمة المعجم في الكلمات العادية وتنوّعها المحلي، مش في الغريب.",
+     "skill": "Central Ideas and Details"
+    },
+    {
+     "n": 51,
+     "passage": "m2p24",
+     "stem": "Which choice completes the text with the most logical transition?",
+     "choices": [
+      "Therefore",
+      "Instead",
+      "Even so",
+      "For example"
+     ],
+     "answer": 2,
+     "explain": "The bridge took the ferry's traffic and the service lost most of what it carried, yet the company changed nothing for a decade. The second sentence is a concession, not a result: Even so marks a fact that stands despite the one before it. Therefore would claim the timetable was kept because the traffic was lost, which reverses the sense. Instead would promise a replacement rather than a continuation, and the sentence describes something kept, not something swapped. For example would introduce an illustration of the loss, and the sentence offers no illustration of it. The timetable is the thing that was kept, and kept is the opposite of what the lost traffic would have produced.",
+     "explainAr": "العلاقة استدراك: خسارة الحركة كان لازم ينتج عنها تغيير، لكن الشركة أبقت الجدول. Even so هي وحدها التي تنقل هذا المعنى. Therefore تعكس المنطق، وInstead توحي بتبديل لا باستمرار، وFor example تقدّم مثالًا ولا مثال هنا.",
+     "skill": "Transitions"
+    },
+    {
+     "n": 52,
+     "passage": "m2p25",
+     "stem": "Which choice best states the main idea of the text?",
+     "choices": [
+      "Ice was more valuable than grain in the towns that bought it.",
+      "Refrigeration ended the trade suddenly.",
+      "The ice houses were built facing south.",
+      "The trade rewarded families who could absorb a bad winter rather than those who cut ice best."
+     ],
+     "answer": 3,
+     "explain": "The correct choice follows the last two sentences, which locate the trade's difficulty in keeping rather than cutting and explain that a mild winter left nothing to sell, so only a family with another income survived. The choice about grain is wrong because the text makes no comparison with grain. The choice about refrigeration is wrong because refrigeration is mentioned only as the period before the trade. The choice about the ice houses facing south is wrong because the text says north-facing banks. The wrong choices name a comparison the text never makes, an ending the text mentions only as a later period, and a detail the text contradicts.",
+     "explainAr": "النجاح كان لمين يقدر يستحمل شتا خفيف، مش لمين بيقطع أحسن.",
+     "skill": "Central Ideas and Details"
+    },
+    {
+     "n": 53,
+     "passage": "m2p26",
+     "stem": "The student wants to explain why the allotment site has a waiting list. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": [
+      "Members carry water from the gate because there is no running water.",
+      "The same ninety plots have been worked without a break since 1946, so they rarely come free, and at eleven pounds the few that do are taken at once.",
+      "The rent is eleven pounds a plot.",
+      "The site has ninety plots and no running water."
+     ],
+     "answer": 1,
+     "explain": "The goal is to explain the waiting list, so the choice has to show that demand exceeds supply and has done so over time. The choice about carrying water is wrong because a shortage of water explains inconvenience rather than demand. The choice about the rent is wrong because a low rent is a reason to apply, not a reason a list exists. The choice about the ninety plots alone is wrong because it gives the supply without the demand that outlasts it. The item is built so that the wrong choices each fail on a single, nameable ground. A reader who has to choose between the remaining two options is deciding on the relation the sentence actually states, and that relation is the whole of the item.",
+     "explainAr": "قائمة الانتظار لأن الطلب أكبر من التسعين قطعة ومن زمان.",
+     "skill": "Rhetorical Synthesis",
+     "notes": [
+      "the allotment site has ninety plots",
+      "there is no running water on the site",
+      "members carry water from the gate",
+      "the site has been worked since 1946",
+      "the waiting list runs to forty names",
+      "the rent is eleven pounds a plot"
+     ]
+    },
+    {
+     "n": 54,
+     "passage": "m2p27",
+     "stem": "The student wants to explain why the shop cannot take on a second weekly title. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": [
+      "The shop employs four compositors.",
+      "The paper has been printed there since 1988.",
+      "Both presses are already committed, one of them to the paper every Thursday, and the shop runs no night shift, so a second title would have to displace the first.",
+      "The presses were installed in 2011 and 2016."
+     ],
+     "answer": 2,
+     "explain": "The goal is to explain the limit on new routes, so the choice must pair the missing spare with the pressure on the existing fleet. The choice about the replaced buses is wrong because new buses do not create a spare. The choice about the drivers is wrong because labour is not the constraint described. The choice about the 06:40 is wrong because one busy service does not show why a route cannot be added. Only the choice that pairs the missing spare with the pressure on the busiest route answers the question. The absent spare and the pressure on route 14 are the two notes that answer the question, and the rest describe the depot's size or its history.",
+     "explainAr": "مفيش أتوبيس احتياطي وخط ١٤ مشغول، فخط جديد هياخد من خط قايم.",
+     "skill": "Rhetorical Synthesis",
+     "notes": [
+      "the print shop has two presses",
+      "the older press prints the weekly paper every Thursday",
+      "the shop runs no night shift",
+      "the presses were installed in 2011 and 2016",
+      "the shop employs four compositors",
+      "the paper has been printed there since 1988"
+     ]
+    }
+   ],
+   "id": "m2-standard"
+  },
+  {
+   "id": "m2-advanced",
+   "title": "Module 2 (Advanced)",
+   "minutes": 32,
+   "passages": [
+    {
+     "id": "p01",
+     "text": "An octopus has no shell and no bones, and it moves through a reef by fitting itself into spaces that look too small for it. The animal can pass through a hole the width of its own eye, because the only rigid part of it is the beak and the beak sits in a muscular base that can be turned sideways as the arms lead the way. A diver who watches one vanish into a crevice and finds it in open water a minute later has seen the whole trick: the shape is ______, taken from whatever the rock allows at that moment, and what looks like a weakness in the body is the method the animal lives by."
+    },
+    {
+     "id": "p02",
+     "text": "A station measured the water held in the snowpack on the same range on the first of April in two years, and again after a week of warm wind. Figures are millimeters of water equivalent.\nElevation | 2025 | 2026\nLow (400 m) | 120 | 60\nMiddle (900 m) | 310 | 285\nHigh (1400 m) | 480 | 470\nSummit (2000 m) | 520 | 515\nThe loss over the warm week fell as elevation rose, and the authors argue that elevation decided how much water the wind took."
+    },
+    {
+     "id": "p03",
+     "text": "A sextant measures the angle between the horizon and a star, and it does so without being held still, which is what made it useful on a moving deck. The navigator brings the star's image down until it touches the horizon line, and the two are seen at once in the same small mirror, so a roll of the ship moves both together. The reading is ______ of the ship's motion in a way that an instrument held against the sky alone could never manage: the angle survives the swell that would spoil any measurement taken from a heaving deck."
+    },
+    {
+     "id": "p04",
+     "text": "A bat hunting in a room strung with wires avoids them all, and the same bat with its ears plugged hits them one after another, though its eyes are open and the room is lit. The calls it makes are far above what a person can hear, and the returning echo gives it the distance and the shape of what is in front of it. When the wires are moved while the bat is in flight, it turns after them within a fraction of a second. A bat that is deafened after it has learned a room still flies in that room, but only through the part of it that it has already flown."
+    },
+    {
+     "id": "p05",
+     "text": "A cabin built on permafrost in 1904 stood level for sixty years and then began to lean. The ground under it had been frozen to a depth of forty meters, and the heat of the building itself, carried down through the floor and the footings, thawed the top two meters of it. Frozen soil holds the weight of a building because the ice in it binds the grains together, and soil that has lost its ice settles and then moves. The fix adopted at the time was to raise the cabin on piles driven into the ground that stays frozen, and to leave the air free to move underneath it."
+    },
+    {
+     "id": "p06",
+     "text": "The problem of finding a ship's longitude at sea was a problem of time: a navigator who knows the time at a fixed port and the local time from the sun can work out how far east or west the ship has gone. Pendulum clocks kept good time on land and lost it at sea, because a pendulum answers to gravity and a ship does not hold still. The clock that solved the problem used a balance spring instead, and its maker tested it on a voyage to Jamaica, where it lost five seconds in nine weeks. The board that judged it had offered a prize for the method, not for a machine."
+    },
+    {
+     "id": "p07",
+     "text": "A quadrant is a quarter circle of brass with a sight along one edge and a plumb line hanging from the corner. The navigator sights the star along the edge and reads where the plumb line crosses the scale, and the reading is the star's height above the horizon. The instrument has a second scale on the back, a shadow square, which has nothing to do with the stars: it is used to measure the height of a tower or the width of a river by walking a known distance and reading an angle. A quadrant was carried as much for that second scale as for the first."
+    },
+    {
+     "id": "p08",
+     "text": "Text 1 An astrolabe is a model of the sky cut in brass, and its use is calculation. Set the rule to the date and the instrument shows which stars will be above the horizon at a given hour, so a traveler can tell the time at night without a clock. What it does, it does with a moving plate and a fixed plate, and the work is done by the hand of the person holding it. Text 2 An astrolabe was also a thing to be seen. The ones that survive are engraved with names, mottoes and knotwork that no calculation needs, and a good many of them are too heavy to hang steady in a moving ship. A plain plate would have served the traveler better, and the owners paid for the rest."
+    },
+    {
+     "id": "p09",
+     "text": "A butterfly that lives through a northern winter spends it as a pupa, and the pause is not sleep. The insect's development stops at a fixed point, and the stopping is triggered before the cold arrives, by the shortening of the day rather than by the cold itself. A pupa kept warm indoors through the winter will still stop, and one kept in daylight through the winter will carry on and die when the frost comes. The trigger is the light, and the cold is only what the pause is built to survive. A warm spell in January does not start the insect again, because the day is still short."
+    },
+    {
+     "id": "p10",
+     "text": "A research vessel lowered a probe at the same station in March and in September and read the temperature at four depths. Figures are degrees Celsius.\nDepth | March | September\n10 m | 12.4 | 18.1\n30 m | 11.9 | 15.6\n50 m | 9.8 | 9.9\n70 m | 8.1 | 8.2\nThe authors argue that the summer warms the surface layer and leaves the water below it almost untouched."
+    },
+    {
+     "id": "p11",
+     "text": "Water will sometimes stay liquid below its freezing point if it is kept still and clean, and a bottle taken from a freezer can be opened and poured as water and then freeze in the glass. What the still water lacks is a surface to start from, and once a crystal has somewhere to begin, the rest follows in seconds. The state is ______ rather than stable: a tap on the bottle, a grain of dust, or a scratch on the inside of the glass is enough to end it, and the water then gives up its heat and sets hard."
+    },
+    {
+     "id": "p12",
+     "text": "A hoverfly with yellow bands on its body is eaten by fewer birds than a fly of the same size without them, though the hoverfly has no sting and no poison. The bands are the whole of the resemblance to a wasp, and the birds that leave it alone are the ones that have met a wasp. In one experiment, trays of mealworms were set out with wasps and with banded hoverflies beside them, and the birds took fewer mealworms from the trays where the wasps had been seen. The experiment was repeated with hoverflies whose bands had been painted out, and the birds took as many mealworms there as from trays with no insects at all."
+    },
+    {
+     "id": "p13",
+     "text": "Cold water rising along a coast carries nutrients up from the deep and feeds the fish above it, and the rise is driven by wind that pushes surface water away from the shore. A marine biologist argues that the strength of the fishery off one coast in a given year is decided by how long that wind blows in the spring rather than by how warm the summer that follows is."
+    },
+    {
+     "id": "p14",
+     "text": "A fjord is a drowned valley cut by ice and then filled by the sea. The water goes down sheer from the rock ______ a beach forms at the head of the valley, where the river brings down sand, and nowhere else along its length."
+    },
+    {
+     "id": "p15",
+     "text": "The monsoon arrives within a few days of the same date in most years, and the farmers who depend on it plant on the strength of that regularity. ______ a single late arrival is enough to ruin them, and no farmer can tell in advance which year will be late."
+    },
+    {
+     "id": "p16",
+     "text": "A delta is built of sediment dropped where a river slows at the sea ______ the coarsest sand first, then the silt, then the clay, each kind dropped where the current can no longer carry it. The mud of a delta therefore lies further out than its sand."
+    },
+    {
+     "id": "p17",
+     "text": "A cuckoo lays its egg in the nest of a smaller bird, and the chick that hatches pushes the host's own eggs out. The host pair then raise a chick that grows far larger than they are. The cuckoo's egg is usually a close match for the host's own, so most pairs are taken in. ______ a reed warbler that rejects an egg unlike its own loses less to the cuckoo than one that accepts whatever is in the nest, and rejection behavior is commoner where cuckoos are numerous."
+    },
+    {
+     "id": "p18",
+     "text": "A planarian cut into pieces will grow a whole worm from each piece, and the head end grows a tail while the tail end grows a head. The piece from the middle of the animal has to build both ends at once. ______ a worm that has been cut twice, with the second cut made in water carrying too little calcium, will grow two heads and no tail, and the two heads then compete for the same body."
+    },
+    {
+     "id": "p19",
+     "text": "A lichen is not one organism but two, a fungus and an alga living as one body. The fungus supplies the structure and holds the water, and the alga supplies the sugar it makes from light. Neither partner can live on the bare rock where the lichen is found if it is separated from the other. ______ a lichen will grow where neither the fungus nor the alga could grow alone, and it will do so on stone that has nothing else on it."
+    },
+    {
+     "id": "p20",
+     "text": "The salinity of the water in the lagoon, together with the readings taken at three points along the barrier and at two depths on the same tide, ______ with the figure recorded at the harbor mouth the week before."
+    },
+    {
+     "id": "p21",
+     "text": "Each of the pools left by the falling tide on the lower shore, along with the rocks that shelter them from the next wave and the weed that covers those rocks, ______ a different set of animals, and two pools a meter apart can share almost nothing."
+    },
+    {
+     "id": "p22",
+     "text": "By the time the first hard frost reached the valley, the pipes in the glasshouses ______ with insulation and the water had been drained from the outside taps. The frost came three weeks earlier than the almanac had it."
+    },
+    {
+     "id": "p23",
+     "text": "The plankton in the lagoon ______ a flash of blue light every night since the bloom began, and the flash travels along the wake of a boat as a line of sparks. A swimmer who dived in the same bay last summer left a trail of them behind."
+    },
+    {
+     "id": "p24",
+     "text": "Drifting in the current and too small to be seen without a net, ______"
+    },
+    {
+     "id": "p25",
+     "text": "A barograph draws the pressure on a drum turned by clockwork, and the line it leaves is ______ of the weather that a column of figures is not: a fall that steepens over six hours can be read at a glance as a storm coming, where the same readings in a table have to be worked through one at a time. The drum turns once a week, and the sheet is changed on the same morning, so the traces of one year can be laid side by side."
+    },
+    {
+     "id": "p26",
+     "text": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+     "id": "p27",
+     "text": "While researching a topic, a student has taken the following notes:"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "skill": "Words in Context",
+     "passage": "p01",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "ornamental",
+      "provisional",
+      "fragile",
+      "permanent"
+     ],
+     "answer": 1,
+     "explain": "The passage says the animal takes its shape from whatever the rock allows at that moment, and it sets that against the only rigid part of the body, the beak, so the blank names a shape that is held only for as long as it is needed. Provisional does that. Ornamental is about display, and nothing here is being shown off. Fragile is tempting because the animal has no shell and no bones, but the passage is not about how easily it is damaged, and a shape taken from a crevice is not described as breakable. Permanent is the opposite of what the last sentence says, since a shape that is fixed would keep the animal out of the crevice it has just entered.",
+     "explainAr": "شكله بياخده من الصخرة اللي حواليه في اللحظة دي، يعني مؤقت: provisional.",
+     "topic": "octopus"
+    },
+    {
+     "n": 2,
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "p02",
+     "stem": "Which choice best describes data from the table that support the authors' argument?",
+     "choices": [
+      "The low station held less water than the high station in both years.",
+      "The summit station lost more water between the two years than the low station did.",
+      "All four stations held more water in 2025 than in 2026.",
+      "The low station lost 60 millimeters, more than twice the 25 lost at the middle station and more than ten times the 5 lost at the summit."
+     ],
+     "answer": 3,
+     "explain": "The argument is that elevation decided how much water the wind took, so a supporting choice has to work out the loss at each station and then compare those losses. The choice doing that gives 60 millimeters lost at the low station, 25 at the middle and 5 at the summit, and it carries the comparison in the same sentence, since 60 is more than twice 25 and more than ten times 5. That is two steps of arithmetic, and it shows the loss falling as height rises. The choice about the stock of water compares the two columns rather than the losses. The claim about the summit is the reverse of the figures, and the last choice is true but says nothing about what the wind took.",
+     "explainAr": "الخسارة بتقلّ مع الارتفاع: ٦٠ ثم ٢٥ ثم ١٠ ثم ٥، وده اللي بيدعم كلام الباحثين.",
+     "topic": "snowpack"
+    },
+    {
+     "n": 3,
+     "skill": "Words in Context",
+     "passage": "p03",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "illustrative",
+      "typical",
+      "independent",
+      "aware"
+     ],
+     "answer": 2,
+     "explain": "The passage explains that the star and the horizon are seen together in one mirror, so a roll moves both and the angle between them is unchanged, and it contrasts that with an instrument held against the sky alone, so the blank names freedom from the ship's motion. Independent does that. Illustrative of the motion would mean the reading showed the roll, which is the opposite of what the mirror arrangement achieves. Typical of it says only that such readings are usual on a ship. Aware of it treats the instrument as noticing the swell, and an instrument does not notice anything. The swell is the problem the double image solves, and the reading is what stays the same while the deck moves.",
+     "explainAr": "الصورة والنجم بيتحركوا مع بعض فالناتج مش بيتأثر بحركة المركب: independent.",
+     "topic": "sextant"
+    },
+    {
+     "n": 4,
+     "skill": "Inferences",
+     "passage": "p04",
+     "stem": "It can most reasonably be inferred that the bat's avoidance of the wires depends on",
+     "choices": [
+      "echoes returning from objects it has not met before rather than on a map of the room.",
+      "the light in the room, since a bat with its ears plugged still has its eyes open.",
+      "the number of wires in the room rather than their position.",
+      "the part of the room the bat has already flown through."
+     ],
+     "answer": 0,
+     "explain": "The bat with open eyes hits the wires as soon as its ears are plugged, so sight is not what saves it. It turns after wires that are moved while it is flying, which a map of the room could not explain. The last sentence settles the question: a deafened bat keeps to the part of the room it has already flown, which is what an animal working from memory would do, and a bat that can still hear does not need to keep to that part. Together the wires that are moved and the deafened bat's limits point to echoes from objects it has not met before as the thing that keeps it clear of them.",
+     "explainAr": "بيتفادى الأسلاك المتحركة والطنّاش بيطير في الجزء اللي اتعوّد عليه بس، يعني بيعتمد على الصدى مش على خريطة.",
+     "topic": "echolocation"
+    },
+    {
+     "n": 5,
+     "skill": "Central Ideas and Details",
+     "passage": "p05",
+     "stem": "Which choice best states the main idea of the text?",
+     "choices": [
+      "The cabin's stability depended on ground that stayed frozen, and building on it was what put that at risk.",
+      "The cabin was built too shallowly for the depth of frozen ground beneath it.",
+      "Raising a building on piles is the only way to build on frozen ground.",
+      "Frozen soil settles when it is loaded, whatever the temperature."
+     ],
+     "answer": 0,
+     "explain": "The passage follows one cause: the heat of the building thawed the top of the frozen ground, and the ground then settled and moved, which is why a cabin that had stood level for sixty years began to lean. The main idea is that relationship, since the ground held the building only while its ice bound the grains together, and the act of building is what removed the ice. The choice about shallow footings misses the cause, which was heat rather than depth. The choice about piles turns one fix into a rule the passage never states. The last choice contradicts the passage, which says frozen soil holds a building's weight.",
+     "explainAr": "الفكرة الأساسية: ثبات الكابينة كان معتمد على الأرض المتجمدة، والسكن نفسه هو اللي دابها.",
+     "topic": "permafrost"
+    },
+    {
+     "n": 6,
+     "skill": "Inferences",
+     "passage": "p06",
+     "stem": "It can most reasonably be inferred that the difficulty the clockmaker faced was",
+     "choices": [
+      "persuading a board to accept a machine rather than a method.",
+      "finding a spring strong enough to drive a clock for nine weeks.",
+      "measuring local time from the sun accurately enough for the calculation.",
+      "making a clock that kept its rate on a moving ship, not one that kept time on land."
+     ],
+     "answer": 3,
+     "explain": "The passage says pendulum clocks kept good time on land and lost it at sea because a pendulum answers to gravity and a ship does not hold still, and the clock that worked replaced the pendulum with a balance spring. The difficulty was therefore the ship's motion rather than timekeeping as such. The choice about the board is a separate obstacle, and the passage notes it after the clock had already been tested, so it is not the difficulty the design answered. The spring's strength is never raised. Measuring local time from the sun is described as the easy half of the calculation, and the passage gives it no trouble at all.",
+     "explainAr": "المشكلة كانت إن الساعة تفضل مظبوطة على مركب متحرك، مش على الأرض.",
+     "topic": "chronometer"
+    },
+    {
+     "n": 7,
+     "skill": "Text Structure and Purpose",
+     "passage": "p07",
+     "stem": "Which choice best describes the function of the sentence about the shadow square in the text?",
+     "choices": [
+      "It shows that the instrument was used more often on land than at sea.",
+      "It explains a use of the instrument that the first part of the text would not lead a reader to expect.",
+      "It explains why the scale on the front of the instrument was hard to read.",
+      "It suggests that the instrument was replaced once maps became accurate."
+     ],
+     "answer": 1,
+     "explain": "The text first describes a quadrant as an instrument for taking a star's height above the horizon, which is work done at sea, and then turns to a scale that has nothing to do with the stars and is used for towers and rivers. The function of that sentence is to widen the account, giving a second use that the opening would not have prepared a reader for. The choice about land and sea overstates it, since the text says the instrument was carried for both scales, not that one use was commoner. Nothing is said about the front scale being hard to read, and no replacement is mentioned.",
+     "explainAr": "الجملة بتفتح استخدام تاني للأداة (قياس الأبراج والأنهار) مش متوقع من أول النص.",
+     "topic": "quadrant"
+    },
+    {
+     "n": 8,
+     "skill": "Cross-Text Connections",
+     "passage": "p08",
+     "stem": "Based on the texts, how would the author of Text 2 most likely respond to the account of the astrolabe given in Text 1?",
+     "choices": [
+      "By denying that the astrolabe could show which stars would be above the horizon.",
+      "By arguing that the astrolabe was too inaccurate to be used at sea at all.",
+      "By agreeing that the instrument calculated, while arguing that its design answered to something other than calculation.",
+      "By claiming that the astrolabe was used mainly by people who could not read it."
+     ],
+     "answer": 2,
+     "explain": "Text 2 does not dispute the calculating, and its complaint is about weight, engraving and cost, which are matters of design and ownership rather than of what the instrument could do. So the likely response grants the calculation and adds that the object was made for more than its use. Denying the star finding would contradict Text 1 on a point Text 2 never raises. Arguing that the instrument was too inaccurate for the sea goes further than the weight, which is about steadiness rather than accuracy. The last choice invents a user who could not read the instrument, and Text 2 says nothing about reading. The instrument could calculate and was also made to be admired, and the second text keeps only the second of those.",
+     "explainAr": "Text 2 مش بتنكر الحساب، بس بتقول إن شكل الأداة كان بيخدم حاجة تانية غير الحساب.",
+     "topic": "astrolabe"
+    },
+    {
+     "n": 9,
+     "skill": "Central Ideas and Details",
+     "passage": "p09",
+     "stem": "Which choice best states the main idea of the text?",
+     "choices": [
+      "A butterfly can survive a northern winter only if it spends it as a pupa.",
+      "Warm spells in January are the chief danger to a butterfly that overwinters as a pupa.",
+      "The winter pause is set in motion by day length rather than by temperature, and that is what makes it reliable.",
+      "Day length and temperature act together to start and end the winter pause."
+     ],
+     "answer": 2,
+     "explain": "Every example in the passage separates light from temperature: a pupa kept warm still stops, one kept in daylight carries on and dies at the frost, and a warm January does not restart it because the day is still short. The main idea is that day length starts the pause and that this is what keeps the timing right when the weather is not. The choice about surviving only as a pupa is true of this species but is not what the examples are for. The choice about January warmth is contradicted by the last sentence. The choice about the two acting together is the reading the passage sets out to rule out.",
+     "explainAr": "الفكرة: قِصَر النهار هو اللي بيبدأ السكون، وده اللي بيخليه مضمون مش الحرارة.",
+     "topic": "diapause"
+    },
+    {
+     "n": 10,
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "p10",
+     "stem": "Which choice best describes data from the table that support the authors' argument?",
+     "choices": [
+      "The March readings fall steadily with depth, from 12.4 degrees to 8.1 degrees.",
+      "Between 10 and 50 meters the September reading falls by 8.2 degrees, while between 50 and 70 meters it falls by 1.7.",
+      "Every depth was warmer in September than in March.",
+      "The water at 70 meters was 8.2 degrees in September, the coldest reading in the table."
+     ],
+     "answer": 1,
+     "explain": "The argument separates a surface layer that warms from water below that does not, so the supporting choice has to show the September column changing sharply over one range of depths and hardly at all over the next. The choice giving a fall of 8.2 degrees between 10 and 50 meters and 1.7 degrees between 50 and 70 does that, and the small change below 50 meters is what makes the layer below almost untouched. The choice about the March column is accurate but says nothing about the summer warming. The claim that every depth was warmer in September is true and too weak to carry the argument, since the point is the size of the difference.",
+     "explainAr": "الطبقة العليا بتسخن بفرق كبير (٨٫٢ درجة) واللي تحت ٥٠ متر تقريبًا ثابتة (١٫٧).",
+     "topic": "thermocline"
+    },
+    {
+     "n": 11,
+     "skill": "Words in Context",
+     "passage": "p11",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "precarious",
+      "deliberate",
+      "ordinary",
+      "permanent"
+     ],
+     "answer": 0,
+     "explain": "The passage sets the state against stable and lists three small things, a tap, a grain of dust and a scratch, that are enough to end it, so the blank names a condition that holds only by luck. Precarious does that. Deliberate would make the state something the water chose, and nothing in the passage gives the water a choice. Ordinary is wrong because the passage presents the behavior as a curiosity that needs still, clean water. Permanent is the opposite of what the sentence says, since the state is ended by a tap and the water then sets hard. The missing surface for a crystal is what keeps the water liquid, and the same water freezes at once when one appears.",
+     "explainAr": "حالة على وشك الزوال: أي خبطة أو ذرة تراب بتبطّلها، يعني precarious.",
+     "topic": "supercooling"
+    },
+    {
+     "n": 12,
+     "skill": "Text Structure and Purpose",
+     "passage": "p12",
+     "stem": "Which choice best describes the function of the experiment with painted hoverflies in the text?",
+     "choices": [
+      "It shows that birds can tell a wasp from a hoverfly when both are present.",
+      "It explains why hoverflies are more common than wasps in the area studied.",
+      "It shows that mealworms are the food the birds preferred in both experiments.",
+      "It rules out the possibility that the birds were avoiding the trays for some reason other than the bands."
+     ],
+     "answer": 3,
+     "explain": "The first experiment leaves a gap: the birds may have avoided the trays with insects in them for a reason that had nothing to do with the yellow bands. The second experiment removes the bands and the birds go back to taking as many mealworms as from trays with no insects, so the bands are isolated as the thing that kept them away. The function is to close that gap. Telling a wasp from a hoverfly would be shown by the birds' behavior towards each, which the passage does not report separately. Nothing is said about how common either insect is, and the mealworms are the bait rather than the finding.",
+     "explainAr": "التجربة التانية بتشيل الخطوط فالعصافير ترجع تاكل، يعني بتثبت إن الخطوط هي السبب.",
+     "topic": "mimicry"
+    },
+    {
+     "n": 13,
+     "skill": "Command of Evidence",
+     "passage": "p13",
+     "stem": "Which finding, if true, would most directly support the biologist's argument?",
+     "choices": [
+      "Years with warm summers landed more fish than years with cool summers.",
+      "The fish caught off the coast are larger in years when the water is colder.",
+      "The nutrient content of the deep water off the coast is higher than that of the surface water.",
+      "Years with forty or more days of offshore spring wind landed twice the catch of years with fewer than twenty, whatever the summer temperature."
+     ],
+     "answer": 3,
+     "explain": "The argument is that the length of the spring wind, not the warmth of the summer, decides the fishery, so the strongest support is a comparison that varies the wind and holds the summer out of the account. The choice about years with forty days of wind against years with fewer than twenty does that, and the phrase whatever the summer temperature removes the rival explanation in the same breath. Larger fish in colder years speaks to temperature and to size rather than to the catch, so it does not separate the two causes. The nutrient content of deep water is a fact about the sea that would be true in every year and cannot decide a difference between them.",
+     "explainAr": "الأعوام اللي فيها ريح ربيعية أطول صادت الضعف، مهما كانت حرارة الصيف.",
+     "topic": "upwelling"
+    },
+    {
+     "n": 14,
+     "skill": "Boundaries",
+     "passage": "p14",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "; however,",
+      ", however,",
+      "; however",
+      ", however"
+     ],
+     "answer": 0,
+     "explain": "Two independent clauses are joined here, and the second limits what the first says, so the mark between them has to be a semicolon followed by the adverb and its comma. That is two decisions, and only one choice makes both. A comma alone before however would join two independent clauses without a conjunction, which standard written English does not allow. A semicolon with no comma after however leaves the adverb unpunctuated, which the conventions do not allow either. A comma with no semicolon fails on both counts. The beach at the head of the valley is the exception to the sheer walls, and the adverb is what marks it as one. The clause after the blank carries its own subject and its own verb, which is what the mark between the two has to allow for.",
+     "explainAr": "جملتين مستقلتين والتانية استدراك على الأولى، فالمطلوب فاصلة منقوطة وبعدها however بفاصلة: ; however,",
+     "topic": "fjord"
+    },
+    {
+     "n": 15,
+     "skill": "Transitions",
+     "passage": "p15",
+     "stem": "Which choice completes the text with the most logical transition?",
+     "choices": [
+      "Therefore,",
+      "In addition,",
+      "Still,",
+      "For example,"
+     ],
+     "answer": 2,
+     "explain": "The first sentence says that the monsoon is regular enough for farmers to plant by it, and the second says that one late arrival still ruins them, so the second works against the first and the blank has to mark a concession. Still does that. Therefore would make the ruin a consequence of the regularity, and the sentence is not drawing that conclusion. In addition would add the ruin as a further point in the same direction, when it pulls the other way. For example would promise an illustration of the regularity, and the sentence gives a case that defeats it. The farmer who cannot tell in advance which year will be late is what keeps the second sentence in opposition to the first. The planting is what the regularity is worth to the farmer, and that is why the two clauses are joined as cause and effect.",
+     "explainAr": "الجملة التانية بتعاكس الأولى (انتظام مقابل إن تأخيرة واحدة بتضيّعهم)، يعني Still,",
+     "topic": "monsoon"
+    },
+    {
+     "n": 16,
+     "skill": "Boundaries",
+     "passage": "p16",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      ";",
+      ":",
+      ",",
+      "and"
+     ],
+     "answer": 1,
+     "explain": "What follows the blank works out the general statement about sediment, and it does so as a list of three kinds rather than as a clause with its own subject and verb, so the mark has to introduce it. A colon does that. A semicolon would need an independent clause after it, and the coarsest sand first has no verb of its own. A comma alone would run the list onto the clause before it without announcing it, and the sentence would lose the step from the general rule to the three kinds. The conjunction and would need a comma before it and would leave the list with no mark at all. The closing sentence about mud and sand depends on the order the list sets out. The colon announces the detail that works out the general statement about sediment, and the detail is what the reader needs next.",
+     "explainAr": "جملتين مستقلتين والتانية معلومة جديدة، فالفاصلة المنقوطة بس.",
+     "topic": "delta"
+    },
+    {
+     "n": 17,
+     "skill": "Transitions",
+     "passage": "p17",
+     "stem": "Which choice completes the text with the most logical transition?",
+     "choices": [
+      "For this reason,",
+      "Nevertheless,",
+      "For instance,",
+      "In the same way,"
+     ],
+     "answer": 1,
+     "explain": "The sentences before the blank establish that the cuckoo's egg matches the host's own closely and that most pairs are taken in, and the sentence after the blank says that a warbler which rejects an odd egg does better. The second fact works against the first, so the blank marks a concession. Nevertheless does that. For this reason would make the rejection a consequence of the close match, which is the opposite of what the sentence says. For instance would promise an example of a cuckoo, and the sentence compares two kinds of warbler. In the same way would claim the sentence repeats the point about the match, when it contradicts it. The warblers' behaviour follows from the cost that the first two sentences describe, and the sentence is the consequence of it.",
+     "explainAr": "الجملة بعد الفراغ بتعاكس اللي قبلها (البيضة الشبيهة بتنخدع، واللي بيرفض بيكسب)، يعني Nevertheless.",
+     "topic": "broodparasitism"
+    },
+    {
+     "n": 18,
+     "skill": "Transitions",
+     "passage": "p18",
+     "stem": "Which choice completes the text with the most logical transition?",
+     "choices": [
+      "Even so,",
+      "For example,",
+      "Therefore,",
+      "In other words,"
+     ],
+     "answer": 0,
+     "explain": "The sentence before the blank says that the middle piece has to build both ends at once, and the sentence after it gives a worm that has been cut twice and grown two heads and no tail. That worm breaks the rule rather than illustrating it, so the blank marks a concession. Even so does that. For example would promise a case of the rule, and a worm with two heads and no tail is the opposite of one that builds both ends. Therefore would make the two heads a result of the rule rather than a failure of it. In other words would claim the sentence restates the line before it, when it reports a different outcome. The two heads are the exception that the contrast marks, and they are set against the rebuilding that the worm usually manages.",
+     "explainAr": "الحالة استثناء بيعاكس القاعدة (رأسين ومفيش ذيل)، يعني Even so.",
+     "topic": "regeneration"
+    },
+    {
+     "n": 19,
+     "skill": "Transitions",
+     "passage": "p19",
+     "stem": "Which choice completes the text with the most logical transition?",
+     "choices": [
+      "Nevertheless,",
+      "Instead,",
+      "In fact,",
+      "As a result,"
+     ],
+     "answer": 3,
+     "explain": "The first sentences describe a partnership in which each partner supplies what the other lacks, and the sentence after the blank gives the growth on bare rock that follows from it, so the blank marks a consequence. As a result does that. Nevertheless would set the growth against the partnership as a concession, and nothing in the sentence works against it. Instead would present the growth as a substitute for something else, and it is the outcome of the partnership rather than a replacement for it. In fact would mark the sentence as an emphasis or a correction, and the sentence reports a result rather than correcting anything. The stone with nothing else on it is what the partnership makes possible. The growth on bare rock is what the partnership makes possible, and the sentence states it as the outcome rather than as a further fact.",
+     "explainAr": "الجملة الأخيرة نتيجة الشراكة، يعني As a result.",
+     "topic": "symbiosis"
+    },
+    {
+     "n": 20,
+     "skill": "Subject-Verb Agreement",
+     "passage": "p20",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "agree",
+      "have agreed",
+      "agrees",
+      "are agreeing"
+     ],
+     "answer": 2,
+     "explain": "The subject is salinity, and the phrase that follows it, together with the readings, is an addition rather than a second subject, so the verb stays singular. Agrees does that. Agree is the trap the phrase is set to spring, since the plural readings sit nearest the verb and a reader who matches on the nearest noun will take it. Have agreed is plural for the same reason, and it also puts the matching in the present perfect, which the sentence does not call for. Are agreeing is plural and progressive, and a state of matching is not something that happens moment by moment. The three points and the two depths are inside the added phrase and never govern the verb. The measurement, the three points and the two depths all sit inside the phrase, and the verb answers to salinity alone.",
+     "explainAr": "الفاعل salinity مفرد، وكل اللي بينه وبين الفعل جملة وصفية، فالفعل agrees.",
+     "topic": "salinity"
+    },
+    {
+     "n": 21,
+     "skill": "Subject-Verb Agreement",
+     "passage": "p21",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "hold",
+      "holds",
+      "are holding",
+      "have held"
+     ],
+     "answer": 1,
+     "explain": "The subject is each, which is singular however many pools, rocks and weed the sentence goes on to name, and the phrase beginning along with is an addition rather than a second subject, so the verb stays singular. Holds does that. Hold is the trap, since the plural rocks and the plural pools both sit near the verb and a reader matching on the nearest noun will take it. Are holding is plural for the same reason and is progressive as well, which a statement about what a pool contains does not need. Have held is plural and puts the holding in the present perfect. The rocks shelter the pools and are not themselves the thing that holds the animals. The phrase naming the pools is part of the subject and never the subject itself.",
+     "explainAr": "الفاعل each مفرد مهما كان عدد البرك بعده، فالفعل holds.",
+     "topic": "rockpool"
+    },
+    {
+     "n": 22,
+     "skill": "Verb Tense and Form",
+     "passage": "p22",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "had wrapped",
+      "was wrapped",
+      "had been wrapped",
+      "has been wrapped"
+     ],
+     "answer": 2,
+     "explain": "The pipes are the thing that received the insulation, so the verb has to be passive, and the wrapping was finished before the later past event, the frost, so it also has to be past perfect. Had been wrapped is both. Had wrapped is active and leaves the insulation with nothing to attach to, since a pipe does not wrap anything. Was wrapped is passive but simple past, which puts the wrapping at the same point in time as the frost and loses the order the sentence is built on. Has been wrapped is passive and present perfect, and it cannot sit before an event that is wholly in the past. The water already being out of the taps confirms the work was finished when the frost came. The frost is the later of the two events, and the wrapping has to be placed before it.",
+     "explainAr": "المواسير هي اللي اتلفّت (مبني للمجهول) وقبل الصقيع، يعني had been wrapped.",
+     "topic": "antifreeze"
+    },
+    {
+     "n": 23,
+     "skill": "Verb Tense and Form",
+     "passage": "p23",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "gave off",
+      "give off",
+      "were giving off",
+      "have given off"
+     ],
+     "answer": 3,
+     "explain": "The sentence ties the flashing to a point in the past, the start of the bloom, that runs up to the present, and the every night marks it as repeated, so the present perfect is what it needs and have given off supplies it. Gave off would put the flashing wholly in the past and detach it from the since. Give off is the simple present and cannot follow a since that names a starting point. Were giving off is past progressive and describes flashes in progress in the past rather than a run of nights up to now. The swimmer in the second sentence is one past case set beside the general one, and it does not change the tense. The wake of a boat is offered as something that happens whenever the water is disturbed, which is what the tense has to carry.",
+     "explainAr": "مع since والتكرار كل ليلة، الفعل لازم مضارع تام: have given off.",
+     "topic": "bioluminescence"
+    },
+    {
+     "n": 24,
+     "skill": "Pronouns and Modifiers",
+     "passage": "p24",
+     "stem": "Which choice completes the text so that it conforms to the conventions of standard English?",
+     "choices": [
+      "the plankton were sampled at twenty stations along the transect.",
+      "the net sampled the plankton at twenty stations along the transect.",
+      "twenty stations along the transect were where the plankton were sampled.",
+      "sampling the plankton at twenty stations along the transect took a week."
+     ],
+     "answer": 0,
+     "explain": "The opening phrase describes the plankton, so the subject that follows the comma has to be the plankton themselves; otherwise the phrase is left describing something that cannot drift in a current. The choice beginning the plankton were sampled does that. The choice beginning the net makes the net the thing that drifts, which a net does not. The choice beginning twenty stations makes the stations the thing too small to be seen, and stations do not drift. The last choice makes sampling the thing that drifts, and an activity cannot drift in a current either. The opening phrase has to describe whatever the comma introduces, and only one choice gives it the plankton.",
+     "explainAr": "الوصف في أول الجملة عن الـplankton، فلازم الفاعل بعد الفاصلة يكون هو نفسه.",
+     "topic": "plankton"
+    },
+    {
+     "n": 25,
+     "skill": "Words in Context",
+     "passage": "p25",
+     "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": [
+      "suspicious",
+      "unaware",
+      "expensive",
+      "expressive"
+     ],
+     "answer": 3,
+     "explain": "The passage contrasts a drawn line with a column of figures and says a fall can be read at a glance as a storm coming, so the blank names the power of the trace to show at once what the numbers show only in sequence. Expressive does that. Suspicious of the weather would make the line distrustful of it, which makes no sense of the comparison. Unaware of the weather would make the line ignorant of it, and a trace that shows a coming storm is not ignorant of anything. Expensive is about cost, and the passage never mentions a price. The shape of the line is what carries the meaning, and the drum that turns once a week is what lets one year of traces be laid beside another.",
+     "explainAr": "الخط المرسوم بيوضّح تغيّر الضغط بنظرة واحدة، يعني expressive.",
+     "topic": "barograph"
+    },
+    {
+     "n": 26,
+     "skill": "Rhetorical Synthesis",
+     "passage": "p26",
+     "stem": "The student wants to explain how marram grass holds a dune in place. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": [
+      "Planting is done in spring, when the wind is lighter, and a bare dune face can move four meters inland in a year.",
+      "Marram grass sends roots more than a meter down and grows up through the sand that buries it, so a planted dune face loses less sand in a gale than a bare one.",
+      "Marram grass is planted on dunes to hold the sand, and planting is done in spring.",
+      "A bare dune face can move four meters inland in a year, which is why planting is done in spring."
+     ],
+     "answer": 1,
+     "explain": "The goal is to explain how the grass holds a dune, so the choice has to join the roots that reach down with the growth that keeps pace with burial and then give the result that follows from both. The first choice does that in one sentence. The choice about spring planting and a moving face describes when planting is done and what a bare face does, and neither part says how the grass holds anything. The choice that repeats that marram is planted to hold sand and adds the season gives the purpose and the timing without a mechanism. The last choice gives the movement of a bare face and a reason for the season, and it leaves the grass out of the account altogether.",
+     "explainAr": "الاختيار الصح بيربط الجذور والنمو بالنتيجة: الوش المزروع بيفقد رمل أقل.",
+     "topic": "dune",
+     "notes": [
+      "marram grass is planted on dunes to hold the sand",
+      "its roots run down more than a meter",
+      "a dune face planted with marram loses less sand in a gale than a bare face",
+      "the grass is buried by the sand it holds and grows up through it",
+      "planting is done in spring, when the wind is lighter",
+      "a bare dune face can move four meters inland in a year"
+     ]
+    },
+    {
+     "n": 27,
+     "skill": "Rhetorical Synthesis",
+     "passage": "p27",
+     "stem": "The student wants to explain how lake mud is used to reconstruct what grew around a lake in the past. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": [
+      "Pollen grains with shapes that identify their plants settle in the lake and are buried in a layer laid down each year, and counting down from the surface dates the layer the grains are found in.",
+      "Lake mud lays down a layer every year, and oak pollen rises sharply in layers dated to about 900 years ago.",
+      "Oak pollen rises sharply in layers dated to about 900 years ago, and the same layers show a fall in grass pollen.",
+      "Pollen grains have shapes that identify the plant they came from, and a layer can be dated by counting down from the surface."
+     ],
+     "answer": 0,
+     "explain": "The goal is to explain the method, so the choice has to carry the grains, their identifying shapes, the yearly layer and the dating that puts the layer in time, and join them into one account. The first choice does all of that. The choice about oak pollen rising 900 years ago gives a finding without the method that produced it. The choice about oak and grass pollen gives two findings from the same layers and says nothing about how either was obtained. The last choice gives the identifying shapes and the dating as two separate facts and never says that the grains are what is found in the dated layer.",
+     "explainAr": "الاختيار الصح بيشرح الطريقة كلها: حبوب اللقاح بأشكالها، طبقة كل سنة، والتأريخ بالعدّ.",
+     "topic": "pollenrain",
+     "notes": [
+      "lake mud lays down a layer every year",
+      "pollen grains settle on the lake surface and are buried in the mud",
+      "the grains have shapes that identify the plant they came from",
+      "a layer can be dated by counting down from the surface",
+      "oak pollen rises sharply in layers dated to about 900 years ago",
+      "the same layers show a fall in grass pollen"
+     ]
+    }
+   ]
+  }
+ ]
+}

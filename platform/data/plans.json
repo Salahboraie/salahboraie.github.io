@@ -1,0 +1,41 @@
+{
+  "note": "Prices pending Mr Salah approval. Edit only here.",
+  "plans": [
+    {
+      "id": "monthly",
+      "name": "Monthly",
+      "priceEGP": 199,
+      "priceUSD": 9,
+      "period": "month",
+      "days": 30,
+      "points": [
+        "All {live} {label} exams available now",
+        "Your score and an explanation for every question",
+        "Retake any exam as many times as you like"
+      ]
+    },
+    {
+      "id": "yearly",
+      "name": "Yearly",
+      "priceEGP": 990,
+      "priceUSD": 45,
+      "period": "year",
+      "days": 365,
+      "badge": "Best value — save 58%",
+      "points": [
+        "Everything in Monthly",
+        "12 months instead of 12 payments",
+        "New exams as they are added"
+      ]
+    }
+  ],
+  "launch": {
+    "enabled": true,
+    "text": "Launch offer: the first 50 students — first month 99 EGP instead of 199.",
+    "code": "LAUNCH99"
+  },
+  "instapay": {
+    "number": "01142784253",
+    "name": "Salah Boraie"
+  }
+}

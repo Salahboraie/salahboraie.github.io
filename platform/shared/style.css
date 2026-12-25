@@ -1,0 +1,356 @@
+/* Mr Salah Boraie — exam platform. Shared design for the EST and SAT sites. */
+:root{
+  --navy:#0f1d2e; --navy-2:#16283d; --ink:#1c2430; --muted:#5b6675;
+  --line:#dbe2ec; --bg:#f4f6fa; --card:#ffffff;
+  --gold:#c9a227; --green:#166534; --green-bg:#eef7f0;
+  --red:#b91c1c; --red-bg:#fdeeee; --amber:#b45309; --amber-bg:#fdf6ec;
+  --radius:14px; --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;
+  background:var(--bg); color:var(--ink); line-height:1.7; font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.wrap-narrow{max-width:760px;margin:0 auto;padding:0 18px}
+
+/* header */
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:62px}
+.brand{display:flex;flex-direction:column;line-height:1.2;text-decoration:none;color:#fff}
+.brand b{font-size:16px;font-weight:800;letter-spacing:.2px}
+.brand span{font-size:11.5px;color:#9fb0c6}
+.top nav{margin-inline-start:auto;display:flex;gap:6px;flex-wrap:wrap}
+.top nav a{color:#d7e0ec;text-decoration:none;font-size:13.5px;padding:7px 10px;border-radius:9px}
+.top nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+.top nav a.on{background:rgba(255,255,255,.14);color:#fff}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#0f1d2e 0%,#1b3550 70%,#22415f 100%);color:#fff;padding:44px 0 40px}
+.hero h1{margin:0 0 10px;font-size:30px;line-height:1.35;font-weight:800}
+.hero p{margin:0;color:#c8d5e4;font-size:16px;max-width:640px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 16px;min-width:120px}
+.stat b{display:block;font-size:21px;font-weight:800;line-height:1.2}
+.stat span{font-size:12px;color:#b9c8da}
+
+/* generic */
+.section{padding:34px 0}
+.section h2{font-size:21px;margin:0 0 6px;font-weight:800}
+.section .sub{color:var(--muted);margin:0 0 20px;font-size:14.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+.grid{display:grid;gap:14px}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--navy);color:#fff;border:0;border-radius:11px;padding:12px 20px;font-size:15px;font-weight:700;cursor:pointer;text-decoration:none;font-family:inherit}
+.btn:hover{background:var(--navy-2)}
+.btn.gold{background:var(--gold);color:#231a00}
+.btn.gold:hover{background:#b8931f}
+.btn.ghost{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:#f7f9fc}
+.btn.sm{padding:8px 14px;font-size:13.5px;border-radius:9px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.pill{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:#eef2f8;color:#33445c}
+.pill.free{background:var(--green-bg);color:var(--green)}
+.pill.lock{background:#eef2f8;color:#64748b}
+.pill.live{background:#e7f0ff;color:#1d4ed8}
+.pill.soon{background:var(--amber-bg);color:var(--amber)}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.note{background:#f7f9fc;border:1px solid var(--line);border-radius:11px;padding:12px 14px;font-size:13.5px;color:#3b4a5f}
+.note.warn{background:var(--amber-bg);border-color:#f3d9b0;color:#7c4a06}
+.note.ok{background:var(--green-bg);border-color:#cfe8d6;color:#14532d}
+
+/* exam cards */
+.examgrid{display:flex;flex-wrap:wrap;gap:14px}
+.examgrid .exam-card{flex:1 1 300px;max-width:360px}
+.exam-card{display:flex;flex-direction:column;gap:10px}
+.exam-card h3{margin:0;font-size:16.5px;font-weight:800}
+.exam-card>.pill{align-self:flex-start}
+.exam-meta{display:flex;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.exam-card .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+.exam-card.locked{opacity:.92}
+
+/* exam runner */
+.runner{background:#fff;min-height:100vh}
+.runbar{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding:10px 0}
+.runbar .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.runbar .t{font-weight:800;font-size:14.5px}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;background:rgba(255,255,255,.12);padding:5px 12px;border-radius:9px;font-size:15px}
+.timer.low{background:#7f1d1d}
+.runbar .sp{margin-inline-start:auto}
+.qwrap{display:grid;grid-template-columns:1fr;gap:18px;padding:20px 0 40px}
+/* passage on the left, question on the right, each panel scrolling on its own */
+@media(min-width:900px){
+  .qwrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;
+    height:calc(100vh - 152px);min-height:420px;overflow:hidden;padding:12px 0 14px}
+  .qwrap .pane{overflow:auto;overscroll-behavior:contain;padding-bottom:8px}
+  .qwrap.nopass{grid-template-columns:minmax(0,1fr);max-width:840px;margin:0 auto}
+}
+.ptabs{display:none}
+.ptabs button{flex:1 1 0;border:1px solid var(--line);background:#fff;color:#33445c;font:inherit;font-size:13.5px;font-weight:700;padding:9px 10px;border-radius:10px;cursor:pointer}
+.ptabs button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.passage{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;font-size:15.5px;line-height:1.85;white-space:pre-wrap;direction:ltr;text-align:left}
+.passage .pnum{display:inline-block;background:var(--navy);color:#fff;font-size:11.5px;padding:1px 8px;border-radius:6px;margin-inline-end:8px;vertical-align:middle}
+.qbox{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.directions{background:#eef2f8;border-radius:9px;padding:9px 11px;font-size:13px;color:#33445c;margin:0 0 12px;direction:ltr;text-align:left}
+.passage .ul{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+.passage .blank{letter-spacing:.5px;font-weight:700;color:var(--navy)}
+.passage .mk{background:#eef2f8;border-radius:5px;padding:0 4px;font-weight:700;font-size:.92em;white-space:nowrap}
+.passage .mk.cur{background:var(--navy);color:#fff}
+@media(max-width:899px){
+  .qwrap{display:flex;flex-direction:column;height:calc(100vh - 148px);gap:10px;overflow:hidden}
+  .qwrap .pane{flex:1 1 auto;overflow:auto;-webkit-overflow-scrolling:touch;padding-bottom:14px}
+  .qwrap.tabs>.pane{display:none}
+  .qwrap.tabs[data-tab=passage]>.pane-p{display:block}
+  .qwrap.tabs[data-tab=q]>.pane-q{display:block}
+  .qwrap.tabs .ptabs{display:flex;flex:0 0 auto;gap:8px}
+  .passage{position:static;max-height:none;box-shadow:none}
+}
+.passage u,.stem u{text-underline-offset:3px;text-decoration-thickness:1.5px}
+.qbox .qnum{font-size:12.5px;color:var(--muted);font-weight:700;margin-bottom:6px}
+.qbox .stem{font-size:16px;font-weight:600;margin:0 0 14px;white-space:pre-wrap;direction:ltr;text-align:left}
+.choices{display:grid;gap:9px}
+.choice{display:flex;gap:11px;align-items:flex-start;border:1.5px solid var(--line);border-radius:11px;padding:11px 13px;cursor:pointer;background:#fff;text-align:left;direction:ltr;font:inherit;font-size:15px;width:100%}
+.choice:hover{border-color:#b9c6d8;background:#fbfcfe}
+.choice.sel{border-color:var(--navy);background:#f1f5fb;box-shadow:inset 0 0 0 1px var(--navy)}
+.choice .ltr{flex:0 0 26px;height:26px;border-radius:50%;border:1.5px solid #c6d2e2;display:grid;place-items:center;font-weight:800;font-size:13px;color:#33445c}
+.choice.sel .ltr{background:var(--navy);color:#fff;border-color:var(--navy)}
+.qnav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:16px}
+.qnav .sp{margin-inline-start:auto}
+.qgrid{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.qdot{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:12.5px;font-weight:700;cursor:pointer;color:#33445c}
+.qdot.done{background:#e7f0ff;border-color:#bcd3f7;color:#1d4ed8}
+.qdot.flag{background:var(--amber-bg);border-color:#f0cfa2;color:var(--amber)}
+.qdot.cur{outline:2px solid var(--navy);outline-offset:1px}
+.flagbtn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+
+/* result */
+.score{font-size:52px;font-weight:800;line-height:1;color:var(--navy)}
+.review{border-top:1px solid var(--line);padding:14px 0}
+.review .rq{font-weight:700;font-size:14.5px;direction:ltr;text-align:left}
+.tag-ok{color:var(--green);font-weight:800}
+.tag-no{color:var(--red);font-weight:800}
+.exp{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13.5px;margin-top:8px;direction:ltr;text-align:left}
+.exp[dir="rtl"]{direction:rtl;text-align:right}
+
+/* forms */
+label{display:block;font-size:13.5px;font-weight:700;margin:0 0 6px}
+input[type=text],input[type=email]{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:11px;font:inherit;font-size:15px;background:#fff}
+input:focus{outline:2px solid var(--navy);outline-offset:1px;border-color:var(--navy)}
+.code-input{letter-spacing:1.5px;text-align:center;font-weight:800;font-size:18px;text-transform:uppercase}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.steps li{position:relative;padding-inline-start:44px;font-size:14.5px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.pay{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#0f1d2e;color:#fff;border-radius:12px;padding:14px 16px}
+.pay .num{font-size:22px;font-weight:800;letter-spacing:1px;font-variant-numeric:tabular-nums}
+.pay .lbl{font-size:12.5px;color:#b9c8da}
+footer.site{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px;background:#fff}
+footer.site .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.hide{display:none!important}
+.center{text-align:center}
+.kbd{font-size:12px;background:#eef2f8;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-weight:700}
+
+/* narrow screens: the 5-link catalogue header stacks instead of cramping */
+@media(max-width:560px){
+  body.widenav .top .wrap{flex-wrap:wrap;min-height:0;padding:9px 0;row-gap:4px;gap:10px}
+  body.widenav .brand{flex-direction:row;align-items:baseline;gap:8px}
+  body.widenav .brand b{font-size:15px;white-space:nowrap}
+  body.widenav .brand span{font-size:11px;white-space:nowrap}
+  body.widenav .top nav{margin-inline-start:0;width:100%;gap:4px}
+  body.widenav .top nav a{font-size:12.5px;padding:6px 9px}
+}
+
+/* practice-mode choices on the exam start screen */
+.mode-card{display:block;cursor:pointer;line-height:1.45;margin:0}
+.mode-card input{margin-inline-end:6px;vertical-align:middle}
+.mode-card b{font-size:14.5px}
+
+/* Near-exam mode: the last two weeks before the exam the same paper reads
+   easier — bigger, calmer type and more room between lines. */
+body.near-exam .passage{font-size:16.5px;line-height:1.95}
+body.near-exam .qbox .stem{font-size:16.5px;line-height:1.6}
+body.near-exam .choice{font-size:15.5px;padding:12px 14px}
+
+/* ===== exam screen =====
+   Navy header (the platform name and product · calculator · clock · pause),
+   section bar, then a two-panel paper: passage on the left in a serif face,
+   question on the right with a navy number plate and yellow-letter choices. */
+.runner-mode .top{display:none}
+.bb-head{background:#0b3b6f;color:#fff}
+.bb-head-in{display:flex;align-items:center;gap:12px;min-height:66px;padding:6px 0}
+.bb-brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px;letter-spacing:.1px;color:#fff}
+.bb-logo-mark{width:28px;height:28px;border-radius:8px;background:#12253f;border:1.5px solid rgba(255,255,255,.6);color:#f5c518;display:grid;place-items:center;font-weight:900;font-size:15px;line-height:1;flex:0 0 auto}
+.bb-logo{height:30px;width:auto;max-width:120px;display:block;flex:0 0 auto}
+.bb-sep{width:1px;height:34px;background:rgba(255,255,255,.4)}
+.bb-title{font-size:19px;font-weight:700;white-space:nowrap}
+.bb-tool{display:flex;align-items:center;gap:7px;font-size:12.5px;line-height:1.25;color:#dce6f4;white-space:nowrap}
+.bb-ico{font-size:19px;line-height:1;color:#fff}
+.bb-tool b{display:inline-block;color:#fff;font-size:15.5px;font-variant-numeric:tabular-nums;letter-spacing:.4px}
+.bb-tool b.low{color:#ffd27a}
+.bb-pause{margin-inline-start:auto;width:46px;height:40px;border-radius:8px;border:0;background:#fff;color:#0b3b6f;font-size:14px;font-weight:900;cursor:pointer;letter-spacing:1px}
+.bb-sub{background:#f5f7fa;border-bottom:1px solid #d7dee8}
+.bb-sub-in{display:flex;align-items:center;gap:12px;min-height:48px}
+.bb-sub-in b{font-size:17.5px;color:#12233b}
+.bb-sub-in .sp{margin-inline-start:auto}
+.bb-mod{font-size:15.5px;font-weight:600;color:#12233b}
+.bb-count{font-size:12.5px;color:#5b6b80}
+.bb-body{background:#eef1f5}
+.bb-body .qwrap{height:calc(100vh - 152px)}
+.bb-body .pane-p,.bb-body .pane-q{background:#fff}
+@media(min-width:900px){.bb-body .pane-p{border-inline-end:1px solid #d5dce7}}
+.bb-body .passage{font-family:Georgia,"Times New Roman",serif;font-size:16.5px;line-height:1.8;background:#fff;border:0;border-radius:0;padding:22px 26px}
+.bb-body .qbox{background:#fff;border:0;border-radius:0;padding:0}
+.bb-body .qbox .qnum{background:#0b3b6f;color:#fff;font-size:19px;font-weight:800;border-radius:9px 9px 0 0;padding:11px 18px;margin:0 0 16px}
+.bb-body .qbox .stem{font-size:16.5px;font-weight:400;line-height:1.6;padding:0 18px}
+.bb-body .choices{padding:0 18px}
+.bb-body .choice{border:1.5px solid #ccd4e0;border-radius:11px;background:#fff;padding:12px 14px}
+.bb-body .choice .ltr{background:#f6c518;color:#111;border:0;font-weight:800}
+.bb-body .choice.sel{border-color:#0b3b6f;box-shadow:inset 0 0 0 1px #0b3b6f;background:#f2f6fc}
+.bb-body .qnav{padding:0 18px}
+.bb-body #nextBtn,.bb-body #endBtn{background:#0b3b6f;color:#fff;border-color:#0b3b6f;border-radius:9px;padding:12px 22px;font-weight:700}
+.bb-body .qgrid{padding:0 18px 10px}
+.bb-body .directions{margin:0 18px 12px}
+.bb-pause-ov{position:fixed;inset:0;background:rgba(10,25,45,.55);display:grid;place-items:center;z-index:60;padding:20px}
+@media(max-width:700px){
+  .bb-head-in{min-height:58px;gap:9px;flex-wrap:nowrap;overflow:hidden}
+  .bb-brand{font-size:15px;gap:6px}
+  .bb-title{font-size:15px}
+  .bb-sep{height:26px}
+  .bb-tool{font-size:10.5px}
+  .bb-tool b{font-size:13px}
+  .bb-pause{width:40px;height:34px;font-size:12px}
+  .bb-sub-in{min-height:42px}
+  .bb-sub-in b{font-size:15px}
+  .bb-mod{font-size:13.5px}
+  .bb-count{display:none}
+  .bb-body .qwrap{height:calc(100vh - 130px)}
+  .bb-body .passage{font-size:16px;padding:16px 16px}
+  .bb-body .qbox .stem,.bb-body .choices,.bb-body .qnav,.bb-body .qgrid{padding-inline:14px}
+}
+/* the paper sits on the light-grey desk, edge to edge */
+.runner-mode, .runner-mode body{background:#eef1f5}
+.runner{background:#eef1f5;min-height:100vh}
+.bb-body .qnav{position:sticky;bottom:0;background:#fff;border-top:1px solid #e3e8f0;padding:10px 18px 12px;margin-top:14px}
+
+/* ---- exam screen, final layout ---- */
+.runner-mode, .runner-mode body{background:#f2f4f8}
+.runner{background:#f2f4f8;height:100vh;display:flex;flex-direction:column;overflow:hidden}
+.bb-head{background:#12253f}
+.bb-head-in{min-height:76px}
+.bb-brand{font-size:21px}
+.bb-brand sup{font-size:10px;vertical-align:super;font-weight:700}
+.bb-title{font-size:21px;font-weight:600}
+.bb-sub{background:#dce3ee;border-bottom:0}
+.bb-sub-in{min-height:52px}
+.bb-sub-in b{font-size:19px;font-weight:800;color:#0f1f36}
+.bb-mod{font-size:16px;font-weight:700;color:#0f1f36}
+.bb-mapbtn{border:1px solid #b9c4d4;background:#fff;color:#22364f;border-radius:8px;font:inherit;font-size:12px;font-weight:700;padding:5px 9px;cursor:pointer;margin-inline-start:10px}
+.bb-body{flex:1 1 auto;min-height:0;overflow:hidden;width:100%;background:#fff}
+.bb-body .qwrap{height:100%;padding:0;gap:0;overflow:hidden}
+@media(min-width:900px){
+  .bb-body .qwrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .bb-body .pane-p{border-inline-end:1px solid #c9d1dd}
+}
+.bb-body .pane-p,.bb-body .pane-q{background:#fff}
+.bb-body .passage{padding:26px 30px;font-size:17px;line-height:1.85;color:#16233a}
+.bb-body .qbox .qnum{background:#12253f;color:#fff;font-size:20px;font-weight:800;border-radius:10px;padding:12px 18px;margin:22px 22px 18px}
+.bb-body .qbox .stem{font-size:17px;padding:0 22px;color:#16233a}
+.bb-body .choices{padding:0 22px 20px}
+.bb-body .choice{border:1.5px solid #b9c2d1;border-radius:10px;padding:13px 15px;font-size:15.5px;color:#16233a}
+.bb-body .choice .ltr{background:#ccd3e0;color:#111;border:0;font-weight:800;width:32px;height:32px;font-size:14px}
+.bb-body .choice.sel{border-color:#1a5fc4;box-shadow:inset 0 0 0 1px #1a5fc4;background:#f4f8ff}
+.bb-body .choice.sel .ltr{background:#1a5fc4;color:#fff}
+.bb-body .directions{margin:0 22px 14px}
+.bb-foot{background:#fff;border-top:1px solid #d6dce6;flex:0 0 auto}
+.bb-foot-in{display:flex;align-items:center;gap:12px;min-height:64px}
+.bb-prev,.bb-next{border-radius:10px;font:inherit;font-size:15px;font-weight:700;padding:12px 20px;cursor:pointer}
+.bb-prev{background:#fff;border:1.5px solid #b9c2d1;color:#16233a}
+.bb-prev[disabled]{opacity:.45;cursor:default}
+.bb-next{background:#1a5fc4;border:1.5px solid #1a5fc4;color:#fff;margin-inline-start:auto}
+.bb-mark{margin:0 auto;width:46px;height:44px;border-radius:10px;border:1.5px solid #b9c2d1;background:#fff;font-size:19px;line-height:1;cursor:pointer}
+.bb-mark.on{border-color:#1a5fc4;background:#eaf2ff}
+.bb-map{position:fixed;inset:0;background:rgba(12,26,45,.5);display:grid;place-items:center;z-index:70;padding:18px}
+.bb-map[hidden]{display:none}
+.bb-map-in{background:#fff;border-radius:14px;padding:16px 18px;max-width:420px;width:100%;max-height:70vh;overflow:auto}
+.bb-map-head{display:flex;align-items:center;margin-bottom:10px;font-size:15px}
+.bb-map-head .sp{margin-inline-start:auto}
+.bb-mapclose{border:0;background:transparent;font-size:22px;line-height:1;cursor:pointer;color:#44566e}
+@media(max-width:899px){
+  .bb-body .qwrap{display:flex;flex-direction:column;gap:0;height:100%}
+  .bb-body .pane{flex:1 1 auto;overflow:auto}
+}
+@media(max-width:700px){
+  .bb-head-in{min-height:60px}
+  .bb-brand,.bb-title{font-size:15.5px}
+  .bb-sub-in{min-height:44px}
+  .bb-sub-in b{font-size:15.5px}
+  .bb-mod{font-size:13.5px}
+  .bb-body .passage{padding:16px;font-size:16px}
+  .bb-body .qbox .qnum{margin:14px 14px 14px;font-size:18px;padding:10px 14px}
+  .bb-body .qbox .stem{font-size:16px;padding:0 14px}
+  .bb-body .choices{padding:0 14px 16px}
+  .bb-foot-in{min-height:58px;gap:8px}
+  .bb-prev,.bb-next{font-size:14px;padding:10px 14px}
+}
+.bb-mark{color:#22364f;display:grid;place-items:center}
+.bb-mark.on svg path{fill:#1a5fc4;stroke:#1a5fc4}
+.bb-brand{letter-spacing:0}
+/* phone: the header keeps the brand, the clock and pause; the rest steps aside */
+@media(max-width:700px){
+  .bb-head-in{overflow:visible;gap:8px;flex-wrap:nowrap}
+  .bb-calcs{display:none}
+  .bb-brand{font-size:15px}
+  .bb-title{font-size:14.5px}
+  .bb-sub-in{flex-wrap:nowrap;gap:8px}
+  .bb-sub-in b{font-size:14px;white-space:nowrap}
+  .bb-mod{font-size:12.5px;white-space:nowrap}
+  .bb-mapbtn{margin-inline-start:6px;padding:4px 7px;font-size:11px}
+  .bb-pause{width:38px;height:34px;font-size:12px}
+}
+@media(max-width:700px){
+  .bb-lbl{display:none}
+  .bb-brand{font-size:13.5px;gap:5px}
+  .bb-title{font-size:13px}
+  .bb-tool b{font-size:13px}
+  .bb-ico{font-size:16px}
+  .bb-head-in{gap:6px}
+}
+@media(max-width:420px){
+  .bb-brand{font-size:12.5px}
+  .bb-title{font-size:12px}
+  .bb-logo-mark{width:22px;height:22px;font-size:13px;border-radius:6px}
+}
+/* question list: a dropdown on a desktop, a sheet from the bottom on a phone */
+.bb-map{place-items:start center;padding:66px 18px 18px}
+.bb-map-in{max-width:420px;border-radius:12px;box-shadow:0 18px 40px rgba(9,22,40,.25)}
+@media(max-width:700px){
+  .bb-map{place-items:end stretch;padding:0}
+  .bb-map-in{max-width:none;border-radius:16px 16px 0 0;max-height:78vh;padding:16px 18px 22px}
+}
+/* phone header: the mark and the name, then the clock and pause. The product
+   name drops to a thin line under the section bar so nothing wraps. */
+.bb-prodmini{display:none}
+@media(max-width:480px){
+  .bb-head-in{gap:8px}
+  .bb-brand{white-space:nowrap;gap:6px;font-size:14px;flex:0 0 auto}
+  .bb-title{display:none}
+  .bb-head .bb-sep:first-of-type{display:none}
+  .bb-tool{margin-inline-start:auto}
+  .bb-prodmini{display:block;background:#dce3ee;color:#42566f;font-size:10.5px;font-weight:600;
+    letter-spacing:.2px;padding:0 18px 6px;margin-top:-1px}
+}
+@media(max-width:700px){ .bb-head .bb-sep{display:none} }
+/* the header bar keeps the same side padding as the bars under it */
+.bb-head-in{padding-inline:18px}
+@media(max-width:700px){ .bb-head-in{padding-inline:14px} }
+/* every underlined sentence in the passage is drawn; the one the question is
+   about is heavier, and its [n] marker is filled in */
+.passage .ul.cur{text-decoration-thickness:2.5px;text-decoration-color:#0b3b6f}
+.passage .mk{background:#e8edf5;border:1px solid #c3cddd;border-radius:5px;padding:0 5px;font-weight:700;font-size:.9em;white-space:nowrap;color:#1d3350}
+.passage .mk.cur{background:#12253f;border-color:#12253f;color:#fff}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAT — Mr Salah Boraie</title>
+<meta name="description" content="Full SAT exams in the real exam format — Mr Salah Boraie. Free exams need no account.">
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="widenav">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b>Mr Salah Boraie</b><span>SAT — full exams</span></a>
+    <nav>
+      <a class="on" href="index.html">Exams</a>
+      <a href="subscribe.html">Subscribe</a>
+      <a href="account.html">My results</a>
+      <a href="../est/index.html">EST</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Full SAT exams, in the real exam format</h1>
+    <p>Complete exams with a timer, one question per screen and an explanation for every question at the end. <span id="freeNote">Free exams need no account and no payment.</span></p>
+    <div class="stats">
+      <div class="stat"><b id="statTotal">—</b><span>exams ready to play</span></div>
+      <div class="stat"><b id="statFree">—</b><span>free</span></div>
+      <div class="stat"><b id="statQ">—</b><span>questions per exam</span></div>
+      <div class="stat"><b id="statMin">—</b><span>minutes</span></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap section">
+  <div id="catalog"></div>
+  <div class="card" style="margin-top:30px">
+    <h2 style="margin-top:0;font-size:18px">How the subscription works</h2>
+    <ul class="steps">
+      <li>Start with the free exams — no account needed.</li>
+      <li>When you finish them, send the subscription by InstaPay to <b>01142784253</b> and send the transfer screenshot on WhatsApp.</li>
+      <li>You get an activation code on WhatsApp. Enter it on the subscription page and every exam opens on this device.</li>
+    </ul>
+    <a class="btn" href="subscribe.html">Subscribe or activate your code</a>
+  </div>
+</main>
+
+<footer class="site"><div class="wrap">
+  <span>Mr Salah Boraie — SAT</span>
+  <span><a href="subscribe.html">Subscribe</a> · <a href="account.html">My results</a></span>
+</div></footer>
+
+<script>window.SITE = { key: 'sat', label: 'SAT', root: '../' };</script>
+<script src="../shared/app.js"></script>
+<script>
+  (async () => {
+    const data = await SB.loadCatalog();
+    const all = data.exams || [];
+    const live = all.filter(e => e.status === 'live' && !e.hidden);
+    const free = live.filter(e => e.free);
+    const mode = (arr) => {
+      const counts = new Map();
+      arr.forEach(v => { if (v != null) counts.set(v, (counts.get(v) || 0) + 1); });
+      let best = null, bestN = -1;
+      counts.forEach((n, v) => { if (n > bestN) { best = v; bestN = n; } });
+      return best;
+    };
+    document.getElementById('statTotal').textContent = live.length;
+    document.getElementById('statFree').textContent = free.length;
+    const q = mode(live.map(e => e.questions));
+    const m = mode(live.map(e => e.minutes));
+    document.getElementById('statQ').textContent = q == null ? '—' : q;
+    document.getElementById('statMin').textContent = m == null ? '—' : m;
+    const note = document.getElementById('freeNote');
+    if (note) note.textContent = free.length
+      ? `The first ${free.length} exam${free.length > 1 ? 's' : ''} ${free.length > 1 ? 'are' : 'is'} free — no account, no payment.`
+      : 'No exam is free at the moment.';
+    await SB.renderCatalog(document.getElementById('catalog'));
+    const acc = SB.access();
+    if (acc.active) {
+      const n = document.createElement('div');
+      n.className = 'note ok';
+      n.style.margin = '18px 0';
+      n.textContent = 'Your subscription is open on this device' + (acc.until ? ' until ' + SB.fmtDate(acc.until) : '') + '.';
+      document.getElementById('catalog').prepend(n);
+    }
+  })();
+</script>
+</body>
+</html>

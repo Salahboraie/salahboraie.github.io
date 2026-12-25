@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My results — EST · Mr Salah Boraie</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b>Mr Salah Boraie</b><span>EST — full exams</span></a>
+    <nav>
+      <a href="index.html">Exams</a>
+      <a href="subscribe.html">Subscribe</a>
+      <a class="on" href="account.html">My results</a>
+      <a href="../sat/index.html">SAT</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap section">
+  <h2 style="margin-bottom:4px">My results</h2>
+  <p class="sub">Every exam you have taken and your score are stored on this device.</p>
+
+  <div class="grid two">
+    <div class="card">
+      <h3 style="margin-top:0;font-size:16px">Your details</h3>
+      <label for="name">Name</label>
+      <input id="name" type="text" placeholder="Your name as on the answer sheet">
+      <div style="height:10px"></div>
+      <label for="email">Email (optional)</label>
+      <input id="email" type="email" placeholder="name@example.com">
+      <div style="margin-top:14px"><button class="btn sm" id="saveProfile">Save</button> <span class="small muted" id="saveMsg"></span></div>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0;font-size:16px">Subscription status</h3>
+      <div id="accessBox"></div>
+      <div style="margin-top:12px"><a class="btn ghost sm" href="subscribe.html">Subscription page</a></div>
+    </div>
+  </div>
+
+  <h2 style="font-size:18px;margin:28px 0 10px">Exam history</h2>
+  <div id="results"></div>
+</main>
+
+<footer class="site"><div class="wrap">
+  <span>Mr Salah Boraie — EST</span>
+  <span><a href="index.html">Exams</a> · <a href="subscribe.html">Subscribe</a></span>
+</div></footer>
+
+<script>window.SITE = { key: 'est', label: 'EST', root: '../' };</script>
+<script src="../shared/app.js"></script>
+<script>
+(() => {
+  const p = SB.profile();
+  document.getElementById('name').value = p.name || '';
+  document.getElementById('email').value = p.email || '';
+  document.getElementById('saveProfile').onclick = () => {
+    SB.saveProfile({ name: document.getElementById('name').value, email: document.getElementById('email').value });
+    document.getElementById('saveMsg').textContent = 'Saved.';
+    setTimeout(() => document.getElementById('saveMsg').textContent = '', 2000);
+  };
+
+  const acc = SB.access();
+  document.getElementById('accessBox').innerHTML = acc.active
+    ? `<div class="note ok">Your subscription is open${acc.until ? ' until ' + SB.fmtDate(acc.until) : ''}.</div>`
+    : `<div class="note warn">No subscription is active on this device. The free exams are open without a subscription.</div>`;
+
+  const rs = SB.results();
+  const box = document.getElementById('results');
+  if (!rs.length) {
+    box.innerHTML = `<div class="note">You have not taken an exam yet. <a href="index.html">Choose an exam</a></div>`;
+    return;
+  }
+  box.innerHTML = rs.map(r => `
+    <div class="card" style="margin-bottom:12px">
+      <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">
+        <div><b>${r.examTitle}</b><div class="small muted">${SB.fmtDate(r.ts)} · ${SB.fmtTime(r.durationSec)}</div></div>
+        <div style="text-align:end"><span style="font-size:24px;font-weight:800">${r.correct}</span><span class="muted">/${r.total}</span>
+          <div class="small muted">${r.percent}%</div></div>
+      </div>
+      <div class="small" style="margin-top:8px">${r.modules.map(m => `${m.title}: ${m.correct}/${m.total}`).join(' · ')}</div>
+    </div>`).join('') +
+    `<a class="btn ghost sm" target="_blank" rel="noopener" href="${SB.whatsapp(
+      'My results on the EST platform:\n' + (p.name || '') + '\n' + rs.map(r => `${r.examTitle}: ${r.correct}/${r.total}`).join('\n')
+    )}">Send all my results to Mr Salah</a>`;
+})();
+</script>
+</body>
+</html>

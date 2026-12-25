@@ -1,0 +1,1018 @@
+{
+ "site": "sat",
+ "note": "الكتالوج: ١٠٠ امتحان SAT (Reading & Writing). أول ٤ مجانية.",
+ "exams": [
+  {
+   "id": "sat-01",
+   "title": "SAT — Exam 1",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": true,
+   "status": "live",
+   "file": "data/sat-01.json"
+  },
+  {
+   "id": "sat-02",
+   "title": "SAT — Exam 2",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": true,
+   "status": "live",
+   "file": "data/sat-02.json"
+  },
+  {
+   "id": "sat-03",
+   "title": "SAT — Exam 3",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": true,
+   "status": "soon",
+   "file": "data/sat-03.json"
+  },
+  {
+   "id": "sat-04",
+   "title": "SAT — Exam 4",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": true,
+   "status": "soon",
+   "file": "data/sat-04.json"
+  },
+  {
+   "id": "sat-05",
+   "title": "SAT — Exam 5",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-05.json"
+  },
+  {
+   "id": "sat-06",
+   "title": "SAT — Exam 6",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-06.json"
+  },
+  {
+   "id": "sat-07",
+   "title": "SAT — Exam 7",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-07.json"
+  },
+  {
+   "id": "sat-08",
+   "title": "SAT — Exam 8",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": true,
+   "status": "live",
+   "file": "data/sat-08.json"
+  },
+  {
+   "id": "sat-09",
+   "title": "SAT — Exam 9",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": true,
+   "status": "live",
+   "file": "data/sat-09.json"
+  },
+  {
+   "id": "sat-10",
+   "title": "SAT — Exam 10",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-10.json"
+  },
+  {
+   "id": "sat-11",
+   "title": "SAT — Exam 11",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-11.json"
+  },
+  {
+   "id": "sat-12",
+   "title": "SAT — Exam 12",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-12.json"
+  },
+  {
+   "id": "sat-13",
+   "title": "SAT — Exam 13",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-13.json"
+  },
+  {
+   "id": "sat-14",
+   "title": "SAT — Exam 14",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-14.json"
+  },
+  {
+   "id": "sat-15",
+   "title": "SAT — Exam 15",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-15.json"
+  },
+  {
+   "id": "sat-16",
+   "title": "SAT — Exam 16",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-16.json"
+  },
+  {
+   "id": "sat-17",
+   "title": "SAT — Exam 17",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-17.json"
+  },
+  {
+   "id": "sat-18",
+   "title": "SAT — Exam 18",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-18.json"
+  },
+  {
+   "id": "sat-19",
+   "title": "SAT — Exam 19",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-19.json"
+  },
+  {
+   "id": "sat-20",
+   "title": "SAT — Exam 20",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-20.json"
+  },
+  {
+   "id": "sat-21",
+   "title": "SAT — Exam 21",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-21.json"
+  },
+  {
+   "id": "sat-22",
+   "title": "SAT — Exam 22",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-22.json"
+  },
+  {
+   "id": "sat-23",
+   "title": "SAT — Exam 23",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-23.json"
+  },
+  {
+   "id": "sat-24",
+   "title": "SAT — Exam 24",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-24.json"
+  },
+  {
+   "id": "sat-25",
+   "title": "SAT — Exam 25",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-25.json"
+  },
+  {
+   "id": "sat-26",
+   "title": "SAT — Exam 26",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-26.json"
+  },
+  {
+   "id": "sat-27",
+   "title": "SAT — Exam 27",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-27.json"
+  },
+  {
+   "id": "sat-28",
+   "title": "SAT — Exam 28",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-28.json"
+  },
+  {
+   "id": "sat-29",
+   "title": "SAT — Exam 29",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-29.json"
+  },
+  {
+   "id": "sat-30",
+   "title": "SAT — Exam 30",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-30.json"
+  },
+  {
+   "id": "sat-31",
+   "title": "SAT — Exam 31",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-31.json"
+  },
+  {
+   "id": "sat-32",
+   "title": "SAT — Exam 32",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-32.json"
+  },
+  {
+   "id": "sat-33",
+   "title": "SAT — Exam 33",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-33.json"
+  },
+  {
+   "id": "sat-34",
+   "title": "SAT — Exam 34",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-34.json"
+  },
+  {
+   "id": "sat-35",
+   "title": "SAT — Exam 35",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-35.json"
+  },
+  {
+   "id": "sat-36",
+   "title": "SAT — Exam 36",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-36.json"
+  },
+  {
+   "id": "sat-37",
+   "title": "SAT — Exam 37",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-37.json"
+  },
+  {
+   "id": "sat-38",
+   "title": "SAT — Exam 38",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-38.json"
+  },
+  {
+   "id": "sat-39",
+   "title": "SAT — Exam 39",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-39.json"
+  },
+  {
+   "id": "sat-40",
+   "title": "SAT — Exam 40",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-40.json"
+  },
+  {
+   "id": "sat-41",
+   "title": "SAT — Exam 41",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-41.json"
+  },
+  {
+   "id": "sat-42",
+   "title": "SAT — Exam 42",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-42.json"
+  },
+  {
+   "id": "sat-43",
+   "title": "SAT — Exam 43",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-43.json"
+  },
+  {
+   "id": "sat-44",
+   "title": "SAT — Exam 44",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-44.json"
+  },
+  {
+   "id": "sat-45",
+   "title": "SAT — Exam 45",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-45.json"
+  },
+  {
+   "id": "sat-46",
+   "title": "SAT — Exam 46",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-46.json"
+  },
+  {
+   "id": "sat-47",
+   "title": "SAT — Exam 47",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-47.json"
+  },
+  {
+   "id": "sat-48",
+   "title": "SAT — Exam 48",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-48.json"
+  },
+  {
+   "id": "sat-49",
+   "title": "SAT — Exam 49",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-49.json"
+  },
+  {
+   "id": "sat-50",
+   "title": "SAT — Exam 50",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-50.json"
+  },
+  {
+   "id": "sat-51",
+   "title": "SAT — Exam 51",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-51.json"
+  },
+  {
+   "id": "sat-52",
+   "title": "SAT — Exam 52",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-52.json"
+  },
+  {
+   "id": "sat-53",
+   "title": "SAT — Exam 53",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-53.json"
+  },
+  {
+   "id": "sat-54",
+   "title": "SAT — Exam 54",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-54.json"
+  },
+  {
+   "id": "sat-55",
+   "title": "SAT — Exam 55",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-55.json"
+  },
+  {
+   "id": "sat-56",
+   "title": "SAT — Exam 56",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-56.json"
+  },
+  {
+   "id": "sat-57",
+   "title": "SAT — Exam 57",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-57.json"
+  },
+  {
+   "id": "sat-58",
+   "title": "SAT — Exam 58",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-58.json"
+  },
+  {
+   "id": "sat-59",
+   "title": "SAT — Exam 59",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-59.json"
+  },
+  {
+   "id": "sat-60",
+   "title": "SAT — Exam 60",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-60.json"
+  },
+  {
+   "id": "sat-61",
+   "title": "SAT — Exam 61",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-61.json"
+  },
+  {
+   "id": "sat-62",
+   "title": "SAT — Exam 62",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-62.json"
+  },
+  {
+   "id": "sat-63",
+   "title": "SAT — Exam 63",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-63.json"
+  },
+  {
+   "id": "sat-64",
+   "title": "SAT — Exam 64",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-64.json"
+  },
+  {
+   "id": "sat-65",
+   "title": "SAT — Exam 65",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-65.json"
+  },
+  {
+   "id": "sat-66",
+   "title": "SAT — Exam 66",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-66.json"
+  },
+  {
+   "id": "sat-67",
+   "title": "SAT — Exam 67",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-67.json"
+  },
+  {
+   "id": "sat-68",
+   "title": "SAT — Exam 68",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-68.json"
+  },
+  {
+   "id": "sat-69",
+   "title": "SAT — Exam 69",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-69.json"
+  },
+  {
+   "id": "sat-70",
+   "title": "SAT — Exam 70",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-70.json"
+  },
+  {
+   "id": "sat-71",
+   "title": "SAT — Exam 71",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-71.json"
+  },
+  {
+   "id": "sat-72",
+   "title": "SAT — Exam 72",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-72.json"
+  },
+  {
+   "id": "sat-73",
+   "title": "SAT — Exam 73",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-73.json"
+  },
+  {
+   "id": "sat-74",
+   "title": "SAT — Exam 74",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-74.json"
+  },
+  {
+   "id": "sat-75",
+   "title": "SAT — Exam 75",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-75.json"
+  },
+  {
+   "id": "sat-76",
+   "title": "SAT — Exam 76",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-76.json"
+  },
+  {
+   "id": "sat-77",
+   "title": "SAT — Exam 77",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-77.json"
+  },
+  {
+   "id": "sat-78",
+   "title": "SAT — Exam 78",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-78.json"
+  },
+  {
+   "id": "sat-79",
+   "title": "SAT — Exam 79",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-79.json"
+  },
+  {
+   "id": "sat-80",
+   "title": "SAT — Exam 80",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-80.json"
+  },
+  {
+   "id": "sat-81",
+   "title": "SAT — Exam 81",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-81.json"
+  },
+  {
+   "id": "sat-82",
+   "title": "SAT — Exam 82",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-82.json"
+  },
+  {
+   "id": "sat-83",
+   "title": "SAT — Exam 83",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-83.json"
+  },
+  {
+   "id": "sat-84",
+   "title": "SAT — Exam 84",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-84.json"
+  },
+  {
+   "id": "sat-85",
+   "title": "SAT — Exam 85",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-85.json"
+  },
+  {
+   "id": "sat-86",
+   "title": "SAT — Exam 86",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-86.json"
+  },
+  {
+   "id": "sat-87",
+   "title": "SAT — Exam 87",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-87.json"
+  },
+  {
+   "id": "sat-88",
+   "title": "SAT — Exam 88",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-88.json"
+  },
+  {
+   "id": "sat-89",
+   "title": "SAT — Exam 89",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-89.json"
+  },
+  {
+   "id": "sat-90",
+   "title": "SAT — Exam 90",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-90.json"
+  },
+  {
+   "id": "sat-91",
+   "title": "SAT — Exam 91",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-91.json"
+  },
+  {
+   "id": "sat-92",
+   "title": "SAT — Exam 92",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-92.json"
+  },
+  {
+   "id": "sat-93",
+   "title": "SAT — Exam 93",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-93.json"
+  },
+  {
+   "id": "sat-94",
+   "title": "SAT — Exam 94",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-94.json"
+  },
+  {
+   "id": "sat-95",
+   "title": "SAT — Exam 95",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-95.json"
+  },
+  {
+   "id": "sat-96",
+   "title": "SAT — Exam 96",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-96.json"
+  },
+  {
+   "id": "sat-97",
+   "title": "SAT — Exam 97",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-97.json"
+  },
+  {
+   "id": "sat-98",
+   "title": "SAT — Exam 98",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-98.json"
+  },
+  {
+   "id": "sat-99",
+   "title": "SAT — Exam 99",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-99.json"
+  },
+  {
+   "id": "sat-100",
+   "title": "SAT — Exam 100",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "file": "data/sat-100.json"
+  },
+  {
+   "id": "sat-nov-2026",
+   "title": "SAT — November 2026",
+   "questions": 54,
+   "minutes": 64,
+   "modules": 2,
+   "free": false,
+   "status": "soon",
+   "hidden": true,
+   "paidOnly": true,
+   "file": "data/sat-nov-2026.json"
+  }
+ ]
+}

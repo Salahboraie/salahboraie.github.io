@@ -1,0 +1,1270 @@
+{
+ "id": "est-04",
+ "title": "EST I · Practice Test 4",
+ "subtitle": "Practice Test 4 · 85 Multiple Choice Questions · 90 Minutes",
+ "totalMinutes": 90,
+ "scoring": {
+  "type": "est",
+  "min": 200,
+  "max": 800
+ },
+ "cover": {
+  "fields": [
+   "Date",
+   "Test Center",
+   "Room Number",
+   "Student's Name",
+   "National ID",
+   "EST ID"
+  ]
+ },
+ "instructions": [
+  "Place your answers on the answer sheet. Mark only one answer for each of the multiple-choice questions."
+ ],
+ "directions": "This test consists of three modules. Each module contains several reading passages followed by questions. After reading a passage, or part of a passage, choose the best answer to each question. There are three types of questions: In the first type, a part of the passage is underlined. The second type is based on a certain part of the passage. The third type is based on the entire passage. One of the answer choices for some questions is “NO CHANGE.” Choosing this answer means that you believe the best answer is to make no change in the passage.",
+ "modules": [
+  {
+   "number": 1,
+   "minutes": 35,
+   "passages": [
+    {
+     "id": "m1p1",
+     "title": "On Liberty",
+     "author": "John Stuart Mill",
+     "text": "On Liberty\nJohn Stuart Mill\n\nThe subject of this Essay are not [1] the so-called Liberty of the Will, so unfortunately opposed to the misnamed doctrine of Philosophical Necessity [2]; but Civil, or Social Liberty: the nature and limits of the power which can be legitimate exercised [3] by society over the individual. A question seldom stated, and hardly ever discussed, in general term [4], but which profoundly influence the practical controversies [5] of the age by its latent presence, and is likely soon to make itself recognised as the vital question of the future. It is so far from being new, that in a certain sense, it has divided mankind, almost from the remotest ages; but in the stage of progress into which the more civilised portions of the species have now entered [6], it presents itself under new conditions, and require a different and more fundamental treatment [7].\n\nThe struggle between Liberty and Authority is the most conspicuous feature [8] in the portions of history with which we are earliest familiar, particularly in that of Greece, Rome, and England. But in old times this contest was between subjects, or some classes of subjects, and the government. By liberty, was meant protection against the tyranny of political rulers [9]. The rulers were conceived as in a necessarily antagonistic position to the people whom they ruled. They consisted of a governing One, or a governing tribe or caste, who derived their authority from inheritance nor conquest [10], who, at all events, did not hold it at the pleasure of the governed. Their power was regarded as necessary, but also as high dangerous [11]; as a weapon which they would attempt to use against their subjects, no less than against external enemies. To prevent the weaker members of the community from being preyed upon [12] by innumerable vultures, it was needful that there should be an animal of prey stronger than the rest, commissioned to keep them down."
+    },
+    {
+     "id": "m1p2",
+     "title": "A Vindication of the Rights of Woman",
+     "author": "Mary Wollstonecraft",
+     "text": "A Vindication of the Rights of Woman\nMary Wollstonecraft\n\nAfter considering the historic page [13], and viewing the living world with anxious solicitude, the most melancholy emotions of sorrowful indignation has depressed my spirits [14], and I have sighed when obliged to confess, that either nature has made a great difference between man and man, or that the civilization, which has hitherto taken place in the world, have been very partial [15]. I have turned over various books written on the subject of education [16], and patiently observed the conduct of parent and the management of schools [17]; but what has been the result? a profound conviction, that the neglected education of my fellow creatures are the grand source [18] of the misery I deplore; and that women in particular, is rendered weak and wretched [19] by a variety of concurring causes, originating from one hasty conclusion. The conduct and manners of women, in fact, evidently prove, that their minds are not in a healthy state; for, like the flowers that are planted in too rich a soil, strength and usefulness are sacrificed to beauty; and the flaunting leaves, after having pleased a fastidious eye, fade, disregarded on the stalk, long before the season when they ought to have arrived at maturity.\n\nIn a treatise, therefore, on female rights and manners [20], the works which have been particularly written for their improvement must not be overlook [21]; especially when it is asserted, in direct terms, that the minds of women are enfeebled with false refinement [22]; that the books of instruction, written by men of genius, have had the same tendency as more frivolous productions; and that they are only considered as females, and not like a part of the human species [23], when improvable reason is allowed to be the dignified distinction, which raises men above the brute creation, and puts a natural sceptre in a feeble hand."
+    },
+    {
+     "id": "m1p3",
+     "title": "Nature",
+     "author": "Ralph Waldo Emerson",
+     "text": "Nature\nRalph Waldo Emerson\n\nTo go into solitude, a man needs to retire as much from his chamber as from society. I am not solitary whilst I read and write, though nobody is with me. But if a man would be alone, let him look at the stars. The rays that come from those heavenly worlds, will separate among him and what he touches [25]. One might think the atmosphere was made transparent with this design, to give man, in the heavenly bodies, the perpetual presence of the sublime. Seen in the streets of cities, how great they are! If the stars should appear one night in a thousand years [26], how would men believed and adored [27]; and preserve for many generations the remembrance of the city of God which had been shown! But every night come out these envoys of beauty [28], and light the universe with their admonishing smile.\n\nThe stars awaken a certain reverence, because though always present, they are inaccessibly [29]; but all natural objects makes a kindred impression [30], when the mind is open to their influence. Nature never wear a mean appearance [31]. Neither do the wisest man extort her secret [32], and lose his curiosity by finding out all her perfection. Nature never becomes a toy to a wise spirit [33]. The flowers, the animals, the mountains, reflected the wisdom of his best hour [34], as much as they had delighted in the simplicity of his childhood [35].\n\nTo speak truly, few adult persons can see nature. Most persons do not see the sun. At least they have a very superficial seeing. The sun illuminates only the eye of the man, but shines into the eye and the heart of the child. The lover of nature is he whose inward and outward senses are still truly adjusted to each other; who has retained the spirit of infancy even into the era of manhood. His intercourse with heaven and earth, becomes part of his daily food. In the presence of nature, a wild delight runs through the man, in spite of real sorrows. Nature says,--he is my creature, and maugre all his impertinent griefs, he shall be glad with me. Not the sun or the summer alone, but every hour and season yields its tribute of delight; for every hour and change corresponds to and authorizes a different state of the mind, from breathless noon to grimmest midnight. Nature is a setting that fit"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "The subject of this Essay were not",
+      "The subjects of this Essay is not",
+      "The subject of this Essay is not"
+     ],
+     "answer": 3,
+     "explain": "The subject is singular, so the verb is is.\nالفاعل مفرد، فالفعل is.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 2,
+     "skill": "Expression of Ideas",
+     "stem": "The writer wants to keep the formal, argumentative tone of the opening. Which choice best accomplishes that goal?",
+     "choices": [
+      "NO CHANGE",
+      "which people wrongly confuse with the doctrine of Philosophical Necessity",
+      "which is often mixed up with the idea of Philosophical Necessity",
+      "which nobody can keep straight from Philosophical Necessity"
+     ],
+     "answer": 0,
+     "explain": "The original keeps a measured, formal register; the others are loose and colloquial.\nالأصل محافظ على أسلوب رسمي رصين، والبدائل ركيكة وعامية.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 3,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "which can be legitimate exercised",
+      "which can legitimately exercising",
+      "which can be legitimately exercised"
+     ],
+     "answer": 3,
+     "explain": "The adverb legitimately modifies the participle exercised.\nالظرف legitimately بيوصف الاسم المفعول exercised.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 4,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "in general term",
+      "in generally terms",
+      "in general terms"
+     ],
+     "answer": 3,
+     "explain": "The fixed phrase is in general terms.\nالتعبير الثابت in general terms.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 5,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "which profoundly influence the practical controversies",
+      "which profound influences the practical controversies",
+      "which profoundly influences the practical controversies"
+     ],
+     "answer": 3,
+     "explain": "The relative pronoun refers to the singular question, so the verb is influences.\nالضمير راجع على question المفرد، فالفعل influences.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 6,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice best expresses the idea with the most economical wording that keeps the meaning?",
+     "choices": [
+      "NO CHANGE",
+      "now that the more civilised portions of the species have entered a new stage of progress",
+      "in the stage of progress into which the more civilised portions of the species have now entered into",
+      "in the present stage of progress which the more civilised portions of the species have now entered into"
+     ],
+     "answer": 1,
+     "explain": "The rewrite drops the doubled preposition and the inflated phrase while keeping the meaning.\nالصياغة الجديدة شالت حرف الجر المكرر والعبارة المنفوخة وحافظت على المعنى.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 7,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "and requires a different and more fundamental treatment",
+      "and require a different and more fundamental treatment",
+      "and requiring a different and more fundamental treatment"
+     ],
+     "answer": 1,
+     "explain": "The subject it is singular, so requires agrees with it.\nالفاعل it مفرد، فالفعل requires.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 8,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice is the most logical transition at the start of the second paragraph?",
+     "choices": [
+      "NO CHANGE",
+      "Indeed, the struggle between Liberty and Authority is the most conspicuous feature",
+      "Nevertheless, the struggle between Liberty and Authority is the most conspicuous feature",
+      "For example, the struggle between Liberty and Authority is the most conspicuous feature"
+     ],
+     "answer": 0,
+     "explain": "The second paragraph takes up the historical contest named in the first, so no contrast is signalled.\nالفقرة التانية بتكمل الموضوع التاريخي اللي اتذكر في الأولى، فمفيش تعارض.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 9,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "protection against the tyranny of a political rulers",
+      "protection against the tyranny of the political ruler's",
+      "protection against the tyranny of the political rulers"
+     ],
+     "answer": 3,
+     "explain": "A definite group of rulers takes the article the.\nمجموعة محددة من الحكام بتاخد the.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 10,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "from inheritance or conquest",
+      "from inheritance nor conquest",
+      "from inheritance or conquests nor"
+     ],
+     "answer": 1,
+     "explain": "Or is the correct conjunction in a positive series.\nor هي الرابط الصح في السياق المثبت.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 11,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "but also as highly dangerous",
+      "but also as high dangerous",
+      "but also as highly danger"
+     ],
+     "answer": 1,
+     "explain": "The adverb highly modifies the adjective dangerous.\nالظرف highly بيوصف الصفة dangerous.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 12,
+     "skill": "Expression of Ideas",
+     "stem": "Should the writer keep or delete the sentence about the animal of prey stronger than the rest?",
+     "choices": [
+      "Delete it, because it repeats the claim that rulers were dangerous.",
+      "Delete it, because it shifts from politics to natural history.",
+      "Keep it, because it illustrates why the rulers' power was thought both necessary and dangerous.",
+      "Keep it, because it names the rulers of Greece and Rome."
+     ],
+     "answer": 2,
+     "explain": "The image carries the argument that a protective power is also a predator.\nالصورة بتخدم الفكرة إن السلطة الحامية هي نفسها مفترسة.",
+     "passage": "m1p1"
+    },
+    {
+     "n": 13,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice most effectively introduces the paragraph's main claim?",
+     "choices": [
+      "NO CHANGE",
+      "After considering the historic page, and viewing the living world with anxious solicitude",
+      "After ignoring the historic page, and viewing the living world with little concern",
+      "Having settled the question of education to general satisfaction"
+     ],
+     "answer": 0,
+     "explain": "The opening states the anxious survey from which the argument about women's education follows.\nالبداية بتذكر النظرة القلقة اللي منها بتطلع الحجة عن تعليم النساء.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 14,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "emotions of sorrowful indignation have depressed my spirits",
+      "emotions of sorrowful indignation has depressed my spirits",
+      "emotions of sorrowful indignation have depressing my spirits"
+     ],
+     "answer": 1,
+     "explain": "The plural subject emotions takes have.\nالفاعل الجمع emotions بياخد have.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 15,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "have been very partial",
+      "has been very partial",
+      "have being very partial"
+     ],
+     "answer": 2,
+     "explain": "The singular subject civilization takes has.\nالفاعل المفرد civilization بياخد has.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 16,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice best expresses the idea with the most economical wording that keeps the meaning?",
+     "choices": [
+      "NO CHANGE",
+      "I have read many books on education and observed how parents and schools behave",
+      "I have turned over various books that were written on the subject of education, and patiently observed the conduct of parents and also the management of schools",
+      "I have turned over various books written on the subject of education, and patiently observed the conduct of the parents and the management of the schools"
+     ],
+     "answer": 0,
+     "explain": "The original is already the most economical of the four.\nالأصل هو أكثر الصياغات إيجازًا.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 17,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "the conduct of parents and the management of schools",
+      "the conduct of parent and the management of schools",
+      "the conduct of parents and the managements of schools"
+     ],
+     "answer": 1,
+     "explain": "The plural parents is required, and management is uncountable.\nالجمع parents هو الصح، وmanagement اسم غير معدود.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 18,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "the neglected education of my fellow creatures is the grand source",
+      "the neglected education of my fellow creatures are the grand source",
+      "the neglected education of my fellow creatures were the grand source"
+     ],
+     "answer": 1,
+     "explain": "The subject is education, singular, so the verb is is.\nالفاعل هو education المفرد، فالفعل is.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 19,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "women in particular, is rendered weak and wretched",
+      "women in particular, are rendering weak and wretched",
+      "women in particular, are rendered weak and wretched"
+     ],
+     "answer": 3,
+     "explain": "The subject women is plural, so the verb is are.\nالفاعل women جمع، فالفعل are.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 20,
+     "skill": "Expression of Ideas",
+     "stem": "The writer wants to add the sentence Such writers, she says, treat women as a separate species rather than as rational creatures. Where would it best be placed?",
+     "choices": [
+      "Before the first sentence of the passage, because it names the topic.",
+      "After the sentence about the flowers planted in too rich a soil.",
+      "At the end of the first paragraph, because it summarizes the argument.",
+      "After the sentence about books of instruction that treat women only as females."
+     ],
+     "answer": 3,
+     "explain": "The added sentence explains the clause about women being considered only as females.\nالجملة المضافة بتوضح الجزئية الخاصة باعتبار النساء إناث فقط.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 21,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "must not be overlook",
+      "must not be overlooked",
+      "must not be overlooking it"
+     ],
+     "answer": 2,
+     "explain": "The passive requires the past participle overlooked.\nالمبني للمجهول بيحتاج التصريف التالت overlooked.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 22,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "the minds of women are enfeebled with false refinement",
+      "the minds of women are enfeebled by false refinement",
+      "the minds of women are enfeebled from false refinement"
+     ],
+     "answer": 2,
+     "explain": "A passive verb names its agent with by.\nالمبني للمجهول بيحدد الفاعل بـ by.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 23,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "not like a part of the human species",
+      "not as a part of the human species are",
+      "not as a part of the human species"
+     ],
+     "answer": 3,
+     "explain": "The parallel with considered as requires as.\nالتوازي مع considered as بيتطلب as.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 24,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice best concludes the second paragraph?",
+     "choices": [
+      "Education, therefore, has no bearing on the question of women's rights.",
+      "Men of genius, she concludes, have written nothing of value.",
+      "The same false refinement, she suggests, has been pressed on women by the very books meant to improve them.",
+      "The subject of female manners is best left to others."
+     ],
+     "answer": 2,
+     "explain": "The paragraph argues that books of instruction have had the same tendency as frivolous ones.\nالفقرة بتقول إن كتب التعليم كان تأثيرها زي التأثيرات التافهة.",
+     "passage": "m1p2"
+    },
+    {
+     "n": 25,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "will separate among him and what he touches",
+      "will separate between him and what he touches it",
+      "will separate between him and what he touches"
+     ],
+     "answer": 3,
+     "explain": "Separate between two things is the required idiom.\nالتعبير الصح separate between لحاجتين.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 26,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice best supports the claim that people would value the stars more if they appeared rarely?",
+     "choices": [
+      "NO CHANGE",
+      "If the stars should appear one night in a thousand years, how would men believe and adore",
+      "Astronomers measure the distance of the stars with great precision",
+      "Every night come out these envoys of beauty"
+     ],
+     "answer": 0,
+     "explain": "The hypothetical of a rare appearance is what carries the claim.\nالافتراض بظهور نادر هو اللي بيحمل الفكرة.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 27,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "how would men believed and adored",
+      "how would men believing and adoring",
+      "how would men believe and adore"
+     ],
+     "answer": 3,
+     "explain": "After the modal would, the base form of the verb is used.\nبعد would بنستخدم المصدر بدون تصريف.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 28,
+     "skill": "Expression of Ideas",
+     "stem": "The writer wants to keep the lyrical, elevated tone of the paragraph. Which choice best accomplishes that goal?",
+     "choices": [
+      "NO CHANGE",
+      "But every night these beautiful things come out",
+      "But these lovely items show up nightly",
+      "But every night out come these pretty things"
+     ],
+     "answer": 0,
+     "explain": "Envoys of beauty keeps the figurative, elevated register.\nتعبير envoys of beauty بيحافظ على الأسلوب التصويري الراقي.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 29,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "they are inaccessibly",
+      "they are inaccessible",
+      "they are inaccessible to them"
+     ],
+     "answer": 2,
+     "explain": "A predicate adjective, not an adverb, is required after are.\nالمطلوب صفة مش ظرف بعد are.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 30,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "all natural objects makes a kindred impression",
+      "all natural objects make a kindred impression",
+      "all natural objects making a kindred impression"
+     ],
+     "answer": 2,
+     "explain": "The plural subject objects takes make.\nالفاعل الجمع objects بياخد make.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 31,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "Nature never wear a mean appearance",
+      "Nature never wears a mean appearance",
+      "Nature never wearing a mean appearance"
+     ],
+     "answer": 2,
+     "explain": "The singular subject Nature takes wears.\nالفاعل المفرد Nature بياخد wears.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 32,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "Neither do the wisest man extort her secret",
+      "Neither does the wisest man extorts her secret",
+      "Neither does the wisest man extort her secret"
+     ],
+     "answer": 3,
+     "explain": "The inverted auxiliary agrees with the singular subject man, and extort stays in the base form.\nالفعل المساعد يطابق المفرد man، وextort تفضل مصدر.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 33,
+     "skill": "Standard English Conventions",
+     "stem": "The writer wants the sentence to keep the same tense as the sentences around it. Which choice best accomplishes that goal?",
+     "choices": [
+      "NO CHANGE",
+      "Nature never became a toy to a wise spirit",
+      "Nature never becomes a toy to a wise spirit",
+      "Nature never becoming a toy to a wise spirit"
+     ],
+     "answer": 1,
+     "explain": "The surrounding sentences are in the past tense, so became is consistent.\nالجمل المحيطة في الماضي، فـ became متسقة.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 34,
+     "skill": "Expression of Ideas",
+     "stem": "Should the writer keep or delete the sentence about the flowers, the animals, and the mountains?",
+     "choices": [
+      "Delete it, because it repeats the claim that nature is inaccessible.",
+      "Delete it, because it introduces a new subject, childhood.",
+      "Keep it, because it names the man the writer is describing.",
+      "Keep it, because it gives concrete examples of how nature answers a wise spirit."
+     ],
+     "answer": 3,
+     "explain": "The list turns the general claim about nature into particular examples.\nالقائمة بتحول الفكرة العامة عن الطبيعة لأمثلة محددة.",
+     "passage": "m1p3"
+    },
+    {
+     "n": 35,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "as much as they had delighted in the simplicity of his childhood",
+      "as much as they had delighted the simplicity of his childhood",
+      "as much as they had delighted the simplicity of his childhood in"
+     ],
+     "answer": 2,
+     "explain": "Delight takes a direct object here, so the added preposition in is wrong.\nالفعل delight بياخد مفعول مباشر، فإضافة in غلط.",
+     "passage": "m1p3"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "minutes": 30,
+   "passages": [
+    {
+     "id": "m2p1",
+     "title": "The Varieties of Religious Experience",
+     "author": "William James",
+     "text": "The Varieties of Religious Experience\nWilliam James\n\nIt is with no small amount of trepidation that I take my place behind this desk, and face this learned audience. To us Americans, the experience of receiving instruction from the living voice, as well as from the books, of European scholars, is very familiar. At my own University of Harvard, not a winter passes without its harvest, large or small, of lectures from Scottish, English, French, or German representatives of the science or literature of their respective countries whom we have either induced to cross the ocean to address us, or captured on the wing as they were visiting our land. It seems the natural thing for us to listen whilst the Europeans talk. The contrary habit, of talking whilst the Europeans listen, we have not yet acquired; and in him who first makes the adventure it begets a certain sense of apology being due for so presumptuous an act. Particularly must this be the case on a soil as sacred to the American imagination as that of Edinburgh. The glories of the philosophic chair of this university were deeply impressed on my imagination in boyhood.\n\nBut since I have received the honor of this appointment I have felt that it would never do to decline. The academic career also has its heroic obligations, so I stand here without further deprecatory words. Let me say only this, that now that the current, here and at Aberdeen, has begun to run from west to east, I hope it may continue to do so. As the years go by, I hope that many of my countrymen may be asked to lecture in the Scottish universities, changing places with Scotsmen lecturing in the United States; I hope that our people may become in all these higher matters even as one people; and that the peculiar philosophic temperament, as well as the peculiar political temperament, that goes with our English speech may more and more pervade and influence the world."
+    },
+    {
+     "id": "m2p2",
+     "title": "Middlemarch",
+     "author": "George Eliot",
+     "text": "Middlemarch\nGeorge Eliot\n\nWho that cares much to know the history of man, and how the mysterious mixture behaves under the varying experiments of Time, has not dwelt, at least briefly, on the life of Saint Theresa, has not smiled with some gentleness at the thought of the little girl walking forth one morning hand-in-hand with her still smaller brother, to go and seek martyrdom in the country of the Moors? Out they toddled from rugged Avila, wide-eyed and helpless-looking as two fawns, but with human hearts, already beating to a national idea; until domestic reality met them in the shape of uncles, and turned them back from their great resolve. That child-pilgrimage was a fit beginning. Theresa's passionate, ideal nature demanded an epic life: what were many-volumed romances of chivalry and the social conquests of a brilliant girl to her? She found her epos in the reform of a religious order.\n\nThat Spanish woman who lived three hundred years ago, was certainly not the last of her kind. Many Theresas have been born who found for themselves no epic life wherein there was a constant unfolding of far-resonant action; perhaps only a life of mistakes, the offspring of a certain spiritual grandeur ill-matched with the meanness of opportunity; perhaps a tragic failure which found no sacred poet and sank unwept into oblivion. With dim lights and tangled circumstance they tried to shape their thought and deed in noble agreement; but after all, to common eyes their struggles seemed mere inconsistency and formlessness; for these later-born Theresas were helped by no coherent social faith and order which could perform the function of knowledge for the ardently willing soul. Their ardor alternated between a vague ideal and the common yearning of womanhood; so that the one was disapproved as extravagance, and the other condemned as a lapse.\n\nSome have felt that these blundering lives are due to the inconvenient indefiniteness with which the Supreme Power has fashioned the natures of women: if there were one level of feminine incompetence as strict as the ability to count three and no more, the social lot of women might be treated with scientific certitude. Meanwhile the indefiniteness remains, and the limits of variation are really much wider than any one would imagine from the sameness of women's coiffure and the favorite love-stories in prose and verse. Here and there a cygnet is reared uneasily among the ducklings in the brown pond, and never finds the living stream in fellowship with its own oary-footed kind."
+    }
+   ],
+   "questions": [
+    {
+     "n": 36,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, trepidation most nearly means",
+     "choices": [
+      "excitement",
+      "confidence",
+      "apprehension",
+      "boredom"
+     ],
+     "answer": 2,
+     "explain": "Trepidation is nervous unease about what one is about to do.\ntrepidation معناها قلق وتوجس.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 37,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which choice best states the main idea of the first paragraph?",
+     "choices": [
+      "American universities employ too many European scholars.",
+      "Edinburgh is the oldest university in the English-speaking world.",
+      "Lectures are a less effective form of teaching than books",
+      "An American lecturer in Edinburgh feels the awkwardness of reversing the usual direction of instruction."
+     ],
+     "answer": 3,
+     "explain": "The paragraph dwells on the novelty of an American talking while Europeans listen.\nالفقرة بتركز على غرابة إن أمريكي بيتكلم والأوروبيين بيسمعوا.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 38,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which choice best states the main idea of the second paragraph?",
+     "choices": [
+      "The speaker regrets accepting the appointment.",
+      "Scottish universities are superior to American ones.",
+      "Having accepted the appointment, the speaker hopes the exchange of lecturers between countries will continue.",
+      "The speaker intends to return to America at once"
+     ],
+     "answer": 2,
+     "explain": "He explains why he could not decline and hopes the traffic in lecturers continues.\nبيوضح ليه مينفعش يرفض ويتمنى استمرار التبادل.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 39,
+     "skill": "Analysis in Social Studies",
+     "stem": "According to the passage, what does the speaker say Harvard does every winter?",
+     "choices": [
+      "It receives lecturers from several European countries.",
+      "It sends its professors to Scotland.",
+      "It closes for the season.",
+      "It invites only Scottish scholars"
+     ],
+     "answer": 0,
+     "explain": "He says not a winter passes without its harvest of lectures from Scottish, English, French, or German representatives.\nبيقول مفيش شتا بيعدي من غير محاضرات من ممثلين اسكتلنديين وإنجليز وفرنسيين وألمان.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 40,
+     "skill": "Analysis in Social Studies",
+     "stem": "The speaker says the habit Americans have not yet acquired is",
+     "choices": [
+      "listening to European scholars",
+      "crossing the ocean to study",
+      "writing books about philosophy",
+      "talking while Europeans listen"
+     ],
+     "answer": 3,
+     "explain": "He names the contrary habit of talking whilst the Europeans listen.\nبيذكر العادة المعاكسة: إنهم يتكلموا والأوروبيين يسمعوا.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 41,
+     "skill": "Analysis in Social Studies",
+     "stem": "The passage suggests that the speaker's sense of apology arises mainly from",
+     "choices": [
+      "his lack of preparation for the lectures",
+      "the reversal of a familiar relationship between American and European learning",
+      "the small size of the Edinburgh audience",
+      "his disagreement with the university's philosophy"
+     ],
+     "answer": 1,
+     "explain": "The apology is tied to doing what Europeans usually do to Americans.\nالاعتذار مرتبط بعمل العكس اللي الأوروبيين بيعملوه مع الأمريكيين.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 42,
+     "skill": "Analysis in Social Studies",
+     "stem": "It can reasonably be inferred that the speaker regards his appointment as",
+     "choices": [
+      "a step towards a political career",
+      "a burden imposed on him against his will by his university",
+      "an obligation he could not honourably refuse",
+      "a chance to criticize Scottish philosophy"
+     ],
+     "answer": 2,
+     "explain": "He says the academic career also has its heroic obligations and that declining would never do.\nبيقول إن المهنة الأكاديمية ليها التزاماتها البطولية وإن الرفض مكنش ينفع.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 43,
+     "skill": "Analysis in Social Studies",
+     "stem": "The speaker mentions Professor Fraser's Essays in Philosophy mainly to",
+     "choices": [
+      "show how early and deeply Edinburgh impressed his imagination",
+      "prove that Fraser was a greater thinker than Hamilton",
+      "criticize the teaching at Harvard",
+      "explain why he became a psychologist"
+     ],
+     "answer": 0,
+     "explain": "The book was the first philosophic book he looked into, which shows the early impression.\nالكتاب كان أول كتاب فلسفي يقرأه، وده بيوضح التأثر المبكر.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 44,
+     "skill": "Analysis in Social Studies",
+     "stem": "The speaker mentions Aberdeen mainly to",
+     "choices": [
+      "point to a second Scottish university where the exchange is also under way",
+      "name the town where he was born",
+      "identify a rival lecturer",
+      "date the founding of the lectureship"
+     ],
+     "answer": 0,
+     "explain": "He says the current, here and at Aberdeen, has begun to run from west to east.\nبيقول إن التيار هنا وفي أبردين بدأ يجري من الغرب للشرق.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 45,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which quotation best supports the claim that the speaker feels he is reversing a familiar pattern?",
+     "choices": [
+      "The contrary habit, of talking whilst the Europeans listen, we have not yet acquired",
+      "It seems the natural thing for us to listen whilst the Europeans talk",
+      "I take my place behind this desk, and face this learned audience",
+      "The academic career also has its heroic obligations"
+     ],
+     "answer": 0,
+     "explain": "That sentence names the reversed habit and its unfamiliarity.\nالجملة دي بتحدد العادة المعاكسة وغرابتها.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 46,
+     "skill": "Analysis in Social Studies",
+     "stem": "Which quotation best supports the claim that the speaker hopes for a closer intellectual union between the two countries?",
+     "choices": [
+      "It is with no small amount of trepidation that I take my place",
+      "The glories of the philosophic chair of this university",
+      "I hope that our people may become in all these higher matters even as one people",
+      "I stand here without further deprecatory words"
+     ],
+     "answer": 2,
+     "explain": "The wish that the two peoples become as one states the hope directly.\nالأمنية إن الشعبين يبقوا شعبًا واحدًا بتقول الفكرة مباشرة.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 47,
+     "skill": "Analysis in Literature",
+     "stem": "The relationship between the two paragraphs is best described as",
+     "choices": [
+      "a list of objections followed by their refutation",
+      "a description of a place followed by a narrative of events",
+      "a definition followed by an example",
+      "a confession of awkwardness followed by the reasons the speaker accepts the task anyway"
+     ],
+     "answer": 3,
+     "explain": "The first admits unease; the second explains why he appears regardless.\nالأولى بتعترف بالحرج، والتانية بتوضح ليه هيظهر برضه.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 48,
+     "skill": "Analysis in Literature",
+     "stem": "The second paragraph relates to the first mainly by",
+     "choices": [
+      "contradicting the claim that he feels trepidation",
+      "repeating the account of Harvard's winters",
+      "shifting to the history of Aberdeen",
+      "turning from the speaker's feelings to his hopes for the future"
+     ],
+     "answer": 3,
+     "explain": "It moves from feelings to hopes for the exchange of lecturers.\nبتنتقل من المشاعر للأمل في تبادل المحاضرين.",
+     "passage": "m2p1"
+    },
+    {
+     "n": 49,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, epos most nearly means",
+     "choices": [
+      "a fitting great enterprise",
+      "a long poem",
+      "a religious duty",
+      "a family history"
+     ],
+     "answer": 0,
+     "explain": "Epos here names the epic life Theresa found in reforming an order.\nepos هنا معناها العمل البطولي اللي لقيته تريزا.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 50,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, ardently most nearly means",
+     "choices": [
+      "with careful calculation",
+      "with intense feeling",
+      "with little interest",
+      "with open disagreement"
+     ],
+     "answer": 1,
+     "explain": "The ardently willing soul is one that desires intensely.\nالنفس اللي بترغب بشدة، فالمعنى intense feeling.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 51,
+     "skill": "Analysis in Literature",
+     "stem": "Which choice best states the main idea of the passage?",
+     "choices": [
+      "Saint Theresa is the only woman of genius in history.",
+      "Many women of ardent spirit have had no worthy outlet for their gifts and have been misjudged for it.",
+      "Women are by nature incapable of great deeds.",
+      "Religious orders are the best place for a gifted woman"
+     ],
+     "answer": 1,
+     "explain": "The prelude sets Theresa against later women whose ardor found no fitting object.\nالمقدمة بتحط تريزا جنب نساء متأخرات ملاقوش مجالًا مناسبًا لطموحهم.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 52,
+     "skill": "Analysis in Literature",
+     "stem": "The passage suggests that the lives of the later Theresas were shaped mainly by",
+     "choices": [
+      "a mismatch between their aspirations and the opportunities open to them",
+      "a lack of feeling altogether",
+      "too much formal education",
+      "their rejection of family life"
+     ],
+     "answer": 0,
+     "explain": "Eliot names spiritual grandeur ill-matched with the meanness of opportunity.\nإليوت بتتكلم عن عظمة روحية مش متناسبة مع ضآلة الفرص.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 53,
+     "skill": "Analysis in Literature",
+     "stem": "According to the passage, what did the child Theresa set out to do with her brother?",
+     "choices": [
+      "Seek martyrdom in the country of the Moors",
+      "Join a religious order",
+      "Write romances of chivalry",
+      "Study with the scholars of Avila"
+     ],
+     "answer": 0,
+     "explain": "They walked forth to go and seek martyrdom in the country of the Moors.\nخرجوا لطلب الشهادة في بلاد المغاربة.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 54,
+     "skill": "Analysis in Literature",
+     "stem": "The comparison of a cygnet reared among ducklings suggests that",
+     "choices": [
+      "ducklings are stronger than cygnets",
+      "an unusual nature may go unrecognised among ordinary companions",
+      "nature produces few remarkable creatures",
+      "women prefer the company of their own kind"
+     ],
+     "answer": 1,
+     "explain": "The cygnet never finds the stream in fellowship with its own kind, which figures a misfit.\nالبطة البرية مش بتلاقي مجرى يليق بها بين نوعها، وده بيشير للاختلاف.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 55,
+     "skill": "Analysis in Literature",
+     "stem": "The author mentions romances of chivalry and the social conquests of a brilliant girl mainly to",
+     "choices": [
+      "praise the literature of chivalry",
+      "show how easily such pursuits were consumed by Theresa's larger ambition",
+      "criticize Theresa's education",
+      "explain the customs of Avila"
+     ],
+     "answer": 1,
+     "explain": "Her flame quickly burned up that light fuel, which measures the size of her ambition.\nشعلتها بسرعة استهلكت الوقود الخفيف، وده بيقيس حجم طموحها.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 56,
+     "skill": "Analysis in Literature",
+     "stem": "Which quotation best supports the claim that the later Theresas were misunderstood?",
+     "choices": [
+      "Many Theresas have been born who found for themselves no epic life",
+      "She found her epos in the reform of a religious order",
+      "That child-pilgrimage was a fit beginning",
+      "to common eyes their struggles seemed mere inconsistency and formlessness"
+     ],
+     "answer": 3,
+     "explain": "That clause states how ordinary observers read their struggles.\nالجملة دي بتوضح إزاي النظرة العادية قرأت صراعهم.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 57,
+     "skill": "Analysis in Literature",
+     "stem": "The third paragraph relates to the second mainly by",
+     "choices": [
+      "retelling the story of Saint Theresa's childhood",
+      "contradicting the claim that the later Theresas failed",
+      "turning from the fate of the later Theresas to the reason their natures are misread",
+      "naming individual women of the author's own time"
+     ],
+     "answer": 2,
+     "explain": "It explains the indefiniteness that makes such natures hard to read.\nبتركز على عدم التحديد اللي بيخلي الطبائع دي صعبة الفهم.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 58,
+     "skill": "Analysis in Literature",
+     "stem": "The first and second paragraphs are related in that the second",
+     "choices": [
+      "rejects the example given in the first",
+      "provides statistical evidence for the first",
+      "extends a historical example into a general claim about women of the present",
+      "narrows the first to a single family"
+     ],
+     "answer": 2,
+     "explain": "Theresa is the example; the later Theresas generalize it.\nتريزا هي المثال، والتريزات المتأخرات بيعمموه.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 59,
+     "skill": "Analysis in Literature",
+     "stem": "The author's attitude toward the later Theresas is best described as",
+     "choices": [
+      "sympathetic but clear-eyed",
+      "contemptuous",
+      "indifferent",
+      "playfully mocking"
+     ],
+     "answer": 0,
+     "explain": "She calls their struggles blundering yet speaks of spiritual grandeur with sympathy.\nبتسمي صراعهم متعثر لكن بتتكلم عن عظمة روحية بتعاطف.",
+     "passage": "m2p2"
+    },
+    {
+     "n": 60,
+     "skill": "Analysis in Literature",
+     "stem": "The passage's account of the later Theresas would be most clearly presented in a graphic as",
+     "choices": [
+      "a diagram with two inputs, spiritual grandeur and meagre opportunity, meeting in a mismatched result",
+      "a timeline of Theresa's life",
+      "a map of Spain and the country of the Moors",
+      "a bar chart of the number of religious orders"
+     ],
+     "answer": 0,
+     "explain": "The text describes two forces that combine badly, which is a two-input relation.\nالنص بيوصف قوتين بيتجمعوا بشكل سيئ، وده علاقة مدخلين.",
+     "passage": "m2p2"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "minutes": 25,
+   "passages": [],
+   "questions": [
+    {
+     "n": 61,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "we were all going direct to Heaven",
+      "we was all going direct to Heaven",
+      "we were all went direct to Heaven"
+     ],
+     "answer": 1,
+     "explain": "The subject we takes were.\nالضمير we بياخد were.",
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nIt was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we was all going direct to Heaven [61], we were all going direct the other way--in short, the period was so far like the present period, that some of its noisiest authorities insisted on it being received [62], for good or for evil, in the superlative degree of comparison only."
+    },
+    {
+     "n": 62,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "insisted on it being received",
+      "insisted on its being received",
+      "insisted on its being receive"
+     ],
+     "answer": 2,
+     "explain": "The possessive its modifies the gerund being received.\nالملكية its بتوصف المصدر being received.",
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nIt was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we was all going direct to Heaven [61], we were all going direct the other way--in short, the period was so far like the present period, that some of its noisiest authorities insisted on it being received [62], for good or for evil, in the superlative degree of comparison only."
+    },
+    {
+     "n": 63,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "rolling with exceeding smoothness down hill",
+      "rolled with exceeding smoothness down hill",
+      "rolls with exceeding smoothness down hill"
+     ],
+     "answer": 2,
+     "explain": "The finite past verb rolled is needed for the sentence to have a main clause.\nالمطلوب فعل ماضي رئيسي rolled عشان الجملة يكون لها فعل أساسي.",
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nFrance, less favoured on the whole as to matters spiritual than her sister of the shield and trident, rolling with exceeding smoothness down hill [63], making paper money and spending it. Under the guidance of her Christian pastors, she entertained herself, besides, with such humane achievements as sentencing a youth to having his hands cut off [64], his tongue torn out with pincers, and his body burned alive, because he had not kneeled down in the rain to do honour to a dirty procession of monks which passed within his view, at a distance of some fifty or sixty yards."
+    },
+    {
+     "n": 64,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "sentencing a youth to having his hands cut off",
+      "sentencing a youth to have his hands cut off",
+      "sentencing a youth for to have his hands cut off"
+     ],
+     "answer": 2,
+     "explain": "The infinitive after sentencing is to have.\nالمصدر بعد sentencing هو to have.",
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nFrance, less favoured on the whole as to matters spiritual than her sister of the shield and trident, rolling with exceeding smoothness down hill [63], making paper money and spending it. Under the guidance of her Christian pastors, she entertained herself, besides, with such humane achievements as sentencing a youth to having his hands cut off [64], his tongue torn out with pincers, and his body burned alive, because he had not kneeled down in the rain to do honour to a dirty procession of monks which passed within his view, at a distance of some fifty or sixty yards."
+    },
+    {
+     "n": 65,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "would fell into the train of the night shadows within",
+      "would fall into the train of the night shadows within",
+      "would falling into the train of the night shadows within"
+     ],
+     "answer": 2,
+     "explain": "After the modal would, the base form fall is required.\nبعد would بنستخدم المصدر fall.",
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nYet even when his eyes were opened on the mist and rain, on the moving patch of light from the lamps, and the hedge at the roadside retreating by jerks, the night shadows outside the coach would fell into the train of the night shadows within [65]. The real Banking-house by Temple Bar, the real business of the past day, the real strong rooms, the real express sent after him, and the real message returned, would all be there. Out of the midst of them, the ghostly face would rise, and he would accost it again."
+    },
+    {
+     "n": 66,
+     "skill": "Analysis in Literature",
+     "stem": "The tone of the opening sentence is best described as",
+     "choices": [
+      "insistently rhetorical",
+      "detached and clinical",
+      "quietly resigned",
+      "light and comic"
+     ],
+     "answer": 0,
+     "explain": "The piled antitheses are declamatory rather than neutral.\nالتضادات المتراكمة أسلوب خطابي مش محايد.",
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nIt was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we was all going direct to Heaven [61], we were all going direct the other way--in short, the period was so far like the present period, that some of its noisiest authorities insisted on it being received [62], for good or for evil, in the superlative degree of comparison only."
+    },
+    {
+     "n": 67,
+     "skill": "Analysis in Literature",
+     "stem": "Which choice best describes what the passage presents?",
+     "choices": [
+      "A bank that is failing for want of custom",
+      "A traveler whose mind keeps returning to the business of the day",
+      "A coachman driving through a storm",
+      "A ghost that speaks to the passenger"
+     ],
+     "answer": 1,
+     "explain": "The passage shows the passenger's thoughts turning again and again to the banking house.\nالنص بيوضح أفكار المسافر وهي بترجع تاني للبنك.",
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nYet even when his eyes were opened on the mist and rain, on the moving patch of light from the lamps, and the hedge at the roadside retreating by jerks, the night shadows outside the coach would fell into the train of the night shadows within [65]. The real Banking-house by Temple Bar, the real business of the past day, the real strong rooms, the real express sent after him, and the real message returned, would all be there. Out of the midst of them, the ghostly face would rise, and he would accost it again."
+    },
+    {
+     "n": 68,
+     "skill": "Analysis in Literature",
+     "stem": "Which quotation best shows that the passenger cannot leave the day's business behind?",
+     "choices": [
+      "on the moving patch of light from the lamps",
+      "the hedge at the roadside retreating by jerks",
+      "The real Banking-house by Temple Bar, the real business of the past day, the real strong rooms, the real express sent after him, and the real message returned, would all be there",
+      "the ghostly face would rise, and he would accost it again"
+     ],
+     "answer": 2,
+     "explain": "The list of real places and errands shows how fully the day still occupies him.\nقائمة الأماكن والمهام الحقيقية بتوضح إن يومه لسه مالي عقله.",
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nYet even when his eyes were opened on the mist and rain, on the moving patch of light from the lamps, and the hedge at the roadside retreating by jerks, the night shadows outside the coach would fell into the train of the night shadows within [65]. The real Banking-house by Temple Bar, the real business of the past day, the real strong rooms, the real express sent after him, and the real message returned, would all be there. Out of the midst of them, the ghostly face would rise, and he would accost it again."
+    },
+    {
+     "n": 69,
+     "skill": "Analysis in Literature",
+     "stem": "According to the passage, what did the faces have in common?",
+     "choices": [
+      "They were all the faces of strangers",
+      "They were all smiling",
+      "They all resembled the passenger himself",
+      "They were all the faces of a man of five-and-forty, differing chiefly in the passions they expressed"
+     ],
+     "answer": 3,
+     "explain": "The passage says the faces were all of a man of five-and-forty by years.\nالنص بيقول كل الوجوه كانت لراجل عنده خمسة وأربعين سنة.",
+     "text": "A Tale of Two Cities\nCharles Dickens\n\nNow, which of the multitude of faces that showed themselves before him was the true face of the buried person, the shadows of the night did not indicate; but they were all the faces of a man of five-and-forty by years, and they differed principally in the passions they expressed, and in the ghastliness of their worn and wasted state. Pride, contempt, defiance, stubbornness, submission, lamentation, succeeded one another; so did varieties of sunken cheek, cadaverous colour, emaciated hands and figures."
+    },
+    {
+     "n": 70,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "so completely removing from the stir of society",
+      "so completely remove from the stir of society",
+      "so completely removed from the stir of society"
+     ],
+     "answer": 3,
+     "explain": "The past participle removed serves as the adjective describing the situation.\nالتصريف التالت removed بيشتغل صفة للوصف.",
+     "text": "Wuthering Heights\nEmily Brontë\n\n1801--I have just returned from a visit to my landlord--the solitary neighbour that I shall be troubled with. This is certainly a beautiful country! In all England, I do not believe that I could have fixed on a situation so completely removing from the stir of society [70]. A perfect misanthropist's Heaven--and Mr. Heathcliff and I are such a suitable pair to divide the desolation between us. A capital fellow! He little imagined how my heart warmed towards him when I beheld his black eyes withdraw so suspiciously under their brows, as I rode up, and when his fingers sheltered themselves, with a jealous resolution, still further in his waistcoat, as I announced my name."
+    },
+    {
+     "n": 71,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, misanthropist most nearly means",
+     "choices": [
+      "a person who lives in the country",
+      "a person who dislikes other people",
+      "a person who owns an estate",
+      "a person who keeps no servants"
+     ],
+     "answer": 1,
+     "explain": "A misanthropist is one who dislikes humankind, which is why he calls it a Heaven.\nmisanthropist هو اللي بيكره البشر، وعشان كده سماه جنة.",
+     "text": "Wuthering Heights\nEmily Brontë\n\n1801--I have just returned from a visit to my landlord--the solitary neighbour that I shall be troubled with. This is certainly a beautiful country! In all England, I do not believe that I could have fixed on a situation so completely removing from the stir of society [70]. A perfect misanthropist's Heaven--and Mr. Heathcliff and I are such a suitable pair to divide the desolation between us. A capital fellow! He little imagined how my heart warmed towards him when I beheld his black eyes withdraw so suspiciously under their brows, as I rode up, and when his fingers sheltered themselves, with a jealous resolution, still further in his waistcoat, as I announced my name."
+    },
+    {
+     "n": 72,
+     "skill": "Standard English Conventions",
+     "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": [
+      "NO CHANGE",
+      "they must have up there at all time",
+      "they must have up there at all times",
+      "they must have up there at all the times"
+     ],
+     "answer": 2,
+     "explain": "The fixed phrase is at all times.\nالتعبير الثابت at all times.",
+     "text": "Wuthering Heights\nEmily Brontë\n\nWuthering Heights is the name of Mr. Heathcliff's dwelling. Wuthering being a significant provincial adjective, descriptive of the atmospheric tumult to which its station is exposed in stormy weather. Pure, bracing ventilation they must have up there at all time [72], indeed: one may guess the power of the north wind, blowing over the edge, by the excessive slant of a few stunted firs at the end of the house; and by a range of gaunt thorns all stretching their limbs one way, as if craving alms of the sun."
+    },
+    {
+     "n": 73,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, bracing most nearly means",
+     "choices": [
+      "invigorating",
+      "supportive",
+      "bitterly cold",
+      "narrow"
+     ],
+     "answer": 0,
+     "explain": "Bracing ventilation is air that strengthens and refreshes.\nbracing ventilation هي هوا بيقوّي وينعش.",
+     "text": "Wuthering Heights\nEmily Brontë\n\nWuthering Heights is the name of Mr. Heathcliff's dwelling. Wuthering being a significant provincial adjective, descriptive of the atmospheric tumult to which its station is exposed in stormy weather. Pure, bracing ventilation they must have up there at all time [72], indeed: one may guess the power of the north wind, blowing over the edge, by the excessive slant of a few stunted firs at the end of the house; and by a range of gaunt thorns all stretching their limbs one way, as if craving alms of the sun."
+    },
+    {
+     "n": 74,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, copestone most nearly means",
+     "choices": [
+      "stone roof",
+      "finishing touch",
+      "heavy burden",
+      "formal apology"
+     ],
+     "answer": 1,
+     "explain": "A copestone is the stone that completes a wall, so here it means the final touch.\ncopestone هي حجر إتمام البناء، فالمعنى هنا اللمسة الأخيرة.",
+     "text": "Wuthering Heights\nEmily Brontë\n\nOn opening the little door, two hairy monsters flew at my throat, bearing me down, and extinguishing the light; while a mingled guffaw from Heathcliff and Hareton put the copestone on my rage and humiliation. Fortunately, the beasts seemed more bent on stretching their paws, and yawning, and flourishing their tails, than devouring me alive; but they would suffer no resurrection, and I was forced to lie till their malignant masters pleased to deliver me: then, hatless and trembling with wrath, I ordered the miscreants to let me out--on their peril to keep me one minute longer."
+    },
+    {
+     "n": 75,
+     "skill": "Analysis in Literature",
+     "stem": "The narrator's manner in the passage suggests that he is",
+     "choices": [
+      "sociable and quick to take a liking to his landlord",
+      "coldly indifferent to the countryside",
+      "afraid of the house he has come to",
+      "angry at having been kept waiting"
+     ],
+     "answer": 0,
+     "explain": "He calls the country beautiful and Heathcliff a capital fellow, which shows a sociable temper.\nبيوصف البلد بالجمال و Heathcliff بالراجل الممتاز، وده بيوضح طبع اجتماعي.",
+     "text": "Wuthering Heights\nEmily Brontë\n\n1801--I have just returned from a visit to my landlord--the solitary neighbour that I shall be troubled with. This is certainly a beautiful country! In all England, I do not believe that I could have fixed on a situation so completely removing from the stir of society [70]. A perfect misanthropist's Heaven--and Mr. Heathcliff and I are such a suitable pair to divide the desolation between us. A capital fellow! He little imagined how my heart warmed towards him when I beheld his black eyes withdraw so suspiciously under their brows, as I rode up, and when his fingers sheltered themselves, with a jealous resolution, still further in his waistcoat, as I announced my name."
+    },
+    {
+     "n": 76,
+     "skill": "Analysis in Literature",
+     "stem": "The second part of the passage relates to the first mainly by",
+     "choices": [
+      "contradicting the claim about the wind",
+      "naming the architect of the house",
+      "describing the rooms inside the house",
+      "offering visible evidence of the wind the first part describes"
+     ],
+     "answer": 3,
+     "explain": "The slanted firs and gaunt thorns are offered as proof of the wind's power.\nميل الشجر والشوك الطويل بيتقدموا كدليل على قوة الريح.",
+     "text": "Wuthering Heights\nEmily Brontë\n\nWuthering Heights is the name of Mr. Heathcliff's dwelling. Wuthering being a significant provincial adjective, descriptive of the atmospheric tumult to which its station is exposed in stormy weather. Pure, bracing ventilation they must have up there at all time [72], indeed: one may guess the power of the north wind, blowing over the edge, by the excessive slant of a few stunted firs at the end of the house; and by a range of gaunt thorns all stretching their limbs one way, as if craving alms of the sun."
+    },
+    {
+     "n": 77,
+     "skill": "Analysis in Literature",
+     "stem": "Which choice best states what happens in the passage?",
+     "choices": [
+      "A visitor is welcomed warmly by his host.",
+      "A visitor is set upon by his host's dogs and then laughed at.",
+      "A servant quarrels with her master.",
+      "A visitor examines the furniture of his room."
+     ],
+     "answer": 1,
+     "explain": "The dogs fly at him, Heathcliff laughs, and the visitor rages.\nالكلاب هجمت عليه و Heathcliff ضحك والزائر اتنرفز.",
+     "text": "Wuthering Heights\nEmily Brontë\n\nOn opening the little door, two hairy monsters flew at my throat, bearing me down, and extinguishing the light; while a mingled guffaw from Heathcliff and Hareton put the copestone on my rage and humiliation. Fortunately, the beasts seemed more bent on stretching their paws, and yawning, and flourishing their tails, than devouring me alive; but they would suffer no resurrection, and I was forced to lie till their malignant masters pleased to deliver me: then, hatless and trembling with wrath, I ordered the miscreants to let me out--on their peril to keep me one minute longer."
+    },
+    {
+     "n": 78,
+     "skill": "Analysis in Literature",
+     "stem": "Which quotation best shows that the host took pleasure in the visitor's humiliation?",
+     "choices": [
+      "two hairy monsters flew at my throat",
+      "I ordered the miscreants to let me out",
+      "the beasts seemed more bent on stretching their paws",
+      "a mingled guffaw from Heathcliff and Hareton put the copestone on my rage and humiliation"
+     ],
+     "answer": 3,
+     "explain": "The shared laugh is what completes his humiliation.\nضحك الاتنين مع بعض هو اللي كمّل إذلاله.",
+     "text": "Wuthering Heights\nEmily Brontë\n\nOn opening the little door, two hairy monsters flew at my throat, bearing me down, and extinguishing the light; while a mingled guffaw from Heathcliff and Hareton put the copestone on my rage and humiliation. Fortunately, the beasts seemed more bent on stretching their paws, and yawning, and flourishing their tails, than devouring me alive; but they would suffer no resurrection, and I was forced to lie till their malignant masters pleased to deliver me: then, hatless and trembling with wrath, I ordered the miscreants to let me out--on their peril to keep me one minute longer."
+    },
+    {
+     "n": 79,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice is the most logical transition at the start of the second sentence?",
+     "choices": [
+      "NO CHANGE",
+      "However, the sea and the sky were welded together without a joint",
+      "For this reason, the sea and the sky were welded together without a joint",
+      "In contrast, the sea and the sky were welded together without a joint"
+     ],
+     "answer": 0,
+     "explain": "The sentence continues the same description, so no contrast or cause is signalled.\nالجملة بتكمل نفس الوصف، فمفيش تعارض ولا سبب.",
+     "text": "Heart of Darkness\nJoseph Conrad\n\nThe sea-reach of the Thames stretched before us like the beginning of an interminable waterway. In the offing the sea and the sky were welded together [79] without a joint, and in the luminous space the tanned sails of the barges drifting up with the tide seemed to stand still in red clusters of canvas sharply peaked, with gleams of varnished sprits. A haze rested on the low shores that ran out to sea in vanishing flatness. The air was dark above Gravesend, and farther back still seemed condensed into a mournful gloom, brooding motionless over the biggest, and the greatest, town on earth."
+    },
+    {
+     "n": 80,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, interminable most nearly means",
+     "choices": [
+      "narrow",
+      "endless",
+      "shallow",
+      "crowded"
+     ],
+     "answer": 1,
+     "explain": "An interminable waterway is one that seems to have no end.\ninterminable معناها اللي ملهاش نهاية.",
+     "text": "Heart of Darkness\nJoseph Conrad\n\nThe sea-reach of the Thames stretched before us like the beginning of an interminable waterway. In the offing the sea and the sky were welded together [79] without a joint, and in the luminous space the tanned sails of the barges drifting up with the tide seemed to stand still in red clusters of canvas sharply peaked, with gleams of varnished sprits. A haze rested on the low shores that ran out to sea in vanishing flatness. The air was dark above Gravesend, and farther back still seemed condensed into a mournful gloom, brooding motionless over the biggest, and the greatest, town on earth."
+    },
+    {
+     "n": 81,
+     "skill": "Words in Context",
+     "stem": "As used in the passage, yarns most nearly means",
+     "choices": [
+      "threads",
+      "ropes",
+      "stories",
+      "maps"
+     ],
+     "answer": 2,
+     "explain": "Tolerant of each other's yarns refers to the sailors' tales.\nالتسامح مع yarns بعضهم معناه حكاياتهم.",
+     "text": "Heart of Darkness\nJoseph Conrad\n\nBetween us there was, as I have already said somewhere, the bond of the sea. Besides holding our hearts together through long periods of separation, it had the effect of making us tolerant of each other's yarns--and even convictions. The Lawyer--the best of old fellows--had, because of his many years and many virtues, the only cushion on deck, and was lying on the only rug. The Accountant had brought out already a box of dominoes, and was toying architecturally with the bones. Marlow sat cross-legged right aft, leaning against the mizzen-mast."
+    },
+    {
+     "n": 82,
+     "skill": "Expression of Ideas",
+     "stem": "Which choice most effectively introduces the narrator's reflection?",
+     "choices": [
+      "The visit leaves him certain that his aunt disapproves of him.",
+      "The visit leaves him feeling that his aunt has been given a flattering account of him.",
+      "The visit leaves him eager to return to the sea at once.",
+      "The visit leaves him doubting that his aunt is his relation."
+     ],
+     "answer": 1,
+     "explain": "He learns he has been represented to her as an exceptional and gifted creature.\nعرف إنه اتقدم لها ككائن استثنائي وموهوب.",
+     "text": "Heart of Darkness\nJoseph Conrad\n\nYou forget, dear Charlie, that the labourer is worthy of his hire, she said, brightly. It's queer how out of touch with truth women are. They live in a world of their own, and there has never been anything like it, and never can be. It is too beautiful altogether, and if they were to set it up it would go to pieces before the first sunset. Some confounded fact we men have been living contentedly with ever since the day of creation would start up and knock the whole thing over."
+    },
+    {
+     "n": 83,
+     "skill": "Words in Context",
+     "stem": "In the passage, the labourer is worthy of his hire most nearly means",
+     "choices": [
+      "workers should be watched closely",
+      "hard work deserves its reward",
+      "a servant must obey",
+      "money is the root of trouble"
+     ],
+     "answer": 1,
+     "explain": "The saying means that those who work should be paid for it.\nالمثل معناه إن اللي بيتعب يستحق أجره.",
+     "text": "Heart of Darkness\nJoseph Conrad\n\nYou forget, dear Charlie, that the labourer is worthy of his hire, she said, brightly. It's queer how out of touch with truth women are. They live in a world of their own, and there has never been anything like it, and never can be. It is too beautiful altogether, and if they were to set it up it would go to pieces before the first sunset. Some confounded fact we men have been living contentedly with ever since the day of creation would start up and knock the whole thing over."
+    },
+    {
+     "n": 84,
+     "skill": "Analysis in Literature",
+     "stem": "According to the passage, how did the sails of the barges appear?",
+     "choices": [
+      "As grey sheets hanging slack in the calm",
+      "As white towers above the mist",
+      "As red clusters of canvas sharply peaked, with gleams of varnished sprits",
+      "As dark shapes crowded together on the shore"
+     ],
+     "answer": 2,
+     "explain": "The passage describes red clusters of canvas sharply peaked.\nالنص بيوصف مجموعات حمراء من القماش مدببة.",
+     "text": "Heart of Darkness\nJoseph Conrad\n\nThe sea-reach of the Thames stretched before us like the beginning of an interminable waterway. In the offing the sea and the sky were welded together [79] without a joint, and in the luminous space the tanned sails of the barges drifting up with the tide seemed to stand still in red clusters of canvas sharply peaked, with gleams of varnished sprits. A haze rested on the low shores that ran out to sea in vanishing flatness. The air was dark above Gravesend, and farther back still seemed condensed into a mournful gloom, brooding motionless over the biggest, and the greatest, town on earth."
+    },
+    {
+     "n": 85,
+     "skill": "Analysis in Literature",
+     "stem": "The writer develops the description of the group mainly by",
+     "choices": [
+      "quoting their conversation word for word",
+      "listing the voyages each of them had made",
+      "noting each man's posture and possessions on deck",
+      "comparing them with sailors of other nations"
+     ],
+     "answer": 2,
+     "explain": "He places the Lawyer on his cushion, the Accountant with his dominoes, Marlow against the mast.\nبيحط المحامي على الوسادة والمحاسب مع الدومينو ومارلو مستند على الصاري.",
+     "text": "Heart of Darkness\nJoseph Conrad\n\nBetween us there was, as I have already said somewhere, the bond of the sea. Besides holding our hearts together through long periods of separation, it had the effect of making us tolerant of each other's yarns--and even convictions. The Lawyer--the best of old fellows--had, because of his many years and many virtues, the only cushion on deck, and was lying on the only rug. The Accountant had brought out already a box of dominoes, and was toying architecturally with the bones. Marlow sat cross-legged right aft, leaning against the mizzen-mast."
+    }
+   ]
+  }
+ ]
+}
