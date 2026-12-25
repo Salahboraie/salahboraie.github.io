@@ -159,43 +159,73 @@
      question's sentence leaves the other [n] markers sitting on plain text, which
      reads as a number pointing at nothing. This draws them all, and marks the one
      that belongs to the question on screen. */
-  /* Older papers carry no "underline" field at all: the only mark on the text is
-     the question's own [n] number, which the paper puts at the END of the part
-     the question is about ("... we has been pushing this question mark [2]").
-     So the underlined part runs from the previous number (or the start of the
-     sentence) up to this number. Nothing is invented: both ends come from the
-     markers already in the file. */
-  const segmentBeforeMarker = (text, n) => {
+  /* Older papers carry no "underline" field: the only mark on the text is the
+     question's own [n] number. The words being tested are the ones the choices
+     rewrite, so the span is derived by matching the choices against the passage
+     just before that number. When the match is not confident the item gets no
+     underline at all: a wrong line is worse than none. */
+  const wordList = (str) => (String(str).match(/[A-Za-z0-9'\u2019-]+/g) || []);
+  const lcsLen = (a, b) => {
+    const m = a.length, n = b.length;
+    let prev = new Array(n + 1).fill(0), cur = new Array(n + 1).fill(0);
+    for (let i = 1; i <= m; i++) {
+      for (let j = 1; j <= n; j++) {
+        cur[j] = a[i - 1] === b[j - 1] ? prev[j - 1] + 1 : Math.max(prev[j], cur[j - 1]);
+      }
+      const t = prev; prev = cur; cur = t; cur.fill(0);
+    }
+    return prev[n];
+  };
+  const lcsRatio = (a, b) => (2 * lcsLen(a, b)) / (a.length + b.length || 1);
+  const phraseFromChoices = (text, n, choices) => {
     const tok = '[' + n + ']';
     const at = text.indexOf(tok);
     if (at < 0) return null;
-    let start = 0;
-    const before = text.slice(0, at);
-    const rx = /\[\d+\]/g;
-    let m, last = null;
-    while ((m = rx.exec(before))) last = m;
-    if (last) {
-      start = last.index + last[0].length;
-    } else {
-      const bd = /[.!?](?=\s)|\n{2,}/g;
-      let b;
-      while ((b = bd.exec(before))) start = b.index + b[0].length;
+    const base = Math.max(0, at - 500);
+    const before = text.slice(base, at).replace(/\[\d+\]/g, (m) => ' '.repeat(m.length));
+    const toks = [...before.matchAll(/[A-Za-z0-9'\u2019-]+/g)];
+    if (!toks.length) return null;
+    const words = toks.map((t) => t[0].toLowerCase());
+    let best = null;
+    (choices || []).forEach((c) => {
+      const cw = wordList(c).map((w) => w.toLowerCase());
+      if (cw.length < 2 || cw.length > 18) return;
+      const len = Math.min(cw.length, words.length);
+      for (let s = 0; s + len <= words.length; s++) {
+        const r = lcsRatio(words.slice(s, s + len), cw);
+        const dist = words.length - (s + len);
+        if (!best || r > best.r + 1e-9 || (Math.abs(r - best.r) < 1e-9 && dist < best.dist)) {
+          best = { r, s, e: s + len, dist };
+        }
+      }
+    });
+    if (!best || best.r < 0.7) return null;
+    let sIdx = base + toks[best.s].index;
+    const eIdx = base + toks[best.e - 1].index + toks[best.e - 1][0].length;
+    // a span must not swallow another question's number
+    const inner = text.slice(sIdx, eIdx);
+    const marks = [...inner.matchAll(/\[\d+\]/g)];
+    if (marks.length) {
+      const last = marks[marks.length - 1];
+      let cut = sIdx + last.index + last[0].length;
+      while (cut < eIdx && /\s/.test(text[cut])) cut++;
+      sIdx = cut;
     }
-    while (start < at && /\s/.test(text[start])) start++;
-    let end = at;
-    while (end > start && /\s/.test(text[end - 1])) end--;
-    return end > start ? [start, end] : null;
+    return eIdx > sIdx ? [sIdx, eIdx] : null;
   };
   const passageHtml = (text, questions, current, examId) => {
     const ranges = [];
+    const drawn = new Set();
     (questions || []).forEach((x) => {
       if (!x) return;
       if (!x.underline) {
-        const at = segmentBeforeMarker(text, x.n);
-        if (at) ranges.push({ s: at[0], e: at[1], cur: x === current });
+        const at = phraseFromChoices(text, x.n, x.choices);
+        if (!at) return;
+        ranges.push({ s: at[0], e: at[1], cur: x === current });
+        drawn.add(x.n);
         return;
       }
-      const hit = findSentence(text, x.underline);
+      drawn.add(x.n);
       if (!hit) {
         (window.__underlineMiss = window.__underlineMiss || []).push({ exam: examId, q: x.n, sentence: String(x.underline).slice(0, 160) });
         return;
@@ -217,8 +247,9 @@
     html += rich(text.slice(pos));
     (questions || []).forEach((x) => {
       if (!x) return;
-      // the number the question carries is drawn as a badge next to its sentence,
-      // even when the file only wrote it into the passage text as [n]
+      // the number is drawn as a badge only where something is underlined under
+      // it, so a number never points at plain text
+      if (!drawn.has(x.n)) return;
       const mk = x.marker || (text.indexOf('[' + x.n + ']') >= 0 ? '[' + x.n + ']' : '');
       if (mk) html = highlight(html, mk, x === current);
     });
