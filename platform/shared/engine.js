@@ -159,10 +159,42 @@
      question's sentence leaves the other [n] markers sitting on plain text, which
      reads as a number pointing at nothing. This draws them all, and marks the one
      that belongs to the question on screen. */
+  /* Older papers carry no "underline" field at all: the only mark on the text is
+     the question's own [n] number, which the paper puts at the END of the part
+     the question is about ("... we has been pushing this question mark [2]").
+     So the underlined part runs from the previous number (or the start of the
+     sentence) up to this number. Nothing is invented: both ends come from the
+     markers already in the file. */
+  const segmentBeforeMarker = (text, n) => {
+    const tok = '[' + n + ']';
+    const at = text.indexOf(tok);
+    if (at < 0) return null;
+    let start = 0;
+    const before = text.slice(0, at);
+    const rx = /\[\d+\]/g;
+    let m, last = null;
+    while ((m = rx.exec(before))) last = m;
+    if (last) {
+      start = last.index + last[0].length;
+    } else {
+      const bd = /[.!?](?=\s)|\n{2,}/g;
+      let b;
+      while ((b = bd.exec(before))) start = b.index + b[0].length;
+    }
+    while (start < at && /\s/.test(text[start])) start++;
+    let end = at;
+    while (end > start && /\s/.test(text[end - 1])) end--;
+    return end > start ? [start, end] : null;
+  };
   const passageHtml = (text, questions, current, examId) => {
     const ranges = [];
     (questions || []).forEach((x) => {
-      if (!x || !x.underline) return;
+      if (!x) return;
+      if (!x.underline) {
+        const at = segmentBeforeMarker(text, x.n);
+        if (at) ranges.push({ s: at[0], e: at[1], cur: x === current });
+        return;
+      }
       const hit = findSentence(text, x.underline);
       if (!hit) {
         (window.__underlineMiss = window.__underlineMiss || []).push({ exam: examId, q: x.n, sentence: String(x.underline).slice(0, 160) });
@@ -183,7 +215,13 @@
       pos = r.e;
     });
     html += rich(text.slice(pos));
-    (questions || []).forEach((x) => { if (x && x.marker) html = highlight(html, x.marker, x === current); });
+    (questions || []).forEach((x) => {
+      if (!x) return;
+      // the number the question carries is drawn as a badge next to its sentence,
+      // even when the file only wrote it into the passage text as [n]
+      const mk = x.marker || (text.indexOf('[' + x.n + ']') >= 0 ? '[' + x.n + ']' : '');
+      if (mk) html = highlight(html, mk, x === current);
+    });
     return html;
   };
   const underline = (text, sentence, examId, qn) => {
