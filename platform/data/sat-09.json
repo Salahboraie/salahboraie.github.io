@@ -580,7 +580,8 @@
      "skill": "Central Ideas and Details",
      "topic": "chess"
     }
-   ]
+   ],
+   "number": 1
   },
   {
    "title": "Module 2",
@@ -1153,7 +1154,8 @@
      "skill": "Central Ideas and Details",
      "topic": "cities"
     }
-   ]
+   ],
+   "number": 2
   }
  ]
 }

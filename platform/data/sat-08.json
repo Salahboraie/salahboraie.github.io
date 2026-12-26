@@ -581,7 +581,8 @@
      "skill": "Inferences",
      "topic": "kites"
     }
-   ]
+   ],
+   "number": 1
   },
   {
    "title": "Module 2",
@@ -1154,7 +1155,8 @@
      "skill": "Inferences",
      "topic": "literary"
     }
-   ]
+   ],
+   "number": 2
   }
  ]
 }

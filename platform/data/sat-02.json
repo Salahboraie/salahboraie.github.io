@@ -555,7 +555,8 @@
       "the school has nine hundred pupils"
      ]
     }
-   ]
+   ],
+   "number": 1
   },
   {
    "title": "Module 2",
@@ -1103,7 +1104,8 @@
       "the council has no estimate for the repairs"
      ]
     }
-   ]
+   ],
+   "number": 2
   }
  ]
 }
