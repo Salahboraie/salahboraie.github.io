@@ -233,8 +233,8 @@
      "stem": "Which choice most effectively introduces the paragraph's main claim?",
      "choices": [
       "NO CHANGE",
-      "After considering the historic page, and viewing the living world with anxious solicitude",
-      "After ignoring the historic page, and viewing the living world with little concern",
+      "After considering the historic page, the writer turns at once to the remedies she proposes.",
+      "Having set aside the historic page, the writer turns to the history of education in England.",
       "Having settled the question of education to general satisfaction"
      ],
      "answer": 0,
@@ -279,8 +279,8 @@
      "choices": [
       "NO CHANGE",
       "I have read many books on education and observed how parents and schools behave",
-      "I have turned over various books that were written on the subject of education, and patiently observed the conduct of parents and also the management of schools",
-      "I have turned over various books written on the subject of education, and patiently observed the conduct of the parents and the management of the schools"
+      "I have turned over various books which were written on the subject of education",
+      "I have turned over a variety of books that have been written about education"
      ],
      "answer": 0,
      "explain": "The original is already the most economical of the four.\nالأصل هو أكثر الصياغات إيجازًا.",

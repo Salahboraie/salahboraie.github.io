@@ -293,12 +293,12 @@
      "stem": "Which word best fits the style and tone of the passage?",
      "choices": [
       "NO CHANGE",
-      "calm things down",
+      "or reduce the boiling to a simmer",
       "cool it",
       "let it go"
      ],
-     "answer": 0,
-     "explain": "The passage keeps an ironic, formal register, which the metaphor of boiling and simmering matches.\nالفقرة نبرتها رسمية وساخرة، والاستعارة دي بتناسبها.",
+     "answer": 1,
+     "explain": "The passage keeps an ironic, formal register, and the metaphor of boiling and simmering is the only phrasing here that keeps it. It also has to carry the verb form the sentence needs, reduce, parallel with smile and am interested. The other three drop the register for ordinary speech.\nالفقرة نبرتها رسمية وساخرة، والاستعارة دي هي الوحيدة اللي بتحافظ على النبرة. وكمان لازم تيجي بفعل مضارع reduce متوازي مع smile و am interested. التلاتة التانيين بينزلوا لمستوى الكلام العادي.",
      "passage": "m1p2",
      "underline": "reducing the boiling to a simmer"
     },
@@ -368,7 +368,7 @@
      "stem": "Which of the following best concludes the paragraph?",
      "choices": [
       "NO CHANGE",
-      "Alas, with the years all this fine contempt began to fade; for the words I longed for, and all their dazzling opportunities, were theirs, not mine.",
+      "Alas, with the years all this fine contempt began to fade, and by the end nothing was left of his ambition.",
       "The author went on to study law.",
       "Contempt is a dangerous feeling in a young man."
      ],
@@ -1180,8 +1180,8 @@
       "The plantation was large.",
       "Colonel Lloyd owned many slaves."
      ],
-     "answer": 0,
-     "explain": "The paragraph goes on to describe the household and the plantation, so naming the family first is the right opening.\nالفقرة بتوصف البيت والمزرعة، فذكر الأسرة أولًا هو البداية الصح.",
+     "answer": 1,
+     "explain": "Choice B names the family in the tense the paragraph needs: the sentences that follow describe the household in the past (they lived in one house), and it lists exactly the members those sentences go on to name. NO CHANGE leaves consist, which does not agree with the singular family, and the other two choices say nothing about the household the paragraph is introducing.\nالاختيار B بيذكر الأسرة بالزمن اللي الفقرة محتاجاه (الجمل اللي بعده بتحكي عنهم في الماضي: lived)، وبيسمّي بالظبط أفراد البيت اللي الجمل بعد كده بتعدّهم. NO CHANGE بيسيب consist وهي مش متطابقة مع family المفرد، والاختيارين التانيين مالهمش علاقة بالبيت اللي الفقرة بتقدمه.",
      "text": "The Home Plantation\nFrederick Douglass\n\nMy master's family consist of two sons [76] [77], Andrew and Richard; one daughter, Lucretia, and her husband, Captain Thomas Auld. They lived in one house, upon the home plantation of Colonel Edward Lloyd. My master was Colonel Lloyd's clerk and superintendent. He was what might be called the overseer of the overseers.\n\nI spent two years of childhood on this plantation in my old master's family. It was here that I witnessed the bloody transaction recorded in the first chapter; and as I received my first impressions of slavery on this plantation, I will give some description of it, and of its inhabitants.",
      "underline": "My master's family consist of two sons"
     },
