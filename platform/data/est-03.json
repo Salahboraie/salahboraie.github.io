@@ -295,7 +295,7 @@
       "NO CHANGE",
       "all animals that lives on grass have distinctive traits in common",
       "all animals that live on grass have distinctive traits in common",
-      "all animals that live on grass has distinctive traits in common"
+      "all animals which lives on grass has distinctive traits in common"
      ],
      "answer": 2,
      "explain": "The subject animals is plural, so both the verb in the relative clause and the main verb must be plural.\nالفاعل جمع animals، فلازم الفعلين يبقوا جمع.",
@@ -456,7 +456,7 @@
      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": [
       "NO CHANGE",
-      "that the astronomer regard certain places",
+      "that the astronomer have regarded certain places",
       "that the astronomer regarding certain places",
       "that the astronomer regards certain places"
      ],
@@ -968,12 +968,12 @@
      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": [
       "NO CHANGE",
-      "when they don't know nothing about them",
+      "when they don't know nothing about it",
       "when they don't know anything about them",
-      "when they don't know nothing about it"
+      "when they don't know anything about it"
      ],
      "answer": 3,
-     "explain": "The pronoun must refer to the singular thing the narrator is discussing, so it is required; the dialectal double negative is the narrator's voice and stays.\nالضمير لازم يرجع على الشيء المفرد، فالصح it، والنفي المزدوج جزء من لغة الراوي.",
+     "explain": "Two things are wrong with the original: the pronoun must refer to the singular thing the narrator is discussing, and standard English does not allow two negatives in one clause. The choice that keeps the double negative fixes only the pronoun, and the choice that keeps the plural pronoun fixes only the negative. Only anything about it corrects both.\nفي خطأين في الأصل: الضمير لازم يرجع على الشيء المفرد، والإنجليزي القياسي مبيرضاش نفيين في نفس الجملة. الاختيار اللي بيسيب النفي المزدوج بيصلّح الضمير بس، واللي بيسيب الضمير الجمع بيصلّح النفي بس. الاختيار الصح بيصلّح الاتنين.",
      "text": "The Adventures of Huckleberry Finn\nMark Twain\n\nPretty soon I wanted to smoke, and asked the widow to let me. But she wouldn't. She said it was a mean practice and wasn't clean, and I must try to not do it any more. That are just the way with some people [61]. They get down on a thing when they don't know nothing about them [62]. Here she was a-bothering about Moses, which was no kin to her, and no use to anybody, being gone, you see, yet finding a power of fault with me for doing a thing that had some good in it. And she took snuff, too; of course that was all right, because she done it herself.",
      "underline": "when they don't know nothing about them"
     },
@@ -984,7 +984,7 @@
      "choices": [
       "NO CHANGE",
       "underneath; I didn't know",
-      "underneath, I didn't know",
+      "underneath: I didn't know",
       "underneath I didn't know"
      ],
      "answer": 1,
@@ -1043,7 +1043,7 @@
      "choices": [
       "NO CHANGE",
       "although he had known many of his comrades",
-      "although he had knew many of his comrades",
+      "although he had been knowing many of his comrades",
       "although he has knew many of his comrades"
      ],
      "answer": 1,
@@ -1198,7 +1198,7 @@
      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": [
       "NO CHANGE",
-      "here comes more crowds",
+      "here coming more crowds",
       "here is coming more crowds",
       "here come more crowds"
      ],
