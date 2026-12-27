@@ -716,9 +716,6 @@
           <span class="bb-sep"></span>
           <span class="bb-title">${productLabel}</span>
           <span class="sp"></span>
-          <span class="bb-sep bb-calcs"></span>
-          <span class="bb-tool bb-calcs"><span class="bb-ico">&#9638;</span><span>Calculator<br>Permitted</span></span>
-          <span class="bb-sep"></span>
           ${m.minutes
             ? `<span class="bb-tool"><span class="bb-ico">&#9719;</span><span><span class="bb-lbl">Time Remaining</span><br><b id="timer">--:--</b></span></span>`
             : `<span class="bb-tool"><span class="bb-ico">&#9719;</span><span><span class="bb-lbl">Practice</span><br><b>No timer</b></span></span>`}
