@@ -9,7 +9,7 @@
   "You can move between questions and mark any question for review.",
   "Your score and the full review appear when you submit."
  ],
- "directions": "This is the Fall 2026 final revision. Section 1 tests contextual inference and reading comprehension on four passages. Section 3 tests plagiarism-free paraphrasing and the recognition of paraphrasing errors: patchwriting, meaning distortion, omission and injection.",
+ "directions": "This is the Fall 2026 final revision. Section 1 tests contextual inference and reading comprehension on four passages. Section 2 tests plagiarism-free paraphrasing and the recognition of paraphrasing errors: patchwriting, meaning distortion, omission and injection.",
  "modules": [
   {
    "id": "m1",
