@@ -1,0 +1,750 @@
+{
+ "id": "rev-fall-2026",
+ "title": "Final Revision — Fall 2026",
+ "subtitle": "Mr. Salah Boraie",
+ "totalMinutes": 60,
+ "instructions": [
+  "Two sections: Reading Comprehension (25 questions) and Paraphrasing & Academic Integrity (20 questions).",
+  "45 questions, all multiple choice, one question per screen.",
+  "You can move between questions and mark any question for review.",
+  "Your score and the full review appear when you submit."
+ ],
+ "directions": "This is the Fall 2026 final revision. Section 1 tests contextual inference and reading comprehension on four passages. Section 3 tests plagiarism-free paraphrasing and the recognition of paraphrasing errors: patchwriting, meaning distortion, omission and injection.",
+ "modules": [
+  {
+   "id": "m1",
+   "title": "Section 1 — Reading Comprehension",
+   "minutes": 35,
+   "directions": "Read each passage carefully. Answer Questions 1–7 on Passage A, 8–13 on Passage B, 14–19 on Passage C and 20–25 on Passage D. Base all answers strictly on the information and reasoning presented in each passage.",
+   "passages": [
+    {
+     "id": "pa",
+     "title": "Sociology: Digital Communities and Social Capital",
+     "author": "",
+     "text": "Over the past two decades, sociologists have increasingly scrutinised the relationship between digital communication platforms and the formation of social capital. Whereas early theorists anticipated that the internet would foster unprecedented civic engagement and community cohesion, empirical investigations have yielded a more ambiguous picture. Putnam's foundational distinction between bridging capital — the weak ties that connect individuals across different social groups — and bonding capital — the strong ties that reinforce identity within homogeneous communities — has proven particularly instructive in this context. Research conducted between 2010 and 2020 suggests that social media platforms, while effective at generating bridging capital among geographically dispersed populations, may paradoxically diminish bonding capital within local communities. Studies examining neighbourhood engagement in metropolitan areas reveal that high social media usage correlates with lower participation in face-to-face civic activities, though causality remains difficult to establish given the cross-sectional nature of most available data. Critics of this paradigm contend that the measurement instruments deployed in such studies inadequately capture the multiplicity of ways in which digital interaction reinforces communal identity. Moreover, longitudinal investigations of online political movements suggest that digital platforms do, in certain contexts, catalyse durable social bonds among participants who subsequently translate online activism into offline engagement. The scholarly consensus, insofar as one can be identified, appears to be that digital communication neither uniformly strengthens nor erodes social capital but rather reconfigures it in ways that are highly sensitive to platform design, user demographics, and the socioeconomic contexts of participation. Any satisfactory account of this phenomenon must therefore resist the temptation toward technological determinism and attend instead to the complex interplay of structural and cultural variables that mediate the relationship between digital practice and social cohesion."
+    },
+    {
+     "id": "pb",
+     "title": "Environmental Science: Microplastics in Freshwater Ecosystems",
+     "author": "",
+     "text": "The proliferation of microplastics in aquatic environments has emerged as one of the most pressing concerns in contemporary environmental science, yet the full extent of its ecological consequences remains incompletely understood. Defined as plastic particles smaller than five millimetres in diameter, microplastics enter freshwater systems through multiple pathways, including the fragmentation of larger plastic debris, the release of synthetic fibres during domestic laundering, and the leaching of industrial effluents into riverine networks. While a substantial body of research documents microplastic accumulation in freshwater biota, the translation of laboratory toxicological findings into assessments of real-world ecosystem harm has proved methodologically contentious. Under controlled experimental conditions, microplastic exposure has been associated with reduced reproductive success in several freshwater invertebrate species, impaired feeding behaviour in juvenile fish, and disruption of endocrine function in amphibians. However, critics note that the concentrations employed in most laboratory protocols substantially exceed those currently detected in field samples, raising legitimate questions about the ecological relevance of such findings. Additionally, the chemical complexity of environmental microplastics — which frequently carry adsorbed pollutants, biofilm communities, and plastic-associated additives — means that disentangling the effects attributable to the plastic matrix itself from those arising from co-contaminants remains a formidable analytical challenge. Notwithstanding these methodological limitations, the precautionary principle has led many environmental agencies to begin incorporating microplastic monitoring into routine freshwater quality assessments. Some regulatory bodies have already enacted restrictions on microplastic sources such as cosmetic microbeads and single-use plastics, though the efficacy of such targeted interventions in reducing overall microplastic loads in freshwater systems has yet to be convincingly demonstrated through post-implementation monitoring."
+    },
+    {
+     "id": "pc",
+     "title": "Psychology: Metacognition and Academic Self-Regulation",
+     "author": "",
+     "text": "Metacognition — broadly defined as the capacity to monitor, evaluate, and regulate one’s own cognitive processes — has attracted sustained attention from educational psychologists as a potential predictor of academic achievement across diverse learning environments. Flavell’s seminal formulation distinguished between metacognitive knowledge, encompassing learners’ beliefs about cognition in general, and metacognitive regulation, referring to the procedural skills involved in planning, monitoring, and evaluating learning activities. Subsequent research has largely corroborated the view that metacognitive regulation, rather than declarative knowledge about learning, is the more proximal determinant of academic performance. Studies employing both self-report measures and think-aloud protocols have consistently found that high-achieving students engage more frequently in monitoring behaviours — such as identifying comprehension failures, adjusting reading strategies, and allocating study time differentially across topics — than their lower-achieving counterparts. These findings have been interpreted as evidence that the capacity for self-regulation mediates the relationship between general cognitive ability and academic outcomes, suggesting that metacognitive training may offer compensatory benefits for students with lower measured aptitude. Critically, however, the ecological validity of metacognitive training programmes remains contested. Many intervention studies have been conducted in highly controlled settings with brief instructional periods, making it unclear whether gains in self-regulatory behaviour persist when students return to naturalistic academic contexts characterised by greater complexity and competing demands. A further complication arises from the well-documented tendency of novice learners to overestimate their own comprehension — a phenomenon sometimes labelled the Dunning-Kruger effect in popular discourse, though its precise relationship to formal metacognitive theory is debated among specialists. The evidence suggests that while metacognitive capacity is a genuine predictor of academic success, the conditions under which metacognitive training produces durable, transferable improvements in self- regulation remain incompletely specified."
+    },
+    {
+     "id": "pd",
+     "title": "Technology: Algorithmic Recommendation Systems and Epistemic",
+     "author": "",
+     "text": "Autonomy The widespread deployment of algorithmic recommendation systems on digital platforms has generated substantial scholarly debate about their implications for epistemic autonomy — the capacity of individuals to form beliefs and reach conclusions through independent reasoning rather than through the mediation of external authorities. Proponents of these systems argue that by filtering the overwhelming volume of available online content, recommendation algorithms perform a cognitively necessary function, enabling users to engage with information that is relevant to their established interests and preferences. Critics, however, contend that this efficiency comes at a significant epistemic cost: by systematically exposing users to content that affirms rather than challenges their existing beliefs, recommendation systems may contribute to the formation of ideologically homogeneous information environments, often termed filter bubbles. Pariser’s influential account posited that algorithmic personalisation would progressively isolate individuals within self-reinforcing informational silos, with deleterious consequences for democratic deliberation and collective sense-making. Empirical investigations of this hypothesis have produced mixed results, with some studies finding limited evidence for strong filter bubble effects among the general population, while others identify significant exposure asymmetries in politically polarised contexts. A methodologically significant complication is that most large-scale studies rely on behavioural data provided by platform companies, raising concerns about sample representativeness and the independence of the research enterprise. Moreover, users’ actual engagement patterns — including their selective attention, sharing behaviour, and cross-platform information-seeking — are considerably more complex than simple filter bubble models anticipate. The emerging scholarly consensus favours nuanced frameworks that acknowledge both the genuine risks of algorithmic curation and the considerable variability in user behaviour and information exposure across different demographic groups and platform architectures."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "skill": "Purpose",
+     "stem": "The primary purpose of Passage A is best described as:",
+     "choices": [
+      "Presenting a nuanced scholarly reassessment of competing theoretical positions on digital platforms and social capital",
+      "Demonstrating that social media is fundamentally destructive to local community life and civic engagement",
+      "Advocating for greater governmental regulation of digital communication platforms globally",
+      "Summarising Putnam's theory of social capital without critically engaging with subsequent empirical research"
+     ],
+     "answer": 0,
+     "explain": "The passage reviews competing theoretical positions and closes by calling for attention to structural and cultural variables, which is a scholarly reassessment rather than advocacy.",
+     "passage": "pa"
+    },
+    {
+     "n": 2,
+     "skill": "Words in Context",
+     "stem": "The phrase paradoxically diminish bonding capital within local communities (paragraph 2) most precisely implies that:",
+     "choices": [
+      "Social media platforms were designed with an explicit intention to weaken local communities",
+      "A capacity in which digital platforms appear to excel produces an unanticipated deficit in a different but related domain",
+      "Bridging capital and bonding capital are conceptually incompatible and cannot co-exist within any single platform",
+      "Sociologists have largely abandoned Putnam's framework as empirically unworkable in the digital era"
+     ],
+     "answer": 1,
+     "explain": "'Paradoxically' marks an unexpected trade-off: a strength in bridging capital produces an unanticipated deficit in bonding capital.",
+     "passage": "pa"
+    },
+    {
+     "n": 3,
+     "skill": "Author’s Method",
+     "stem": "The author qualifies the correlation between high social media usage and lower civic participation by noting that:",
+     "choices": [
+      "The correlation has been replicated across multiple independent longitudinal studies with consistent effect sizes",
+      "Face-to-face civic activities are increasingly considered less valuable than digital forms of engagement",
+      "The cross-sectional design of most available studies makes it impossible to establish the direction of causality",
+      "Metropolitan populations are unrepresentative of rural and suburban communities where social capital is higher"
+     ],
+     "answer": 2,
+     "explain": "The author notes that causality is difficult to establish because most available data are cross-sectional.",
+     "passage": "pa"
+    },
+    {
+     "n": 4,
+     "skill": "Inference",
+     "stem": "Critics of the dominant research paradigm discussed in the passage would most likely argue that:",
+     "choices": [
+      "Longitudinal studies provide irrefutable evidence that digital platforms erode bonding capital over time",
+      "Bridging capital and bonding capital require entirely different research methodologies to measure adequately",
+      "Online political movements are unrepresentative exceptions that do not challenge the broader empirical consensus",
+      "The measurement tools used in existing studies fail to capture the full complexity of how digital interaction reinforces communal identity"
+     ],
+     "answer": 3,
+     "explain": "The critics argue that the measurement instruments used in these studies do not capture how digital interaction reinforces communal identity.",
+     "passage": "pa"
+    },
+    {
+     "n": 5,
+     "skill": "Author’s Method",
+     "stem": "The author's reference to online political movements that catalyse durable social bonds primarily serves to:",
+     "choices": [
+      "Provide counterevidence to the claim that digital engagement never translates into durable social bonds or offline activism",
+      "Demonstrate that political activism is the most significant driver of online community formation across all demographic groups",
+      "Support the assertion that social media is uniformly beneficial for democratic deliberation and civic engagement",
+      "Provide methodological evidence that longitudinal investigations are inherently more reliable than cross- sectional studies"
+     ],
+     "answer": 0,
+     "explain": "The example counters the claim that digital engagement never produces durable bonds or offline activism.",
+     "passage": "pa"
+    },
+    {
+     "n": 6,
+     "skill": "Inference",
+     "stem": "Which of the following best captures the scholarly consensus described in the final paragraph of Passage A?",
+     "choices": [
+      "Digital platforms inevitably diminish bonding capital while enhancing bridging capital across all contexts",
+      "Social media has largely negative consequences for communities that substantially outweigh its communal benefits",
+      "The effects of digital communication on social capital are highly contingent on multiple interacting structural and cultural factors",
+      "Future scholarship should prioritise longitudinal research designs over cross-sectional approaches to settle the debate"
+     ],
+     "answer": 2,
+     "explain": "The stated consensus is that effects depend on platform design, user demographics and socioeconomic context.",
+     "passage": "pa"
+    },
+    {
+     "n": 7,
+     "skill": "Inference",
+     "stem": "The author's warning against technological determinism (final sentence) most directly implies that:",
+     "choices": [
+      "Technology companies should take greater legal responsibility for the documented social effects of their platforms",
+      "Attributing social outcomes exclusively to technological factors oversimplifies a phenomenon mediated by structural and cultural variables",
+      "Scholars who criticise social media are excessively pessimistic about the potential of technological innovation",
+      "The scholarly debate has been dominated by researchers who lack sufficient technical background in digital systems"
+     ],
+     "answer": 1,
+     "explain": "Resisting technological determinism means rejecting the view that technology alone produces social outcomes.",
+     "passage": "pa"
+    },
+    {
+     "n": 8,
+     "skill": "Main Idea",
+     "stem": "The central tension in Passage B is best described as the conflict between:",
+     "choices": [
+      "Freshwater ecosystem advocates and marine ecologists competing for research funding",
+      "Regulatory urgency driven by precautionary principles and the acknowledged limitations of the current scientific evidence base",
+      "Industrial polluters seeking to minimise liability and environmental agencies seeking to enforce standards",
+      "Laboratory-based toxicological methods and field-based ecological observation as competing research paradigms"
+     ],
+     "answer": 1,
+     "explain": "The tension is between precaution-driven regulation and the acknowledged limits of the current evidence base.",
+     "passage": "pb"
+    },
+    {
+     "n": 9,
+     "skill": "Inference",
+     "stem": "The author implies that laboratory toxicological studies on microplastics are limited primarily because:",
+     "choices": [
+      "They are conducted by researchers who lack sufficient access to field environments for comparative sampling",
+      "Freshwater invertebrates respond to microplastic exposure differently than marine organisms, limiting generalisability",
+      "The microplastic concentrations used experimentally are unlikely to reflect conditions actually present in natural freshwater environments",
+      "The funding available for such research is insufficient to support adequately powered experimental designs"
+     ],
+     "answer": 2,
+     "explain": "Laboratory concentrations substantially exceed those detected in field samples, so ecological relevance is doubtful.",
+     "passage": "pb"
+    },
+    {
+     "n": 10,
+     "skill": "Words in Context",
+     "stem": "The phrase formidable analytical challenge (paragraph 3) most accurately suggests that:",
+     "choices": [
+      "Modern analytical instruments lack the sensitivity required to detect microplastics at environmentally relevant concentrations",
+      "Separating the effects attributable to the plastic matrix itself from those arising from associated chemical contaminants is exceptionally difficult",
+      "The chemical composition of microplastics changes unpredictably as they age in freshwater environments",
+      "Collecting representative field samples of microplastics is physically demanding and logistically complex for research teams"
+     ],
+     "answer": 1,
+     "explain": "The 'formidable analytical challenge' is separating the effect of the plastic itself from that of the chemicals it carries.",
+     "passage": "pb"
+    },
+    {
+     "n": 11,
+     "skill": "Author’s Purpose",
+     "stem": "The precautionary principle is cited in Passage B primarily to explain:",
+     "choices": [
+      "Why regulatory agencies have initiated monitoring programmes and enacted restrictions despite unresolved scientific uncertainties",
+      "Why research scientists have abandoned laboratory protocols in favour of exclusively field-based investigation",
+      "Why plastic manufacturers dispute the epidemiological evidence linking microplastics to wildlife harm",
+      "Why amphibians demonstrate greater endocrine sensitivity to microplastic exposure than fish or invertebrates"
+     ],
+     "answer": 0,
+     "explain": "The precautionary principle explains why agencies monitor and regulate even while scientific uncertainty remains.",
+     "passage": "pb"
+    },
+    {
+     "n": 12,
+     "skill": "Inference",
+     "stem": "What does the author indicate about regulatory restrictions on cosmetic microbeads and single-use plastics?",
+     "choices": [
+      "These interventions have been shown through post-implementation monitoring to significantly reduce microplastic levels",
+      "Their implementation has encountered substantial resistance from plastic manufacturing industries across multiple jurisdictions",
+      "Their actual effectiveness in reducing freshwater microplastic loads has not yet been rigorously confirmed through monitoring",
+      "They represent the most comprehensive regulatory framework currently available to freshwater environmental agencies"
+     ],
+     "answer": 2,
+     "explain": "The author says the efficacy of these restrictions has yet to be convincingly demonstrated through post-implementation monitoring.",
+     "passage": "pb"
+    },
+    {
+     "n": 13,
+     "skill": "Inference",
+     "stem": "The passage’s final sentence implies that the field of microplastic research is best characterised as:",
+     "choices": [
+      "On the verge of a paradigm shift driven by transformative developments in nanoscale analytical technology",
+      "Unnecessarily constrained by methodological conservatism among academic researchers in the field",
+      "Dominated by regulatory agencies whose institutional priorities conflict with the objectives of independent science",
+      "Caught at a critical juncture between growing regulatory momentum and the persistent need for stronger empirical evidence"
+     ],
+     "answer": 3,
+     "explain": "The final sentence sets growing regulatory momentum against the persistent need for stronger evidence.",
+     "passage": "pb"
+    },
+    {
+     "n": 14,
+     "skill": "Author’s Method",
+     "stem": "The author’s use of Flavell’s framework primarily serves to:",
+     "choices": [
+      "Demonstrate that metacognitive knowledge is a more reliable predictor of academic performance than metacognitive regulation",
+      "Establish a theoretical distinction between knowledge and regulation that subsequent empirical research has largely corroborated",
+      "Challenge educational psychologists who underestimate the importance of declarative knowledge in academic achievement",
+      "Introduce the Dunning-Kruger effect as a natural consequence of incomplete metacognitive knowledge among novice learners"
+     ],
+     "answer": 1,
+     "explain": "Flavell's framework supplies the knowledge/regulation distinction that later empirical work largely corroborated, with regulation the more proximal determinant.",
+     "passage": "pc"
+    },
+    {
+     "n": 15,
+     "skill": "Inference",
+     "stem": "According to the passage, what primarily distinguishes high-achieving students’ approach to learning from that of lower-achieving peers?",
+     "choices": [
+      "They engage more frequently in self-monitoring behaviours such as identifying comprehension failures and adjusting study strategies",
+      "They demonstrate superior general cognitive ability that reduces their dependence on explicit self- monitoring",
+      "They possess stronger declarative knowledge of learning principles as measured by self-report instruments",
+      "They tend systematically to underestimate their comprehension as a protective mechanism against overconfidence"
+     ],
+     "answer": 0,
+     "explain": "High achievers monitor more: they identify comprehension failures, adjust strategies and allocate study time.",
+     "passage": "pc"
+    },
+    {
+     "n": 16,
+     "skill": "Inference",
+     "stem": "The phrase more proximal determinant of academic performance (paragraph 2) implies that metacognitive regulation:",
+     "choices": [
+      "Is the ultimate cause of academic achievement and operates entirely independently of other cognitive variables",
+      "Creates a mutually reinforcing circular relationship with academic performance over time",
+      "Functions identically and with equal effectiveness across all educational levels and academic disciplines",
+      "Exerts a more direct and immediate influence on academic outcomes than metacognitive knowledge does"
+     ],
+     "answer": 3,
+     "explain": "'Proximal' means nearer in the causal chain, so regulation influences outcomes more directly than knowledge does.",
+     "passage": "pc"
+    },
+    {
+     "n": 17,
+     "skill": "Inference",
+     "stem": "The author raises the question of ecological validity (paragraph 3) in order to:",
+     "choices": [
+      "Question whether the gains demonstrated in controlled metacognitive training studies reliably persist in real-world academic settings",
+      "Suggest that future researchers should abandon intervention studies entirely in favour of purely observational methodologies",
+      "Argue that metacognitive training programmes are fundamentally misguided in their theoretical assumptions about cognition",
+      "Explain why students who receive metacognitive training consistently overestimate their subsequent academic performance"
+     ],
+     "answer": 0,
+     "explain": "Ecological validity asks whether gains made in controlled studies persist in real, complex academic settings.",
+     "passage": "pc"
+    },
+    {
+     "n": 18,
+     "skill": "Author’s Method",
+     "stem": "The reference to the Dunning-Kruger effect in the final paragraph primarily serves to:",
+     "choices": [
+      "Provide empirical confirmation of the effectiveness of metacognitive training programmes across diverse learner populations",
+      "Confirm that formal metacognitive theory and its popular psychological representations are essentially equivalent",
+      "Introduce a complication — the tendency of novice learners to overestimate comprehension — that may undermine assumed benefits of metacognitive development",
+      "Explain why novice learners perform substantially worse than domain experts on standardised metacognitive assessment instruments"
+     ],
+     "answer": 2,
+     "explain": "the tendency of novice learners to overestimate comprehension — that may undermine assumed benefits of metacognitive development — The tendency of novices to overestimate comprehension complicates the assumed benefits of metacognitive development.",
+     "passage": "pc"
+    },
+    {
+     "n": 19,
+     "skill": "Inference",
+     "stem": "The author’s overall stance toward metacognitive training is best characterised as:",
+     "choices": [
+      "Strongly supportive, citing abundant longitudinal evidence of durable and readily transferable self- regulatory benefits",
+      "Dismissive of its theoretical foundations but cautiously supportive of certain practical classroom applications",
+      "Strictly neutral and descriptive, offering no evaluative commentary on the field’s strengths or limitations",
+      "Guardedly optimistic but attentive to unresolved questions about the durability and transferability of training effects"
+     ],
+     "answer": 3,
+     "explain": "The author accepts metacognitive capacity as a genuine predictor while flagging unresolved durability and transfer questions.",
+     "passage": "pc"
+    },
+    {
+     "n": 20,
+     "skill": "Inference",
+     "stem": "The concept of epistemic autonomy as defined in Passage D refers to:",
+     "choices": [
+      "The capacity of individuals to form beliefs and reach conclusions through their own independent reasoning processes",
+      "The legal right of citizens to access diverse information sources without governmental restriction or censorship",
+      "The technical ability of algorithms to process information drawn from multiple and varied digital sources",
+      "The academic freedom of researchers to conduct platform studies independent of corporate data access agreements"
+     ],
+     "answer": 0,
+     "explain": "The passage defines epistemic autonomy as forming beliefs through independent reasoning.",
+     "passage": "pd"
+    },
+    {
+     "n": 21,
+     "skill": "Inference",
+     "stem": "According to proponents of algorithmic recommendation systems, the primary value of these systems lies in their capacity to:",
+     "choices": [
+      "Eliminate the propagation of factually inaccurate or deliberately misleading information on digital platforms",
+      "Help users engage with manageable volumes of relevant content within an overwhelmingly large digital information environment",
+      "Generate enhanced platform revenue through personalised advertising targeted to established user preferences",
+      "Promote exposure to ideologically diverse viewpoints by identifying content that users would not independently discover"
+     ],
+     "answer": 1,
+     "explain": "Proponents argue that algorithms filter an overwhelming volume of content so users can engage with relevant material.",
+     "passage": "pd"
+    },
+    {
+     "n": 22,
+     "skill": "Inference",
+     "stem": "The author characterises the empirical evidence for filter bubble effects as:",
+     "choices": [
+      "Conclusively supporting Pariser’s original theoretical predictions across most studied contexts",
+      "Largely absent, suggesting that filter bubbles remain primarily a theoretical construct without empirical grounding",
+      "Inconsistent and context-dependent, with findings varying substantially across different study designs and population groups",
+      "Well-established in politically polarised contexts but not yet tested in non-political information domains"
+     ],
+     "answer": 2,
+     "explain": "The studies produced 'mixed results', so the evidence is inconsistent and context-dependent.",
+     "passage": "pd"
+    },
+    {
+     "n": 23,
+     "skill": "Inference",
+     "stem": "The author’s concern about studies relying on behavioural data from platform companies relates primarily to:",
+     "choices": [
+      "The technical inadequacy of the data collection methods routinely employed by commercial platform operators",
+      "The finding that platform-provided behavioural data consistently and systematically underestimates actual filter bubble exposure",
+      "The legal and ethical impossibility of obtaining meaningful informed consent from users for digital behavioural analysis",
+      "Potential conflicts of interest and resulting questions about the representativeness and independence of such research"
+     ],
+     "answer": 3,
+     "explain": "The concern is sample representativeness and the independence of research that relies on platform-supplied data.",
+     "passage": "pd"
+    },
+    {
+     "n": 24,
+     "skill": "Inference",
+     "stem": "The claim that users’ engagement patterns are considerably more complex than simple filter bubble models anticipate implies that:",
+     "choices": [
+      "The filter bubble framework inadequately captures the diverse ways in which users actually consume and seek information across platforms",
+      "Users consistently and deliberately resist algorithmic recommendations by seeking out opposing viewpoints",
+      "Platform algorithms are becoming increasingly refined in their ability to predict and adapt to user behavioural complexity",
+      "Demographic variation among users makes it methodologically impossible to generalise individual case study findings"
+     ],
+     "answer": 0,
+     "explain": "The claim implies that filter-bubble models under-describe how users actually consume and seek information.",
+     "passage": "pd"
+    },
+    {
+     "n": 25,
+     "skill": "Inference",
+     "stem": "The emerging scholarly consensus described in Passage D’s final sentence most closely represents which position?",
+     "choices": [
+      "A decisive empirical rejection of Pariser’s filter bubble hypothesis based on the accumulated weight of recent evidence",
+      "An acknowledgement of algorithmic curation’s real risks alongside recognition of significant variation in effects across contexts and users",
+      "A normative call for the elimination of recommendation algorithms until their effects on epistemic autonomy are fully understood",
+      "A defence of digital platform companies against concerns the author regards as theoretically overstated and empirically unsupported"
+     ],
+     "answer": 1,
+     "explain": "The consensus acknowledges genuine risks of algorithmic curation alongside considerable variation across users and platforms.",
+     "passage": "pd"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "Section 3 — Paraphrasing and Academic Integrity",
+   "minutes": 25,
+   "directions": "Each item presents an original academic source excerpt followed by two questions. Identify the most accurate plagiarism-free paraphrase or the specific paraphrasing error illustrated. Distractors represent common student errors: patchwriting, meaning distortion, omission and injection.",
+   "passages": [
+    {
+     "id": "exi",
+     "title": "Source Excerpt I",
+     "author": "",
+     "text": "The proliferation of digital devices in classrooms has not produced the consistent improvements in student learning outcomes that early supporters expected, partly because introducing technology without strong teaching strategies tends to repeat rather than transform traditional classroom methods."
+    },
+    {
+     "id": "exii",
+     "title": "Source Excerpt II",
+     "author": "",
+     "text": "Social comparison theory proposes that individuals evaluate their own opinions and abilities by comparing themselves with others, particularly in uncertain situations where objective standards of evaluation are unavailable."
+    },
+    {
+     "id": "exiii",
+     "title": "Source Excerpt III",
+     "author": "",
+     "text": "While renewable energy sources have expanded rapidly in recent decades, the shift toward a fully carbon-free energy system faces major structural obstacles, including power grid limitations, the inconsistent supply of solar and wind power, and the political and economic influence of fossil fuel subsidies."
+    },
+    {
+     "id": "exiv",
+     "title": "Source Excerpt IV",
+     "author": "",
+     "text": "Long-term studies suggest that early support programs for children identified as at risk for language delays may produce measurable improvements in vocabulary development by the time they enter school, though the size of these effects varies considerably across different program designs and family environments."
+    },
+    {
+     "id": "exv",
+     "title": "Source Excerpt V",
+     "author": "",
+     "text": "The peer review process, though imperfect, remains the primary institutional method by which scientific communities maintain quality standards and filter out inaccurate or unsupported claims from published research."
+    },
+    {
+     "id": "exvi",
+     "title": "Source Excerpt VI",
+     "author": "",
+     "text": "Artificial intelligence systems designed to assist with medical diagnosis show promising accuracy rates in controlled laboratory settings; however, their performance drops sharply when applied to patient populations whose characteristics differ from those of the training datasets."
+    },
+    {
+     "id": "exvii",
+     "title": "Source Excerpt VII",
+     "author": "",
+     "text": "Gender gaps in STEM field participation are not caused by inborn cognitive differences but are more plausibly explained by the combined influence of social and cultural factors, including differences in upbringing, stereotype threat, and structural barriers within academic institutions."
+    },
+    {
+     "id": "exviii",
+     "title": "Source Excerpt VIII",
+     "author": "",
+     "text": "Urban green spaces have been linked to improved mental health outcomes in several observational studies, though the direction of causality remains unclear: individuals with better mental health may simply be more likely to visit public parks than those experiencing psychological distress."
+    },
+    {
+     "id": "exix",
+     "title": "Source Excerpt IX",
+     "author": "",
+     "text": "The widespread adoption of open-access publishing models has made scholarly research accessible to everyone, but it has simultaneously created market conditions in which predatory journals exploit the author-pays system to publish inadequately peer-reviewed work for financial profit."
+    },
+    {
+     "id": "exx",
+     "title": "Source Excerpt X",
+     "author": "",
+     "text": "Educational neuroscience remains a newly emerging field, and translating brain research findings into evidence-based classroom practices requires considerably more scientific testing than current studies provide."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following is the most accurate, plagiarism-free paraphrase of Source Excerpt I?",
+     "choices": [
+      "The spread of digital tools in classrooms has failed to produce the expected improvements in student learning, as introducing technology without teaching strategies tends to repeat rather than change existing classroom methods.",
+      "Although digital technology is now common in schools, it has disappointed those who expected major improvements in learning, mainly because it has been introduced without effective teaching approaches. This suggests that the technology itself matters less than how it is used.",
+      "Without clear instructional planning, conventional teaching habits are often reinforced rather than fundamentally altered when digital tools are introduced. Consequently, the reliable academic gains hoped for by initial advocates have not been consistently delivered across classrooms.",
+      "Digital technology has become widespread in classrooms but has not achieved the expected improvements in student learning because it often reinforces traditional classroom methods when proper educational frameworks are absent."
+     ],
+     "answer": 2,
+     "explain": "Option C fully recasts the sentence while keeping the 'partly because' hedge and the 'repeat rather than transform' idea, adding no new claims.",
+     "passage": "exi"
+    },
+    {
+     "n": 2,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following is an example of patchwriting and should therefore be avoided when paraphrasing Source Excerpt I?",
+     "choices": [
+      "The widespread use of digital tools in education has not produced the reliable learning gains that initial advocates hoped for, partly because technology has been introduced without clear instructional planning.",
+      "The proliferation of digital devices in classrooms has not produced the consistent improvements in student outcomes expected by early supporters, partly because technology without proper teaching strategies tends to repeat traditional methods.",
+      "Studies suggest that the growing presence of digital technology in schools has not resulted in similar improvements in student performance, partly because of the lack of well-developed teaching approaches.",
+      "Although digital tools are increasingly common in educational settings, they have not delivered the expected learning benefits, largely because their use has not been guided by clear instructional principles."
+     ],
+     "answer": 1,
+     "explain": "Option B keeps the source's syntax and vocabulary almost intact, which is patchwriting.",
+     "passage": "exi"
+    },
+    {
+     "n": 3,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following changes the original meaning when used as a paraphrase of Source Excerpt II?",
+     "choices": [
+      "Social comparison theory suggests that when clear external standards are absent, people's beliefs and capabilities are assessed by measuring themselves against others.",
+      "Social comparison theory suggests that people naturally compare themselves with others in all social situations as a universal way of evaluating their personal capabilities.",
+      "According to social comparison theory, people tend to judge their skills and viewpoints in relation to others, especially when objective benchmarks are lacking.",
+      "Social comparison theory explains that individuals evaluate themselves mainly through comparison with others when clear and independent standards do not exist."
+     ],
+     "answer": 1,
+     "explain": "Option B extends the source's 'uncertain situations' to 'all social situations', which changes the claim.",
+     "passage": "exii"
+    },
+    {
+     "n": 4,
+     "skill": "Paraphrasing Error",
+     "stem": "The error in Option B of Question 48 is best classified as:",
+     "choices": [
+      "Meaning distortion – extending the conditions of the original claim beyond what the author actually states.",
+      "Patchwriting – keeping the original sentence structure and vocabulary with only minor changes.",
+      "Omission – removing an important qualification that limits the original claim.",
+      "Injection – adding an idea or perspective that does not appear in the original source."
+     ],
+     "answer": 0,
+     "explain": "extending the conditions of the original claim beyond what the author actually states. — Extending the conditions of the original claim beyond what the author states is meaning distortion.",
+     "passage": "exii"
+    },
+    {
+     "n": 5,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following paraphrases best captures the full meaning of Source Excerpt III without patchwriting, distortion, or omission?",
+     "choices": [
+      "Renewable energy sources have expanded rapidly in recent decades, but shifting toward a fully carbon- free energy system faces major obstacles, including grid limitations, the inconsistent supply of solar and wind power, and the economic and political influence of fossil fuel subsidies.",
+      "The global move toward renewable energy is progressing at an unprecedented rate, although experts agree that achieving full decarbonization will require major changes to the political and economic systems that support fossil fuels.",
+      "Although renewable energy production has increased considerably, achieving a carbon-free energy system remains difficult because of power grid limitations, the variable output of solar and wind energy, and the political and economic influence of the fossil fuel industry.",
+      "Clean energy has grown considerably over recent decades. Yet, a completely zero-carbon energy network is still impeded by several significant barriers: inadequate electrical infrastructure, the non-continuous output of wind and solar generation, and ongoing political and financial support for fossil fuels."
+     ],
+     "answer": 3,
+     "explain": "Option D keeps all three structural barriers and recasts the wording entirely.",
+     "passage": "exiii"
+    },
+    {
+     "n": 6,
+     "skill": "Paraphrasing",
+     "stem": "Option B in Question 50 is best described as an example of:",
+     "choices": [
+      "An accurate paraphrase that presents the author's argument in different words.",
+      "Omission – leaving out the specific structural barriers mentioned in the original source.",
+      "Injection – adding conclusions and claims that are not supported by the original source.",
+      "Patchwriting – reproducing the original wording and sentence structure with only minor changes."
+     ],
+     "answer": 2,
+     "explain": "adding conclusions and claims that are not supported by the original source. — 'Experts agree' and 'inevitable within the next decade' are claims the source does not make, which is injection.",
+     "passage": "exiii"
+    },
+    {
+     "n": 7,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following paraphrases best preserves the cautious nature of the original claim and the specific findings it presents?",
+     "choices": [
+      "Studies show that early support programs for children with language delays produce significant improvements in vocabulary, which are necessary for academic success before school entry.",
+      "Although the degree of progress is never uniform across different program structures and home contexts, observable gains in word knowledge before starting school can potentially be achieved through early intervention initiatives for children vulnerable to language difficulties, according to longitudinal research.",
+      "Long-term studies suggest that early support programs for children at risk for language delays may improve vocabulary by the time they enter school, although results vary depending on program design and family environment.",
+      "Early intervention is widely considered essential for children with language difficulties, and research consistently confirms that it produces lasting vocabulary improvements throughout primary school."
+     ],
+     "answer": 1,
+     "explain": "Option B keeps the cautious 'may' and the variation across programs and family environments while rewording.",
+     "passage": "exiv"
+    },
+    {
+     "n": 8,
+     "skill": "Paraphrasing",
+     "stem": "What is the main error in Option A of Question 52?",
+     "choices": [
+      "Patchwriting – keeping the original sentence structure and important vocabulary too closely.",
+      "Omission of qualifiers – replacing the cautious language of the original with a definite and exaggerated claim.",
+      "Meaning distortion – changing the subject of the original research to a different academic field.",
+      "Injection – adding claims about academic success that are not included in the original source."
+     ],
+     "answer": 1,
+     "explain": "replacing the cautious language of the original with a definite and exaggerated claim. — 'Significant' and 'produces' replace the source's cautious 'may produce measurable improvements', so the qualifiers are dropped.",
+     "passage": "exiv"
+    },
+    {
+     "n": 9,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following paraphrases most accurately reflects the author's position on peer review?",
+     "choices": [
+      "Peer review is the most important process in science because it guarantees that only accurate and well- supported research is published and shared with the academic community.",
+      "Although peer review is imperfect, it remains the main institutional method through which scientific communities maintain quality standards and filter out inaccurate claims from published research.",
+      "Despite not being flawless, peer review continues to act as the main formal gatekeeper through which rigorous benchmarks are upheld by academic disciplines and flawed or unverified findings are prevented from entering the scholarly record.",
+      "Despite its limitations, peer review continues to act as the main safeguard through which research communities maintain academic standards and prevent unsupported claims from being published."
+     ],
+     "answer": 3,
+     "explain": "Option D restates the position in fresh wording without adding or losing any element.",
+     "passage": "exv"
+    },
+    {
+     "n": 10,
+     "skill": "Paraphrasing",
+     "stem": "A student submits the following paraphrase of Source Excerpt V: Peer review is deeply flawed and widely criticized, but it continues to be used in academic research because the scientific community has not yet found a better alternative. The main error in this paraphrase is:",
+     "choices": [
+      "Injection – introducing an interpretation about the lack of alternative methods that is not supported by the original source.",
+      "Patchwriting – keeping the original sentence structure and vocabulary with only minor changes.",
+      "Omission – removing an important part of the original argument.",
+      "Meaning distortion – significantly changing the author's evaluation of peer review."
+     ],
+     "answer": 0,
+     "explain": "introducing an interpretation about the lack of alternative methods that is not supported by the original source. — The explanation that no better alternative exists is not in the source, which is injection.",
+     "passage": "exv"
+    },
+    {
+     "n": 11,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following paraphrases most accurately explains the limitation identified in Source Excerpt VI?",
+     "choices": [
+      "Artificial intelligence is becoming increasingly reliable in medical diagnosis, achieving high accuracy in both laboratory settings and different clinical environments, although its performance may vary.",
+      "AI medical tools show promising results but perform less effectively in real clinical settings because of problems with their training data. This suggests that more representative datasets are needed.",
+      "AI systems produce impressive diagnostic results in laboratory settings, although experts have raised serious ethical concerns about their use in real medical environments.",
+      "While encouraging precision is achieved by diagnostic AI tools under regulated testing conditions, their reliability suffers a steep decline whenever they are evaluated on clinical groups whose traits do not match the data used to train them."
+     ],
+     "answer": 3,
+     "explain": "Option D preserves both halves of the finding and the sharp drop with populations unlike the training data.",
+     "passage": "exvi"
+    },
+    {
+     "n": 12,
+     "skill": "Paraphrasing Error",
+     "stem": "The error in Option A of Question 56 is best classified as:",
+     "choices": [
+      "Omission – leaving out an important qualification from the original source.",
+      "Patchwriting – repeating the original wording with only minor vocabulary changes.",
+      "Meaning distortion – reversing the main finding of the original claim.",
+      "Injection – adding an interpretation about the reasons behind the decline in AI performance."
+     ],
+     "answer": 2,
+     "explain": "reversing the main finding of the original claim. — Option A says accuracy remains high in both settings, which reverses the original finding.",
+     "passage": "exvi"
+    },
+    {
+     "n": 13,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following paraphrases exaggerates the level of certainty expressed in Source Excerpt VII?",
+     "choices": [
+      "Rather than stemming from innate intellectual disparities, uneven gender representation in STEM fields can be more linked to cumulative social and institutional pressures, such as socialization patterns, stereotype anxiety, and systemic obstacles in higher education.",
+      "The unequal participation of different genders in STEM is more likely to result from social and cultural influences, including differences in upbringing, stereotype threat, and institutional barriers, than from inborn cognitive differences.",
+      "Social and cultural factors have been proven to explain all gender differences in STEM participation, completely disproving any biological explanations for differences in cognitive abilities between genders.",
+      "Available evidence suggests that differences in gender participation in STEM are more likely to result from social and cultural factors than from natural differences in cognitive abilities."
+     ],
+     "answer": 2,
+     "explain": "'Definitively proven' and 'established beyond doubt' turn a hedged claim into an absolute one.",
+     "passage": "exvii"
+    },
+    {
+     "n": 14,
+     "skill": "Paraphrasing Error",
+     "stem": "The error in Option C of Question 58 is best classified as:",
+     "choices": [
+      "Patchwriting – reproducing the original sentence structure with only minor vocabulary changes.",
+      "Meaning distortion – replacing the cautious language of the original with absolute and certain statements.",
+      "Omission – removing an important part of the argument, particularly the examples of social and cultural factors.",
+      "Injection – introducing an outside perspective that is not included in the original source."
+     ],
+     "answer": 1,
+     "explain": "replacing the cautious language of the original with absolute and certain statements. — Replacing cautious language with absolute statements is meaning distortion.",
+     "passage": "exvii"
+    },
+    {
+     "n": 15,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following accurately paraphrases Source Excerpt VIII while maintaining the original caution about cause and effect?",
+     "choices": [
+      "Urban green spaces have been linked to better mental health in observational studies, although the direction of cause and effect remains unclear because people with better mental health may be more likely to visit public parks.",
+      "Although several cross-sectional studies link city parks to stronger psychological well-being, causality is not established because mentally healthier people may naturally be more inclined to use green spaces than individuals who are not free from emotional distress.",
+      "Research confirms that living near urban parks significantly improves mental health because access to nature reduces psychological distress and promotes well-being in different urban communities.",
+      "Observational research suggests a connection between park use and mental health, although further studies are needed to determine whether green spaces improve mental health or whether people with better mental health are simply more likely to use them."
+     ],
+     "answer": 1,
+     "explain": "Option B keeps both the observational link and the explanation that causality is unclear.",
+     "passage": "exviii"
+    },
+    {
+     "n": 16,
+     "skill": "Paraphrasing",
+     "stem": "Option D in Question 60 is best described as:",
+     "choices": [
+      "An accurate paraphrase that appropriately develops the author's argument.",
+      "Patchwriting – closely following the original sentence structure and key phrases with very few changes.",
+      "Meaning distortion – changing the author's position on the relationship between green spaces and mental health.",
+      "Injection – adding a research recommendation that is not mentioned in the original source."
+     ],
+     "answer": 3,
+     "explain": "adding a research recommendation that is not mentioned in the original source. — 'Further studies are needed' is a research recommendation the source does not contain, which is injection.",
+     "passage": "exviii"
+    },
+    {
+     "n": 17,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following paraphrases best captures both sides of the argument in Source Excerpt IX?",
+     "choices": [
+      "The widespread adoption of open-access publishing has made scholarly research more accessible, but it has also created market conditions in which predatory journals exploit the author-pays system to publish work without adequate peer review.",
+      "Open-access publishing is controversial because, although it has made academic research more widely available, it has led to an increase in dishonest journals that charge authors without carrying out any peer review.",
+      "The growth of open-access publishing has increased access to academic research while also creating opportunities for predatory publishers to profit from author fees by publishing work that has not received adequate academic review.",
+      "Open-access publishing has removed barriers to reading academic studies. At the same time, an environment has been fostered where opportunistic publishers misuse author fees so that poorly vetted articles can be published for revenue."
+     ],
+     "answer": 2,
+     "explain": "Option C captures both the access benefit and the cost of predatory publishing under the author-pays system.",
+     "passage": "exix"
+    },
+    {
+     "n": 18,
+     "skill": "Paraphrasing Error",
+     "stem": "The paraphrasing error in Option B of Question 62 is best classified as:",
+     "choices": [
+      "Meaning distortion – exaggerating the extent to which peer review is inadequate.",
+      "Patchwriting – keeping the original sentence structure and vocabulary too closely.",
+      "Injection – introducing a personal judgment that does not appear in the original source.",
+      "Omission – leaving out the financial motives of predatory publishers."
+     ],
+     "answer": 0,
+     "explain": "exaggerating the extent to which peer review is inadequate. — 'Without carrying out any peer review' exaggerates the source's 'inadequately peer-reviewed'.",
+     "passage": "exix"
+    },
+    {
+     "n": 19,
+     "skill": "Paraphrasing",
+     "stem": "Which of the following paraphrases most accurately captures the full meaning of Source Excerpt X?",
+     "choices": [
+      "Educational neuroscience is still a newly emerging field, and translating its findings into classroom practices requires much more scientific testing than current studies provide.",
+      "Because educational neuroscience has not yet matured as a discipline, substantially greater empirical verification is required by its discoveries before classroom instruction can be reliably guided by them.",
+      "Educational neuroscience has made major recent advances, and researchers are now close to developing teaching methods based on brain research that can be reliably used in different classroom settings.",
+      "Since educational neuroscience is still developing, teachers should be cautious about using brain-based teaching methods and should wait for more research before changing their instructional approaches."
+     ],
+     "answer": 1,
+     "explain": "Option B carries both the field's immaturity and the demand for more testing, in new wording.",
+     "passage": "exx"
+    },
+    {
+     "n": 20,
+     "skill": "Paraphrasing Error",
+     "stem": "The paraphrasing error in Option D of Question 64 is best classified as:",
+     "choices": [
+      "Omission – failing to acknowledge that the field is still relatively new.",
+      "Patchwriting – keeping the original sentence structure and vocabulary with only minor changes.",
+      "Injection – adding a practical recommendation for teachers that is not included in the original source.",
+      "Meaning distortion – making the original author's position on the use of neuroscience in education more cautious than it actually is."
+     ],
+     "answer": 2,
+     "explain": "adding a practical recommendation for teachers that is not included in the original source. — Advising teachers to wait is a practical recommendation absent from the source, which is injection. Essay Structure",
+     "passage": "exx"
+    }
+   ]
+  }
+ ],
+ "productLabel": "Final Revision"
+}

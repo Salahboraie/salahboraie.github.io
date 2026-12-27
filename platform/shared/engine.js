@@ -703,6 +703,7 @@
        they become two tabs. A short grammar stem stays on one screen. */
     const tabsMode = !!passage && String(passage).length > 280;
 
+    const productLabel = (state.exam && state.exam.productLabel) || SB.productName();
     el('stage').innerHTML = `
       <div class="runner">
         <div class="bb-head"><div class="wrap bb-head-in">
@@ -713,7 +714,7 @@
               : `<span class="bb-logo-mark">${SB.brand.mark || ''}</span>`;
           })()}${SB.brand.name}</span>
           <span class="bb-sep"></span>
-          <span class="bb-title">${SB.productName()}</span>
+          <span class="bb-title">${productLabel}</span>
           <span class="sp"></span>
           <span class="bb-sep bb-calcs"></span>
           <span class="bb-tool bb-calcs"><span class="bb-ico">&#9638;</span><span>Calculator<br>Permitted</span></span>
@@ -729,7 +730,7 @@
           <span class="bb-mod">${moduleTitle(m, state.mi)}</span>
           <button class="bb-mapbtn" id="qmapBtn" type="button" title="All questions">&#9638; ${state.qi + 1}/${total}</button>
         </div></div>
-        <div class="bb-prodmini">${SB.productName()}</div>
+        <div class="bb-prodmini">${productLabel}</div>
         <div class="wrap bb-body">
           <div class="qwrap${tabsMode ? ' tabs' : ''}${passage ? '' : ' nopass'}" id="qwrap" data-tab="${chosen !== undefined ? 'q' : 'passage'}">
             ${tabsMode ? `<div class="ptabs" id="ptabs">
