@@ -397,7 +397,7 @@
   },
   {
    "id": "m2",
-   "title": "Section 3 — Paraphrasing and Academic Integrity",
+   "title": "Section 2 — Paraphrasing and Academic Integrity",
    "minutes": 25,
    "directions": "Each item presents an original academic source excerpt followed by two questions. Identify the most accurate plagiarism-free paraphrase or the specific paraphrasing error illustrated. Distractors represent common student errors: patchwriting, meaning distortion, omission and injection.",
    "passages": [
@@ -746,5 +746,6 @@
    ]
   }
  ],
- "productLabel": "Final Revision"
+ "productLabel": "Final Revision",
+ "hideSectionCount": true
 }

@@ -1,0 +1,15 @@
+{
+ "exams": [
+  {
+   "id": "rev-fall-2026",
+   "title": "Final Revision — Fall 2026",
+   "questions": 45,
+   "minutes": 60,
+   "modules": 2,
+   "free": true,
+   "hidden": true,
+   "status": "live",
+   "file": "data/rev-fall-2026.json"
+  }
+ ]
+}
