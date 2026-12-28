@@ -87,8 +87,19 @@
 
   /* ---------- catalog ---------- */
   SB.loadCatalog = async function () {
-    const res = await fetch(SB.site.root + 'data/exams-' + SB.site.key + '.json', { cache: 'no-store' });
-    return res.json();
+    const url = SB.site.root + 'data/exams-' + SB.site.key + '.json';
+    let lastErr;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const res = await fetch(url, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return await res.json();
+      } catch (e) {
+        lastErr = e;
+        if (attempt < 2) await new Promise(r => setTimeout(r, 700 * (attempt + 1)));
+      }
+    }
+    throw lastErr;
   };
 
   SB.isOpen = function (exam) {
@@ -186,4 +197,26 @@
     try { return new Date(iso).toLocaleString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }); } catch (e) { return iso; }
   };
   SB.qs = function (k) { return new URLSearchParams(location.search).get(k); };
+
+  /* ---------- resilient first paint ---------- */
+  /* A blank catalogue page reads as "the platform is broken" on a phone.
+     Show a loading line until the cards arrive, retry the fetch twice, and
+     if it still fails show a message with a way back instead of an empty page. */
+  SB.showLoading = function () {
+    const c = document.getElementById('catalog');
+    if (c && !c.querySelector('.exam-card') && !c.querySelector('[data-sb-note]')) {
+      c.innerHTML = '<div class="note" data-sb-note="loading">Loading the exams\u2026</div>';
+    }
+  };
+  SB.showLoadError = function () {
+    const c = document.getElementById('catalog');
+    if (!c || c.querySelector('.exam-card')) return;
+    c.innerHTML = '<div class="note" data-sb-note="error">The exams could not load. Check your connection and try again. ' +
+      '<button class="btn sm" type="button" id="sbRetry">Try again</button></div>';
+    const b = document.getElementById('sbRetry');
+    if (b) b.addEventListener('click', function () { location.reload(); });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', SB.showLoading);
+  else SB.showLoading();
+  window.addEventListener('unhandledrejection', function () { SB.showLoadError(); });
 })();
