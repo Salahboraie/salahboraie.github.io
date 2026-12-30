@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Who Wants to Be a Millionaire — Mr Salah Boraie</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#0f1d2e">
+<style>
+:root{
+  --navy:#0f1d2e;--navy-2:#16283d;--navy-3:#1b3550;--ink:#1c2430;--muted:#5b6675;
+  --line:#dbe2ec;--bg:#f4f6fa;--card:#fff;--gold:#c9a227;--gold-2:#e9c65a;
+  --green:#166534;--green-bg:#eef7f0;--red:#b91c1c;--red-bg:#fdeeee;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;
+  background:var(--navy);color:#eaf0f8;line-height:1.65;font-size:16px;
+  -webkit-text-size-adjust:100%;min-height:100vh;
+}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.hide{display:none!important}
+
+.top{background:rgba(0,0,0,.22);border-bottom:1px solid rgba(255,255,255,.1)}
+.top .wrap{display:flex;align-items:center;gap:10px;min-height:58px}
+.brand{display:flex;flex-direction:column;line-height:1.2}
+.brand b{font-size:15px;font-weight:800;letter-spacing:.2px}
+.brand span{font-size:11.5px;color:#9fb0c6}
+.badge{margin-inline-start:auto;background:rgba(201,162,39,.16);border:1px solid rgba(201,162,39,.45);color:var(--gold-2);font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:999px;text-align:center}
+
+.hero{padding:26px 0 40px;text-align:center}
+.hero h1{font-size:27px;line-height:1.25;margin:14px 0 6px;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--gold-2)}
+.hero p.sub{margin:0 auto 20px;color:#b9c8da;font-size:14.5px;max-width:460px}
+.ring{width:78px;height:78px;border-radius:50%;margin:0 auto;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#2b4a6d,#0f1d2e 70%);border:2px solid var(--gold);font-size:30px;font-weight:800;color:var(--gold-2)}
+.card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px}
+label.lbl{display:block;font-size:12.5px;font-weight:700;color:#9fb0c6;margin-bottom:7px;letter-spacing:.3px;text-transform:uppercase}
+input.name{width:100%;padding:14px 15px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.25);color:#fff;font-size:17px;font-family:inherit;outline:none}
+input.name:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.18)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;text-decoration:none;padding:15px 18px;border:0;border-radius:12px;font-size:16.5px;font-weight:800;font-family:inherit;cursor:pointer;background:linear-gradient(180deg,var(--gold-2),var(--gold));color:#221a00;margin-top:14px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:rgba(255,255,255,.08);color:#eaf0f8;border:1px solid rgba(255,255,255,.2)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:16px}
+.fact{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:10px 8px;text-align:center}
+.fact b{display:block;font-size:18px;font-weight:800;color:#fff}
+.fact span{font-size:11px;color:#9fb0c6}
+.lifeline-note{font-size:12.5px;color:#9fb0c6;margin:14px 0 0;text-align:start}
+.lifeline-note b{color:#dbe7f5}
+.rounds{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:6px}
+.round{background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.18);color:#eaf0f8;border-radius:11px;padding:10px 4px;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;line-height:1.25}
+.round small{display:block;font-size:10px;font-weight:600;color:#9fb0c6;margin-top:2px}
+.round.on{background:rgba(201,162,39,.2);border-color:var(--gold);color:#fff}
+
+.bar{display:flex;align-items:center;gap:10px;padding:12px 0 4px}
+.qcount{font-size:12.5px;color:#9fb0c6;font-weight:700;letter-spacing:.4px}
+.prize-now{margin-inline-start:auto;font-weight:800;color:var(--gold-2);font-size:15px}
+.progress{height:6px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin:8px 0 16px}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-2));transition:width .35s}
+.qcard{background:#fff;color:var(--ink);border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.qnum{font-size:11.5px;font-weight:800;letter-spacing:.5px;color:#8b97a8;text-transform:uppercase}
+.qtext{font-size:18.5px;font-weight:700;line-height:1.5;margin:8px 0 0}
+.answers{display:grid;gap:10px;margin-top:14px}
+.ans{display:flex;align-items:center;gap:12px;width:100%;text-align:start;background:#f7f9fc;border:1.5px solid #dbe2ec;border-radius:12px;padding:13px 14px;font-size:15.5px;font-family:inherit;color:var(--ink);cursor:pointer;transition:.15s}
+.ans .k{flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#e7edf5;color:#33465e;font-weight:800;font-size:14px}
+.ans.ok{background:var(--green-bg);border-color:#7fc59a}
+.ans.ok .k{background:var(--green);color:#fff}
+.ans.bad{background:var(--red-bg);border-color:#e6a3a3}
+.ans.bad .k{background:var(--red);color:#fff}
+.ans.dim{opacity:.32}
+.ans:disabled{cursor:default}
+.lifelines{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px}
+.ll{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#eaf0f8;border-radius:12px;padding:11px 6px;font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;line-height:1.3}
+.ll b{display:block;font-size:15px;margin-bottom:2px}
+.ll:disabled{opacity:.35;cursor:default;text-decoration:line-through}
+.note{margin-top:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px;font-size:14px;color:#dfe9f5}
+.note b{color:var(--gold-2)}
+.bars{display:grid;gap:7px;margin-top:10px}
+.barrow{display:flex;align-items:center;gap:9px;font-size:12.5px;color:#c8d5e4}
+.barrow .lb{width:16px;font-weight:800}
+.barrow .tr{flex:1;height:14px;background:rgba(255,255,255,.12);border-radius:999px;overflow:hidden}
+.barrow .tr i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-2));width:0;transition:width .5s}
+.barrow .pc{width:38px;text-align:end;font-variant-numeric:tabular-nums}
+
+.res{text-align:center;padding:22px 0 40px}
+.medal{width:86px;height:86px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:38px;background:radial-gradient(circle at 50% 30%,#3a5f88,#0f1d2e 72%);border:2px solid var(--gold)}
+.res h2{font-size:25px;margin:6px 0 4px;font-weight:800}
+.res .who{color:var(--gold-2);font-weight:800;font-size:18px;margin:0 0 2px}
+.res .score{font-size:15px;color:#c8d5e4;margin:0 0 18px}
+table.recap{width:100%;border-collapse:collapse;margin-top:18px;font-size:13.5px;background:#fff;color:var(--ink);border-radius:14px;overflow:hidden}
+table.recap th,table.recap td{padding:10px 12px;text-align:start;border-bottom:1px solid #eaeff6}
+table.recap th{background:#f2f6fb;font-size:12px;color:#5b6675;text-transform:uppercase;letter-spacing:.4px}
+table.recap tr:last-child td{border-bottom:0}
+.tick{color:var(--green);font-weight:800}
+.cross{color:var(--red);font-weight:800}
+#cert{width:100%;height:auto;border-radius:14px;border:1px solid rgba(255,255,255,.2);box-shadow:0 12px 34px rgba(0,0,0,.35);display:block;margin-top:18px}
+.actions{display:grid;gap:10px;margin-top:16px}
+.foot{text-align:center;color:#7d8ea3;font-size:11.5px;padding:18px 0 26px}
+.foot b{color:#9fb0c6}
+.sent{font-size:12.5px;color:#9fb0c6;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <div class="brand"><b>Mr Salah Boraie</b><span>English · First Term</span></div>
+  <span class="badge">Term 1</span>
+</div></header>
+
+<!-- ============ start ============ -->
+<main id="screen-start" class="wrap hero">
+  <div class="ring">?</div>
+  <h1>Who Wants to Be a <em>Millionaire</em></h1>
+  <p class="sub">15 questions, three lifelines, one million at the end. Pick a round and write your name.</p>
+
+  <div class="card" style="text-align:start">
+    <label class="lbl">Choose your round</label>
+    <div class="rounds" id="rounds"></div>
+
+    <label class="lbl" for="nm" style="margin-top:16px">Your name</label>
+    <input id="nm" class="name" type="text" maxlength="40" placeholder="Write your full name" autocomplete="name" enterkeyhint="go">
+    <button id="go" class="btn" disabled>Start the game</button>
+    <p class="lifeline-note">Your result is sent to Mr Salah, and you get a certificate you can share in the group.</p>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><b>15</b><span>questions</span></div>
+    <div class="fact"><b>3</b><span>lifelines</span></div>
+    <div class="fact"><b>1M</b><span>top prize</span></div>
+  </div>
+
+  <p class="lifeline-note" style="text-align:center;margin-top:16px">
+    <b>50:50</b> removes wrong answers · <b>Phone a friend</b> gives you a hint · <b>Ask the audience</b> shows what other students picked.
+  </p>
+</main>
+
+<!-- ============ game ============ -->
+<main id="screen-game" class="wrap hide" style="padding-bottom:34px">
+  <div class="bar">
+    <span class="qcount" id="qcount">QUESTION 1 OF 15</span>
+    <span class="prize-now" id="prizeNow">1,000</span>
+  </div>
+  <div class="progress"><i id="prog"></i></div>
+
+  <div class="qcard">
+    <div class="qnum" id="qnum">Question 1</div>
+    <p class="qtext" id="qtext"></p>
+    <div class="answers" id="answers"></div>
+  </div>
+
+  <div class="lifelines">
+    <button class="ll" id="ll50"><b>50:50</b>wrong ones gone</button>
+    <button class="ll" id="llph"><b>Phone</b>a friend</button>
+    <button class="ll" id="llau"><b>Audience</b>what others picked</button>
+  </div>
+  <div id="llnote"></div>
+</main>
+
+<!-- ============ result ============ -->
+<main id="screen-res" class="wrap res hide">
+  <div class="medal" id="medal">🏅</div>
+  <h2 id="resTitle">Well played</h2>
+  <p class="who" id="resName"></p>
+  <p class="score" id="resScore"></p>
+  <canvas id="cert" width="1080" height="1350"></canvas>
+  <div class="actions">
+    <button class="btn" id="share">Share the certificate</button>
+    <a class="btn ghost hide" id="wa" target="_blank" rel="noopener" href="#">Send the result to Mr Salah</a>
+    <button class="btn ghost" id="nextRound">Play another round</button>
+    <button class="btn ghost" id="again">Play the same round again</button>
+  </div>
+  <p class="sent" id="sentNote"></p>
+  <table class="recap" id="recap"></table>
+</main>
+
+<p class="foot">Made for the students of <b>Mr Salah Boraie</b> · English · First Term</p>
+
+<script id="qbank" type="application/json">{"game": "Who Wants to Be a Millionaire", "subject": "Primary 5 · English · First Term", "source": "Primary 5 English exam, first term - the multiple-choice and complete-the-sentence items", "note": "One correct answer per question. School name and school logo removed. Three options where the original paper gave three.", "rounds": [{"name": "Round 1", "questions": [{"q": "Scientists use ______ to predict the weather.", "c": ["AI", "recording", "accent", "context"], "a": 0, "skill": "Vocabulary", "d": 1}, {"q": "To start the online game, just ______ on the green \"Play\" button.", "c": ["click", "record", "respond", "pattern"], "a": 0, "skill": "Vocabulary", "d": 1}, {"q": "I couldn't ______ the singer at first because she changed her hairstyle.", "c": ["recognize", "record", "click", "communicate"], "a": 0, "skill": "Vocabulary", "d": 1}, {"q": "The teacher noticed that the new student had an Indian ______ when reading aloud.", "c": ["echo", "accent", "response", "researcher"], "a": 1, "skill": "Vocabulary", "d": 1}, {"q": "I ______ walk to school.", "c": ["usually", "now", "yesterday", "last"], "a": 0, "skill": "Grammar - adverbs of frequency", "d": 2}, {"q": "The mountains sent back an ______ of their voices when they shouted.", "c": ["accent", "recording", "echo", "chemical"], "a": 2, "skill": "Vocabulary", "d": 2}, {"q": "Please don't touch that bottle - the ______ inside could be dangerous.", "c": ["root", "response", "chemical", "click"], "a": 2, "skill": "Vocabulary", "d": 2}, {"q": "I ______ eaten French food.", "c": ["have ever", "not ever have", "have never", "never have"], "a": 2, "skill": "Grammar - present perfect", "d": 3}, {"q": "I think it ______ expensive.", "c": ["will be", "was being", "are going to be", "are"], "a": 0, "skill": "Grammar - future", "d": 3}, {"q": "I ______ her for a long time.", "c": ["have know", "have knew", "have known", "knowing"], "a": 2, "skill": "Grammar - present perfect", "d": 3}, {"q": "He started to ______ something under his breath, but no one could understand him.", "c": ["mumble", "read through", "pay attention to", "verbal"], "a": 0, "skill": "Vocabulary", "d": 3}, {"q": "The teacher asked the students to ______ the story quietly before answering the questions.", "c": ["sign language", "embarrassment", "engaged", "read through"], "a": 3, "skill": "Vocabulary", "d": 3}, {"q": "During the meeting, the teacher asked the students to ______ carefully to the instructions.", "c": ["pay attention", "read through", "nod your head", "mumble"], "a": 0, "skill": "Vocabulary", "d": 3}, {"q": "She plays the piano, ______?", "c": ["she doesn't", "doesn't she", "does she", "hasn't she"], "a": 1, "skill": "Grammar - question tags", "d": 4}, {"q": "If I ______ water, it boils.", "c": ["heat", "heats", "heating", "heated"], "a": 0, "skill": "Grammar - conditionals", "d": 4}]}, {"name": "Round 2", "questions": [{"q": "\"sad\" rhymes with ______.", "c": ["chill", "calm", "mad"], "a": 2, "skill": "Poetry - rhyme", "d": 2}, {"q": "Did you ______ your work?", "c": ["finished", "finishes", "finish", "finishing"], "a": 2, "skill": "Grammar - past simple", "d": 2}, {"q": "\"rain\" rhymes with ______.", "c": ["drain", "storm", "pass"], "a": 0, "skill": "Poetry - rhyme", "d": 2}, {"q": "\"light\" rhymes with ______.", "c": ["warm", "bright", "sun"], "a": 1, "skill": "Poetry - rhyme", "d": 2}, {"q": "The title of the poem is ______.", "c": ["Peace", "Nature", "Emotions"], "a": 2, "skill": "Poetry - Emotions", "d": 2}, {"q": "They haven't seen her ______.", "c": ["already", "yet", "almost", "just"], "a": 1, "skill": "Grammar - present perfect", "d": 3}, {"q": "We ______ to Rome next month.", "c": ["are going to fly", "flying", "would fly", "flies"], "a": 0, "skill": "Grammar - future", "d": 3}, {"q": "Have you ______ been to Greece?", "c": ["ever", "so far", "yet", "almost"], "a": 0, "skill": "Grammar - present perfect", "d": 3}, {"q": "Mary ______ three apples so far.", "c": ["eat", "has eaten", "ate", "eats"], "a": 1, "skill": "Grammar - present perfect", "d": 3}, {"q": "Maybe Sandy ______ the Pyramids.", "c": ["will visit", "are going to visit", "going", "visited"], "a": 0, "skill": "Grammar - future", "d": 3}, {"q": "If you boil water, it ______.", "c": ["evaporating", "evaporates", "evaporate", "evaporated"], "a": 1, "skill": "Grammar - conditionals", "d": 4}, {"q": "We ______ when father arrived.", "c": ["cook", "cooked", "cooking", "were cooking"], "a": 3, "skill": "Grammar - past continuous", "d": 4}, {"q": "It is time to go home, ______?", "c": ["aren't they", "isn't it", "is it", "wasn't it"], "a": 1, "skill": "Grammar - question tags", "d": 4}, {"q": "He won't open his present, ______?", "c": ["will he", "he will", "won't he", "does he"], "a": 0, "skill": "Grammar - question tags", "d": 4}, {"q": "Saleh came early yesterday, ______?", "c": ["did he", "didn't he", "doesn't he", "isn't he"], "a": 1, "skill": "Grammar - question tags", "d": 4}]}, {"name": "Round 3", "questions": [{"q": "Noha always ______ her homework.", "c": ["do", "does", "did", "is doing"], "a": 1, "skill": "Grammar - present simple", "d": 2}, {"q": "We ______ swim in the pool yesterday.", "c": ["doesn't", "didn't", "don't", "can't"], "a": 1, "skill": "Grammar - past simple", "d": 2}, {"q": "There are ______ lines in each stanza.", "c": ["2", "3", "4"], "a": 2, "skill": "Poetry - Emotions", "d": 2}, {"q": "The waiter received a ______ about the cold soup.", "c": ["mumble", "complaint", "engaged", "chorus"], "a": 1, "skill": "Vocabulary", "d": 2}, {"q": "Taking words out of ______ can change their meaning.", "c": ["response", "context", "root", "researcher"], "a": 1, "skill": "Vocabulary", "d": 2}, {"q": "The phone is ringing, I ______ it.", "c": ["answer", "answering", "will answer", "answered"], "a": 2, "skill": "Grammar - future", "d": 3}, {"q": "I haven't seen him ______ November.", "c": ["for", "yet", "since", "already"], "a": 2, "skill": "Grammar - since / for", "d": 3}, {"q": "We have won three gold medals ______.", "c": ["yet", "so far", "just", "never"], "a": 1, "skill": "Grammar - present perfect", "d": 3}, {"q": "Hush! Your father ______ to the news.", "c": ["listens", "listened", "is listening", "listen"], "a": 2, "skill": "Grammar - present continuous", "d": 3}, {"q": "I was hungry, ______ I ate a sandwich.", "c": ["so", "because", "but", "if"], "a": 0, "skill": "Grammar - linking words", "d": 3}, {"q": "Mum ______ buy me a present tomorrow.", "c": ["is going to", "would", "are going to", "won't"], "a": 0, "skill": "Grammar - future", "d": 4}, {"q": "I'll visit my friend if he ______ me.", "c": ["invite", "invites", "invited", "inviting"], "a": 1, "skill": "Grammar - conditionals", "d": 4}, {"q": "If she studies hard, she ______ the exam.", "c": ["pass", "passed", "will pass", "would pass"], "a": 2, "skill": "Grammar - conditionals", "d": 4}, {"q": "This answer is wrong. It ______ be correct.", "c": ["can't", "must", "might", "could"], "a": 0, "skill": "Grammar - modals", "d": 4}, {"q": "The phone ______ as mother was watching T.V.", "c": ["ring", "ringing", "rang", "rings"], "a": 2, "skill": "Grammar - past continuous", "d": 4}]}, {"name": "Round 4", "questions": [{"q": "Falling in front of the class gave him great ______.", "c": ["embarrassment", "listener", "groan", "verbal"], "a": 0, "skill": "Vocabulary", "d": 2}, {"q": "Computers with ______ can solve problems like humans.", "c": ["AI", "accent", "click", "root"], "a": 0, "skill": "Vocabulary", "d": 2}, {"q": "Body language is also a form of ______ between people.", "c": ["communication", "accent", "echo", "pattern"], "a": 0, "skill": "Vocabulary", "d": 2}, {"q": "The theme of this poem is expressing different ______.", "c": ["feelings", "books", "jobs"], "a": 0, "skill": "Poetry - Emotions", "d": 2}, {"q": "Good ______ helps people work together and avoid problems.", "c": ["communication", "researcher", "chemical", "echo"], "a": 0, "skill": "Vocabulary", "d": 2}, {"q": "He's lived in London ______ six months.", "c": ["since", "already", "so far", "for"], "a": 3, "skill": "Grammar - since / for", "d": 3}, {"q": "To be a good leader, you have to be a good ______.", "c": ["listener", "embarrassment", "groan", "chorus"], "a": 0, "skill": "Vocabulary", "d": 3}, {"q": "They ______ the answers of the questions yesterday.", "c": ["knew", "know", "knows", "is known"], "a": 0, "skill": "Grammar - past simple", "d": 3}, {"q": "In \"On happy days I'm like the sun\" there is ______.", "c": ["personification", "simile", "contrast"], "a": 1, "skill": "Poetry - figures of speech", "d": 3}, {"q": "If you agree with your friend, you can simply ______.", "c": ["chatty", "nod your head", "groan", "complaint"], "a": 1, "skill": "Vocabulary", "d": 3}, {"q": "They ______ swim well when they were children.", "c": ["can", "can't", "could", "will be able to"], "a": 2, "skill": "Grammar - ability", "d": 4}, {"q": "He ______ run faster than anyone in his class now.", "c": ["could", "was able to", "couldn't", "can"], "a": 3, "skill": "Grammar - ability", "d": 4}, {"q": "I'm not sure, but that man ______ be our new neighbour.", "c": ["must", "can't", "might", "mustn't"], "a": 2, "skill": "Grammar - modals", "d": 4}, {"q": "Next year, she ______ play the piano after her lessons.", "c": ["could", "will be able to", "can't", "can"], "a": 1, "skill": "Grammar - ability", "d": 4}, {"q": "She is wearing a school uniform. She ______ be a student.", "c": ["might", "must", "can't", "won't"], "a": 1, "skill": "Grammar - modals", "d": 4}]}, {"name": "Round 5", "questions": [{"q": "Sara is very ______; she can talk for hours about her day.", "c": ["complaint", "groan", "verbal", "chatty"], "a": 3, "skill": "Vocabulary", "d": 2}, {"q": "Everyone sang the ______ together at the end of the concert.", "c": ["listener", "embarrassment", "chorus", "sign language"], "a": 2, "skill": "Vocabulary", "d": 2}, {"q": "The snowflakes formed a beautiful star-shaped ______ on the window.", "c": ["recording", "root", "pattern", "response"], "a": 2, "skill": "Vocabulary", "d": 2}, {"q": "The ______ spent three years studying how children learn new words.", "c": ["response", "context", "echo", "researcher"], "a": 3, "skill": "Vocabulary", "d": 2}, {"q": "The teacher played a ______ of yesterday's lesson for the students.", "c": ["recording", "accent", "context", "pattern"], "a": 0, "skill": "Vocabulary", "d": 2}, {"q": "He stayed in the library ______ he wanted to finish his book.", "c": ["but", "because", "so", "although"], "a": 1, "skill": "Grammar - linking words", "d": 3}, {"q": "In \"Sometimes I am happy, and sometimes I am sad\" there is ______.", "c": ["personification", "simile", "contrast"], "a": 2, "skill": "Poetry - figures of speech", "d": 3}, {"q": "In \"My sadness is a gloomy cloud, with tears made of rain\" there is ______.", "c": ["personification", "simile", "contrast"], "a": 0, "skill": "Poetry - figures of speech", "d": 3}, {"q": "The students were ______ in the science experiment and asked many questions.", "c": ["engaged", "uninterested", "mumble", "complaint"], "a": 0, "skill": "Vocabulary", "d": 3}, {"q": "When the teacher announced a surprise test, many students let out a loud ______.", "c": ["nod your head", "groan", "chatty", "chorus"], "a": 1, "skill": "Vocabulary", "d": 3}, {"q": "I am singing well, ______?", "c": ["am I", "aren't I", "are I", "was I"], "a": 1, "skill": "Grammar - question tags", "d": 5}, {"q": "He hasn't been afraid, ______?", "c": ["has he", "hasn't he", "is he", "was he"], "a": 0, "skill": "Grammar - question tags", "d": 5}, {"q": "Mary doesn't go to the cinema, ______?", "c": ["did she", "doesn't she", "does she", "is she"], "a": 2, "skill": "Grammar - question tags", "d": 5}, {"q": "If she slept early, she ______ up early.", "c": ["get", "got", "will get", "would get"], "a": 3, "skill": "Grammar - conditionals", "d": 5}, {"q": "If he ______ me, I would help him with the project.", "c": ["ask", "asks", "asked", "asking"], "a": 2, "skill": "Grammar - conditionals", "d": 5}]}]}</script>
+<script>
+/* ============================================================
+   Who Wants to Be a Millionaire — Mr Salah Boraie
+   Questions come from the first-term paper: multiple choice and
+   complete-the-sentence items. One correct answer each.
+   Student-facing text is English.
+   ============================================================ */
+const GAME = {
+  resultEmail: 'salahboraie012@gmail.com',
+  resultWhatsApp: '201142784253',
+  prizes: [1000,2000,3000,5000,10000,20000,30000,50000,100000,200000,300000,500000,700000,900000,1000000],
+  rounds: []
+};
+try {
+  const bank = JSON.parse(document.getElementById('qbank').textContent || '{}');
+  GAME.rounds = bank.rounds || [];
+  GAME.subject = bank.subject || 'English · First Term';
+} catch (e) { GAME.rounds = []; }
+
+const $ = s => document.querySelector(s);
+const money = n => n.toLocaleString('en-US');
+const LETTERS = ['A','B','C','D'];
+const STATS_KEY = 'sb-m1k-stats-v1';
+let state = null, roundIndex = 0;
+
+function loadStats(){ try { return JSON.parse(localStorage.getItem(STATS_KEY) || '{}'); } catch(e){ return {}; } }
+function saveStats(s){ try { localStorage.setItem(STATS_KEY, JSON.stringify(s)); } catch(e){} }
+
+/* ---------- round picker ---------- */
+function renderRounds(){
+  const box = $('#rounds');
+  box.innerHTML = '';
+  GAME.rounds.forEach((r, i) => {
+    const b = document.createElement('button');
+    b.className = 'round' + (i === roundIndex ? ' on' : '');
+    b.innerHTML = `Round ${i + 1}<small>${r.questions.length} Q</small>`;
+    b.addEventListener('click', () => { roundIndex = i; renderRounds(); });
+    box.appendChild(b);
+  });
+}
+if (!GAME.rounds.length) {
+  document.getElementById('screen-start').innerHTML = '<div class="card"><h2>No questions yet</h2><p>The question bank is empty.</p></div>';
+}
+renderRounds();
+
+/* ---------- start ---------- */
+const nm = $('#nm'), go = $('#go');
+nm.addEventListener('input', () => { go.disabled = nm.value.trim().length < 2; });
+nm.addEventListener('keydown', e => { if (e.key === 'Enter' && !go.disabled) go.click(); });
+go.addEventListener('click', startGame);
+
+function startGame(){
+  const name = nm.value.trim().replace(/\s+/g,' ');
+  if (name.length < 2 || !GAME.rounds[roundIndex]) return;
+  state = { name, i: 0, correct: 0, prize: 0, used: {fifty:false, phone:false, audience:false}, log: [], locked:false,
+            qs: GAME.rounds[roundIndex].questions, round: roundIndex + 1 };
+  $('#screen-start').classList.add('hide');
+  $('#screen-res').classList.add('hide');
+  $('#screen-game').classList.remove('hide');
+  renderQuestion();
+}
+
+/* ---------- question ---------- */
+function renderQuestion(){
+  const q = state.qs[state.i];
+  state.locked = false;
+  $('#qcount').textContent = `ROUND ${state.round} · QUESTION ${state.i + 1} OF ${state.qs.length}`;
+  $('#prizeNow').textContent = money(GAME.prizes[state.i]);
+  $('#prog').style.width = (state.i / state.qs.length * 100) + '%';
+  $('#qnum').textContent = 'Question ' + (state.i + 1) + ' · ' + q.skill;
+  $('#qtext').textContent = q.q;
+  $('#llnote').innerHTML = '';
+  const box = $('#answers');
+  box.innerHTML = '';
+  q.c.forEach((text, idx) => {
+    const b = document.createElement('button');
+    b.className = 'ans';
+    b.dataset.idx = idx;
+    b.innerHTML = `<span class="k">${LETTERS[idx]}</span><span>${text}</span>`;
+    b.addEventListener('click', () => answer(idx));
+    box.appendChild(b);
+  });
+  $('#ll50').disabled = state.used.fifty;
+  $('#llph').disabled = state.used.phone;
+  $('#llau').disabled = state.used.audience;
+  window.scrollTo({top:0, behavior:'auto'});
+}
+
+/* ---------- answering ---------- */
+function answer(idx){
+  if (state.locked) return;
+  state.locked = true;
+  const q = state.qs[state.i];
+  const right = idx === q.a;
+  document.querySelectorAll('.ans').forEach(b => {
+    const i = +b.dataset.idx;
+    b.disabled = true;
+    if (i === q.a) b.classList.add('ok');
+    else if (i === idx) b.classList.add('bad');
+  });
+  recordStats(state.round, state.i, idx);
+  state.log.push({ n: state.i + 1, ok: right, chose: idx, right: q.a, skill: q.skill, q: q.q });
+  if (right) {
+    state.correct++;
+    state.prize = GAME.prizes[state.i];
+    setTimeout(() => {
+      state.i++;
+      if (state.i >= state.qs.length) finish();
+      else renderQuestion();
+    }, 900);
+  } else {
+    setTimeout(finish, 1500);
+  }
+}
+
+/* ---------- audience data ---------- */
+function recordStats(round, qIndex, idx){
+  const s = loadStats();
+  const k = `r${round}q${qIndex}`;
+  s[k] = s[k] || [0,0,0,0];
+  if (s[k][idx] != null) s[k][idx]++;
+  saveStats(s);
+}
+function audiencePercents(round, qIndex, correct, nOptions){
+  const s = loadStats();
+  const row = s[`r${round}q${qIndex}`];
+  const total = row ? row.reduce((a,b) => a + b, 0) : 0;
+  let p = new Array(nOptions).fill(0);
+  if (total >= 3) {
+    const raw = row.slice(0, nOptions).map(v => (v + 1) / (total + nOptions));
+    p = raw.map(v => v * 100);
+    p[correct] += 10;
+    const sum = p.reduce((a,b) => a + b, 0);
+    p = p.map(v => v / sum * 100);
+  } else {
+    const base = [14, 12, 11, 10].slice(0, nOptions);
+    const others = base.map((v,i) => i === correct ? 0 : v);
+    const osum = others.reduce((a,b) => a + b, 0) || 1;
+    const top = 55 + (qIndex % 3) * 3;
+    p = base.map((v,i) => i === correct ? top : others[i] / osum * (100 - top));
+  }
+  const rounded = p.map(v => Math.round(v));
+  const diff = 100 - rounded.reduce((a,b) => a + b, 0);
+  rounded[correct] += diff;
+  return rounded;
+}
+
+/* ---------- lifelines ---------- */
+$('#ll50').addEventListener('click', () => {
+  if (state.used.fifty || state.locked) return;
+  state.used.fifty = true;
+  $('#ll50').disabled = true;
+  const q = state.qs[state.i];
+  const remove = Math.max(1, q.c.length - 2);
+  const wrong = q.c.map((_, i) => i).filter(i => i !== q.a).sort(() => Math.random() - .5).slice(0, remove);
+  document.querySelectorAll('.ans').forEach(b => {
+    if (wrong.includes(+b.dataset.idx)) { b.disabled = true; b.classList.add('dim'); }
+  });
+  $('#llnote').innerHTML = '<div class="note"><b>50:50 used.</b> The wrong answers are gone.</div>';
+});
+
+$('#llph').addEventListener('click', () => {
+  if (state.used.phone || state.locked) return;
+  state.used.phone = true;
+  $('#llph').disabled = true;
+  const q = state.qs[state.i];
+  const friends = ['Omar','Youssef','Mariam','Nour','Ahmed','Salma','Karim','Habiba'];
+  const friend = friends[Math.floor(Math.random() * friends.length)];
+  const sure = Math.random() < 0.8;
+  let pick = q.a;
+  if (!sure) {
+    const wrong = q.c.map((_, i) => i).filter(i => i !== q.a);
+    pick = wrong[Math.floor(Math.random() * wrong.length)];
+  }
+  const confidence = sure ? (70 + Math.floor(Math.random() * 20)) : (40 + Math.floor(Math.random() * 15));
+  $('#llnote').innerHTML = `<div class="note"><b>Phone a friend.</b> ${friend} says: "I think it's <b>${LETTERS[pick]}</b> — I'm about ${confidence}% sure."</div>`;
+});
+
+$('#llau').addEventListener('click', () => {
+  if (state.used.audience || state.locked) return;
+  state.used.audience = true;
+  $('#llau').disabled = true;
+  const q = state.qs[state.i];
+  const pct = audiencePercents(state.round, state.i, q.a, q.c.length);
+  const rows = pct.map((v, i) => `<div class="barrow"><span class="lb">${LETTERS[i]}</span><span class="tr"><i data-w="${v}"></i></span><span class="pc">${v}%</span></div>`).join('');
+  $('#llnote').innerHTML = `<div class="note"><b>The audience says:</b><div class="bars">${rows}</div></div>`;
+  requestAnimationFrame(() => {
+    document.querySelectorAll('#llnote .tr i').forEach(el => { el.style.width = el.dataset.w + '%'; });
+  });
+});
+
+/* ---------- end of game ---------- */
+function finish(){
+  $('#screen-game').classList.add('hide');
+  $('#screen-res').classList.remove('hide');
+  const total = state.qs.length;
+  const million = state.correct === total;
+  $('#medal').textContent = million ? '🏆' : (state.correct >= 10 ? '🏅' : '📘');
+  $('#resTitle').textContent = million ? 'MILLIONAIRE!' : (state.correct >= 10 ? 'Well played!' : 'Good try!');
+  $('#resName').textContent = state.name;
+  $('#resScore').textContent = million
+    ? `You answered all ${total} questions correctly and won ${money(GAME.prizes[total-1])}.`
+    : `${state.correct} of ${total} correct · prize reached ${money(state.prize)} · Round ${state.round}`;
+  drawCertificate(million);
+  $('#recap').innerHTML = '<tr><th>#</th><th>Topic</th><th>Your answer</th></tr>' +
+    state.log.map(l => `<tr><td>${l.n}</td><td>${l.skill}</td><td>${l.ok ? '<span class="tick">✓ correct</span>' : `<span class="cross">✗</span> ${LETTERS[l.right]}`}</td></tr>`).join('');
+  sendResult(million);
+  window.scrollTo({top:0, behavior:'auto'});
+}
+
+/* ---------- certificate ---------- */
+function drawCertificate(million){
+  const cv = $('#cert'), x = cv.getContext('2d');
+  const tier = million ? 'OF ACHIEVEMENT' : (state.correct >= 10 ? 'OF EXCELLENCE' : 'OF PARTICIPATION');
+  const W = cv.width, H = cv.height;
+  const g = x.createLinearGradient(0, 0, W, H);
+  g.addColorStop(0, '#0f1d2e'); g.addColorStop(.55, '#16304c'); g.addColorStop(1, '#0f1d2e');
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  x.strokeStyle = '#c9a227'; x.lineWidth = 10; x.strokeRect(34, 34, W - 68, H - 68);
+  x.strokeStyle = 'rgba(233,198,90,.35)'; x.lineWidth = 2; x.strokeRect(56, 56, W - 112, H - 112);
+  x.textAlign = 'center';
+  x.fillStyle = '#9fb0c6'; x.font = '600 26px "Segoe UI",Tahoma,sans-serif';
+  x.fillText('Mr Salah Boraie'.toUpperCase(), W/2, 132);
+  x.fillStyle = '#c9a227'; x.font = '800 22px "Segoe UI",Tahoma,sans-serif';
+  x.fillText('ENGLISH  ·  FIRST TERM', W/2, 176);
+  x.fillStyle = '#ffffff'; x.font = '800 62px "Segoe UI",Tahoma,sans-serif';
+  x.fillText('CERTIFICATE', W/2, 292);
+  x.fillStyle = '#e9c65a'; x.font = '800 46px "Segoe UI",Tahoma,sans-serif';
+  x.fillText(tier, W/2, 352);
+  x.fillStyle = '#c8d5e4'; x.font = '400 26px "Segoe UI",Tahoma,sans-serif';
+  x.fillText('This certificate is presented to', W/2, 448);
+  x.fillStyle = '#ffffff'; x.font = '800 64px "Segoe UI",Tahoma,sans-serif';
+  const name = state.name.length > 22 ? state.name.slice(0, 22) + '…' : state.name;
+  x.fillText(name, W/2, 536);
+  x.strokeStyle = 'rgba(233,198,90,.55)'; x.lineWidth = 3;
+  x.beginPath(); x.moveTo(W/2 - 300, 566); x.lineTo(W/2 + 300, 566); x.stroke();
+  x.fillStyle = '#c8d5e4'; x.font = '400 28px "Segoe UI",Tahoma,sans-serif';
+  x.fillText(million ? 'for answering all questions correctly and winning' : 'for taking part in', W/2, 636);
+  x.fillStyle = '#e9c65a'; x.font = '800 40px "Segoe UI",Tahoma,sans-serif';
+  x.fillText(million ? 'ONE MILLION' : 'Who Wants to Be a Millionaire', W/2, 692);
+  x.fillStyle = '#ffffff'; x.font = '800 54px "Segoe UI",Tahoma,sans-serif';
+  x.fillText(`${state.correct} / ${state.qs.length}`, W/2, 790);
+  x.fillStyle = '#9fb0c6'; x.font = '400 24px "Segoe UI",Tahoma,sans-serif';
+  x.fillText(`correct answers · Round ${state.round}`, W/2, 826);
+  x.font = '80px "Segoe UI Emoji",sans-serif';
+  x.fillText(million ? '🏆' : (state.correct >= 10 ? '🥇' : '🎓'), W/2, 940);
+  const d = new Date();
+  x.fillStyle = '#9fb0c6'; x.font = '400 24px "Segoe UI",Tahoma,sans-serif';
+  x.fillText(d.toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric'}), W/2, 1050);
+  x.fillStyle = '#ffffff'; x.font = '800 30px "Segoe UI",Tahoma,sans-serif';
+  x.fillText('Mr Salah Boraie', W/2, 1150);
+  x.fillStyle = '#c9a227'; x.font = '600 20px "Segoe UI",Tahoma,sans-serif';
+  x.fillText('ENGLISH TEACHER', W/2, 1184);
+  x.fillStyle = 'rgba(159,176,198,.75)'; x.font = '400 20px "Segoe UI",Tahoma,sans-serif';
+  x.fillText('Who Wants to Be a Millionaire · Vocabulary, Grammar & Poetry', W/2, 1262);
+}
+
+/* ---------- share ---------- */
+$('#share').addEventListener('click', async () => {
+  const cv = $('#cert');
+  const blob = await new Promise(r => cv.toBlob(r, 'image/png'));
+  const file = new File([blob], 'certificate.png', {type:'image/png'});
+  const text = `I scored ${state.correct}/${state.qs.length} in "Who Wants to Be a Millionaire" — Mr Salah Boraie, English, First Term.`;
+  if (navigator.canShare && navigator.canShare({files:[file]})) {
+    try { await navigator.share({files:[file], text}); return; } catch(e){}
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'certificate.png';
+  a.click();
+});
+
+$('#again').addEventListener('click', () => {
+  $('#screen-res').classList.add('hide');
+  $('#screen-start').classList.remove('hide');
+  nm.value = state ? state.name : '';
+  go.disabled = !nm.value.trim();
+  renderRounds();
+  window.scrollTo({top:0});
+});
+
+$('#nextRound').addEventListener('click', () => {
+  if (GAME.rounds.length > 1) {
+    roundIndex = (roundIndex + 1) % GAME.rounds.length;
+  }
+  $('#screen-res').classList.add('hide');
+  $('#screen-start').classList.remove('hide');
+  nm.value = state ? state.name : '';
+  go.disabled = !nm.value.trim();
+  renderRounds();
+  window.scrollTo({top:0});
+});
+
+/* ---------- WhatsApp fallback ---------- */
+function showWhatsApp(){
+  const note = $('#sentNote');
+  const btn = $('#wa');
+  const text = `Millionaire game result%0AName: ${state.name}%0ARound: ${state.round}%0AScore: ${state.correct} / ${state.qs.length}%0APrize: ${money(state.prize)}`;
+  btn.href = 'https://wa.me/' + GAME.resultWhatsApp + '?text=' + encodeURIComponent(
+    `Millionaire game result\nName: ${state.name}\nRound: ${state.round}\nScore: ${state.correct} / ${state.qs.length}\nPrize: ${money(state.prize)}`);
+  btn.classList.remove('hide');
+  note.textContent = 'Tap "Send the result to Mr Salah" above, and share your certificate in the group.';
+}
+
+/* ---------- send the result ---------- */
+async function sendResult(million){
+  const note = $('#sentNote');
+  note.textContent = 'Sending your result to Mr Salah…';
+  const payload = {
+    _subject: `Millionaire game — ${state.name} — ${state.correct}/${state.qs.length}`,
+    name: state.name,
+    round: 'Round ' + state.round,
+    score: `${state.correct} / ${state.qs.length}`,
+    prize: money(state.prize),
+    result: million ? 'MILLIONAIRE' : 'finished',
+    game: 'Who Wants to Be a Millionaire · ' + (GAME.subject || 'English · First Term'),
+    when: new Date().toISOString()
+  };
+  const send = fetch('https://formsubmit.co/ajax/' + GAME.resultEmail, {
+    method: 'POST',
+    headers: {'Content-Type':'application/json','Accept':'application/json'},
+    body: JSON.stringify(payload)
+  }).then(async res => {
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    let data = null;
+    try { data = await res.json(); } catch (e) { return 'sent'; }
+    return (data && (data.success === true || data.success === 'true')) ? 'sent' : 'refused';
+  }).catch(() => 'failed');
+
+  // the mail service can take a while: never leave the student waiting on it
+  const outcome = await Promise.race([send, new Promise(r => setTimeout(() => r('slow'), 9000))]);
+  if (outcome === 'sent') {
+    note.textContent = 'Your result has been sent to Mr Salah.';
+  } else if (outcome === 'refused' || outcome === 'failed') {
+    note.textContent = 'Your result is saved on this device. Share your certificate in the group so Mr Salah can see it.';
+  } else {
+    note.textContent = 'Your result is on its way to Mr Salah. Share your certificate in the group too.';
+    send.then(r => { if (r === 'failed' || r === 'refused') showWhatsApp(); });
+  }
+  if (outcome === 'refused' || outcome === 'failed') showWhatsApp();
+}
+</script>
+</body>
+</html>
