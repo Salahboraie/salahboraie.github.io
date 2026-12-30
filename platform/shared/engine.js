@@ -699,9 +699,10 @@
     const directions = q.directions || m.directions || '';
     const total = m.questions.length;
     const answeredCount = m.questions.filter((_, i) => state.answers[flatIndex(state.mi, i)] !== undefined).length;
-    /* On a phone a real reading passage and its question do not fit together, so
-       they become two tabs. A short grammar stem stays on one screen. */
-    const tabsMode = !!passage && String(passage).length > 280;
+    /* On a phone the passage and its question share one screen: the passage sits
+       in a panel above the question, and the student can fold the panel away when
+       they want the choices on the whole screen. On a laptop the two sit side by
+       side exactly as before. */
 
     const productLabel = (state.exam && state.exam.productLabel) || SB.productName();
     el('stage').innerHTML = `
@@ -732,11 +733,12 @@
         </div></div>
         <div class="bb-prodmini">${productLabel}</div>
         <div class="wrap bb-body">
-          <div class="qwrap${tabsMode ? ' tabs' : ''}${passage ? '' : ' nopass'}" id="qwrap" data-tab="${chosen !== undefined ? 'q' : 'passage'}">
-            ${tabsMode ? `<div class="ptabs" id="ptabs">
-              <button type="button" data-pane="passage" class="${chosen !== undefined ? '' : 'on'}">Passage</button>
-              <button type="button" data-pane="q" class="${chosen !== undefined ? 'on' : ''}">Question</button>
-            </div>` : ''}
+          <div class="qwrap${passage ? '' : ' nopass'}" id="qwrap" data-popen="1">
+            ${passage ? `<button class="phead" id="phead" type="button" aria-expanded="true" aria-controls="paneP">
+              <span class="phead-t">Passage</span>
+              <span class="phead-h" id="pheadHint">tap to hide</span>
+              <span class="pchev" aria-hidden="true">&#9662;</span>
+            </button>` : ''}
             ${passage ? `<div class="pane pane-p" id="paneP">
               <div class="passage" id="passage">${(() => {
                 const siblings = (m.questions || []).filter(x => x && x.passage && x.passage === q.passage);
@@ -784,15 +786,15 @@
         </div>
       </div>`;
 
-    const ptabs = el('ptabs');
-    if (ptabs) {
-      ptabs.querySelectorAll('button').forEach(b => {
-        b.onclick = () => {
-          el('qwrap').dataset.tab = b.dataset.pane;
-          ptabs.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
-          if (b.dataset.pane === 'passage') showPassageAnchor();
-        };
-      });
+    const phead = el('phead');
+    if (phead) {
+      phead.onclick = () => {
+        const open = el('qwrap').dataset.popen !== '0';
+        el('qwrap').dataset.popen = open ? '0' : '1';
+        phead.setAttribute('aria-expanded', String(!open));
+        el('pheadHint').textContent = open ? 'tap to show' : 'tap to hide';
+        if (!open) showPassageAnchor();
+      };
     }
     showPassageAnchor();
 
