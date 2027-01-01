@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Greenhouse Effect — Vocabulary and Grammar</title>
+<style>
+:root {
+  --ink: #251f21;
+  --ink-2: #585254;
+  --ink-4: #c0bebf;
+  --hairline: #eae9ea;
+  --teal: #73a89a;
+  --red: #ed313e;
+  --page: #ffffff;
+  --sand: #f4efec;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--sand);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+.sheet {
+  background: var(--page);
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 20px 40px;
+  min-height: 100vh;
+}
+@media (min-width: 760px) { .sheet { margin: 32px auto; padding: 44px 56px 56px; border-radius: 8px; min-height: 0; } }
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin: 0 0 14px;
+}
+@media (min-width: 760px) { h1 { font-size: 36px; } }
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: 21px;
+  letter-spacing: -0.01em;
+  margin: 34px 0 14px;
+}
+.fact { color: var(--ink-2); font-size: 14px; margin: 0 0 18px; }
+.intro { margin: 0 0 8px; }
+.muted { color: var(--ink-2); }
+.small { font-size: 13px; }
+dl.facts { margin: 0 0 4px; }
+dl.facts div { display: flex; gap: 16px; padding: 12px 0; border-top: 1px solid var(--hairline); }
+dl.facts div:last-child { border-bottom: 1px solid var(--hairline); }
+dl.facts dt { flex: 0 0 34%; max-width: 200px; color: var(--ink-2); font-size: 14px; margin: 0; }
+dl.facts dd { margin: 0; font-size: 14px; }
+.field { margin: 24px 0 0; }
+.field label { display: block; font-size: 13px; color: var(--ink-2); margin-bottom: 6px; }
+.field input {
+  width: 100%; min-height: 46px; padding: 11px 13px;
+  border: 1px solid var(--hairline); border-radius: 8px;
+  font: inherit; color: var(--ink); background: #fff;
+}
+.field input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.btn {
+  display: inline-block; min-height: 44px; padding: 11px 18px;
+  border: 1px solid transparent; border-radius: 6px;
+  font: inherit; font-size: 14px; font-weight: 600;
+  cursor: pointer; text-decoration: none; text-align: center;
+}
+.btn-primary { background: var(--ink); color: #fff; }
+.btn-secondary { background: #fff; color: var(--ink); border-color: var(--hairline); }
+.btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.btn[disabled] { color: var(--ink-4); border-color: var(--hairline); background: #fff; cursor: default; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.note { border-left: 2px solid var(--hairline); padding: 2px 0 2px 16px; margin: 22px 0 0; }
+.note strong { display: block; margin-bottom: 4px; }
+.top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--hairline); padding-bottom: 10px; }
+.count { font-size: 13px; color: var(--ink-2); }
+.timer { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.timer.low { color: var(--red); }
+.bar { height: 3px; border-radius: 2px; background: var(--hairline); margin: 12px 0 20px; overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--teal); border-radius: 2px; transition: width .25s ease; }
+.q { font-size: 16px; line-height: 1.55; margin: 0 0 16px; }
+@media (min-width: 760px) { .q { font-size: 17px; } }
+.opts { display: grid; gap: 8px; }
+.opt {
+  display: flex; align-items: flex-start; gap: 12px; width: 100%;
+  min-height: 48px; padding: 12px 14px; text-align: left;
+  border: 1px solid var(--hairline); border-radius: 10px;
+  background: #fff; color: var(--ink); font: inherit; font-size: 14px; line-height: 1.45;
+  cursor: pointer;
+}
+.opt:hover { border-color: var(--ink-4); }
+.opt:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.opt.chosen { border-color: var(--teal); background: rgba(115,168,154,.12); }
+.letter {
+  flex: 0 0 22px; height: 22px; display: grid; place-items: center;
+  border: 1px solid var(--ink-4); border-radius: 50%;
+  font-size: 11px; font-weight: 600; color: var(--ink-2);
+}
+.opt.chosen .letter { background: var(--teal); border-color: var(--teal); color: #fff; }
+.nav { display: flex; align-items: center; gap: 8px; margin-top: 20px; }
+.spacer { flex: 1; }
+.jump { border: 0; background: none; padding: 10px 4px; min-height: 44px; color: var(--ink-2); font: inherit; font-size: 12px; text-decoration: underline; cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(8, minmax(0,1fr)); gap: 6px; margin-top: 14px; }
+@media (max-width: 520px) { .grid { grid-template-columns: repeat(5, minmax(0,1fr)); } }
+.cell { min-height: 40px; border: 1px solid var(--hairline); border-radius: 6px; background: #fff; color: var(--ink-2); font: inherit; font-size: 12px; cursor: pointer; }
+.cell.answered { border-color: var(--teal); background: rgba(115,168,154,.18); color: var(--ink); font-weight: 600; }
+.cell.current { box-shadow: inset 0 0 0 2px var(--ink); }
+.missed { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.missed p { margin: 0; font-size: 14px; line-height: 1.5; }
+.missed .given { color: var(--ink-2); }
+.missed .correct { color: var(--teal); font-weight: 600; }
+.key { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.key .kq { margin: 0 0 6px; font-size: 14px; line-height: 1.5; }
+.key ul { list-style: none; margin: 0; padding: 0; }
+.key li { font-size: 13px; line-height: 1.45; color: var(--ink-2); }
+.key li.ok { color: var(--teal); font-weight: 600; }
+.key .kl { display: inline-block; min-width: 16px; font-weight: 600; }
+footer { margin-top: 32px; font-size: 13px; color: var(--ink-2); }
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div class="sheet" id="sheet"></div>
+<script>
+var QUESTIONS = [{"n": 1, "section": "Vocabulary", "text": "The variety of plant and animal life in a forest is known as ______.", "options": ["intensity", "biodiversity", "consensus", "fraction"], "answer": 1}, {"n": 2, "section": "Vocabulary", "text": "Scientists say the polar ice is melting at an ______ rate.", "options": ["achievable", "economic", "alarming", "available"], "answer": 2}, {"n": 3, "section": "Vocabulary", "text": "The ______ of the hurricane increased as winds reached 200 km/h.", "options": ["intensity", "intermittency", "investment", "agriculture"], "answer": 0}, {"n": 4, "section": "Vocabulary", "text": "After long discussions, the scientists reached a ______ about the main cause of the warming.", "options": ["fraction", "habitat", "yield", "consensus"], "answer": 3}, {"n": 5, "section": "Vocabulary", "text": "Only a small ______ of the country’s electricity still comes from coal.", "options": ["fraction", "pattern", "species", "threat"], "answer": 0}, {"n": 6, "section": "Vocabulary", "text": "Gases in the atmosphere trap heat and warm the Earth. This is the ______.", "options": ["water cycle", "greenhouse effect", "food chain", "carbon footprint"], "answer": 1}, {"n": 7, "section": "Vocabulary", "text": "Long-term changes in temperature and weather patterns are called ______.", "options": ["acidification", "deforestation", "climate change", "irrigation"], "answer": 2}, {"n": 8, "section": "Vocabulary", "text": "Coal, oil and natural gas are examples of ______.", "options": ["renewable sources", "fossil fuels", "solar panels", "green hydrogen"], "answer": 1}, {"n": 9, "section": "Vocabulary", "text": "The irregular production of solar and wind energy is known as ______.", "options": ["intensity", "reliability", "intermittency", "sufficiency"], "answer": 2}, {"n": 10, "section": "Vocabulary", "text": "______ energy uses the natural heat from inside the Earth.", "options": ["Hydroelectric", "Kinetic", "Photovoltaic", "Geothermal"], "answer": 3}, {"n": 11, "section": "Vocabulary", "text": "The rise in the acidity of the sea, caused by carbon dioxide, is called ocean ______.", "options": ["acidification", "evaporation", "condensation", "precipitation"], "answer": 0}, {"n": 12, "section": "Vocabulary", "text": "Many species are now close to ______ because their habitats are disappearing.", "options": ["adoption", "maintenance", "transition", "extinction"], "answer": 3}, {"n": 13, "section": "Vocabulary", "text": "A long period with little or no rain is called a ______.", "options": ["flood", "hurricane", "drought", "wildfire"], "answer": 2}, {"n": 14, "section": "Vocabulary", "text": "Emergency drills improve a community’s ______ for disasters.", "options": ["advocacy", "agriculture", "biodiversity", "preparedness"], "answer": 3}, {"n": 15, "section": "Vocabulary", "text": "Farmers expect a good ______ of wheat this year.", "options": ["habitat", "yield", "policy", "barrier"], "answer": 1}, {"n": 16, "section": "Vocabulary", "text": "Planting drought-resistant crops is one of the ______ farmers use.", "options": ["adaptation strategies", "employment opportunities", "carbon footprints", "advocacy groups"], "answer": 0}, {"n": 17, "section": "Vocabulary", "text": "“The damage is irreversible.” The word irreversible is closest in meaning to ______.", "options": ["changeable", "temporary", "permanent", "immediate"], "answer": 2}, {"n": 18, "section": "Vocabulary", "text": "“Factories release harmful gases.” The word release has an antonymous meaning to ______.", "options": ["emit", "discharge", "retain", "free"], "answer": 2}, {"n": 19, "section": "Vocabulary", "text": "“Storage can mitigate the problem.” The word mitigate is closest in meaning to ______.", "options": ["worsen", "aggravate", "intensify", "alleviate"], "answer": 3}, {"n": 20, "section": "Vocabulary", "text": "Rising sea levels ______ the safety of coastal cities. (threat)", "options": ["threaten", "threat", "threatening", "threatened"], "answer": 0}, {"n": 21, "section": "Grammar", "text": "Visitors ______ take photographs inside the museum; it is forbidden.", "options": ["don’t have to", "mustn’t", "needn’t", "should"], "answer": 1}, {"n": 22, "section": "Grammar", "text": "All citizens ______ pay their taxes; it is the law.", "options": ["should", "don’t have to", "must", "might"], "answer": 2}, {"n": 23, "section": "Grammar", "text": "Dalia ______ take a bus to work this morning because her car broke down.", "options": ["didn’t have to", "had to", "needn’t", "must"], "answer": 1}, {"n": 24, "section": "Grammar", "text": "There is no hurry. You ______ that report until Friday.", "options": ["don’t have to finish", "mustn’t finish", "shouldn’t have finished", "didn’t have to finish"], "answer": 0}, {"n": 25, "section": "Grammar", "text": "More money has been wasted. You ______ all these toys.", "options": ["can’t have bought", "mustn’t have bought", "needn’t have bought", "shouldn’t buy"], "answer": 2}, {"n": 26, "section": "Grammar", "text": "It was a holiday, so we ______ go to school.", "options": ["didn’t have to", "needn’t have", "mustn’t", "shouldn’t have"], "answer": 0}, {"n": 27, "section": "Grammar", "text": "Nobody answered the phone, so they ______ have gone out.", "options": ["can’t", "shouldn’t", "must", "needn’t"], "answer": 2}, {"n": 28, "section": "Grammar", "text": "He ______ be in Cairo; I saw him in Alexandria an hour ago.", "options": ["mustn’t", "needn’t", "shouldn’t", "can’t"], "answer": 3}, {"n": 29, "section": "Grammar", "text": "The road is blocked, so the delivery ______ be late.", "options": ["might", "can", "should", "needn’t"], "answer": 0}, {"n": 30, "section": "Grammar", "text": "You ______ have told me you were coming. I would have met you at the station.", "options": ["must", "should", "needn’t", "can’t"], "answer": 1}, {"n": 31, "section": "Grammar", "text": "It was a mistake to sell the car so cheaply. We ______ it.", "options": ["shouldn’t have sold", "mustn’t have sold", "needn’t have sold", "couldn’t have sold"], "answer": 0}, {"n": 32, "section": "Grammar", "text": "You ______ to take an umbrella; it is not going to rain.", "options": ["mustn’t", "needn’t", "couldn’t", "don’t need"], "answer": 3}, {"n": 33, "section": "Grammar", "text": "Your car ______ before the journey; it is no longer safe.", "options": ["must be rechecked", "must to be rechecked", "must been rechecked", "must recheck"], "answer": 0}, {"n": 34, "section": "Grammar", "text": "By next June, my brother ______ drive a car.", "options": ["can", "will be able to", "could", "must"], "answer": 1}, {"n": 35, "section": "Grammar", "text": "Sara ______ run five kilometres when she was at school, but not any more.", "options": ["could", "can", "must", "should"], "answer": 0}, {"n": 36, "section": "Grammar", "text": "After hours of negotiation, the two sides ______ reach an agreement.", "options": ["could", "were able to", "can", "must"], "answer": 1}, {"n": 37, "section": "Grammar", "text": "______ I use your dictionary for a moment, please?", "options": ["Must", "Should", "Need", "May"], "answer": 3}, {"n": 38, "section": "Grammar", "text": "Students ______ leave the exam room before the bell rings.", "options": ["don’t have to", "needn’t", "aren’t allowed to", "might not"], "answer": 2}, {"n": 39, "section": "Grammar", "text": "You ______ follow the traffic rules; it is not only advisable, it is necessary.", "options": ["should", "can", "ought to", "must"], "answer": 3}, {"n": 40, "section": "Grammar", "text": "I ______ rather stay at home tonight than go to the club.", "options": ["should", "must", "may", "would"], "answer": 3}];
+var LETTERS = ['A','B','C','D'];
+var OPEN_AT = '2027-01-01T00:00:00+02:00';
+var CLOSE_AT = '2027-01-03T23:59:00+02:00';
+var DURATION = 30 * 60;
+var WHATSAPP = '201142784253';
+var TOTAL = QUESTIONS.length;
+var VOCAB_TOTAL = QUESTIONS.filter(function (q) { return q.section === 'Vocabulary'; }).length;
+var GRAMMAR_TOTAL = TOTAL - VOCAB_TOTAL;
+var STORE_KEY = 'greenhouse-exam-v1';
+
+var state = {
+  phase: 'cover',
+  name: '',
+  index: 0,
+  answers: QUESTIONS.map(function () { return null; }),
+  endsAt: 0,
+  secondsLeft: DURATION,
+  startedAt: 0,
+  submittedAt: 0,
+  confirming: false,
+  showGrid: false
+};
+
+var timerId = null;
+
+function pad(n) { return n < 10 ? '0' + n : '' + n; }
+function clock(s) { s = Math.max(0, s); return pad(Math.floor(s / 60)) + ':' + pad(s % 60); }
+function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+function dayLine(iso) {
+  var d = new Date(iso);
+  var days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var h = d.getHours(), m = d.getMinutes(), ap = h >= 12 ? 'pm' : 'am';
+  h = h % 12 === 0 ? 12 : h % 12;
+  return days[d.getDay()] + ' ' + d.getDate() + ' ' + months[d.getMonth()] + ' at ' + h + (m ? ':' + pad(m) : '') + ' ' + ap;
+}
+
+function save() {
+  try {
+    localStorage.setItem(STORE_KEY, JSON.stringify({
+      name: state.name, answers: state.answers, index: state.index,
+      startedAt: state.startedAt, endsAt: state.endsAt, submittedAt: state.submittedAt
+    }));
+  } catch (e) {}
+}
+function load() {
+  try {
+    var raw = localStorage.getItem(STORE_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch (e) { return null; }
+}
+
+function score() {
+  var total = 0, vocab = 0;
+  QUESTIONS.forEach(function (q, i) {
+    if (state.answers[i] === q.answer) { total++; if (q.section === 'Vocabulary') vocab++; }
+  });
+  return { total: total, vocab: vocab, grammar: total - vocab };
+}
+
+function start() {
+  var minutesToClose = Math.floor((new Date(CLOSE_AT).getTime() - Date.now()) / 60000);
+  var length = Math.max(60, Math.min(DURATION, minutesToClose * 60));
+  state.phase = 'exam';
+  state.index = 0;
+  state.secondsLeft = length;
+  state.startedAt = Date.now();
+  state.endsAt = Date.now() + length * 1000;
+  save();
+  render();
+  tick();
+}
+
+function finish() {
+  if (state.phase !== 'exam') return;
+  state.phase = 'result';
+  state.confirming = false;
+  state.showGrid = false;
+  state.submittedAt = Date.now();
+  save();
+  render();
+  window.scrollTo(0, 0);
+}
+
+function tick() {
+  if (timerId) { clearInterval(timerId); timerId = null; }
+  if (state.phase !== 'exam') return;
+  timerId = setInterval(function () {
+    var left = Math.round((state.endsAt - Date.now()) / 1000);
+    state.secondsLeft = Math.max(0, left);
+    var el = document.getElementById('timer');
+    if (el) {
+      el.textContent = clock(state.secondsLeft);
+      el.className = 'timer' + (state.secondsLeft <= 300 ? ' low' : '');
+    }
+    if (state.secondsLeft <= 0) { clearInterval(timerId); timerId = null; finish(); }
+  }, 500);
+}
+
+function cover() {
+  return '' +
+  '<h1>The Greenhouse Effect</h1>' +
+  '<p class="fact">40 questions · 30 minutes</p>' +
+  '<p class="intro">Vocabulary and grammar exam, Mr. Salah Boraie</p>' +
+  '<h2>Before you start</h2>' +
+  '<dl class="facts">' +
+    '<div><dt>Questions</dt><dd>' + VOCAB_TOTAL + ' vocabulary and ' + GRAMMAR_TOTAL + ' grammar questions</dd></div>' +
+    '<div><dt>Answers</dt><dd>One choice for each question</dd></div>' +
+    '<div><dt>Time</dt><dd>30 minutes, in one sitting</dd></div>' +
+    '<div><dt>Marking</dt><dd>Your score appears when you submit</dd></div>' +
+  '</dl>' +
+  '<div class="field"><label for="name">Your name</label>' +
+  '<input id="name" type="text" value="' + esc(state.name) + '" placeholder="Write your full name" autocomplete="name"></div>' +
+  '<div class="actions"><button type="button" class="btn btn-primary" id="start">Start the exam</button></div>' +
+  '<div class="note"><strong>When it closes</strong>The exam closes on ' + dayLine(CLOSE_AT) + '. You can start any time before then, and your 30 minutes begin when you press Start.</div>';
+}
+
+function exam() {
+  var q = QUESTIONS[state.index];
+  var answered = state.answers.filter(function (a) { return a != null; }).length;
+  var opts = q.options.map(function (option, i) {
+    var chosen = state.answers[state.index] === i;
+    return '<button type="button" role="radio" aria-checked="' + chosen + '" class="opt' + (chosen ? ' chosen' : '') + '" data-opt="' + i + '">' +
+      '<span class="letter">' + LETTERS[i] + '</span><span>' + esc(option) + '</span></button>';
+  }).join('');
+  var grid = '';
+  if (state.showGrid) {
+    grid = '<div class="grid">' + QUESTIONS.map(function (item, i) {
+      var cls = 'cell' + (state.answers[i] != null ? ' answered' : '') + (i === state.index ? ' current' : '');
+      return '<button type="button" class="' + cls + '" data-jump="' + i + '" aria-label="Question ' + item.n + (state.answers[i] != null ? ', answered' : '') + '">' + item.n + '</button>';
+    }).join('') + '</div>';
+  }
+  return '' +
+  '<div class="top"><span class="count">Question ' + (state.index + 1) + ' of ' + TOTAL + ' · ' + q.section + '</span>' +
+  '<span class="timer' + (state.secondsLeft <= 300 ? ' low' : '') + '" id="timer">' + clock(state.secondsLeft) + '</span></div>' +
+  '<div class="bar"><span style="width:' + (((state.index + 1) / TOTAL) * 100) + '%"></span></div>' +
+  '<p class="q">' + esc(q.text) + '</p>' +
+  '<div class="opts" role="radiogroup" aria-label="Question ' + (state.index + 1) + '">' + opts + '</div>' +
+  '<div class="nav">' +
+    '<button type="button" class="btn btn-secondary" id="back"' + (state.index === 0 ? ' disabled' : '') + '>Back</button>' +
+    '<span class="spacer"></span>' +
+    '<button type="button" class="jump" id="toggle">' + (state.showGrid ? 'Hide all questions' : 'All questions (' + answered + '/' + TOTAL + ')') + '</button>' +
+    '<span class="spacer"></span>' +
+    (state.index < TOTAL - 1
+      ? '<button type="button" class="btn btn-primary" id="next">Next</button>'
+      : '<button type="button" class="btn btn-primary" id="submit">Submit</button>') +
+  '</div>' + grid;
+}
+
+function confirmScreen() {
+  var answered = state.answers.filter(function (a) { return a != null; }).length;
+  return '' +
+  '<div class="top"><span class="count">Submit</span><span class="timer" id="timer">' + clock(state.secondsLeft) + '</span></div>' +
+  '<div class="bar"><span style="width:100%"></span></div>' +
+  '<p class="q">You have answered ' + answered + ' of ' + TOTAL + ' questions. Submit now? You cannot change your answers after this.</p>' +
+  '<div class="actions">' +
+    '<button type="button" class="btn btn-primary" id="confirm">Yes, submit</button>' +
+    '<button type="button" class="btn btn-secondary" id="cancel">Keep working</button>' +
+  '</div>';
+}
+
+function result() {
+  var s = score();
+  var percent = Math.round((s.total / TOTAL) * 100);
+  var used = Math.max(0, Math.round(((state.submittedAt || Date.now()) - state.startedAt) / 1000));
+  var missed = QUESTIONS.filter(function (q, i) { return state.answers[i] !== q.answer; });
+  var who = state.name.trim();
+  var message = 'The Greenhouse Effect exam\nName: ' + (who || 'Student') + '\nScore: ' + s.total + ' / ' + TOTAL +
+    '\nVocabulary: ' + s.vocab + ' / ' + VOCAB_TOTAL + '\nGrammar: ' + s.grammar + ' / ' + GRAMMAR_TOTAL;
+  var wa = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(message);
+  var list = missed.length ? '<ul class="missed">' + missed.map(function (q) {
+    var given = state.answers[q.n - 1];
+    return '<li><p>' + q.n + '. ' + esc(q.text) + '</p>' +
+      '<p class="given">' + (given == null ? 'You left this one empty' : 'You chose ' + LETTERS[given] + '. ' + esc(q.options[given])) + '</p>' +
+      '<p class="correct">Correct: ' + LETTERS[q.answer] + '. ' + esc(q.options[q.answer]) + '</p></li>';
+  }).join('') + '</ul>' : '';
+  return '' +
+  '<h1>Your result</h1>' +
+  '<p class="fact">' + s.total + ' out of ' + TOTAL + '</p>' +
+  '<p class="intro">' + (who ? esc(who) + ', here is how you did.' : 'Here is how you did.') + '</p>' +
+  '<h2>Score</h2>' +
+  '<dl class="facts">' +
+    '<div><dt>Total</dt><dd>' + s.total + ' / ' + TOTAL + ' (' + percent + '%)</dd></div>' +
+    '<div><dt>Vocabulary</dt><dd>' + s.vocab + ' / ' + VOCAB_TOTAL + '</dd></div>' +
+    '<div><dt>Grammar</dt><dd>' + s.grammar + ' / ' + GRAMMAR_TOTAL + '</dd></div>' +
+    '<div><dt>Time used</dt><dd>' + Math.floor(used / 60) + ' min ' + pad(used % 60) + ' s</dd></div>' +
+  '</dl>' +
+  (missed.length
+    ? '<div class="note"><strong>' + missed.length + ' to look at again</strong>The correct answer is shown in green under each one.</div><h2>Answers to check</h2>' + list
+    : '<div class="note"><strong>Full marks</strong>Every answer is correct.</div>') +
+  '<h2>Send it on</h2>' +
+  '<p class="muted">Tap the button to send your score to Mr. Salah on WhatsApp.</p>' +
+  '<div class="actions"><a class="btn btn-primary" href="' + wa + '" target="_blank" rel="noreferrer">Send my result to Mr. Salah</a></div>';
+}
+
+function key() {
+  function block(section) {
+    return QUESTIONS.filter(function (q) { return q.section === section; }).map(function (q) {
+      return '<li><p class="kq">' + q.n + '. ' + esc(q.text) + '</p><ul>' + q.options.map(function (option, i) {
+        return '<li class="' + (i === q.answer ? 'ok' : '') + '"><span class="kl">' + LETTERS[i] + '</span> ' + esc(option) + (i === q.answer ? ' — correct' : '') + '</li>';
+      }).join('') + '</ul></li>';
+    }).join('');
+  }
+  return '<h1>Answer key</h1>' +
+    '<p class="fact">For Mr. Salah only</p>' +
+    '<p class="intro">Every question with its correct answer marked. Do not send this page to students.</p>' +
+    '<h2>Vocabulary, ' + VOCAB_TOTAL + ' questions</h2><ul class="key">' + block('Vocabulary') + '</ul>' +
+    '<h2>Grammar, ' + GRAMMAR_TOTAL + ' questions</h2><ul class="key">' + block('Grammar') + '</ul>';
+}
+
+function windowState() {
+  var now = Date.now();
+  if (now < new Date(OPEN_AT).getTime()) return 'early';
+  if (now > new Date(CLOSE_AT).getTime()) return 'closed';
+  return 'open';
+}
+
+function render() {
+  var sheet = document.getElementById('sheet');
+  var foot = '';
+  if (location.hash === '#key') { sheet.innerHTML = key(); bind(); return; }
+
+  var ws = windowState();
+  if (ws === 'early') {
+    sheet.innerHTML = '<h1>The Greenhouse Effect</h1><p class="fact">Vocabulary and grammar</p><p class="intro">Mr. Salah Boraie</p>' +
+      '<div class="note"><strong>Not open yet</strong>This exam opens on ' + dayLine(OPEN_AT) + '. Come back then.</div>';
+    return;
+  }
+  if (ws === 'closed' && state.phase !== 'result') {
+    sheet.innerHTML = '<h1>The Greenhouse Effect</h1><p class="fact">Vocabulary and grammar</p><p class="intro">Mr. Salah Boraie</p>' +
+      '<div class="note"><strong>This exam has closed</strong>It was open until ' + dayLine(CLOSE_AT) + ' and no longer accepts answers.</div>';
+    return;
+  }
+
+  if (state.phase === 'cover') { sheet.innerHTML = cover(); foot = 'Answers are marked on this page. Nothing is sent to Mr. Salah unless you tap the button on your result.'; }
+  else if (state.phase === 'exam') { sheet.innerHTML = state.confirming ? confirmScreen() : exam(); foot = 'Your answers stay on this device until you submit.'; }
+  else { sheet.innerHTML = result(); foot = 'Marked on this page from the answers you chose. Your score reaches Mr. Salah only if you send it.'; }
+  sheet.innerHTML += '<footer>' + foot + '</footer>';
+  bind();
+}
+
+function bind() {
+  var sheet = document.getElementById('sheet');
+  var name = document.getElementById('name');
+  if (name) name.addEventListener('input', function () { state.name = name.value; save(); });
+  var startBtn = document.getElementById('start');
+  if (startBtn) startBtn.addEventListener('click', start);
+  var back = document.getElementById('back');
+  if (back) back.addEventListener('click', function () { state.index = Math.max(0, state.index - 1); save(); render(); window.scrollTo(0, 0); });
+  var next = document.getElementById('next');
+  if (next) next.addEventListener('click', function () { state.index = Math.min(TOTAL - 1, state.index + 1); save(); render(); window.scrollTo(0, 0); });
+  var submit = document.getElementById('submit');
+  if (submit) submit.addEventListener('click', function () { state.confirming = true; render(); window.scrollTo(0, 0); });
+  var toggle = document.getElementById('toggle');
+  if (toggle) toggle.addEventListener('click', function () { state.showGrid = !state.showGrid; render(); });
+  var confirmBtn = document.getElementById('confirm');
+  if (confirmBtn) confirmBtn.addEventListener('click', finish);
+  var cancel = document.getElementById('cancel');
+  if (cancel) cancel.addEventListener('click', function () { state.confirming = false; render(); });
+  Array.prototype.forEach.call(sheet.querySelectorAll('[data-opt]'), function (btn) {
+    btn.addEventListener('click', function () {
+      state.answers[state.index] = parseInt(btn.getAttribute('data-opt'), 10);
+      save(); render();
+    });
+  });
+  Array.prototype.forEach.call(sheet.querySelectorAll('[data-jump]'), function (btn) {
+    btn.addEventListener('click', function () {
+      state.index = parseInt(btn.getAttribute('data-jump'), 10);
+      state.showGrid = false; save(); render(); window.scrollTo(0, 0);
+    });
+  });
+}
+
+(function boot() {
+  var saved = load();
+  if (saved && saved.startedAt) {
+    state.name = saved.name || '';
+    state.answers = (saved.answers && saved.answers.length === TOTAL) ? saved.answers : state.answers;
+    state.index = saved.index || 0;
+    state.startedAt = saved.startedAt;
+    state.endsAt = saved.endsAt;
+    if (saved.submittedAt) {
+      state.submittedAt = saved.submittedAt;
+      state.phase = 'result';
+    } else {
+      var left = Math.round((saved.endsAt - Date.now()) / 1000);
+      if (left > 0) { state.phase = 'exam'; state.secondsLeft = left; }
+      else { state.phase = 'result'; state.submittedAt = saved.endsAt; }
+    }
+  }
+  render();
+  if (state.phase === 'exam') tick();
+})();
+</script>
+</body>
+</html>
