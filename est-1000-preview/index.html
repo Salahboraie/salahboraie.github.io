@@ -72,7 +72,7 @@ body{
 .topbar{
   position:absolute;
   top:0; left:0; right:0;
-  height:36px;
+  height:calc(36px + env(safe-area-inset-top));
   padding-top:env(safe-area-inset-top);
   display:flex;
   align-items:center;
@@ -86,7 +86,7 @@ body{
 }
 .stage{
   position:absolute;
-  top:38px; bottom:66px; left:6px; right:6px;
+  top:calc(38px + env(safe-area-inset-top)); bottom:calc(66px + env(safe-area-inset-bottom)); left:6px; right:6px;
   display:flex;
   align-items:center;
   justify-content:center;
@@ -120,7 +120,7 @@ body{
 .controls{
   position:absolute;
   left:0; right:0; bottom:0;
-  height:66px;
+  height:calc(66px + env(safe-area-inset-bottom));
   padding-bottom:env(safe-area-inset-bottom);
   display:flex;
   align-items:center;
@@ -173,8 +173,8 @@ body{
 
 @media (max-height:520px){
   #landing .cover{max-height:48vh}
-  .stage{top:30px; bottom:58px}
-  .controls{height:58px}
+  .stage{top:calc(30px + env(safe-area-inset-top)); bottom:calc(58px + env(safe-area-inset-bottom))}
+  .controls{height:calc(58px + env(safe-area-inset-bottom))}
 }
 
 @media print{
@@ -193,7 +193,7 @@ body{
 
 <div id="viewer" class="screen hidden">
   <div class="topbar">Mr. Salah Boraie · EST 1000</div>
-  <div id="stage" class="stage">
+  <div id="stage" class="stage" dir="ltr">
     <div class="page"><img id="imgA" alt="" draggable="false" decoding="async"></div>
     <div class="page"><img id="imgB" alt="" draggable="false" decoding="async"></div>
   </div>
@@ -229,7 +229,7 @@ body{
   var started = false;
   var hintGone = false;
 
-  var wideQuery = window.matchMedia("(min-width: 820px)");
+  var wideQuery = window.matchMedia("(min-width: 820px) and (min-height: 540px)");
   function isSpread(){ return wideQuery.matches; }
 
   var AR = "٠١٢٣٤٥٦٧٨٩";
