@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0d1016">
-<title>معاينة — EST 1000 Questions · Mr. Salah Boraie</title>
+<title>معاينة لجزء من الكتاب · EST 1000 Questions · Mr. Salah Boraie</title>
 <link rel="preload" as="image" href="pages/1.jpg">
 <style>
 :root{
@@ -31,10 +31,10 @@ body{
 .hidden{display:none !important}
 
 /* ---------- landing ---------- */
-#landing{gap:20px}
+#landing{gap:16px}
 #landing .cover{
-  max-height:56vh;
-  max-width:86vw;
+  max-height:min(50vh,520px);
+  max-width:82vw;
   width:auto;
   height:auto;
   border-radius:6px;
@@ -43,13 +43,28 @@ body{
   -webkit-user-drag:none;
   user-select:none;
 }
-.tagline{
+.intro{display:flex; flex-direction:column; align-items:center; gap:3px; text-align:center}
+.bigword{
   margin:0;
-  font-size:clamp(16px,4.7vw,22px);
+  font-size:clamp(38px,13vw,66px);
+  font-weight:800;
+  line-height:1.05;
+  color:#e8c14a;
+  text-shadow:0 6px 24px rgba(232,193,74,.18);
+}
+.line1{
+  margin:0;
+  font-size:clamp(15px,4.3vw,19px);
   font-weight:700;
-  line-height:1.5;
-  text-align:center;
+  line-height:1.45;
   color:#fff;
+}
+.line2{
+  margin:0;
+  font-size:clamp(13px,3.6vw,16px);
+  font-weight:600;
+  line-height:1.5;
+  color:var(--muted);
 }
 .start{
   appearance:none;
@@ -76,14 +91,29 @@ body{
   padding-top:env(safe-area-inset-top);
   display:flex;
   align-items:center;
-  justify-content:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:0 12px;
   font-size:10.5px;
   letter-spacing:.16em;
   text-transform:uppercase;
   color:var(--muted);
   pointer-events:none;
-  z-index:3;
+  z-index:4;
 }
+.badge{
+  flex:0 0 auto;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:0;
+  text-transform:none;
+  color:#1a1405;
+  background:linear-gradient(180deg,#d8b23a,#b8901f);
+  padding:4px 11px;
+  border-radius:999px;
+  box-shadow:0 2px 10px rgba(0,0,0,.35);
+}
+.brand{flex:1 1 auto; text-align:left; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
 .stage{
   position:absolute;
   top:calc(38px + env(safe-area-inset-top)); bottom:calc(86px + env(safe-area-inset-bottom)); left:6px; right:6px;
@@ -169,6 +199,7 @@ body{
   pointer-events:none;
 }
 .hint.gone{opacity:0}
+.hint.cap{color:#e8c14a; opacity:1; font-weight:700; font-size:12px}
 
 @media (max-height:520px){
   #landing .cover{max-height:48vh}
@@ -186,12 +217,19 @@ body{
 
 <div id="landing" class="screen">
   <img class="cover" src="pages/1.jpg" alt="غلاف الكتاب" draggable="false">
-  <p class="tagline">معاينة — الكتاب كامل ١٠٠٠ سؤال</p>
+  <div class="intro">
+    <h1 class="bigword">معاينة</h1>
+    <p class="line1">دي معاينة لجزء من الكتاب</p>
+    <p class="line2">الكتاب الكامل ١٠٠٠ سؤال في ٢٧ قسم + مفتاح منفصل</p>
+  </div>
   <button id="start" class="start" type="button">ابدأ التصفح</button>
 </div>
 
 <div id="viewer" class="screen hidden">
-  <div class="topbar">Mr. Salah Boraie · EST 1000</div>
+  <div class="topbar">
+    <span class="badge">معاينة</span>
+    <span class="brand">Mr. Salah Boraie · EST 1000</span>
+  </div>
   <div id="stage" class="stage" dir="ltr">
     <div class="page"><img id="imgA" alt="" draggable="false" decoding="async"></div>
     <div class="page"><img id="imgB" alt="" draggable="false" decoding="async"></div>
@@ -291,6 +329,7 @@ body{
       counter.textContent = list.length === 2
         ? (list[0] + 1) + "–" + (list[1] + 1) + " / " + TOTAL
         : (list[0] + 1) + " / " + TOTAL;
+      setFoot(list[list.length - 1] === TOTAL - 1);
       prevBtn.disabled = (page === 0);
       nextBtn.disabled = (list[list.length - 1] >= TOTAL - 1);
       warm(list);
@@ -316,6 +355,18 @@ body{
     page = align(page);
     hideHint();
     paint();
+  }
+
+  function setFoot(isLast){
+    if (isLast){
+      hint.textContent = "المعاينة دي ٨ صفحات من أصل ١٧٦ صفحة";
+      hint.classList.add("cap");
+      hint.classList.remove("gone");
+    } else {
+      hint.textContent = "اسحب أو استخدم الأسهم";
+      hint.classList.remove("cap");
+      hint.classList.toggle("gone", hintGone);
+    }
   }
 
   function hideHint(){
