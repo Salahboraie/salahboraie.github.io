@@ -288,8 +288,8 @@ body{
       if (mine !== seq) return;
       stage.classList.remove("dim");
       counter.textContent = list.length === 2
-        ? ar(list[0] + 1) + "–" + ar(list[1] + 1) + " / " + ar(TOTAL)
-        : ar(list[0] + 1) + " / " + ar(TOTAL);
+        ? (list[0] + 1) + "–" + (list[1] + 1) + " / " + TOTAL
+        : (list[0] + 1) + " / " + TOTAL;
       prevBtn.disabled = (page === 0);
       nextBtn.disabled = (list[list.length - 1] >= TOTAL - 1);
       warm(list);
