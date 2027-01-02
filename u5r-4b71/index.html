@@ -507,6 +507,7 @@ function finish(auto){
        write:(WR?(S.write||''):''),marks:MARKS});
   if(window.__timer){clearInterval(window.__timer);window.__timer=null}
   window.scrollTo(0,0);results(S);
+  try{if(!window.__preview){window.open(waURL(S),'_blank');}}catch(e){}
   /* no auto redirect to WhatsApp: the result is emailed automatically, and the button below still sends it */
 }
 function results(st){
