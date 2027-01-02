@@ -189,6 +189,7 @@ async function run(){
 }
 function startEngine(DATA){
 const ST=DATA.storage||{};
+if(window.__preview){try{localStorage.removeItem(ST.wkey||'sb-3sec-u5rev-attempt-v1');localStorage.removeItem(ST.ck||'sb_3u5r');}catch(e){}}
 const WKEY=ST.wkey||'sb-u14-attempt-v1';
 const CK=ST.ck||'sb_u14';
 const DBN=ST.db||'sb-u14';
